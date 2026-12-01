@@ -1,28 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T00:12:02Z",
+    "generated_at": "2026-12-01T03:11:58Z",
     "mode": "openalex_sync",
     "source": "OpenAlex",
     "query_count": 12,
     "failed_queries": 0,
-    "new_ids": [
-      "https://openalex.org/W7240864831",
-      "doi:10.5281/zenodo.24111256",
-      "doi:10.1126/sciadv.aei6617",
-      "doi:10.47260/amae/1712",
-      "doi:10.1002/sd.71993",
-      "doi:10.5281/zenodo.24526261",
-      "doi:10.3390/jimaging12110580",
-      "doi:10.12913/22998624/236196",
-      "doi:10.1007/s44288-026-00852-4",
-      "doi:10.1111/exsy.70500",
-      "doi:10.68821/ufi.cic.2026.ch02",
-      "doi:10.1007/s44274-026-01254-6",
-      "doi:10.1007/s43832-026-00484-2",
-      "doi:10.3390/polym18222924",
-      "doi:10.68821/ufi.cic.2026.ch01",
-      "doi:10.3390/antiox15111516"
-    ]
+    "new_ids": []
   },
   "papers": [
     {
