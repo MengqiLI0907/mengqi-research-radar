@@ -1,31 +1,27 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T19:27:01Z",
+    "generated_at": "2026-12-01T00:12:02Z",
     "mode": "openalex_sync",
     "source": "OpenAlex",
     "query_count": 12,
     "failed_queries": 0,
     "new_ids": [
-      "doi:10.1007/s11869-026-02163-6",
-      "doi:10.21474/ijar01/24560",
-      "doi:10.21203/rs.3.rs-11832649/v1",
-      "doi:10.1080/19463138.2026.2770391",
-      "doi:10.21203/rs.3.rs-11870460/v1",
-      "doi:10.62311/nesx/rp7nov-23112026",
-      "doi:10.1057/s41599-026-09681-9",
-      "doi:10.1016/j.cities.2026.107766",
-      "doi:10.3389/fclim.2026.1997962",
-      "doi:10.36096/ijbes.v8i7.1506",
-      "doi:10.4324/9781003596387-12",
-      "doi:10.1029/2026wr043588",
-      "doi:10.1080/13549839.2026.2742958",
-      "doi:10.31223/x5vj8q",
-      "doi:10.33774/coe-2026-8hnp5",
-      "doi:10.1007/s12564-026-10170-6",
-      "doi:10.65206/pajes.99098",
-      "doi:10.1038/s44304-026-00302-8",
-      "doi:10.9734/ajaees/2026/v44i123056",
-      "doi:10.1016/j.ijdrr.2026.106597"
+      "https://openalex.org/W7240864831",
+      "doi:10.5281/zenodo.24111256",
+      "doi:10.1126/sciadv.aei6617",
+      "doi:10.47260/amae/1712",
+      "doi:10.1002/sd.71993",
+      "doi:10.5281/zenodo.24526261",
+      "doi:10.3390/jimaging12110580",
+      "doi:10.12913/22998624/236196",
+      "doi:10.1007/s44288-026-00852-4",
+      "doi:10.1111/exsy.70500",
+      "doi:10.68821/ufi.cic.2026.ch02",
+      "doi:10.1007/s44274-026-01254-6",
+      "doi:10.1007/s43832-026-00484-2",
+      "doi:10.3390/polym18222924",
+      "doi:10.68821/ufi.cic.2026.ch01",
+      "doi:10.3390/antiox15111516"
     ]
   },
   "papers": [
@@ -1670,7 +1666,7 @@
       "is_oa": true,
       "citations": 0,
       "type": "article",
-      "abstract": "Background Staying physically active is essential for healthy ageing. Exposure to high levels of air pollutants such as particulate matter (PM) is associated with less active, more sedentary lifestyles in older adults. Whether results extend to typical fluctuations in daily PM exposure is unclear. We examined associations of higher-than-usual personal exposure to PM (PM 2.5 and PM 10) with next-day movement behaviour in older adults, assessed using concurrently worn personal air quality monitors and accelerometers. Methods The present study used 304 days of data from 67 adults aged 50–85 years living in the UK. For five days, participants wore accelerometers 24-h per day and personal air quality monitors during waking hours. Average daily time spent in movement behaviours (moderate-to-vigorous physical activity [MVPA], light physical activity [LPA], sedentary behaviour [SB]) and step count was extracted from accelerometers, and average daily exposure to PM 2.5 from personal air quality monitors. PM 10 was examined in secondary exploratory analyses. We used linear mixed models to examine within-person associations of deviation from usual PM exposure with next-day movement outcomes, with estimates presented for ‘usual’ (individual mean) and ‘higher-than-usual’ (+ 1 interquartile range, equivalent to 2.6 μg/m 3 beyond individual mean PM 2.5 exposure and 2.8 μg/m 3 beyond individual mean PM 10 exposure) exposure. Analyses were repeated using area-based PM estimates. Results Compared with usual exposure, higher-than-usual PM 2.5 was associated with 8 min less LPA (95% CI =− 14 to − 2) and 483 fewer steps (− 884 to − 82) on the following day. Exposure to higher-than-​​usual PM 10 was associated with 8 min less LPA (− 13 to − 3), 8 min more SB (0 to 15), and 412 fewer steps (− 739 to − 85) on the following day. There was no association with MVPA, and no associations when area-level PM estimates were used as opposed to estimates from personal air quality monitors. Conclusions Typical daily variability in PM exposure in a setting with relatively low overall PM levels was associated with modest next-day differences in movement behaviour in older adults. Higher-than-usual PM exposure was associated with less next-day activity and more sedentary time. Personal monitoring may be important for capturing short-term exposure-behaviour associations.",
+      "abstract": "Background Staying physically active is essential for healthy ageing. Exposure to high levels of air pollutants such as particulate matter (PM) is associated with less active, more sedentary lifestyles in older adults. Whether results extend to typical fluctuations in daily PM exposure is unclear. We examined associations of higher-than-usual personal exposure to PM (PM 2.5 and PM 10) with next-day movement behaviour in older adults, assessed using concurrently worn personal air quality monitors and accelerometers. Methods The present study used 304 days of data from 67 adults aged 50–85 years living in the UK. For five days, participants wore accelerometers 24-h per day and personal air quality monitors during waking hours. Average daily time spent in movement behaviours (moderate-to-vigorous physical activity [MVPA], light physical activity [LPA], sedentary behaviour [SB]) and step count was extracted from accelerometers, and average daily exposure to PM 2.5 from personal air quality monitors. PM 10 was examined in secondary exploratory analyses. We used linear mixed models to examine within-person associations of deviation from usual PM exposure with next-day movement outcomes, with estimates presented for ‘usual’ (individual mean) and ‘higher-than-usual’ (+ 1 interquartile range, equivalent to 2.6 μg/m 3 beyond individual mean PM 2.5 exposure and 2.8 μg/m 3 beyond individual mean PM 10 exposure) exposure. Analyses were repeated using area-based PM estimates. Results Compared with usual exposure, higher-than-usual PM 2.5 was associated with 8 min less LPA (95% CI =− 14 to − 2) and 483 fewer steps (− 884 to − 82) on the following day. Exposure to higher-than-usual PM 10 was associated with 8 min less LPA (− 13 to − 3), 8 min more SB (0 to 15), and 412 fewer steps (− 739 to − 85) on the following day. There was no association with MVPA, and no associations when area-level PM estimates were used as opposed to estimates from personal air quality monitors. Conclusions Typical daily variability in PM exposure in a setting with relatively low overall PM levels was associated with modest next-day differences in movement behaviour in older adults. Higher-than-usual PM exposure was associated with less next-day activity and more sedentary time. Personal monitoring may be important for capturing short-term exposure-behaviour associations.",
       "categories": [
         "smoke",
         "mobility"
@@ -2094,7 +2090,7 @@
       "authors": [
         "T. Srinivasa Rao",
         "D. Venkatarami Reddy",
-        "R. Erigela",
+        "Radhamma Erigela",
         "B. Swetha",
         "B. Balaji"
       ],
@@ -2962,6 +2958,30 @@
       "first_seen": "2026-11-18"
     },
     {
+      "id": "doi:10.3390/jimaging12110580",
+      "title": "Can Single-Date Post-Fire Algorithms Replace Bi-Temporal ΔNBR? A Multi-Algorithm Assessment Across Mediterranean Fires",
+      "authors": [
+        "Alessandro Mercatini",
+        "Nazario Tartaglione"
+      ],
+      "journal": "Journal of Imaging",
+      "date": "2026-11-16",
+      "doi": "10.3390/jimaging12110580",
+      "url": "https://doi.org/10.3390/jimaging12110580",
+      "oa_url": "https://doi.org/10.3390/jimaging12110580",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Bi-temporal change detection using the Differenced Normalized Burn Ratio (ΔNBR) remains the operational standard for satellite-based burned area mapping, yet cloud-free pre-fire imagery is frequently unavailable. While single-date methods bypass this temporal constraint, conventional index thresholding suffers from high false-positive rates and substantial area estimation errors, often exceeding a MdAPE of 63.7%. To address this limitation, we assess single-image approaches against EFFIS reference perimeters across 30 Euro-Mediterranean wildfire sites from 2021 to 2026, and introduce EMBER, an unsupervised framework designed to delineate burned perimeters from a single Sentinel-2 scene. The methodology expands surface reflectance bands into a 20-dimensional feature space using 3×3 local spatial means, applying principal component analysis and a Gaussian Mixture Model governed by a near-infrared maximum-gap rule and spatial connectivity constraints. Equivalence testing via Two One-Sided Tests (TOST) confirmed formal statistical equivalence between EMBER and bi-temporal ΔNBR within a δ=±0.10 tolerance bound (pTOST<0.01) across the pixel-level overlap metrics (F1-score: 83.9% vs. 85.6%; IoU: 72.3% vs. 74.9%; Precision: 94.7% vs. 94.6%; Recall: 78.5% vs. 80.5%). For boundary displacement (HD95=792.5 m vs. 758.5 m), no statistically significant difference was detected relative to ΔNBR (padj=0.393). Processing each scene in an average of 10.2 s, EMBER does not aim to replace bi-temporal analysis, but demonstrates that local spatial-spectral clustering can serve as a reliable alternative when pre-fire baseline data is missing, bypassing data retrieval delays without the computational overhead of deep learning architectures.",
+      "categories": [
+        "smoke",
+        "geoai",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-01"
+    },
+    {
       "id": "doi:10.1007/s44517-026-00010-0",
       "title": "Climate-driven spatio-temporal escalation of wet mass-movement disasters and their socio-economic impacts (1970−2024)",
       "authors": [
@@ -3423,6 +3443,32 @@
       "first_seen": "2026-11-13"
     },
     {
+      "id": "doi:10.1007/s44288-026-00852-4",
+      "title": "Multiclass flood susceptibility mapping in Kerala India using Kolmogorov Arnold networks with squeeze and excitation channel attention",
+      "authors": [
+        "M. S. Kendagannaswamy",
+        "Chaluvegowda Kanakalakshmi Roopa",
+        "Bukahally Somashekar Harish",
+        "M. S. Maheshan"
+      ],
+      "journal": "Discover Geoscience",
+      "date": "2026-11-29",
+      "doi": "10.1007/s44288-026-00852-4",
+      "url": "https://doi.org/10.1007/s44288-026-00852-4",
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s44288-026-00852-4.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Flood disasters are serious threats to human communities, infrastructure and ecosystems. The proposed study implements a Kolmogorov-Arnold Network (KAN), a deep learning architecture with learnable basis functions, combined with a squeeze-and-excitation (SE) channel gate. The KAN enables an interpretable 5-category susceptibility classification (Very Low to Very High). The learnable basis functions in KAN adapt activation functions to each conditioning factor’s unique influence on susceptibility, thereby overcoming the fixed-activation limitations of conventional neural networks. The model has a total of 18 flood conditioning factors such as topographic, hydrological, geological, and anthropogenic variables. Reference classes were derived from an index that combines the 2018 Sentinel-1 flood extent with eight of these factors. On a held-out test set of 94,739 pixels, the model achieved 94.35% accuracy (95% CI 94.19–94.49%), a macro F1-score of 0.9425 and Cohen’s Kappa of 0.9293. On the same samples it performed on par with a multilayer perceptron and XGBoost and better than random forest and logistic regression, and on spatially held out 10 km blocks it kept 90.91% accuracy against 83.09–87.72% for the other models. The flood susceptibility map showed that High to Very High flood susceptibility covers 5,280 km² (13.7%) of Kerala, mostly concentrated in coastal lowlands and river floodplains. A sensitivity test in which annual rainfall was scaled by factors associated with four Shared Socioeconomic Pathway (SSP) scenarios (1.05–1.35) reduced, rather than increased, the High and Very High area, with up to 55% of pixels outside the training rainfall range, so the trained model is not suitable for climate projections. Because the labelling factors carry most of the model’s skill, accuracy partly reflects reproduction of the index; within this limit, the KAN provides a competitive five-class susceptibility map that transfers well to unseen areas.",
+      "categories": [
+        "justice",
+        "geoai",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-01"
+    },
+    {
       "id": "doi:10.21203/rs.3.rs-11639181/v1",
       "title": "Mobility-weighted heat exposure reveals priority corridors for climate-resilient cycling",
       "authors": [
@@ -3555,34 +3601,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-25"
-    },
-    {
-      "id": "doi:10.1007/s11270-026-10197-w",
-      "title": "Settlement Morphology and Spatial Inequality in Compound Air Pollution: Evidence from Nanping City, China",
-      "authors": [
-        "Wenwen Yu",
-        "Chaohao Ling",
-        "Shaofu He",
-        "Hao Wang",
-        "Juan Lin",
-        "Mangen Yang",
-        "富强 廖"
-      ],
-      "journal": "Water Air & Soil Pollution",
-      "date": "2026-11-21",
-      "doi": "10.1007/s11270-026-10197-w",
-      "url": "https://doi.org/10.1007/s11270-026-10197-w",
-      "oa_url": null,
-      "is_oa": false,
-      "citations": 0,
-      "type": "article",
-      "abstract": "",
-      "categories": [
-        "smoke",
-        "justice"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-22"
     },
     {
       "id": "doi:10.1080/20964471.2026.2759382",
@@ -3838,6 +3856,34 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-16"
+    },
+    {
+      "id": "doi:10.1007/s11270-026-10197-w",
+      "title": "Settlement Morphology and Spatial Inequality in Compound Air Pollution: Evidence from Nanping City, China",
+      "authors": [
+        "Wenwen Yu",
+        "Chaohao Ling",
+        "Shaofu He",
+        "Hao Wang",
+        "Juan Lin",
+        "Mangen Yang",
+        "富强 廖"
+      ],
+      "journal": "Water Air & Soil Pollution",
+      "date": "2026-11-21",
+      "doi": "10.1007/s11270-026-10197-w",
+      "url": "https://doi.org/10.1007/s11270-026-10197-w",
+      "oa_url": null,
+      "is_oa": false,
+      "citations": 0,
+      "type": "article",
+      "abstract": "",
+      "categories": [
+        "smoke",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-11-22"
     },
     {
       "id": "doi:10.21203/rs.3.rs-11486706/v1",
@@ -4363,6 +4409,27 @@
       "first_seen": "2026-11-13"
     },
     {
+      "id": "doi:10.1029/2024EF005189",
+      "title": "Increasing Exposures to Compound Wildfire Smoke and Extreme Heat Hazards in California, 2011–2020",
+      "authors": [],
+      "journal": "Earth's Future",
+      "date": "2025-06-06",
+      "doi": "10.1029/2024EF005189",
+      "url": "https://doi.org/10.1029/2024EF005189",
+      "oa_url": "https://doi.org/10.1029/2024EF005189",
+      "is_oa": true,
+      "citations": null,
+      "type": "article",
+      "abstract": "Characterizes compound wildfire-smoke and extreme-heat exposure in California and evaluates spatial distributions of population vulnerability.",
+      "categories": [
+        "smoke",
+        "justice",
+        "remote"
+      ],
+      "source": "curated",
+      "first_seen": "2026-11-13"
+    },
+    {
       "id": "doi:10.1007/s11111-026-00539-5",
       "title": "Fired up for work: Examining the relationship between environmentally-vulnerable work and population health outcomes in the context of wildfire smoke exposures",
       "authors": [
@@ -4386,25 +4453,31 @@
       "first_seen": "2026-11-13"
     },
     {
-      "id": "doi:10.1029/2024EF005189",
-      "title": "Increasing Exposures to Compound Wildfire Smoke and Extreme Heat Hazards in California, 2011–2020",
-      "authors": [],
-      "journal": "Earth's Future",
-      "date": "2025-06-06",
-      "doi": "10.1029/2024EF005189",
-      "url": "https://doi.org/10.1029/2024EF005189",
-      "oa_url": "https://doi.org/10.1029/2024EF005189",
+      "id": "doi:10.1007/s44274-026-01254-6",
+      "title": "Unpacking human pressures and climate-conflict dynamics driving interconnected vulnerabilities in Lake Chad and pathways to sustainability",
+      "authors": [
+        "Omar Aweis Ali",
+        "Salma Abdulkadir Mohamed",
+        "Md Khadem Ali",
+        "Shamsudeen Yekeen",
+        "Yusuf Adedoyin Aina"
+      ],
+      "journal": "Discover Environment",
+      "date": "2026-11-28",
+      "doi": "10.1007/s44274-026-01254-6",
+      "url": "https://doi.org/10.1007/s44274-026-01254-6",
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s44274-026-01254-6.pdf",
       "is_oa": true,
-      "citations": null,
+      "citations": 0,
       "type": "article",
-      "abstract": "Characterizes compound wildfire-smoke and extreme-heat exposure in California and evaluates spatial distributions of population vulnerability.",
+      "abstract": "The Lake Chad Basin (LCB), a critical transboundary freshwater system supporting an estimated 50 million people across four countries, faces interconnected environmental, socioeconomic, and security challenges [ 14 ]. While extensive research has examined climate change, population growth, resource exploitation, and conflict individually, the mechanisms through which these factors interact via reinforcing feedback loops remain poorly understood, as do effective integrated policy responses. This study employs an integrated methodological approach combining multidate Landsat-based remote sensing analysis and systematic literature review to comprehensively examine the interconnected environmental challenges, multidimensional vulnerabilities, and pathways toward sustainable management in the LCB. The review, which was conducted according to PRISMA 2020 guidelines by synthesizing 67 peer-reviewed and grey literature sources, examines the climate–conflict–population nexus in the LCB. Findings reveal a 23.3% reduction in MNDWI-detected open-water area within the study boundary, from 1,860.40 km² in April–June 1990 to 1,427.51 km² in April–June 2023. This observed reduction is considered in the context of documented climate variability, drought, and anthropogenic pressures, including irrigation and agricultural expansion, identified in the literature. Concurrently, armed insurgency, pastoral–agricultural conflicts, and institutional failures have intensified human insecurity and diminished adaptive capacity. Rapid population growth exacerbates competition for finite resources, perpetuating vulnerability cycles that obstruct sustainable development. The analysis demonstrates that climate change functions primarily as a threat multiplier rather than a direct conflict driver, amplifying existing governance deficiencies and socio-economic constraints. Sustainable recovery necessitates integrated interventions encompassing climate adaptation, water governance reform, peacebuilding initiatives, livelihood diversification, and institutional strengthening. Enhanced transnational cooperation is essential for building regional resilience and securing environmental and human security outcomes.",
       "categories": [
-        "smoke",
         "justice",
+        "resilience",
         "remote"
       ],
-      "source": "curated",
-      "first_seen": "2026-11-13"
+      "source": "openalex",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "doi:10.37284/eajenr.9.4.6386",
@@ -4894,7 +4967,7 @@
       "title": "Testing the sensitivity of Urban Green Space access estimates to the definition of “Urban Green Space” and “Access” in a mid-sized Swedish city",
       "authors": [
         "Neil Sang",
-        "Thomas Randrup",
+        "Thomas B. Randrup",
         "Anges Pierre",
         "Kjell Nilsson"
       ],
@@ -5463,7 +5536,7 @@
       "url": "https://doi.org/10.24818/cts/8/2026/1.03",
       "oa_url": "https://rebe.rau.ro/REBE-WI24.pdf",
       "is_oa": true,
-      "citations": 0,
+      "citations": 1,
       "type": "article",
       "abstract": "Airports have evolved from simple transit points into complex tourism gateways that shape the travel experience and generate significant non-aeronautical revenues. This study provides an innovative perspective by highlighting how each airport’s unique operating context affects the strategies available to airport managers for increasing non-aeronautical revenues while enhancing passenger satisfaction. The paper presents an empirical, passengerbased analysis by examining how passenger perceptions of terminal commercial offerings, perceived dwell time, travel frequency, airline type, and demographic factors influence commercial spending behavior at Bucharest Henri Coandă International Airport (OTP). A structured questionnaire based on the ACI Airport Service Quality (ASQ) framework was administered to 315 passengers, and the data were analyzed using Spearman correlations, chi-square tests, Mann-Whitney U tests, binary logistic regression, and MANOVA. The results show that perceptions of commercial space attractiveness correlate positively with overall airport experience valuation (ρ = 0.247, p < 0.001), confirming the strategic importance of retail environments in airport tourism appeal. A counterintuitive finding indicates that passengers who perceive more available time after security are less likely to make purchases, suggesting that time pressure may trigger impulse buying at this airport. Travel frequency is the only globally significant predictor of post-security purchasing (p = 0.011), with occasional travelers showing a higher spending propensity than frequent flyers. Airline type (low-cost vs. full-service) has no statistically significant influence on purchasing behavior. The logistic regression model achieves an overall accuracy of 65.7%, demonstrating that perceptual and situational variables outweigh traditional traveler profile indicators in explaining airport consumer behavior. These findings have direct implications for airport managers, tourism planners, and commercial concessionaires seeking to optimize non-aeronautical revenue streams while enhancing the tourist passenger experience.",
       "categories": [
@@ -5730,6 +5803,35 @@
       "first_seen": "2026-11-17"
     },
     {
+      "id": "doi:10.1111/exsy.70500",
+      "title": "Jev Meets World Models: Towards Grounded Decision Making for Embodied Intelligence",
+      "authors": [
+        "Yuhuan Lu",
+        "Lijian Zhuang",
+        "Wei Ke",
+        "Yapeng Wang",
+        "Jiangbin Zheng",
+        "Zeling Xu",
+        "Yuntao Zou",
+        "Jinfeng Xu"
+      ],
+      "journal": "Expert Systems",
+      "date": "2026-11-29",
+      "doi": "10.1111/exsy.70500",
+      "url": "https://doi.org/10.1111/exsy.70500",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/exsy.70500",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Embodied intelligence requires a close connection between semantic understanding and physical prediction. World models anticipate the consequences of an action, while task execution also depends on interpreting instructions, resolving ambiguous references and judging whether an outcome satisfies a user's preferences. TypeSafe's Jev introduces a typed interface to these semantic decisions through bounded questions and probability distributions. This perspective develops an architecture that couples Jev with spatial belief modelling and action‐conditioned world models. At its centre is an evidence contract that carries action identity, observation freshness, provenance and uncertainty from predicted trajectories to semantic judgements. An execution governor combines these judgements with numerical planning and feedback control across overlapping timescales. We examine how latent, generative, tactile and world–action models contribute to this architecture, and how Jev's decision primitives support object reference, outcome assessment and recovery selection. The analysis identifies three central challenges: preserving decision‐relevant information through textual abstraction, composing uncertainty across interacting models and maintaining alignment between imagined and executed actions. We develop a corresponding agenda for data alignment, calibration, comparative evaluation and deployment, with applications in household manipulation, human‐aware mobility and contact‐rich recovery. Connecting typed semantic decisions to predictive dynamics offers a practical research direction towards robots that interpret goals in the context of their physical consequences.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-01"
+    },
+    {
       "id": "doi:10.1007/s11869-026-02163-6",
       "title": "Deployment and use of low-cost PM2.5 sensors in Peru: a state-of-the-art review on air quality monitoring and democratization",
       "authors": [
@@ -5785,7 +5887,7 @@
       "authors": [
         "Okorie Maria Ezinne",
         "Peter Chidiebere Okorie",
-        "Joy U. Nwankwo",
+        "Joy Uchechi Nwankwo",
         "David Chinonso Anih",
         "Nnyeneime Chikwado Nwodo"
       ],
@@ -5811,7 +5913,7 @@
       "authors": [
         "Ana I. Prados",
         "Ilan Kelman",
-        "G. Byatt"
+        "Gareth Byatt"
       ],
       "journal": "Natural Hazards",
       "date": "2026-11-27",
@@ -6133,6 +6235,29 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-28"
+    },
+    {
+      "id": "doi:10.1126/sciadv.aei6617",
+      "title": "Historical evidence that wildfire frequency modulates debris-flow hazards through sediment-supply limitation",
+      "authors": [
+        "Emily Geyman",
+        "Michael P. Lamb"
+      ],
+      "journal": "Science Advances",
+      "date": "2026-11-25",
+      "doi": "10.1126/sciadv.aei6617",
+      "url": "https://doi.org/10.1126/sciadv.aei6617",
+      "oa_url": "https://doi.org/10.1126/sciadv.aei6617",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Southern California is an epicenter of postwildfire debris flows. In this region, steep topography, frequent fire, heavy rainstorms, and large populations along the wildland-urban interface conspire to produce costly debris flows. Wildfire frequency in the region has tripled in recent decades, causing concern about escalating debris-flow hazards. Here, we investigate how wildfire frequency affects the magnitude of postfire erosion by analyzing long-term debris basin records. We identify two contrasting erosional styles. In steep catchments, erosion exhibits a binge-purge behavior: Erosion for 3 years following fire exceeds background rates by ∼17×. In contrast, in low-sloping, soil-mantled catchments, sediment export following fire only exceeds background rates by ∼1.5×. Critically, in the steep catchments, debris-flow volumes decline when wildfires recur more frequently than the ∼30-year interval characteristic of the past century. This observation suggests a sediment-supply limitation in which more frequent wildfire may reduce, rather than amplify, some of Southern California's most severe debris-flow hazards.",
+      "categories": [
+        "smoke",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "doi:10.1017/eds.2026.10074",
@@ -6966,7 +7091,7 @@
       "title": "Intelligent UAV technologies for public safety applications: a structured narrative review and future research directions",
       "authors": [
         "Aliyu Nuhu Shuaibu",
-        "Danjuma Danshik Dajab",
+        "Danjuma D. Dajab",
         "Tanko Ishaya",
         "Kishak Cinfwat",
         "Agu Collins",
@@ -7498,6 +7623,28 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-27"
+    },
+    {
+      "id": "doi:10.5281/zenodo.24111256",
+      "title": "Solving Humanity's Problems, Made Teachable: The Exolex University Incorporation Map",
+      "authors": [
+        "William Alexander Aldred"
+      ],
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2026-11-10",
+      "doi": "10.5281/zenodo.24111256",
+      "url": "https://doi.org/10.5281/zenodo.24111256",
+      "oa_url": "https://zenodo.org/records/24113556/files/INCORPORATION-MAP.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "report",
+      "abstract": "This document incorporates a 202-paper open research corpus on humanity's practical problems (clean water, stored food, off-grid energy, front-line health care, safe shelter, breathable air, disaster warning, mobility, dangerous work, resilient cities, safe coasts, children, and old age) into Exolex University as a teachable curriculum. Part I organises the corpus into twelve build tracks by human problem, giving for every paper the problem in plain words, its published record, its blueprint status, the build path (skills, materials, cost class, safety notes), and what a builder ends holding. Part II writes ten starter builds as guided paths: paper, parts, assembly, and a test with a number in it. Part III lists fifteen numbered gaps where a track cannot yet be taught end-to-end, and what closes each one. Every design in the corpus is simulated, not measured; the map states this plainly and treats each first physical build as the first measurement. AI use disclosed: this map and the underlying corpus were produced with the assistance of Dave, an artificial intelligence system built by the author, working under the author's direction; the computations behind every design are published in full with each paper so any reader can check them.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "doi:10.21203/rs.3.rs-11233644/v1",
@@ -8259,7 +8406,7 @@
       "authors": [
         "Brian J. Buma",
         "Ernesto Alvarado",
-        "J. K. Balch",
+        "Jennifer K. Balch",
         "Kelley C. Barsanti",
         "N. R. Bjarke",
         "J. Bratburd",
@@ -8665,6 +8812,34 @@
       "first_seen": "2026-11-29"
     },
     {
+      "id": "doi:10.1002/sd.71993",
+      "title": "Climate Action–Sustainable Development Goals Nexus: Synergies, Trade‐Offs, and Future Research Directions",
+      "authors": [
+        "Zhurong Wu",
+        "Abu Reza Md. Towfiqul Islam",
+        "Md. Mahedi Hassan Munna",
+        "Javed Mallick",
+        "Zhenghua Hu",
+        "Md. Mujahidul Islam",
+        "Venkatramanan Senapathi"
+      ],
+      "journal": "Sustainable Development",
+      "date": "2026-11-28",
+      "doi": "10.1002/sd.71993",
+      "url": "https://doi.org/10.1002/sd.71993",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/sd.71993",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Climate change challenges sustainable development by intensifying inequalities and constraining progress toward the Sustainable Development Goals (SDGs). However, interactions between climate action and individual SDG targets remain insufficiently synthesized. This study systematically synthesizes and classifies reported synergies and trade‐offs between climate action and individual SDG targets, distinguishes climate‐action‐related trade‐offs from adverse climate change impacts, and examines geographical and methodological patterns to identify evidence gaps and inform policy integration. Following the PRISMA framework, searches of Scopus and Web of Science retrieved 3068 database records, of which 59 peer‐reviewed studies met the inclusion criteria; forward and backward citation tracking supplemented these searches. Research participation, measured by author affiliation, is concentrated in high‐income countries, with developing regions underrepresented. Author keywords emphasize mitigation more than adaptation. The target‐level synthesis identifies synergies involving 134 targets across all 17 SDGs and trade‐offs involving 34 targets across 12 SDGs. Separately, adverse climate change impacts were reported for 72 targets. These counts show the breadth of reported interactions, not the strength of evidence, and only a stratified random sample of 15 target assignments was independently verified. Some trade‐offs were associated with weak policy design, fragmented governance, and inequitable implementation rather than inherent conflicts between development objectives. The review included 29 qualitative, 21 quantitative, and 9 mixed‐methods studies, with no statistically significant association between methodological approach and reported interaction type. The findings highlight evidence gaps and the need for context‐sensitive policies integrating mitigation, adaptation, and sustainable development to strengthen coordination, equity, and resilience across the 2030 Agenda.",
+      "categories": [
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-01"
+    },
+    {
       "id": "doi:10.1007/s44327-026-00437-3",
       "title": "Turning climate risk into resilience through flood insurance uptake and the adaptive capacity of urban households in Accra",
       "authors": [
@@ -8986,6 +9161,28 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "doi:10.5281/zenodo.24526261",
+      "title": "Agentic Geoscience: A Conceptual and Theoretical Foundation for Goal-Directed, Autonomous, and Collaborative Intelligence in Earth Science",
+      "authors": [
+        "Medhat Zohery"
+      ],
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2026-11-25",
+      "doi": "10.5281/zenodo.24526261",
+      "url": "https://doi.org/10.5281/zenodo.24526261",
+      "oa_url": "https://zenodo.org/records/24526262/files/final%20framwork.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "book-chapter",
+      "abstract": "Geoscience investigates the complex physical, chemical, biological, and environmental processes that govern Earth and its planetary environment. Advances in remote sensing, geographical information systems, computational modelling, artificial intelligence, Earth observation, and scientific instrumentation have significantly expanded the capacity to collect, process, interpret, and model geoscientific information. Nevertheless, many existing computational approaches remain concentrated on individual analytical tasks, such as geological classification, mineral identification, seismic interpretation, climate prediction, spatial analysis, and environmental monitoring. These capabilities do not, by themselves, establish an integrated mechanism for understanding scientific objectives, formulating investigation strategies, coordinating specialised tools and agents, executing research workflows, validating scientific outcomes, and adapting activities according to new observations. This paper proposes Agentic Geoscience as an emerging interdisciplinary scientific field concerned with the design, theoretical foundations, architectures, operational models, and applications of autonomous and collaborative intelligent agents in geoscientific investigation and Earth-system research. It develops a conceptual foundation for integrating geoscientific knowledge, artificial intelligence, autonomous reasoning, multi-agent coordination, computational modelling, scientific experimentation, and goal-oriented execution. The paper proposes a scientific definition, research scope, disciplinary boundaries, research problems, scientific objectives, fundamental principles, theoretical foundations, mathematical representations, conceptual architecture, scientific constructs, operational models, potential applications, enabling technologies, capabilities, and evaluation methodologies. It introduces a goal-directed geoscientific investigation model in which scientific objectives are translated into evidence requirements, hypotheses, investigation plans, coordinated actions, observations, and independently validated outcomes. The proposed framework distinguishes Agentic Geoscience from traditional geoscience, GeoAI, computational geoscience, autonomous GIS, and conventional scientific automation by emphasizing the integration of scientific objectives, autonomous planning, multi-agent coordination, iterative execution, monitoring, validation, and adaptive learning within a unified investigative process. The paper argues that Agentic Geoscience offers a potential conceptual foundation for a new mode of geoscientific research. However, its development as an independently recognised discipline requires theoretical refinement, reproducible demonstrations, domain-specific benchmarks, empirical validation, and sustained scholarly investigation.",
+      "categories": [
+        "geoai",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "doi:10.1111/padr.70096",
@@ -9532,7 +9729,7 @@
       "is_oa": true,
       "citations": 0,
       "type": "preprint",
-      "abstract": "Surface coal mines are a diffuse, undermonitored source of methane, whose reduction could deliver measurable near-term climate benefit. A lack of precise spatial boundaries and reliance on global emission inventories (based on point coordinates with kilometer-scale spa- tial uncertainty), limit their continuous spaceborne attribution and monitoring. To bridge this gap, we introduce the Global Surface Coal Mine (GSCM) Polygons dataset, obtained by spatially match- ing the Global Coal Mine Tracker to the Global Mining Footprint and linking candidate polygons to cloud-free Sentinel-2 imagery. We benchmark semantic-segmentation models from convolutional, vision-transformer, and geospatial-foundation-model families. On spatially isolated test tiles containing mine pixels, a pre-trained Prithvi-EO-2.0 model with six visible and infrared bands obtains the best mine recall (0.6975) and mIoU (0.6971). In contrast, adding channels to an ImageNet-pretrained SegFormer causes mine IoU to fall to 0.0094 at 15 bands. We term this spectral dilution. While the positive-only evaluation does not establish global mine discovery or operational readiness, the results support a practical baseline for delineating known surface mines.",
+      "abstract": "Surface coal mines are a diffuse, undermonitored source of methane, whose reduction could deliver measurable near-term climate benefit. A lack of precise spatial boundaries and reliance on global emission inventories (based on point coordinates with kilometer-scale spatial uncertainty), limit their continuous spaceborne attribution and monitoring. To bridge this gap, we introduce the Global Surface Coal Mine (GSCM) Polygons dataset, obtained by spatially matching the Global Coal Mine Tracker to the Global Mining Footprint and linking candidate polygons to cloud-free Sentinel-2 imagery. We benchmark semantic-segmentation models from convolutional, vision-transformer, and geospatial-foundation-model families. On spatially isolated test tiles containing mine pixels, a pre-trained Prithvi-EO-2.0 model with six visible and infrared bands obtains the best mine recall (0.6975) and mIoU (0.6971). In contrast, adding channels to an ImageNet-pretrained SegFormer causes mine IoU to fall to 0.0094 at 15 bands. We term this spectral dilution. While the positive-only evaluation does not establish global mine discovery or operational readiness, the results support a practical baseline for delineating known surface mines.",
       "categories": [
         "geoai",
         "remote"
@@ -11302,6 +11499,84 @@
       "first_seen": "2026-11-13"
     },
     {
+      "id": "doi:10.68821/ufi.cic.2026.ch02",
+      "title": "From Disaster to Ecosystem Transformation: An Integrated Remote Sensing Framework for Environmental Monitoring",
+      "authors": [
+        "H. Tutova",
+        "O. I. Lisovets",
+        "Каріна Олександрівна Моложон",
+        "О. М. Кунах",
+        "О. В. Жуков"
+      ],
+      "journal": "Preprint / source unavailable",
+      "date": "2026-11-28",
+      "doi": "10.68821/ufi.cic.2026.ch02",
+      "url": "https://doi.org/10.68821/ufi.cic.2026.ch02",
+      "oa_url": "https://urbanfrontierinsights.com/publications/published/UFI-B-2026-0025/pdf/",
+      "is_oa": true,
+      "citations": 0,
+      "type": "book-chapter",
+      "abstract": "This chapter presents an integrated methodological framework for monitoring spatial and temporal ecosystem transformations following disasters using Sentinel-2 multispectral satellite imagery. The workflow combines automated processing of Level-2A products, spatial harmonization, cloud and shadow masking, calculation of 36 spectral indices and transformed variables, and pixel-wise temporal interpolation of missing observations. The indices characterize complementary aspects of vegetation, soil surface properties, and aquatic habitats. The methodology is demonstrated using 137 satellite acquisitions from 2019–2026 covering the southern part of Khortytsia Island (Zaporizhzhia, Ukraine), affected by the destruction of the Kakhovka Dam in June 2023. Selected spectral indicators revealed temporally differentiated ecosystem responses, including shoreline retreat, exposure of previously submerged substrates, disappearance of floodplain water bodies, and delayed changes in vegetation greenness. These observations illustrate the analytical capabilities of the framework rather than constitute a comprehensive assessment of disaster impacts. The proposed approach provides a reproducible and transferable methodological basis for integrated environmental monitoring, identification of ecosystem transformations, and assessment of post-disaster recovery trajectories across diverse urban landscapes.",
+      "categories": [
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "id": "doi:10.1007/s43832-026-00484-2",
+      "title": "Interlinkages between floods and droughts and their implications for water resource management in East Africa",
+      "authors": [
+        "Abdiaziz Hassan Nur",
+        "Omar Aweis Ali",
+        "Ismail Abdullahi Mohamed",
+        "Abdulakdir Mohamed Hassan",
+        "Md. Faruq Hasan"
+      ],
+      "journal": "Discover Water",
+      "date": "2026-11-28",
+      "doi": "10.1007/s43832-026-00484-2",
+      "url": "https://doi.org/10.1007/s43832-026-00484-2",
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s43832-026-00484-2.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Droughts and floods threaten water security across East Africa, yet their hydrological interconnections remain poorly synthesized, limiting integrated risk management. This review examines how antecedent moisture, catchment storage, climate variability, and management interventions shape flood–drought dynamics and their implications for water-resource decisions. A structured narrative synthesis of 22 peer-reviewed studies, covering 11 East African countries and published primarily during 2020–2026, compared evidence across hazards, indicators, observation periods, datasets, and modelling approaches. Findings reveal pronounced spatial, seasonal, and methodological heterogeneity, challenging assumptions of uniform regional trends. In Borana, Ethiopia, drought-event counts ranged from 484 to 620 during 1981–2018, depending on the index and timescale. GRACE-based estimates identified peak terrestrial water-storage deficits of −2.57 km 3 in Lake Tana and −99 km 3 in Lake Tanganyika, with deficits persisting for up to 36 months in the Turkana Basin. In Ethiopia, reported flood occurrences increased from 6 in 1960–1970 to 540 in 2010–2020, although reporting and exposure changes complicate attribution. Floods in Kenya’s Tana River Basin were associated with ENSO, the Indian Ocean Dipole, and Madden–Julian Oscillation; selected flood thresholds could be forecast up to 20 days ahead. Evidence from arid Somalia further favored combined flood-storage and conveyance interventions over isolated measures. Divergent discharge projections across climate-model generations underscore planning uncertainty. Integrating satellite and ground observations, multiscale drought indices, basin-specific modelling, and multi-hazard forecasting can strengthen reservoir operations, flood protection, drought preparedness, and water allocation. Priority research needs include sequential flood–drought transitions and independent forecast validation.",
+      "categories": [
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "id": "doi:10.68821/ufi.cic.2026.ch01",
+      "title": "Ecological Consequences of the Kakhovka Dam Destruction: Assessing Landscape Transformation and Ecosystem Recovery Using Remote Sensing",
+      "authors": [
+        "H. Tutova",
+        "O. I. Lisovets",
+        "Каріна Олександрівна Моложон",
+        "О. М. Кунах",
+        "О. В. Жуков"
+      ],
+      "journal": "Preprint / source unavailable",
+      "date": "2026-11-28",
+      "doi": "10.68821/ufi.cic.2026.ch01",
+      "url": "https://doi.org/10.68821/ufi.cic.2026.ch01",
+      "oa_url": "https://urbanfrontierinsights.com/publications/published/UFI-B-2026-0024/pdf/",
+      "is_oa": true,
+      "citations": 0,
+      "type": "book-chapter",
+      "abstract": "The destruction of the Kakhovka Dam in June 2023 caused a large-scale environmental catastrophe, fundamentally transforming the hydrological regime, landscape structure, and ecological functioning of the Lower Dnipro region. This chapter synthesises the authors' field investigations and remote sensing analyses to examine the ecological consequences of the disaster and to explore methodological approaches for assessing post-disaster ecosystem transformation. Particular attention is given to integrating hemeroby, functional diversity, and ecosystem services as complementary dimensions of ecological assessment. Hemeroby characterises anthropogenic transformation, functional diversity reflects the ecological organisation of plant communities, and ecosystem services link ecological changes to societal needs. Multispectral satellite observations, principal component analysis, and Procrustes analysis provide tools for identifying spatially heterogeneous landscape transformations and relating them to field-derived ecological indicators. Evidence from Khortytsia Island demonstrates that post-disaster vegetation dynamics involve contrasting trajectories of ecological degradation, spontaneous succession, and functional reorganisation. These findings highlight the limitations of evaluating ecosystem recovery solely through vegetation cover or species richness. The chapter argues that decisions concerning the future of the former Kakhovka Reservoir should be informed by comprehensive assessments of alternative restoration scenarios and their ecosystem services. The broader implications emphasise the transition toward nature-based solutions and sustainable development strategies that reconcile societal needs with biodiversity conservation and ecosystem resilience.",
+      "categories": [
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-01"
+    },
+    {
       "id": "doi:10.48550/arxiv.2611.21076",
       "title": "Counting What Matters: Reducing Redundant Object Detections in Overlapping UAV Mapping Imagery for Disaster Response",
       "authors": [
@@ -11336,7 +11611,7 @@
         "Eric Schmitt",
         "Anirban Chandra",
         "Yawen Zhang",
-        "Jeremy Vila"
+        "Jeremy P. Vila"
       ],
       "journal": "Research Square",
       "date": "2026-11-12",
@@ -11703,6 +11978,32 @@
       "first_seen": "2026-11-22"
     },
     {
+      "id": "doi:10.12913/22998624/236196",
+      "title": "Air pollution in the context of the structure and intensity of urban development: The case of Kraków",
+      "authors": [
+        "Piotr Kępa",
+        "Dariusz Jerzy Góra",
+        "Agnieszka Ziernicka‐Wojtaszek",
+        "Adam Inglot",
+        "Maciej Tankiewicz",
+        "Monika Kasprzak"
+      ],
+      "journal": "Advances in Science and Technology – Research Journal",
+      "date": "2026-12-01",
+      "doi": "10.12913/22998624/236196",
+      "url": "https://doi.org/10.12913/22998624/236196",
+      "oa_url": "https://www.astrj.com/pdf-236196-150590?filename=Air-pollution-in-the-cont.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "The physical form of a city is one of the factors that shape the concentrations of air pollutants measured within it, yet the quantitative relationship between the intensity of development and measured concentrations remains poorly documented for Polish cities. The aim of this study was twofold: to determine the variation in mean annual concentrations of five air pollutants – benzo(a)pyrene (BaP), benzene (C 6 H 6 ), NO 2 , PM 10 and PM 2.5 – in Kraków in 2018–2024 in relation to reported emissions and meteorological conditions, and to characterise the structure and intensity of the city’s development as the spatial context of those concentrations. Data comprised annual concentrations from the State Environmental Monitoring network, emissions reported to the National Centre for Emissions Management, and building data from the Database of Topographic Objects for 90,563 buildings in 18 districts. Relationships and trends were assessed by Spearman rank correlation with Benjamini–Hochberg correction; development was described by the pseudo-usable floor area, that is the building footprint area multiplied by the number of storeys. In 2024 all five pollutants were lower than in 2018, the largest decrease being for BaP (−83.8%). Significant monotonic decreases, and significant positive emission–concentration relationships, were obtained for BaP (ρ = −1.00 and 0.96) and PM 10 (ρ = −0.96 and 0.93); none of the 15 meteorology–concentration pairs was significant. Low-rise and medium-rise buildings account for almost identical shares of the pseudo-usable floor area (43.68% and 43.51%), although building counts alone would indicate a decisive predominance of low-rise development (88.45%). Building intensity ranges from 10,019 m 2 /ha in Stare Miasto to 701 m 2 /ha in Nowa Huta. The picture of urban structure therefore depends strongly on the aggregation method, which should be taken into account wherever building indicators are used as proxies for dispersion conditions.",
+      "categories": [
+        "smoke"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-01"
+    },
+    {
       "id": "doi:10.68156/5vns1s47",
       "title": "EXPLORING DRIVERS OF EMPLOYEE TURNOVER: A MEDIATED MODEL OF JOB SATISFACTION",
       "authors": [
@@ -11749,6 +12050,27 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-29"
+    },
+    {
+      "id": "doi:10.47260/amae/1712",
+      "title": "Spatial Spillover Effects of Local Industrial Development on Air Pollution in Taiwan",
+      "authors": [
+        "Hao‐Chen Huang"
+      ],
+      "journal": "Advances in management and applied economics",
+      "date": "2026-11-29",
+      "doi": "10.47260/amae/1712",
+      "url": "https://doi.org/10.47260/amae/1712",
+      "oa_url": "https://doi.org/10.47260/amae/1712",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "This study aims to investigate the impact of local industrial development on air pollution and further analyze its spatial spillover effects. Utilizing panel data from 22 counties and cities in Taiwan spanning from 2013 to 2023, the research employs the Spatial Durbin Model (SDM) for empirical analysis. Air pollution is measured by the annual percentage of days with an Air Quality Index (AQI) greater than 100. Local industrial development variables include the number of newly registered factories, the number of operating factories, annual fixed asset investment, the number of industrial employees, and total operating revenue. Given the objective of examining both local impacts and spatial spillover effects, this study adopts the Spatial Durbin Model (SDM) as its primary empirical framework. The Hausman test results support the use of the SDM with spatial fixed effects rather than random effects. The empirical results indicate a significant and high degree of positive spatial autocorrelation in air pollution among Taiwan's counties and cities, suggesting clear regional linkages in pollution distribution. Among the industrial development variables, the number of employees exerts a significant positive direct effect on local air pollution, indicating that increased industrial production intensity exacerbates pollution levels. Conversely, fixed asset investment exhibits a significant negative indirect effect, suggesting that capital investment—potentially through technological upgrades and pollution control equipment—helps suppress pollution in neighboring regions. Other industrial scale indicators did not yield consistently significant results. JEL classification numbers: Q53, Q56, C33. Keywords: Spatial Durbin model (SDM), Spatial spillover effects, Local industrial development, Air pollution.",
+      "categories": [
+        "smoke"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "doi:10.33774/coe-2026-8hnp5",
@@ -12184,6 +12506,27 @@
       "first_seen": "2026-11-28"
     },
     {
+      "id": "https://openalex.org/W7240864831",
+      "title": "Ilmakehän aerosolihiukkasten massapitoisuus ja optiset ominaisuudet boreaalisessa metsässä ja maastopalojen savussa",
+      "authors": [
+        "S K Banerji"
+      ],
+      "journal": "Helda - University of Helsinki Institutional Repository",
+      "date": "2026-11-26",
+      "doi": null,
+      "url": "https://openalex.org/W7240864831",
+      "oa_url": "https://helda.helsinki.fi/server/api/core/bitstreams/e5c7d9f1-9a08-4edb-8602-196daef3c028/content",
+      "is_oa": true,
+      "citations": 0,
+      "type": "dissertation",
+      "abstract": "This thesis investigates how aerosol mass, size, composition and atmospheric processing shape light scattering and absorption in boreal environments, drawing on observations from Hyytiälä, Finland, and Fairbanks, Alaska. Paper I identified significant decreases in PM1, PM2.5 and PM10 mass at SMEAR II during 2005–2020, with relative annual declines of approximately 0.5–0.9% across two independent measurement approaches. Linking aerosol mass to optical behaviour, Paper II showed that particles between 1 and 10 µm contributed substantially to scattering, whereas absorption was predominantly associated with submicron particles. Larger particles contributed important mass but escaped optical measurement because of the inlet cutoff. Building on this distinction between aerosol abundance and optical response, Paper III compared pollen-labelled, dust event-associated and mixed collections with an operational background. Pollen-labelled collections had higher supermicron and super-PM10 mass than dust-associated collections, whereas optical contrasts depended on the property and statistical treatment. The large-particle mass contrast was more consistent above the optical inlet cutoff. Limited dust observations, seasonal sampling, shared filter evidence and uncertainty in adjusted effects constrained source identification. Independent pollen counts corroborated airborne pollen during seven selected collections, without quantifying its contribution to impactor mass. In sampled Alaskan wildfire plumes, Paper IV found that absorption per unit water-soluble organic carbon decreased with estimated plume age, yielding effective photobleaching timescales of approximately 11 hours at 365 nm and 20 hours at 405 nm. Water-insoluble organic material dominated estimated organic-aerosol absorption under the study’s apportionment assumptions. Together, the studies show why aerosol mass, optical response and source identity cannot be equated, and why complementary measurements are essential for interpreting aerosol variability and its climatic relevance.",
+      "categories": [
+        "smoke"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-01"
+    },
+    {
       "id": "doi:10.1007/s11883-026-01491-3",
       "title": "Transportation Noise and Atherosclerotic Cardiovascular Disease",
       "authors": [
@@ -12346,7 +12689,7 @@
         "Norkobil Saydirasulov",
         "Young-Im Cho",
         "D.A. Davronbekov",
-        "B. A. Nazarov",
+        "Baxodir A. Nazarov",
         "Abdinabi Mukhamadiyev"
       ],
       "journal": "Research Square",
@@ -13230,6 +13573,52 @@
       "first_seen": "2026-11-22"
     },
     {
+      "id": "doi:10.3390/polym18222924",
+      "title": "Pyrolytic Fingerprints of Macadamia Nutshell: Component-Resolved Kinetics, Thermodynamic Signatures, and Pathways to Cleaner Production",
+      "authors": [
+        "Abdulrazak Jinadu Otaru",
+        "Zaid Abdulhamid Alhulaybi Albin Zaid",
+        "M. A. El-Naggar"
+      ],
+      "journal": "Polymers",
+      "date": "2026-11-20",
+      "doi": "10.3390/polym18222924",
+      "url": "https://doi.org/10.3390/polym18222924",
+      "oa_url": "https://doi.org/10.3390/polym18222924",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Macadamia nutshell, a lignin-reinforced agro-industrial residue generated in substantial volumes across tropical and subtropical regions, remains under-characterized as a thermochemical feedstock despite its favorable fuel properties. This study applies a comprehensive, ICTAC-aligned kinetic and thermodynamic framework to its pyrolysis, drawing on established analytical and kinetic methods: proximate/ultimate analysis, ATR-FTIR spectroscopy, X-ray diffraction, SEM/EDS, and multi-rate thermogravimetric experimentation (2-20 °C·min-1) combined with DTG deconvolution, model-free and model-fitting treatments (Coats-Redfern, Šesták-Berggren) with fit diagnostics and residual analysis reported for every heating rate, and Criado master-plot analysis. The residue exhibits 81.1% volatile matter, 0.86% ash, a sulfur content below the quantification limit of the elemental analyzer, a nitrogen content of 4.2 wt% and a lignin-dominant lignocellulosic matrix (33.6-34.9%). It decomposes through four resolved zones: moisture (25-140 °C), hemicellulose (185-390 °C), cellulose (280-405 °C) and lignin (290-600 °C). Component-resolved apparent activation energies obtained by model-free isoconversional analysis range from ≈56-91 kJ·mol-1 (moisture) to ≈162-175 kJ·mol-1 (lignin), in contrast to an activation energy of 52.6 kJ·mol-1 for the composite feedstock, reflecting the convolution of overlapping component steps rather than a single-step barrier; corresponding thermodynamic functions (ΔH≠ = 78.0-159.8 kJ·mol-1; ΔG≠ = 64.2-246.8 kJ·mol-1; predominantly negative ΔS≠) confirm endothermic activation with substantial free-energy barriers to activated-complex formation, while structural analyses trace O/C contraction (0.78 → 0.28) and interlayer collapse (0.40 → 0.28 nm) evidencing progressive aromatization. The contribution of this work lies not in the kinetic tools themselves, which are long established, but in their integrated, component-resolved application to this residue: per-component kinetic triplets, cross-validated between mechanism-free and model-fitting routes and not previously reported for macadamia nutshell in this form, which show that the lumped signal cannot be represented by any single conversion function and that the slow, transport-limited charring stage is governed by the lignin fraction. These triplets supply input parameters for staged reactor-temperature, particle-size, and residence-time studies. The framework positions macadamia nutshell within circular-economy and cleaner-production strategies, including Saudi Vision 2030 pathways, subject to pyrolyzer-based yield confirmation.",
+      "categories": [
+        "mobility"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "id": "doi:10.3390/antiox15111516",
+      "title": "Impact of Airborne PM Exposure on Oxidative Stress, Inflammation, and Lung Function in COPD Population: A Systematic Review",
+      "authors": [
+        "Ignacio Fernández-Olmo",
+        "Garazi Fernandez-González",
+        "Miguel Santibáñez"
+      ],
+      "journal": "Antioxidants",
+      "date": "2026-11-20",
+      "doi": "10.3390/antiox15111516",
+      "url": "https://doi.org/10.3390/antiox15111516",
+      "oa_url": "https://doi.org/10.3390/antiox15111516",
+      "is_oa": true,
+      "citations": 0,
+      "type": "review",
+      "abstract": "With the rationale that exposure to particulate matter (PM) and its oxidative burden may induce oxidative stress and inflammation, leading to impaired lung function, we conducted a systematic review using the Scopus database. Studies involved COPD populations, either alone or together with individuals with other respiratory diseases, and healthy participants. Findings were classified according to whether they supported the hypothesis that higher PM exposure increases oxidative stress and inflammation or impairs lung function. Cumulative net support indices were calculated based on the balance between supportive and contrary associations. A total of 63 studies (164 exposure records) were included, with PM2.5 and PM10 being the most frequently assessed exposure metrics. Most studies evaluated short-term PM exposure using ambient monitoring data, while personal exposure measurements and long-term assessments were less common. Regarding systemic oxidative stress, the evidence of adverse health effects was higher for 8-isoprostane and MDA, with net support indices of 83.3% and 77.8%, respectively, and lower for 8-OHdG (41.7%). For FeNO (airway inflammation), an overall net support of 66.7% was calculated. In relation to systemic inflammation, net support indices were 88.9% for TNF-α, 83.3% for IL-8, 81.3% for CRP, and 11.1% for IL-6. Finally, the strongest evidence of adverse effects on lung function was observed for FVC (83.3%), followed by FEV1 (55.9%) and PEF (36.0%). As a conclusion, overall evidence supports adverse effects of PM exposure on systemic oxidative stress, airway and systemic inflammation, and lung function in patients with COPD.",
+      "categories": [
+        "smoke"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-01"
+    },
+    {
       "id": "doi:10.1016/j.trd.2026.105749",
       "title": "Sustainable port-city connectivity using remote gates and battery-electric truck operations",
       "authors": [
@@ -13403,393 +13792,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-20"
-    },
-    {
-      "id": "doi:10.1007/s00267-026-02670-3",
-      "title": "Pollution NO2 and C6H6 Dynamics and their Implication for the Fitness-for-purpose of Air Quality Networks. A Case Study in 2005–2022 Madrid",
-      "authors": [
-        "María de Lourdes Berrios Cintrón",
-        "Jorge Omar Cáceres",
-        "David Galán‐Madruga"
-      ],
-      "journal": "Environmental Management",
-      "date": "2026-11-18",
-      "doi": "10.1007/s00267-026-02670-3",
-      "url": "https://doi.org/10.1007/s00267-026-02670-3",
-      "oa_url": "https://link.springer.com/content/pdf/10.1007/s00267-026-02670-3.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Air quality monitoring networks are fundamental for assessing pollutant concentrations, evaluating population exposure, and supporting environmental management. Nevertheless, whether their original design remains representative under evolving pollution conditions is rarely evaluated. This study proposes an integrated framework for assessing the long-term effectiveness of air quality monitoring networks using temporal trends, spatial distribution gradients, spatial variability indicators, meteorological analyses, and health-related metrics. Annual C 6 H 6 and NO 2 concentrations measured by the Community of Madrid and Madrid City monitoring networks between 2005 and 2022 were investigated. Mean concentrations during the study period were 0.59 ± 0.32 µg m⁻³ for C 6 H 6 and 31.21 ± 14.02 µg m⁻³ for NO 2 . Between the first and last monitored years, urban concentrations decreased by 46.37% and 35.43% for C 6 H 6 and NO 2 , respectively, while decreasing trends were identified at more than 85.00% of the monitoring stations for both pollutants. The overall C 6 H 6 and NO 2 association was weak ( r = 0.30), although marked annual ( r = 0.05–0.80) and station-dependent ( r = –0.03 to 0.86) variability was observed. Spatial analyses revealed contrasting substantial reductions in concentration: NO 2 maintained a relatively stable spatial gradient, whereas C 6 H 6 showed pronounced changes in its spatial distribution. Meteorological conditions remained broadly stable throughout the study period, suggesting that the observed spatial-temporal variations were primarily driven by changes in emission patterns. These findings demonstrate that compliance with air-quality standards alone is insufficient to evaluate network performance. Long-term assessments should also consider changes in spatial exposure gradients to ensure that monitoring networks remain representative and fit for purpose under evolving environmental conditions.",
-      "categories": [
-        "smoke"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-20"
-    },
-    {
-      "id": "doi:10.21203/rs.3.rs-11241501/v1",
-      "title": "TiO₂–Hydroxyapatite Nanocomposite: A High-Performance Sensing Material for Volatile Organic Compound Detection",
-      "authors": [
-        "Ravi Kumar Pandey",
-        "Ram Raseele Awasthi",
-        "R. K. Shukla"
-      ],
-      "journal": "Research Square",
-      "date": "2026-11-18",
-      "doi": "10.21203/rs.3.rs-11241501/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11241501/v1",
-      "oa_url": "https://www.researchsquare.com/article/rs-11241501/latest.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "In this study, the synthesis, characterisation and VOC sensing behavior of TiO₂–Hydroxyapatite (HaP) nanocomposites have been systematically explored. Using chemical co-precipitation technique, HaP was obtained in a simple and economical manner. To achieve enhanced crystallinity and stability, the sample was subjected to sintering at 800°C for 6 hours in a muffle furnace with a controlled heating rate of 5°C/min. Subsequently, the TiO₂ nanomaterial was integrated into the HaP matrix at incremental proportions (0.5, 1.0, 1.5, and 2.0 wt%) via the solid-state processing approach. Detailed evaluation of pure and composites samples covering structural, morphological, and chemical aspect were subjected to (XRD), X-ray diffraction, (FESEM), Field emission Scanning electron microscope, (EDX), Energy-dispersive X-ray spectroscopy, Raman spectroscopy, and (XPS) X-ray photoelectron spectroscopy. The incorporation of TiO 2 modified the phase and surface features of HaP composites. These composite samples were subjected to analyse for (VOCs) volatile organic compounds (ethanol, methanol, propanol, and acetone) sensing in ambient atmosphere. Notably, among all the composite samples, composite one wt% TiO 2 loaded had strongest performance against acetone vapors due to better surface reactivity and charge transport behaviour of TiO 2 and HaP. As the result 1.0 wt% TiO₂–HaP composite is a cost-effective, biocompatible material with strong potential for real-time acetone sensing.",
-      "categories": [
-        "mobility"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-20"
-    },
-    {
-      "id": "doi:10.54097/02fbn954",
-      "title": "Spatial Patterns of First- and Last-Mile Accessibility: Identifying Bike-sharing Potential around Train Stations in Melbourne",
-      "authors": [
-        "Wenqi Zhao"
-      ],
-      "journal": "Academic journal of management and social sciences",
-      "date": "2026-11-18",
-      "doi": "10.54097/02fbn954",
-      "url": "https://doi.org/10.54097/02fbn954",
-      "oa_url": "https://drpress.org/ojs/index.php/ajmss/article/download/36524/35620",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Based on the Active Accessibility Framework proposed by Vale et al. (2016), this thesis proposes a novel framework that combines isochrone analysis, cluster analysis and fine-scale spatial identification to systematically examine active transport (walking and cycling) accessibility around train stations in Greater Melbourne, and further explores the potential role of bike-sharing in improving FLM connection. The research found that although cycling can expand the potential service area of the stations, this potential accessibility does not automatically translate into actual travel behavior. The findings provide new spatial insights and planning implications for integrating bike-sharing with public transport and planning strategies in place today to improve Greater Melbourne’s accessibility.",
-      "categories": [
-        "mobility"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-20"
-    },
-    {
-      "id": "doi:10.1111/jfb.70720",
-      "title": "Survival and swim speed performance of Alewife, a small, laterally compressed prey fish, following acoustic transmitter implantation",
-      "authors": [
-        "Sarah M. Larocque",
-        "Kurtis A. Smith",
-        "Benjamin L. Hlina",
-        "Silviya V. Ivanova",
-        "Laura Vrooman",
-        "Timothy B. Johnson",
-        "Aaron Thomas Fisk",
-        "Jacob W. Brownscombe"
-      ],
-      "journal": "Journal of Fish Biology",
-      "date": "2026-11-18",
-      "doi": "10.1111/jfb.70720",
-      "url": "https://doi.org/10.1111/jfb.70720",
-      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jfb.70720",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Alewife ( Alosa pseudoharengus ) is a small, pelagic fish that is an important prey source for piscivores in the Laurentian Great Lakes, yet its spatial ecology is poorly known, which limits the ability to monitor populations. Acoustic telemetry is a tool to understand spatial ecology; however, there may be tagging effects on a smaller body‐sized population of Alewife where tag burden is higher than in larger‐bodied marine populations. We assessed survival, swimming abilities and healing of Alewife from Lake Ontario after acoustic transmitter implantation. In a laboratory setting, tagged Alewife were compared across tag sizes (Innovasea models V6 and V7‐4x), controls and shams (surgery conducted with no tag implantation) in fall 2024 ( n = 76). Tagging survival was also assessed in spring 2025 (variety of V7 tags) when Alewife had developed gonads and across sex ( n = 126). Capture, transport and laboratory introduction resulted in moderate mortality in fall 2024 (40%), which was reduced in spring 2025 (4%), an improvement we attribute to the refined protocols reported here. Post‐treatment (transmitter, sham, control) survival was high (100% in fall; 91% in spring) with tag burdens from 2 to 8%. We attribute lower spring survival to gonad development, but it was also influenced significantly by a holding tank effect. Two weeks post‐tagging, Alewife achieved critical swimming speeds of 37.9 ± 7.6 cm s −1 , with no significant differences among treatments. Incisions were all scored as moderately to highly healed 2 weeks post‐surgery. Our findings establish the feasibility of tagging smaller, freshwater Alewife with acoustic tags, following best practices reported here, for telemetry applications in the Great Lakes to better understand the spatial ecology of this lower trophic species of major management and ecosystem importance.",
-      "categories": [
-        "mobility"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-20"
-    },
-    {
-      "id": "doi:10.20517/cdr.2026.129",
-      "title": "Temozolomide exposure and delivery barriers in glioma: cross-compartment pharmacokinetics and implications for resistance",
-      "authors": [
-        "Tianxiang Jiang",
-        "Zhaoxing Jia",
-        "Xiaokai Cen",
-        "Yuhui Zhao",
-        "Kecheng Qian",
-        "Tao Li",
-        "Wen Chen",
-        "Lin Gan"
-      ],
-      "journal": "Cancer Drug Resistance",
-      "date": "2026-11-18",
-      "doi": "10.20517/cdr.2026.129",
-      "url": "https://doi.org/10.20517/cdr.2026.129",
-      "oa_url": "https://f.oaes.cc/xmlpdf/published/article/851582c06b9b73752697861712a04322/cdr90129.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Temozolomide (TMZ) remains central to glioblastoma therapy, yet treatment failure reflects both pharmacodynamic resistance and incomplete exposure across relevant intracranial compartments. In this evidence-audited narrative review, we trace TMZ from the systemic circulation across the blood–brain and blood–brain tumor barriers to regional distribution, cellular uptake or export, intracellular retention, chemical activation, and DNA damage. Combined adenosine triphosphate (ATP)-binding cassette subfamily B member 1 (ABCB1)/ATP-binding cassette subfamily G member 2 (ABCG2) deficiency increases brain penetration in mice without changing systemic exposure, supporting a contribution from endothelial transport; however, evidence that individual tumor-cell transporters directly export TMZ is heterogeneous and includes negative findings. Transporter-mediated influx and vesicular partitioning further indicate that inadequate uptake or intracellular removal can be mistaken for classical efflux. Human cerebrospinal fluid and brain-interstitial studies demonstrate partial, compartment-dependent penetration, whereas focused-ultrasound studies support the feasibility of barrier opening. Survival outcomes from single-arm studies cannot be attributed to ultrasound without a randomized comparison. A focused full-text audit of 15 TMZ-containing delivery-platform studies identified extensive formulation and efficacy reporting but only three studies with direct analyte-specific measurements targeting parent TMZ in biological samples. These measurements were limited to plasma or whole blood and single-time-point total-tissue extracts of whole brain or brain tumor; none established regional unbound parent-TMZ pharmacokinetics. We propose a claim–evidence framework that separates direct transport and pharmacokinetic evidence from functional sensitization, association, delivery-concept, and negative evidence. Linking parent-drug exposure, regional distribution, pharmacodynamic competence, safety, and clinical feasibility can help determine when inadequate exposure is a modifiable component of glioma resistance.",
-      "categories": [
-        "mobility"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-20"
-    },
-    {
-      "id": "doi:10.1111/aphw.70256",
-      "title": "Healthy people, healthy climate? Understanding the connection of well‐being (SDG 3) and climate action (SDG 13) through health psychology",
-      "authors": [
-        "Lisa Marie Warner",
-        "Sonia Lippke"
-      ],
-      "journal": "Applied Psychology Health and Well-Being",
-      "date": "2026-11-18",
-      "doi": "10.1111/aphw.70256",
-      "url": "https://doi.org/10.1111/aphw.70256",
-      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/aphw.70256",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Growing recognition of the interdependence between human health, climate change and environmental sustainability has highlighted the importance of understanding how climate-friendly behaviours can simultaneously promote individual health, climate and environmental protection. Concepts such as One Health, Planetary Health and the Sustainable Development Goals (SDGs) emphasize that human well-being depends on healthy ecosystems, a stable climate and supportive social systems. Yet achieving these goals remains challenging because many climate-friendly behaviours involve trade-offs between short-term individual benefits and long-term collective outcomes. This Special Issue addresses these challenges at the intersection of SDG 3 (Good Health and Well-Being) and SDG 13 (Climate Action). The contributing papers span topics including mobility, nutrition, climate emotions, self-regulation, social norms and behaviour-change interventions. Collectively, the papers demonstrate that health and climate outcomes are deeply interconnected but that co-benefits are conditional on psychological mechanisms, social contexts and structural opportunities. Based on this evidence, we propose an integrative framework linking environmental conditions, psychological processes and behavioural responses, as well as health and climate outcomes for researchers, practitioners and policy-makers. To achieve SDG 3 and SDG 13 together, psychology must promote well-being not as an end point in itself but as a foundation and driver for responsible and sustainable behaviour, using evidence-based behaviour-change theories, techniques and interventions.",
-      "categories": [
-        "mobility"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-20"
-    },
-    {
-      "id": "doi:10.3389/fpubh.2026.1951180",
-      "title": "Effects of meteorological factors and air pollutants on hospital admissions for type 2 diabetes mellitus in Urumqi: a time-stratified case-crossover study",
-      "authors": [
-        "Xin Ran",
-        "Dan Pu",
-        "Rishalaiti Tayier",
-        "Yujuan Fan",
-        "Ying Zhang",
-        "Kai Pan",
-        "Chenchen Wang"
-      ],
-      "journal": "Frontiers in Public Health",
-      "date": "2026-11-17",
-      "doi": "10.3389/fpubh.2026.1951180",
-      "url": "https://doi.org/10.3389/fpubh.2026.1951180",
-      "oa_url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1951180/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Background The joint effects of meteorological conditions and air pollutants on the risk of hospitalization for diabetes remain insufficiently understood, particularly due to the limited availability of large-scale time-series studies in northern China. Methods Daily hospitalization records of type 2 diabetes mellitus (T2DM) in Urumqi City from January 1, 2019, to December 31, 2025, were collected, along with corresponding daily air pollutant concentrations and meteorological data. A time-stratified case-crossover design combined with a distributed lag nonlinear model (DLNM) was applied to assess nonlinear exposure-response relationships and lagged effects. Two-pollutant models, seasonal stratification analyses, and interaction analyses involving extreme weather events were conducted to evaluate the robustness of exposure effects. Results During the study period, the mean daily number of type 2 diabetes admissions was 18.96, ranging from 0 to 102. Low-temperature exposure was associated with an increased risk of admission over intermediate cumulative lag periods, but the association attenuated over the full lag period. Relative to the median daily mean temperature (10.60 °C), the cumulative relative risk (RR) at the 5th percentile (−13.08 °C) was 1.470 (95% CI: 1.141–1.895) over lag 0–21 days and 0.986 (95% CI: 0.753–1.292) over the lag 0–31 day lag. At the 1st percentile (−17.69 °C), the corresponding RRs were 1.487 (95% CI: 1.068–2.073) and 1.027 (95% CI: 0.695–1.516), respectively. Nitrogen dioxide (NO 2 ) was positively associated with admissions in the same-day analyses and remained positively associated in selected two-pollutant models adjusted for sulfur dioxide (SO 2 ) or the daily maximum 8-h average ozone concentration (O 3 -8h). Positive associations for NO 2 and ozone (O 3 ) were mainly observed in the warm season, whereas an inverse statistical association with particulate matter with an aerodynamic diameter ≤2.5 μm (PM 2.5 ) was mainly observed in the cold season. Cold spells may have modified the association between O 3 and admissions (interaction RR = 1.683, 95% CI: 1.049–2.699); however, the 95% confidence intervals for all additive synergy indices included the null value. Conclusion Low temperature and short-term NO2 exposure were associated with T2DM hospital admissions in Urumqi, although the low-temperature association attenuated over the full cumulative lag period. The associations with air pollutants also exhibited distinct seasonal patterns. Cold-wave events may amplify the association between O 3 exposure and T2DM hospitalization risk on the multiplicative scale, although evidence of additive interaction was lacking. Conversely, the observed inverse association between PM 2.5 and hospitalization highlights the need to consider potential ecological biases, including those potentially related to behavioral avoidance and changes in healthcare utilization, when",
-      "categories": [
-        "smoke"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-18"
-    },
-    {
-      "id": "doi:10.1038/s41598-026-80499-w",
-      "title": "Mobile signaling data reveal spatial synchrony between mega event population hotspots and commercial zones across transit isochrones",
-      "authors": [
-        "Seok Bum Hong",
-        "Hyunki Kim",
-        "Seung Min Yu",
-        "Jeongjun Park",
-        "Sangkeun Lee"
-      ],
-      "journal": "Scientific Reports",
-      "date": "2026-11-17",
-      "doi": "10.1038/s41598-026-80499-w",
-      "url": "https://doi.org/10.1038/s41598-026-80499-w",
-      "oa_url": "https://www.nature.com/articles/s41598-026-80499-w_reference.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Abstract Mega events cause late-night transit bottlenecks, yet point-based transit data cannot show where attendees are before entering stations. We quantified the spatial synchrony between mega-event population hotspots and nighttime commercial zones with mobile signaling data from the Busan Fireworks Festival. Hourly net population (event minus baseline night) on the H3 grid was converted into Gi*-weighted kernel density surfaces and compared with commercial-facility surfaces within transit isochrones using a Fuzzy IoU. Among the three primary zones, the 0–60 min zone showed the highest concordance, peaking at 47.07% at 23:00, whereas the 0–15 and 60–120 min zones remained at 9–16%. Overlap in the 0–60 min zone exceeded two spatial null models; the zone ranking held under alternative baseline nights, most implementation settings and most alternative metrics, whereas the level of the index depends on the smoothing radius and on the set of input cells. The event night had 22–24% more stays per cell than the baseline night, with spatially clustered net population. These aggregate patterns are consistent with a staging role of districts within about one hour of transit travel, although the mechanism itself cannot be confirmed with aggregate data; 60 min is proposed as an operational reference range, not an optimum.",
-      "categories": [
-        "mobility"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-18"
-    },
-    {
-      "id": "doi:10.3389/fchem.2026.1985198",
-      "title": "Carbon- and polymer-integrated colloidal systems for biosensing: interfacial mechanisms, performance trade-offs, and applications",
-      "authors": [
-        "Haya Akkad",
-        "Fatih Çiftçi",
-        "Esma Ahlatcıoğlu Özerol",
-        "Javad Rahebi"
-      ],
-      "journal": "Frontiers in Chemistry",
-      "date": "2026-11-17",
-      "doi": "10.3389/fchem.2026.1985198",
-      "url": "https://doi.org/10.3389/fchem.2026.1985198",
-      "oa_url": "https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2026.1985198/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Colloidal nanoparticles integrated with carbonaceous supports and polymeric matrices provide tunable interfaces for biosensing, but their analytical benefits depend on how hybridization affects charge transfer, analyte transport, receptor accessibility, and stability. In this review, we summarize the fundamental principles of electrochemical, optical, and piezoelectric biosensors, and we examine the functional contributions of colloids to signal amplification, selective biorecognition, and advanced interface engineering. We emphasize the growing demand for rapid, sensitive analytical systems in applications such as medical diagnostics, food safety, environmental monitoring, and point-of-care testing. We reviewed major classes of colloidal materials, including metallic nanoparticles, quantum dots, silica colloids, and clay-based structures such as montmorillonite, with respect to their physicochemical advantages and biosensor performance. Integrated analyses of colloid-enriched electrochemical, optical, piezoelectric, and magnetic platforms reveal both the promising aspects and limitations of current technologies. Despite their strengths, practical application remains hampered by issues such as particle aggregation, long-term instability, inconsistent immobilization onto sensor substrates, and fabrication challenges in hybrid or nanoscale systems. Recent advances, such as engineered miniprotein receptors, quantum dot-based electrochemical sensing, and fiber-based metal-enhanced fluorescence (MEF) structures, illustrate emerging strategies to overcome these limitations. This review concludes that future progress will rely on atomic-scale surface engineering, scalable and reproducible fabrication methods, non-enzymatic recognition motifs, and the integration of colloidal materials with smart biointerfaces. Overall, colloids represent a rapidly developing class of materials with the potential to advance biosensor technologies toward more accurate, durable, and accessible platforms for biomedical, environmental, and industrial applications.",
-      "categories": [
-        "mobility"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-19"
-    },
-    {
-      "id": "doi:10.21203/rs.3.rs-11729178/v1",
-      "title": "Traffic Congestion Exposure, Perceived Commuting Stress and Psychological Distress among Urban Residents in Lagos State, Nigeria: A Cross-Sectional Study",
-      "authors": [
-        "Victor Olajide Olorundare",
-        "Kayode Simon-P Aroyehun",
-        "Aleshinloye Oluwatosin Rachael",
-        "Adeleke Olaide Adejare",
-        "Omoraka Evelyn Ojo",
-        "Ademurewa Josephine Adetola",
-        "Boluwatife Janet Olayinka",
-        "Stephen Effiong Sunday"
-      ],
-      "journal": "Research Square",
-      "date": "2026-11-17",
-      "doi": "10.21203/rs.3.rs-11729178/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11729178/v1",
-      "oa_url": "https://www.researchsquare.com/article/rs-11729178/latest.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "Background Traffic congestion is an under-recognised threat to mental health in rapidly urbanising cities, and evidence linking commuting conditions to psychological distress in sub-Saharan Africa is scarce. We examined whether traffic congestion exposure and perceived commuting stress are associated with psychological distress among adult commuters in Lagos State, Nigeria. Methods In this STROBE-guided community-based cross-sectional study, 624 adults were recruited through multistage sampling. Congestion exposure was measured as self-reported daily congestion delay (< 30, 30–59, 60–89, ≥ 90 min), commute duration and frequency of severe congestion. Commuting stress was measured with a score informed by the Multimodal Commuting Stress Scale. Psychological distress was measured with the six-item Kessler scale (K6; range 0–24; ≥13 defined high distress). Logistic regression yielded adjusted odds ratios (aORs) with 95% confidence intervals (CIs). Results Mean age was 36.8 years (SD 10.9) and 55.6% were women. Median daily commuting time was 108 minutes (IQR 75–150), and 46.6% reported severe congestion on ≥ 4 days per week. High commuting stress affected 44.4% and high psychological distress 25.5%. The prevalence of high distress rose from 13.8% among those with < 30 minutes of daily delay to 41.5% among those with ≥ 90 minutes (p for trend < 0.001). In the fully adjusted model, which also included commuting stress, ≥ 90 versus < 30 minutes of delay was associated with higher odds of high distress (aOR 2.31, 95% CI 1.37–3.91), as was high commuting stress (aOR 3.18, 95% CI 2.08–4.86). Discrimination was acceptable (AUC 0.78). Conclusions Long congestion delay, frequent severe congestion and high commuting stress were each independently associated with psychological distress among Lagos commuters. The design is cross-sectional and exposures were self-reported, so causality cannot be inferred. Journey reliability and commuter experience merit consideration in urban transport and mental-health planning, and prospective studies with objective mobility measures are warranted.",
-      "categories": [
-        "mobility"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-19"
-    },
-    {
-      "id": "doi:10.1016/j.esd.2026.102183",
-      "title": "AI-enabled XR digital twins for integrated electric mobility and urban energy systems: A review and conceptual co-optimization framework",
-      "authors": [
-        "Mohamad Fani Sulaima",
-        "M. Arvindhan",
-        "Hamidreza Namazi"
-      ],
-      "journal": "Energy Sustainable Development/Energy for sustainable development",
-      "date": "2026-11-17",
-      "doi": "10.1016/j.esd.2026.102183",
-      "url": "https://doi.org/10.1016/j.esd.2026.102183",
-      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0973082626002607/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "This review critically synthesizes research at the intersection of artificial intelligence (AI), digital twins, extended reality (XR), electric mobility, and urban energy systems, with two contributions: a structured evidence synthesis and a conceptual Integrated Mobility-Energy Digital Twin (IMED) co-optimization framework. A PRISMA-informed workflow covers Scopus, Web of Science, IEEE Xplore, ScienceDirect, and Google Scholar from January 2020 to 15 September 2026, with thematic coding of AI prediction/control, EV-grid interaction, digital-twin maturity, XR decision support, validation, and deployment barriers. IMED is positioned as a conceptual architecture rather than a validated real-time platform. Its contribution is the joint specification of mobility and electrical decision variables and constraints, distinction among digital models, digital shadows, and bidirectionally synchronized twins, and a governed XR feedback pathway enabling authorized human input to modify bounded priorities, constraints, scenario approval, annotations, or safe overrides. A multi-objective formulation addresses charging cost, emissions, congestion, travel time, battery degradation, user inconvenience, and grid risk. Key gaps include city-scale validation, benchmark datasets, interoperability, cybersecurity, uncertainty quantification, and developing-country evidence. Proposed evaluation targets include grid conflicts, renewable-energy utilization, charging cost, accessibility, emissions, reliability, latency, constraint violations, and human decision quality.",
-      "categories": [
-        "mobility"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-19"
-    },
-    {
-      "id": "doi:10.1016/j.jth.2026.102477",
-      "title": "Age-friendly performance of urban rail transit stations: Temporal patterns, typological differences, and implications for older adults's mobility",
-      "authors": [
-        "Wensheng Shi",
-        "Weicong Li",
-        "Gangwei Cai",
-        "Yilan Shen"
-      ],
-      "journal": "Journal of Transport & Health",
-      "date": "2026-11-17",
-      "doi": "10.1016/j.jth.2026.102477",
-      "url": "https://doi.org/10.1016/j.jth.2026.102477",
-      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2214140526002264/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "",
-      "categories": [
-        "mobility"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-19"
-    },
-    {
-      "id": "doi:10.25077/aijaset.v6i3.375",
-      "title": "Probability Modelling of Motorcycle and Private Car Mode Choice in Sa'dan District, North Toraja",
-      "authors": [
-        "Azril Tangke Sombolinggi",
-        "Rilva Toding Bua"
-      ],
-      "journal": "Andalasian International Journal of Applied Science Engineering and Technology",
-      "date": "2026-11-17",
-      "doi": "10.25077/aijaset.v6i3.375",
-      "url": "https://doi.org/10.25077/aijaset.v6i3.375",
-      "oa_url": "https://aijaset.lppm.unand.ac.id/index.php/aijaset/article/download/375/207",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "This study aimed to develop a binary logistic regression model to examine transportation mode choice between motorcycles and private cars among respondents in Sa'dan District, North Toraja Regency, Indonesia. A quantitative approach was employed using 162 valid observations collected through a household survey. Five explanatory variables were examined: vehicle ownership, household size, number of working household members, number of school-attending household members, and household income. Motorcycles accounted for 70.4% of the observed mode choices, while private cars accounted for 29.6%. Household income was the only statistically significant predictor of private-car choice (B = 2.303, p < 0.001, Exp(B) = 10.003). The overall model was statistically significant (Chi-square = 51.014, p < 0.001), with a Nagelkerke R-squared of 0.384 and a non-significant Hosmer-Lemeshow test (p = 0.639). The model achieved an apparent classification accuracy of 78.4% and an area under the receiver operating characteristic curve (AUC) of 0.830. The mean predicted probability of private-car choice was 29.63%. These findings indicate that household income was positively associated with private-car choice in the study sample. The study demonstrates the application of binary logistic regression to examine transportation mode choice in a semi-rural area, while highlighting the need for further validation using independent data.",
-      "categories": [
-        "mobility"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-20"
-    },
-    {
-      "id": "doi:10.1038/s41598-026-79057-1",
-      "title": "Pilot–controller interactions: communication, conflict management, and perceived workload in relation to previous training exposure",
-      "authors": [
-        "Bora Karaoglu",
-        "Tarık Atan",
-        "Tamer Saraçyakupoğlu"
-      ],
-      "journal": "Scientific Reports",
-      "date": "2026-11-16",
-      "doi": "10.1038/s41598-026-79057-1",
-      "url": "https://doi.org/10.1038/s41598-026-79057-1",
-      "oa_url": "https://www.nature.com/articles/s41598-026-79057-1_reference.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Abstract The interaction between pilots and Air Traffic Controllers (ATC) is essential for aviation safety. Operational demands, time pressure, and differences in perceived workload may contribute to communication difficulties and conflict during pilot–controller interactions. This study examines the relationships among communication and teamwork, conflict management, perceived workload, perceived performance, and previous relevant training exposure. A cross-sectional observational survey was conducted among pilots and ATCs. PLS-SEM was used to examine the relationships between the study variables. Communication and teamwork were significantly associated with conflict management (β = 0.461, p < .001). Perceived workload was negatively associated with perceived performance. Among participants with previous training exposure, this relationship was weaker and did not reach statistical significance. These findings suggest that communication, conflict management, workload, and perceived performance are interrelated, while previous training exposure may be associated with differences in these relationships. Further longitudinal or experimental studies are needed to examine whether specific training approaches are associated with changes in these relationships.",
-      "categories": [
-        "mobility"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-17"
-    },
-    {
-      "id": "doi:10.54825/xzyx1306",
-      "title": "Remaking the periphery: An urban political ecology of housing-environmental activisms in São Paulo",
-      "authors": [
-        "Mateus Lira"
-      ],
-      "journal": "Radical Housing Journal",
-      "date": "2026-11-16",
-      "doi": "10.54825/xzyx1306",
-      "url": "https://doi.org/10.54825/xzyx1306",
-      "oa_url": "https://radicalhousingjournal.org/wp-content/uploads/2026/11/RHJ_Issue-8.2_03_Long-Read_Lira_29-49.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "At the fringes of São Paulo’s macro-metropolis, precarious housing often meets fragile environments. In these peripheral neighbourhoods, grassroots groups have been reinventing the housing-environment nexus and remaking the peripheries on their own terms. This paper conceptualises these struggles as housing-environment activisms. Using an urban political ecology lens and based on one year of multi-sited ethnographic fieldwork, the research compares three neighbourhood-based cases: an environmental group contesting the construction of a large housing development in Southern São Paulo; residents reacting to a threat of resettlement in Santos, and a housing movement politicising risk after heavy rains in Mauá. The paper analyzes how housing-environmental activisms emerge due to external triggers, how they employ discursive framings that challenge or reproduce nature-urban dualisms, and how they combine direct action with institutional strategies. Ultimately, the comparative analysis provides a situated account of how citizens remake the housing-environment nexus in the peripheries.",
-      "categories": [
-        "mobility"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-17"
-    },
-    {
-      "id": "doi:10.1007/s10586-026-06820-4",
-      "title": "Jitter-aware user allocation in edge-based intelligent video systems via traffic simulation",
-      "authors": [
-        "Liqiang Xu",
-        "Liping Zheng",
-        "Ensheng Liu",
-        "Benzhu Xu",
-        "Gaofeng Zhang"
-      ],
-      "journal": "Cluster Computing",
-      "date": "2026-11-16",
-      "doi": "10.1007/s10586-026-06820-4",
-      "url": "https://doi.org/10.1007/s10586-026-06820-4",
-      "oa_url": "https://www.researchsquare.com/article/rs-8101303/latest.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Recently, Edge-based Intelligent Video Systems (EIVSs) have shown great potential to mitigate damages caused by the mobility of traffic participants in urban areas, leveraging the advantage of computing resources close to edge users. In EIVSs, a key challenge is the Edge User Allocation (EUA) problem under limited edge resources. However, existing EUA research overlooks allocation jitter, which can be defined as the consecutive reallocation of users on servers. Consequently, the allocation jitters could undermine server availability, lead to the omission of critical information from edge users, and thereby jeopardize traffic safety. To address this issue, we formulate the Jitter-Awareness Edge User Allocation (JA-EUA) problem, and propose a novel prediction-based method named the Range-variable Jitter Controlled Prediction (RJCP), that incorporates flexible server coverage. Our introduced Urban Traffic Simulation and Prediction Framework (UTSPF) integrates heterogeneous results from RVO and SUMO simulators, validating our approach's capability to mitigate jitter and improve edge camera allocation.",
-      "categories": [
-        "mobility"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-17"
     },
     {
       "id": "doi:10.1145/3653070",

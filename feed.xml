@@ -5,7 +5,7 @@
     <description>New papers on wildfire smoke, mobility, environmental justice and GeoAI, curated from OpenAlex.</description>
     <link>https://openalex.org/</link>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 19:27:01 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:12:02 GMT</lastBuildDate>
     <item>
       <title>Optimization of Urban Shortest Path Considering Traffic Congestion and Air Quality Using ICAW and Genetic Algorithm (Case Study: Tehran)</title>
       <link>https://doi.org/10.5829/ije.2027.40.01a.08</link>
@@ -203,6 +203,13 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Air pollution in the context of the structure and intensity of urban development: The case of Kraków</title>
+      <link>https://doi.org/10.12913/22998624/236196</link>
+      <guid>doi:10.12913/22998624/236196</guid>
+      <description>Advances in Science and Technology – Research Journal — The physical form of a city is one of the factors that shape the concentrations of air pollutants measured within it, yet the quantitative relationship between the intensity of development and measured concentrations remains poorly documented for Polish cities. The aim of this study was twofold: to determine the variation in mean annual concentrations of five air pollutants – benzo(a)pyrene (BaP), benzene (C 6 H 6 ), NO 2 , PM 10 and PM 2.5 – in Kraków in 2018–2024 in relation to reported emissions and meteorological conditions, and to characterise the structure and intensity of the city’s dev</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>A Deep Learning-based Feature-level Privacy-preserving and Intrusion Detection Framework for Intelligent Cybersecurity Using Blockchain</title>
       <link>https://doi.org/10.22266/ijies2026.1130.73</link>
       <guid>doi:10.22266/ijies2026.1130.73</guid>
@@ -229,6 +236,34 @@
       <guid>doi:10.21474/ijar01/24560</guid>
       <description>International Journal of Advanced Research — In low-income countries, many medical devices sit unused or out of service because local manufacturing, maintenance and energy conditions were not considered at the design stage. The open-source ventilators produced during the COVID - 19 pandemic rely on components that are rarely available in Sahelian countries. This study proposes and tests a design approach that adapts an existing open-source solution to the local context. A six-step approach, in which contextualization is carried out during functional analysis through the network of local manufacturing and maintenance actors, was applied t</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Multiclass flood susceptibility mapping in Kerala India using Kolmogorov Arnold networks with squeeze and excitation channel attention</title>
+      <link>https://doi.org/10.1007/s44288-026-00852-4</link>
+      <guid>doi:10.1007/s44288-026-00852-4</guid>
+      <description>Discover Geoscience — Flood disasters are serious threats to human communities, infrastructure and ecosystems. The proposed study implements a Kolmogorov-Arnold Network (KAN), a deep learning architecture with learnable basis functions, combined with a squeeze-and-excitation (SE) channel gate. The KAN enables an interpretable 5-category susceptibility classification (Very Low to Very High). The learnable basis functions in KAN adapt activation functions to each conditioning factor’s unique influence on susceptibility, thereby overcoming the fixed-activation limitations of conventional neural networks. The model has</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Jev Meets World Models: Towards Grounded Decision Making for Embodied Intelligence</title>
+      <link>https://doi.org/10.1111/exsy.70500</link>
+      <guid>doi:10.1111/exsy.70500</guid>
+      <description>Expert Systems — Embodied intelligence requires a close connection between semantic understanding and physical prediction. World models anticipate the consequences of an action, while task execution also depends on interpreting instructions, resolving ambiguous references and judging whether an outcome satisfies a user's preferences. TypeSafe's Jev introduces a typed interface to these semantic decisions through bounded questions and probability distributions. This perspective develops an architecture that couples Jev with spatial belief modelling and action‐conditioned world models. At its centre is an eviden</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Spatial Spillover Effects of Local Industrial Development on Air Pollution in Taiwan</title>
+      <link>https://doi.org/10.47260/amae/1712</link>
+      <guid>doi:10.47260/amae/1712</guid>
+      <description>Advances in management and applied economics — This study aims to investigate the impact of local industrial development on air pollution and further analyze its spatial spillover effects. Utilizing panel data from 22 counties and cities in Taiwan spanning from 2013 to 2023, the research employs the Spatial Durbin Model (SDM) for empirical analysis. Air pollution is measured by the annual percentage of days with an Air Quality Index (AQI) greater than 100. Local industrial development variables include the number of newly registered factories, the number of operating factories, annual fixed asset investment, the number of industrial employ</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Unpacking human pressures and climate-conflict dynamics driving interconnected vulnerabilities in Lake Chad and pathways to sustainability</title>
+      <link>https://doi.org/10.1007/s44274-026-01254-6</link>
+      <guid>doi:10.1007/s44274-026-01254-6</guid>
+      <description>Discover Environment — The Lake Chad Basin (LCB), a critical transboundary freshwater system supporting an estimated 50 million people across four countries, faces interconnected environmental, socioeconomic, and security challenges [ 14 ]. While extensive research has examined climate change, population growth, resource exploitation, and conflict individually, the mechanisms through which these factors interact via reinforcing feedback loops remain poorly understood, as do effective integrated policy responses. This study employs an integrated methodological approach combining multidate Landsat-based remote sensing</description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Deployment and use of low-cost PM2.5 sensors in Peru: a state-of-the-art review on air quality monitoring and democratization</title>
@@ -263,6 +298,34 @@
       <link>https://doi.org/10.9734/ajaees/2026/v44i123056</link>
       <guid>doi:10.9734/ajaees/2026/v44i123056</guid>
       <description>Asian Journal of Agricultural Extension Economics &amp; Sociology — Climate-related heat, rainfall variability and extreme events increasingly expose crop and livestock systems to production and livelihood risks. Agricultural extension education can translate climate information and technical options into decisions that are feasible for farmers, but its contribution depends on service quality, access to complementary resources and the local context. This narrative review integrates evidence on climate-related agricultural vulnerability, participatory and digital advisory approaches, and the extension requirements of adaptation and greenhouse gas mitigation, wi</description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Climate Action–Sustainable Development Goals Nexus: Synergies, Trade‐Offs, and Future Research Directions</title>
+      <link>https://doi.org/10.1002/sd.71993</link>
+      <guid>doi:10.1002/sd.71993</guid>
+      <description>Sustainable Development — Climate change challenges sustainable development by intensifying inequalities and constraining progress toward the Sustainable Development Goals (SDGs). However, interactions between climate action and individual SDG targets remain insufficiently synthesized. This study systematically synthesizes and classifies reported synergies and trade‐offs between climate action and individual SDG targets, distinguishes climate‐action‐related trade‐offs from adverse climate change impacts, and examines geographical and methodological patterns to identify evidence gaps and inform policy integration. Follo</description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>From Disaster to Ecosystem Transformation: An Integrated Remote Sensing Framework for Environmental Monitoring</title>
+      <link>https://doi.org/10.68821/ufi.cic.2026.ch02</link>
+      <guid>doi:10.68821/ufi.cic.2026.ch02</guid>
+      <description>Preprint / source unavailable — This chapter presents an integrated methodological framework for monitoring spatial and temporal ecosystem transformations following disasters using Sentinel-2 multispectral satellite imagery. The workflow combines automated processing of Level-2A products, spatial harmonization, cloud and shadow masking, calculation of 36 spectral indices and transformed variables, and pixel-wise temporal interpolation of missing observations. The indices characterize complementary aspects of vegetation, soil surface properties, and aquatic habitats. The methodology is demonstrated using 137 satellite acquisi</description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Interlinkages between floods and droughts and their implications for water resource management in East Africa</title>
+      <link>https://doi.org/10.1007/s43832-026-00484-2</link>
+      <guid>doi:10.1007/s43832-026-00484-2</guid>
+      <description>Discover Water — Droughts and floods threaten water security across East Africa, yet their hydrological interconnections remain poorly synthesized, limiting integrated risk management. This review examines how antecedent moisture, catchment storage, climate variability, and management interventions shape flood–drought dynamics and their implications for water-resource decisions. A structured narrative synthesis of 22 peer-reviewed studies, covering 11 East African countries and published primarily during 2020–2026, compared evidence across hazards, indicators, observation periods, datasets, and modelling appro</description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ecological Consequences of the Kakhovka Dam Destruction: Assessing Landscape Transformation and Ecosystem Recovery Using Remote Sensing</title>
+      <link>https://doi.org/10.68821/ufi.cic.2026.ch01</link>
+      <guid>doi:10.68821/ufi.cic.2026.ch01</guid>
+      <description>Preprint / source unavailable — The destruction of the Kakhovka Dam in June 2023 caused a large-scale environmental catastrophe, fundamentally transforming the hydrological regime, landscape structure, and ecological functioning of the Lower Dnipro region. This chapter synthesises the authors' field investigations and remote sensing analyses to examine the ecological consequences of the disaster and to explore methodological approaches for assessing post-disaster ecosystem transformation. Particular attention is given to integrating hemeroby, functional diversity, and ecosystem services as complementary dimensions of ecologi</description>
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -432,69 +495,6 @@
       <guid>doi:10.1016/j.cities.2026.107766</guid>
       <description>Cities — The intertwined challenges of climate change and biodiversity loss, and the international commitments to halt them, require urgent environmental sustainability actions from cities while also maintaining urban livability. Decarbonization of the transport sector, including the promotion of a shift to active mobility, is a central strategy for many cities pursuing climate neutrality. However, there is limited understanding of how different sustainability objectives, such as emissions reduction, climate change adaptation, and biodiversity protection, can be integrated in practice in ways that gene</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Agroecology</title>
-      <link>https://doi.org/10.4324/9781003596387-12</link>
-      <guid>doi:10.4324/9781003596387-12</guid>
-      <description>Routledge eBooks — Agroecology as a science, farming practice, and social movement in Latin America goes far beyond a set of convivial agricultural techniques. Based on the co-evolution of traditional peasant agrarian knowledge and modern Western science, it relates to a particular form of doing, being, and knowing agriculture. In Latin America, it is promoted by national and local governments as well as peasant organisations, urban activists, and indigenous communities. The United Nations Food and Agriculture Organisation (FAO) recognises agroecology as an alternative means to alleviate the food and environment</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>“We Felt This Tether to the Hospital”: Lessons From the 2025 Los Angeles Wildfires for Climate‐Era Disaster Preparedness in Pediatric Cancer Care</title>
-      <link>https://doi.org/10.1002/1545-5017.70839</link>
-      <guid>doi:10.1002/1545-5017.70839</guid>
-      <description>Pediatric Blood &amp; Cancer — INTRODUCTION: The January 2025 Los Angeles wildfires were among the most destructive disasters in California's history, displacing thousands of densely populated communities. Pediatric cancer patients represent a vulnerable population, as their interrupted treatment, immunocompromised status, and dependence on specialized care create compounding risks during disasters. This qualitative investigation examines the impact of the wildfires on pediatric cancer patients or survivors, their caregivers, and clinicians. METHODS: We conducted in-depth interviews (n = 13) with caregivers of children in a</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Quantifying Driving Visual Cognitive Friendliness on Urban Networks: A Multi‐Factor Framework Fusing 3D Spatial Mapping and Vision‐Language Models</title>
-      <link>https://doi.org/10.1111/tgis.70471</link>
-      <guid>doi:10.1111/tgis.70471</guid>
-      <description>Transactions in GIS — High visual cognitive workload in urban environments induces driver distraction, a primary catalyst for traffic collisions. However, current geospatial assessments struggle to simultaneously quantify macro‐geometric structures and micro‐semantic traffic elements across large‐scale networks. Addressing this gap, we introduce the Visual Cognitive Friendliness Index (VCFI) to evaluate the static infrastructure‐friendliness baseline of urban road networks. This GeoAI‐driven framework integrates panoptic segmentation, Vision‐Language Models (VLMs), and 3D geospatial mapping. Applied to over 31,000 </description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Long-term PM 10 exposure and the risk of cerebrovascular and cancer mortality: a prospective cohort study in Taiwan</title>
-      <link>https://doi.org/10.1080/16549716.2026.2758953</link>
-      <guid>doi:10.1080/16549716.2026.2758953</guid>
-      <description>Global Health Action — Background Particulate matter with an aerodynamic diameter of &lt;10 μm (PM10) can induce oxidative stress, thereby accelerating the development of atherosclerosis and promoting cellular mutations. However, evidence regarding the long-term effects of PM10 exposure on cerebrovascular- and cancer-related mortality remains inconsistent.Objective This prospective cohort study evaluated the associations between annual variations in PM10 exposure and the risks of cerebrovascular- and cancer-related mortality among Taiwanese adults.Methods We prospectively followed 82,579 adults who maintained the same </description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Associations of perceived built and social environments with older adults’ well-being: a comparison of urban historic and modern areas</title>
-      <link>https://doi.org/10.3389/fpubh.2026.1991112</link>
-      <guid>doi:10.3389/fpubh.2026.1991112</guid>
-      <description>Frontiers in Public Health — Introduction Older adults’ well-being and its association with the environment have remained a prominent research focus with the rapid growth of the older adult population worldwide and the expansion of urban spaces. However, existing studies exploring perceived environmental factors for improving well-being mostly overlook the intrinsic association between perceived built and social environments in fostering well-being, and insufficiently address the potential variations of influencing factors within urban spaces. Methods To address these shortcomings, this study examines the associations of </description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Governing mobility as adaptation: A bibliometric and thematic analysis of climate-related human mobility literature in the Southern African Development Community</title>
-      <link>https://doi.org/10.36922/ijps026300185</link>
-      <guid>doi:10.36922/ijps026300185</guid>
-      <description>International Journal of Population Studies — Climate-related human mobility has become an important field of inquiry, yet its treatment across migration, adaptation, and governance scholarship remains conceptually fragmented. This study maps the development, intellectual structure, and substantive orientation of Scopus-indexed research on climate-related human mobility in the 16 member states of the Southern African Development Community (SADC). It combines bibliometric performance analysis, VOSviewer science mapping, and structured thematic interpretation of 1,116 publications retrieved from the Scopus database from its inception to Dec</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>A Multi-Indicator Green Infrastructure Framework for Sustainable District Road Network Assessment in Tropical Regions (Case Study: Manokwari Regency, West Papua Province, Indonesia)</title>
-      <link>https://doi.org/10.51244/ijrsi.2026.1311000156</link>
-      <guid>doi:10.51244/ijrsi.2026.1311000156</guid>
-      <description>International journal of research and scientific innovation — This study developed an integrated green infrastructure assessment framework to evaluate transportation sustainability, pavement resilience, and environmental vulnerability across district road networks in Manokwari Regency, West Papua Province, Indonesia. The novelty of this research lies in three major contributions with spesific affects of tropical cyclone in the coastal area: (1) the integration of multiple pavement sustainability indicators, including Road Condition Index (RCI), Infrastructure Damage Ratio (IDR), Road Resilience Coefficient (RRC), International Roughness Index (IRI), Surf</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anticipated displacement and household adaptation on Ghana's eroding coast</title>
-      <link>https://doi.org/10.21203/rs.3.rs-11695379/v1</link>
-      <guid>doi:10.21203/rs.3.rs-11695379/v1</guid>
-      <description>Research Square — Coastal households in Ghana's Volta Delta live with recurrent flooding and shoreline retreat, yet little is known about how expectations of future displacement shape their adaptation. The study surveyed 370 households in four communities of Keta Municipality, two on the seafront sand barrier (Keta, Havedzi) and two in the lagoon (Anyako, Seva), and drew on focus groups (n = 24) and key-informant interviews (n = 3). Adaptation was separated into place-bound strategies (improved fishing or farming practices, disaster preparedness, resilient structures), a portable strategy (income diversificatio</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Unequal Environmental Conditions of Schooling: Heat and Solar Exposure across Australian Schools</title>
-      <link>https://doi.org/10.1017/aee.2026.10224</link>
-      <guid>doi:10.1017/aee.2026.10224</guid>
-      <description>Australian Journal of Environmental Education — Schools are not only places where environmental issues are taught, but material settings in which environmental conditions shape participation, movement, outdoor activity and learning. This study analysed heat and solar exposure across Australian schools to examine whether environmental burden is structured by geography, remoteness, school type, sector and socio-economic context. The analysis used 11,039 geocoded school location records (including separate records for individual campuses) from the Australian Curriculum, Assessment and Reporting Authority as the basis for spatial linkage to Bur</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
