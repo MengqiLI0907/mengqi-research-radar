@@ -5,7 +5,7 @@
     <description>New papers on wildfire smoke, mobility, environmental justice and GeoAI, curated from OpenAlex.</description>
     <link>https://openalex.org/</link>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:11:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:11:00 GMT</lastBuildDate>
     <item>
       <title>Optimization of Urban Shortest Path Considering Traffic Congestion and Air Quality Using ICAW and Genetic Algorithm (Case Study: Tehran)</title>
       <link>https://doi.org/10.5829/ije.2027.40.01a.08</link>
@@ -182,13 +182,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Exposure to wildfire smoke and risk of mortality and hospitalization among hemodialysis patients in the Western United States: Effect modification by extreme heat events.</title>
-      <link>https://doi.org/10.1097/ee9.0000000000000541</link>
-      <guid>doi:10.1097/ee9.0000000000000541</guid>
-      <description>PubMed Central — Background: Climate change is increasing the extent of wildfires and extreme heat events (EHEs) in the Western United States. Our objective was to estimate the risk of all-cause mortality and hospitalization among end-stage kidney disease (ESKD) patients after exposure to wildfire smoke, EHEs, and the combined occurrence of wildfire smoke and EHE. Methods: We analyzed records of 55,223 adult ESKD patients who received hemodialysis treatment at Fresenius Kidney Care clinics in California, Oregon, and Washington during the warm months of 2010-2018. We quantified wildfire smoke plumes, wildfire-r</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Urban Context and Travel Experience Events: An Exploratory Comparison of Two German Cities</title>
       <link>https://doi.org/10.54941/ahfe1008506</link>
       <guid>doi:10.54941/ahfe1008506</guid>
@@ -210,6 +203,41 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Environmental Co-benefits of Targeted Fare-free Public Transport for Low-income Residents in Rotterdam: A Scenario-based Assessment of Air Quality, Climate and Health Impacts</title>
+      <link>https://doi.org/10.22541/essoar.15013020/v1</link>
+      <guid>doi:10.22541/essoar.15013020/v1</guid>
+      <description>ESS Open Archive — Air quality in Rotterdam consistently exceeds European Union limit values for nitrogen dioxide (NO2) in low-income southern districts, creating a triple burden where the same residents face income deprivation, constrained mobility, and elevated pollution exposure. This paper provides the first systematic quantification of air quality and climate co-benefits from a targeted farefree public transport scheme for Rotterdam's 99,585 income-eligible residents, addressing whether the environmental case for such a scheme can be precisely stated, spatially located, and monetised. In the central scenari</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The meaning-making of environmental crisis and storytelling strategies: a study of Black Knight</title>
+      <link>https://doi.org/10.3389/fcomm.2026.1998223</link>
+      <guid>doi:10.3389/fcomm.2026.1998223</guid>
+      <description>Frontiers in Communication — Environmental crises are not merely physical changes in the natural environment but also conditions that reshape human life, social relations, and systems of value. Moving-image content, including films and television series, gives meaning to environmental crises by translating environmental change into spaces, events, conflicts, and character experiences. This study examines how environmental disaster shapes the storyworld and narrative of the Netflix series Black Knight (2023) and acquires broader social meanings. It further discusses the implications of these findings for environmental stor</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Human circadian rhythm through the lens of GIScience: a systematic review</title>
+      <link>https://doi.org/10.1038/s44323-026-00111-2</link>
+      <guid>doi:10.1038/s44323-026-00111-2</guid>
+      <description>npj Biological Timing and Sleep — Geographic Information Science (GIScience) offers promising data and tools to innovatively capture and analyze human circadian rhythms across space and time at unprecedented scales, yet its potential remains underexplored. Following PRISMA 2020, this systematic investigation examines 60 studies published between 2001 and 2024 that applied GIScience to investigate circadian rhythm patterns and their associations with social-environmental factors. Most studies relied on survey- or sensor-based data, with limited use of emerging sources such as social media, mobility data, web applications, and r</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Impact of Global Climate Change on Irregular Migration: Climate Injustice</title>
+      <link>https://doi.org/10.21076/vizyoner.1831098</link>
+      <guid>doi:10.21076/vizyoner.1831098</guid>
+      <description>Süleyman Demirel Üniversitesi Vizyoner Dergisi — In the study global climate change and irregular migration are examined together, with climate justice as the main lens. Environmental disasters, resource depletion and ecosystem degradation have made climate change one of today's leading drivers of irregular movement. Across several databases, the search returned 125 studies, of which 40 met the inclusion and exclusion criteria and were analysed in depth. The evidence is fairly consistent on one point: poor and vulnerable communities carry a disproportionate share of the burden, and the crisis deepens their hardship rather than easing it, whi</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Assessing protective behaviors and acceptability of future interventions for childhood wildfire smoke exposure reduction</title>
+      <link>https://doi.org/10.1088/2752-5309/aec3cd</link>
+      <guid>doi:10.1088/2752-5309/aec3cd</guid>
+      <description>Environmental Research Health — As wildfire activity in the United States increases, children are increasingly exposed to unhealthy levels of wildfire smoke. Public health interventions to reduce wildfire smoke impacts are urgently needed, particularly in vulnerable communities facing barriers to self-protection. Little is known about families’ current engagement in protective behaviors or the acceptability of potential future resources, impeding development of effective and acceptable interventions. We conducted a mixed-methods study using surveys and focus groups among pregnant women and new mothers enrolled in an existing</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>A Deep Learning-based Feature-level Privacy-preserving and Intrusion Detection Framework for Intelligent Cybersecurity Using Blockchain</title>
       <link>https://doi.org/10.22266/ijies2026.1130.73</link>
       <guid>doi:10.22266/ijies2026.1130.73</guid>
@@ -217,10 +245,73 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>RADO-Cluj ACTRIS-RI National Facility: a multi-component aerosol and cloud observational platform for research and services in Central and Eastern Europe</title>
+      <link>https://doi.org/10.5194/egusphere-2026-7420</link>
+      <guid>doi:10.5194/egusphere-2026-7420</guid>
+      <description>Preprint / source unavailable — This paper presents the ACTRIS-UBB facilities at the RADO-Cluj observatory in Cluj-Napoca, Romania and describes its aerosol and cloud remote sensing capabilities, its developing aerosol in situ component, and the scientific applications enabled by combining these observations. The facility brings together a long-term AERONET sun-photometer record, a multi-wavelength Raman depolarization lidar, a cloud radar, a microwave radiometer, a ceilometer, a Doppler lidar, and in situ aerosol measurements. The observations address the need for quality-assured, vertically resolved measurements in Central</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>A Global Benchmark for Megacity Sustainability: The Megacity Sustainability Index</title>
+      <link>https://doi.org/10.1016/j.habitatint.2026.104038</link>
+      <guid>doi:10.1016/j.habitatint.2026.104038</guid>
+      <description>Habitat International — Megacities are central to sustainability, yet no globally comparable framework existed to benchmark their development status. This study introduces the Megacity Sustainability Index (MSI), a composite indicator for assessing environmental, social, and economic performance across 42 megacities (32 established, 10 emerging). The MSI integrates 11 sub-indicators derived from the Global Human Settlement Layer Urban Centre Database, including a corrective measure for premature mortality attributable to fine particulate matter (PM 2 . 5 ). Indicators were standardized on a 0–10 ordinal scale relativ</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>A systematic literature review of AI enabled self-healing and computational task offloading in secure UAV networks</title>
+      <link>https://doi.org/10.1007/s44163-026-02855-z</link>
+      <guid>doi:10.1007/s44163-026-02855-z</guid>
+      <description>Discover Artificial Intelligence — This paper presents a systematic literature review on the emerging convergence of self-healing (SH) and computational task offloading (CTO) techniques for unmanned aerial vehicle (UAV) networks, and provides a comprehensive analysis of recent advances, technical challenges, and emerging research directions. SH enables UAVs to establish a reliable intelligent system and promote autonomous fault detection, failure prediction, autonomous recovery, and secure interoperability. CTO technique facilitates intelligent workload migration, adaptive resource allocation, and edge-assisted computation in U</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>A causal inference framework for spatial confounding</title>
+      <link>https://doi.org/10.1093/jrsssa/qnag126</link>
+      <guid>doi:10.1093/jrsssa/qnag126</guid>
+      <description>Journal of the Royal Statistical Society Series A (Statistics in Society) — ‘Spatial confounding’ has become a major topic in spatial statistics. However, definitions conflict, and many solutions are tied to specific analysis models and do not address confounding as understood in causal inference. We offer an analysis-model-agnostic definition of spatial confounding as the existence of an unmeasured causal confounder with spatial structure. We present a framework for nonparametric identification of the causal effect of a continuous exposure under spatial confounding. We identify 2 assumptions that allow spatial coordinates to substitute for the unmeasured confounder—m</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Uncovering Parameter Spatial Heterogeneity of the Eco-Evolutionary Optimality Scheme for Land Surface Modeling of Grasslands via Parameter Optimization in Yellow River Basin</title>
+      <link>https://doi.org/10.5194/egusphere-2026-5412</link>
+      <guid>doi:10.5194/egusphere-2026-5412</guid>
+      <description>Preprint / source unavailable — The eco-evolutionary optimality (EEO) theory provides a promising scheme for simulating photosynthesis in land surface models. However, the regional applicability of two key assumptions, a globally uniform electron transport cost factor (c*) and a fixed 15‑day physiological acclimation, remains untested across heterogeneous regions. Here, we address this problem by performing parameter optimization (PO) over the grasslands of the Yellow River Basin (YRB). Using the NMH‑CS model (a member of the Noah‑MP family) coupled with the EEO scheme and the SCE‑UA algorithm, we conducted PO experiments co</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>WALKABILITY-BASED FIELD ASSESSMENT OF SIDEWALK INFRASTRUCTURE FOR PEDESTRIAN TSUNAMI EVACUATION IN PADANG CITY, INDONESIA</title>
+      <link>https://doi.org/10.21660/2026.147.5617</link>
+      <guid>doi:10.21660/2026.147.5617</guid>
+      <description>International Journal of Geomate — Tsunami-prone cities require an effective evacuation system to minimize potential loss of life. In emergencies, walking evacuation is often the most realistic strategy given the risk of severe traffic congestion and the limited evacuation time lost due to such conditions. However, the extent to which pedestrian infrastructure is physically prepared to support an evacuation process has rarely been evaluated in depth. This study has addressed this problem through its objectives, namely: assessing the feasibility of pedestrian evacuation infrastructure in tsunami-prone areas through a walkability</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Identifying Regional Heterogeneity and Priority Factors for Infrastructure in Indonesia Using FIMIX-PLS and Importance-Performance Map Analysis</title>
       <link>https://doi.org/10.18860/cauchy.v11i2.45621</link>
       <guid>doi:10.18860/cauchy.v11i2.45621</guid>
       <description>CAUCHY Jurnal Matematika Murni dan Aplikasi — Infrastructure development is important for reducing regional disparities, but Indonesian provinces differ in economic conditions, human resources, and regional characteristics. This study examines the relationships between the Economy, Human Resources, and Regional Characteristics and Infrastructure in the 38 provinces of Indonesia, based on secondary data from Statistics Indonesia (BPS) for 2024 and 2025. To examine the structural relationships, Partial Least Squares Structural Equation Modeling (PLS-SEM) was employed, and to investigate unobserved heterogeneity, Finite Mixture PLS (FIMIX-PL</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Stroke in Nigeria: burden, biology, barriers, and a blueprint for progress</title>
+      <link>https://doi.org/10.3389/fstro.2026.1944788</link>
+      <guid>doi:10.3389/fstro.2026.1944788</guid>
+      <description>Frontiers in Stroke — Stroke is an increasingly important public health challenge in Nigeria, accounting for substantial mortality, long-term disability, and socioeconomic burden. Rapid urbanization, demographic transition, rising vascular risk factors, and persistent health system deficiencies have contributed to a growing stroke burden, yet evidence describing these factors remains fragmented. This narrative review provides a comprehensive synthesis of the epidemiology, biological determinants, healthcare barriers, and context-specific strategies needed to strengthen stroke care in Nigeria. Available evidence ind</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Heterogeneous Warming, Snowmelt Timing, and Topography Shape Alpine Plant Phenology in Northeastern North America</title>
+      <link>https://doi.org/10.1002/ece3.74636</link>
+      <guid>doi:10.1002/ece3.74636</guid>
+      <description>Ecology and Evolution — Alpine plants in Northeastern North America (NNA) flower relatively early despite short growing seasons, but this strategy increases their risk of frost damage. Previous studies show that these species are somewhat unresponsive to broad‐scale air temperature, but it may be possible they respond more to fine‐scale variation in surface temperature and growing season length driven by topography and snowpack dynamics. Using 22 years (2004–2026) of phenology data from the Appalachian Mountain Club (AMC), National Phenology Network (NPN), and iNaturalist, we analyzed spring flowering spatial pattern</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Exposure to wildfire smoke and risk of mortality and hospitalization among hemodialysis patients in the Western United States: Effect modification by extreme heat events</title>
+      <link>https://doi.org/10.1097/ee9.0000000000000541</link>
+      <guid>doi:10.1097/ee9.0000000000000541</guid>
+      <description>Environmental Epidemiology — Background: Climate change is increasing the extent of wildfires and extreme heat events (EHEs) in the Western United States. Our objective was to estimate the risk of all-cause mortality and hospitalization among end-stage kidney disease (ESKD) patients after exposure to wildfire smoke, EHEs, and the combined occurrence of wildfire smoke and EHE. Methods: We analyzed records of 55,223 adult ESKD patients who received hemodialysis treatment at Fresenius Kidney Care clinics in California, Oregon, and Washington during the warm months of 2010-2018. We quantified wildfire smoke plumes, wildfire-r</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -236,6 +327,62 @@
       <guid>doi:10.21474/ijar01/24560</guid>
       <description>International Journal of Advanced Research — In low-income countries, many medical devices sit unused or out of service because local manufacturing, maintenance and energy conditions were not considered at the design stage. The open-source ventilators produced during the COVID - 19 pandemic rely on components that are rarely available in Sahelian countries. This study proposes and tests a design approach that adapts an existing open-source solution to the local context. A six-step approach, in which contextualization is carried out during functional analysis through the network of local manufacturing and maintenance actors, was applied t</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>High burn probability drives prescribed fire PM2.5 net benefits</title>
+      <link>https://doi.org/10.21203/rs.3.rs-11731180/v1</link>
+      <guid>doi:10.21203/rs.3.rs-11731180/v1</guid>
+      <description>Research Square — Background Public health impacts from wildland fire smoke, especially PM 2.5, are among the most important consequences of the current wildfire crisis in the western US. Managers tasked with reducing wildfire risks face regulatory constraints on the use and timing of prescribed fire—an important fuel reduction treatment—to avoid public exposure to resulting smoke. Many studies have found that, relative to wildfires, prescribed fires emit less smoke with lower concentrations of harmful pollutants, and that they may reduce future wildfire emissions. However, it remains unclear whether use of pre</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Heterogeneous impacts of seasonal comprehensive industrial structure adjustment on air quality: evidence from daily panel data of 327 Chinese cities</title>
+      <link>https://doi.org/10.3389/fclim.2026.1844686</link>
+      <guid>doi:10.3389/fclim.2026.1844686</guid>
+      <description>Frontiers in Climate — Introduction Seasonal air pollution driven by energy-intensive heating in cold weather remains a critical global challenge for environmental governance. This paper evaluates the air pollution mitigation effect of the SCISA, a seasonal regulatory policy. Methods Using daily panel data from 327 Chinese cities over the period July 2017 to June 2020. We establish causal identification through a battery of complementary econometric strategies, including Difference-in-Differences (DID), Triple Differences (DDD), Regression Discontinuity Design (RDD), and Spatial Durbin Model (SDM), to assess the pol</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>From measurement to design. Environmental data, user perception and situated measure of Indoor Environmental Quality</title>
+      <link>https://doi.org/10.4995/anuari.2026.27641</link>
+      <guid>doi:10.4995/anuari.2026.27641</guid>
+      <description>ANUARI d’Arquitectura i Societat — Conventional parameters—such as temperature, relative humidity, CO₂, VOCs, particulate matter, and energy consumption—often provide only partial representations of building–occupant–system interactions, particularly within certification frameworks where thresholds risk becoming ends in themselves. perception and situated measure of indoor environmental quality To bridge the gap between data acquisition and design decision-making, this paper introduces “contextual measurement”: interpreting environmental data alongside spatial-temporal conditions, outdoor climate, system operation, and occupant</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Long-term air quality index and osteoporosis prevalence: a cross-sectional study in Nanjing, China</title>
+      <link>https://doi.org/10.3389/fpubh.2026.2001072</link>
+      <guid>doi:10.3389/fpubh.2026.2001072</guid>
+      <description>Frontiers in Public Health — Objective To examine the association between long-term air quality index (AQI) and osteoporosis prevalence and assess potential sex differences among adults undergoing health examinations in Nanjing, China. Methods This single-center cross-sectional study used routine health-examination records from 1,033 participants comprising men aged ≥50 years and postmenopausal women in Nanjing (2020–2023). Records were linked by residential address to five-year AQI and pollutant exposures estimated using inverse distance weighting (IDW) from nine monitoring stations. Osteoporosis was defined as a femoral</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Relating with the coast through walking: tracing more-than-human agencies, relations, and assemblages in Catalonia</title>
+      <link>https://doi.org/10.1007/s44218-026-00168-3</link>
+      <guid>doi:10.1007/s44218-026-00168-3</guid>
+      <description>Anthropocene Coasts — Coastal zones in the Anthropocene increasingly require relational frameworks recognizing non-humans as active participants. Using walking interviews (n = 18) conducted in 2025 along the Catalan coast, supplemented by participant photography and GPS tracking, we approach the littoral as a socio-material assemblage where meaning emerges through situated mobility, also allowing non-humans to intervene. Bridging relational ontology, assemblage thinking, and geo-indexicality, we trace how narratives are co-constructed through movement and spatial context. From interview transcriptions, photos, and </description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Air Quality Perception Bias and Its Association with Subjective Well-Being in China: A Multilevel Analysis of Micro and Macro Influences</title>
+      <link>https://doi.org/10.3390/su182312210</link>
+      <guid>doi:10.3390/su182312210</guid>
+      <description>Sustainability — Perceived air quality has been linked to subjective well-being (SWB) in previous research. Less is known about how differences between perceived and monitored air pollution relate to SWB. This study links subjective air pollution (SP) reported in the 2021 China General Social Survey (CGSS) and the China Social Survey (CSS) with province-level objective air pollution (OP) data, including PM2.5 and PM10, to operationalize air quality perception bias (AQPB), defined as the discrepancy between perceived and measured pollution. Self-reported happiness serves as the empirical indicator of SWB. Using</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Social Disparities in Hazard Adaptation: The Impact of Hukou Status on Human Mobility in Response to Climate Change‐Associated Hazards</title>
+      <link>https://doi.org/10.1111/risa.70435</link>
+      <guid>doi:10.1111/risa.70435</guid>
+      <description>Risk Analysis — Climate change and associated hazards profoundly reshape societies and urban systems, yet their burdens are disproportionately distributed across population groups and regions. These disparities, entrenched in social hierarchies, emerge through intersecting structural mechanisms. The study examines social disparities in hazard avoidance through the lens of hazard-induced mobility patterns at the everyday scale, taking China's hukou system as a crucial moderator of unequal adaptation. Leveraging large-scale mobile phone data from over three million anonymized users in Chengdu city, the study re</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Topological Algebra, Operator-Algebraic Dynamics, and Dynamical Triangulation in Urban Science: Invariants of Urban Population, Economic Cycles, Climate Criticality, and Resilient Development</title>
+      <link>https://doi.org/10.17613/18nd1-9w377</link>
+      <guid>doi:10.17613/18nd1-9w377</guid>
+      <description>Knowledge Commons Works (Michigan State University) — Introduces foundations/ploke (ADR 0191), a pure header-only C++20 topological-algebraic and finite-dimensional C∗/W∗C^*/W^*C∗/W∗ operator-algebraic foundation (179/179 C++20 checks, 63/63 science.topological_dynamics API checks) providing loss-transparent functors to topologicalize and triangulate classical and quantum dynamical systems directly into phainein::ir::ManifestComplex (ADR 0188). Combining Vietoris–Rips Z/2\mathbb{Z}/2Z/2 persistent homology, Conley–Morse index decomposition, certified dynamical braids lifted into strictly Hilbert-unitary Jones–Wenzl Ak−1A_{k-1}Ak−1 Temperley–Lieb </description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Multiclass flood susceptibility mapping in Kerala India using Kolmogorov Arnold networks with squeeze and excitation channel attention</title>
@@ -257,6 +404,27 @@
       <guid>doi:10.47260/amae/1712</guid>
       <description>Advances in management and applied economics — This study aims to investigate the impact of local industrial development on air pollution and further analyze its spatial spillover effects. Utilizing panel data from 22 counties and cities in Taiwan spanning from 2013 to 2023, the research employs the Spatial Durbin Model (SDM) for empirical analysis. Air pollution is measured by the annual percentage of days with an Air Quality Index (AQI) greater than 100. Local industrial development variables include the number of newly registered factories, the number of operating factories, annual fixed asset investment, the number of industrial employ</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Urban Green Space Exposure Reduces Subjective Stress and Physiological Arousal</title>
+      <link>https://doi.org/10.1111/psyp.70472</link>
+      <guid>doi:10.1111/psyp.70472</guid>
+      <description>Psychophysiology — Stress is a major risk factor for mental disorders, and urban living is a key environmental contributor. Nature exposure may promote psychological well-being, but how physiological arousal and subjective stress change across green versus gray space during naturalistic urban mobility is poorly understood. This preregistered study employed geolocation-based ambulatory assessment to examine psychophysiological arousal and subjective stress during transitions between urban green and gray environments. Thirty-six healthy urban residents completed a counterbalanced circular walking route in Cologne,</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>A Comprehensive Review of Multiple Criteria Decision-Making (MCDM) Methods: Applications, Emerging Trends, and Research Challenges</title>
+      <link>https://doi.org/10.65069/ara31202755</link>
+      <guid>doi:10.65069/ara31202755</guid>
+      <description>Applied Research Advances — Multiple criteria decision-making (MCDM) has evolved into a multidisciplinary framework for evidence-based decision-making across engineering, management, environmental science, healthcare, and public policy. This review critically examines its foundations, methods, applications, emerging trends, and research challenges. It presents a unified framework and taxonomy distinguishing multi-objective and multi-attribute problems, and discusses weighting techniques, uncertainty modelling, aggregation, and robustness analysis, including fuzzy set-based approaches. Applications across energy, sustaina</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Risk-Based Maintenance and Lifecycle Resilience of Critical MEP Systems in Riyadh Metro Infrastructure: An Integrated Asset Management Framework for Saudi Vision 2030</title>
+      <link>https://doi.org/10.36348/gajeb.2026.v08i06.033</link>
+      <guid>doi:10.36348/gajeb.2026.v08i06.033</guid>
+      <description>Global Academic Journal of Economics and Business — Riyadh Metro's transition from staged commissioning to network operation makes the reliability of mechanical, electrical and plumbing (MEP) services central to safe, accessible and energy-efficient passenger transport. This critical integrative review develops a risk-based asset management framework for station and tunnel ventilation, smoke control, electrical supplies, fire protection, drainage, vertical transportation and supporting controls. Thirty DOI-identifiable studies published between 2020 and 2025 inform a thematic synthesis of maintenance prioritisation, fault diagnosis, infrastruct</description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Unpacking human pressures and climate-conflict dynamics driving interconnected vulnerabilities in Lake Chad and pathways to sustainability</title>
@@ -308,6 +476,13 @@
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>CLIMATE CHANGE AND NON-TRADITIONAL SECURITY IN GILGIT-BALTISTAN: EMERGING RISKS, HUMAN SECURITY CHALLENGES, AND POLICY RESPONSES</title>
+      <link>https://doi.org/10.5281/zenodo.24627265</link>
+      <guid>doi:10.5281/zenodo.24627265</guid>
+      <description>Perspectives in Social Sciences — Climate change has become a significant non-traditional security challenge in Gilgit-Baltistan, creating serious threats to environmental sustainability, human security, and socioeconomic development. This study examines emerging climate-related risks, including glacial melting, glacial lake outburst floods (GLOFs), flash floods, landslides, irregular rainfall, and water scarcity. It explores how these environmental changes affect local communities, agriculture, food security, livelihoods, infrastructure, and economic stability. The study adopts a qualitative research methodology based on seco</description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>From Disaster to Ecosystem Transformation: An Integrated Remote Sensing Framework for Environmental Monitoring</title>
       <link>https://doi.org/10.68821/ufi.cic.2026.ch02</link>
       <guid>doi:10.68821/ufi.cic.2026.ch02</guid>
@@ -320,181 +495,6 @@
       <guid>doi:10.1007/s43832-026-00484-2</guid>
       <description>Discover Water — Droughts and floods threaten water security across East Africa, yet their hydrological interconnections remain poorly synthesized, limiting integrated risk management. This review examines how antecedent moisture, catchment storage, climate variability, and management interventions shape flood–drought dynamics and their implications for water-resource decisions. A structured narrative synthesis of 22 peer-reviewed studies, covering 11 East African countries and published primarily during 2020–2026, compared evidence across hazards, indicators, observation periods, datasets, and modelling appro</description>
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Ecological Consequences of the Kakhovka Dam Destruction: Assessing Landscape Transformation and Ecosystem Recovery Using Remote Sensing</title>
-      <link>https://doi.org/10.68821/ufi.cic.2026.ch01</link>
-      <guid>doi:10.68821/ufi.cic.2026.ch01</guid>
-      <description>Preprint / source unavailable — The destruction of the Kakhovka Dam in June 2023 caused a large-scale environmental catastrophe, fundamentally transforming the hydrological regime, landscape structure, and ecological functioning of the Lower Dnipro region. This chapter synthesises the authors' field investigations and remote sensing analyses to examine the ecological consequences of the disaster and to explore methodological approaches for assessing post-disaster ecosystem transformation. Particular attention is given to integrating hemeroby, functional diversity, and ecosystem services as complementary dimensions of ecologi</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Optimisation Models for Supply Chain and Operational Efficiency: A Conceptual Review and Integrated Framework</title>
-      <link>https://doi.org/10.33774/coe-2026-8hnp5</link>
-      <guid>doi:10.33774/coe-2026-8hnp5</guid>
-      <description>Preprint / source unavailable — Effective supply chain management requires the coordination of procurement, production, inventory, warehousing, transportation, and distribution under constraints involving cost, capacity, time, demand, and service levels. Mathematical optimisation provides systematic approaches for supporting these decisions and improving resource allocation. This conceptual paper examines how optimisation techniques, including linear and mixed-integer programming, multi-objective, stochastic, and robust optimisation, network Modelling, and sensitivity analysis, contribute to supply chain operational performa</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Associations between mitigation-oriented and adaptive behaviors and climate change anxiety: a cross-sectional study among college undergraduates</title>
-      <link>https://doi.org/10.1088/2752-5309/aec18d</link>
-      <guid>doi:10.1088/2752-5309/aec18d</guid>
-      <description>Environmental Research Health — Mental and physical health effects stemming from climate change are increasingly prevalent while adaptation to protect health has not kept pace. Climate change anxiety (CCA) is an area of research that may inform behavioral responses to climate hazards. We examined whether CCA was associated with pro-environmental behaviors (PEBs) or the adoption of health-protective adaptive measures, such as accessing air cleaners for wildfires or cooling systems (e.g. heat pump, air conditioning) for extreme heat. We conducted a cross-sectional study with an online survey of 451 college students for CCA usi</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Associations of individual exposure to particulate matter with next-day physical activity and sedentary behaviour in older adults: a micro-longitudinal study</title>
-      <link>https://doi.org/10.1186/s12889-026-30270-7</link>
-      <guid>doi:10.1186/s12889-026-30270-7</guid>
-      <description>BMC Public Health — Background Staying physically active is essential for healthy ageing. Exposure to high levels of air pollutants such as particulate matter (PM) is associated with less active, more sedentary lifestyles in older adults. Whether results extend to typical fluctuations in daily PM exposure is unclear. We examined associations of higher-than-usual personal exposure to PM (PM 2.5 and PM 10) with next-day movement behaviour in older adults, assessed using concurrently worn personal air quality monitors and accelerometers. Methods The present study used 304 days of data from 67 adults aged 50–85 years</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Social resilience and women-inclusive development in CPEC-affected communities in Pakistan: A spatial and mixed-methods analysis</title>
-      <link>https://doi.org/10.17576/geo-2026-2204-07</link>
-      <guid>doi:10.17576/geo-2026-2204-07</guid>
-      <description>Malaysian Journal of Society and Space — This empirical study examines the gender-based impacts of the China-Pakistan Economic Corridor (CPEC) and women-inclusive development in Gwadar, Rashakai, and Gilgit-Baltistan, with a focus on social resilience. The study adopts a convergent parallel mixed-methods approach, using spatial justice and combining Social Resilience Theory and Gender and Development (GAD) approaches, by integrating household surveys (N = 300; 60% female, 40% male), key informant interviews (n = 24) and female focus groups (n = 16). The quantitative analysis shows that, for CPEC, although there is overall physical co</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Climate Change, Health Vulnerability, and Human Mobility in West Africa: A Scoping Review of Environmental Health Drivers of Climate-Induced Migration and Policy Protection Gaps.</title>
-      <link>https://doi.org/10.17605/osf.io/m8yu5</link>
-      <guid>doi:10.17605/osf.io/m8yu5</guid>
-      <description>Open Science Framework — Project Description Climate change is increasingly affecting environmental conditions, livelihoods, public health and population mobility across West Africa. Rising temperatures, changing rainfall patterns, recurrent droughts, flooding, coastal erosion and environmental degradation are intensifying existing vulnerabilities, particularly among populations whose livelihoods and wellbeing depend heavily on climate-sensitive resources such as water, agriculture and natural ecosystems. These environmental pressures can contribute to water insecurity, deteriorating water quality, inadequate sanitati</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Five decades of climatic extremes and divergent adaptation in semi-arid landscapes of Tanzania</title>
-      <link>https://doi.org/10.3389/fclim.2026.1997962</link>
-      <guid>doi:10.3389/fclim.2026.1997962</guid>
-      <description>Frontiers in Climate — This study investigates temporal patterns of climatic extremes and community responses in four ecologically distinct districts of Tanzania‘s mid-highlands: Kondoa, Babati, Mbulu, and Simanjiro. Employing a mixed-methods approach, we integrate quantitative analysis of the Standardized Precipitation Evapotranspiration Index (SPEI) with qualitative community-based historical timelines (1970–2023) to assess drought occurrences, excessive rainfall events, and local adaptation strategies. The SPEI results indicate marked spatial heterogeneity in drought patterns across the studied regions. Kondoa ex</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>An Integrated Flood‐Road‐Network Modeling Approach for Assessing the Impacts of Urban Storms on Road‐Network Performance</title>
-      <link>https://doi.org/10.1029/2026wr043588</link>
-      <guid>doi:10.1029/2026wr043588</guid>
-      <description>Water Resources Research — Urban pluvial flooding increasingly disrupts road transportation systems, posing growing risks to urban functionality and societal well‐being. Although previous studies have coupled hydrological models with transportation analysis to assess flood impacts, they commonly represent road functionality in binary terms (i.e., passable or closed) and inadequately account for functional heterogeneity among road segments. This study presents a novel integrated modeling approach that dynamically couples a hydrologic‐hydrodynamic model with a weighted road network analysis model to quantify flood‐induced</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Long Term Impact of PFAS on Food Safety and Regulation</title>
-      <link>https://doi.org/10.46756/001c.173666</link>
-      <guid>doi:10.46756/001c.173666</guid>
-      <description>FSA research and evidence. — This report was commissioned by the Food Standards Agency to examine the pathways by which per‑ and polyfluoroalkyl substances (PFAS) enter foods consumed in the UK, estimate current dietary exposure across population groups to support prioritisation, and explore how future exposure patterns may evolve, including potential influence of PFAS substitutions. The assessment combined a targeted review, structured appraisal of evidence quality, dietary exposure modelling based on National Diet and Nutrition Survey data, and horizon‑scanning analysis. The available evidence indicated that PFAS enter </description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Drivers of climate-induced female migration: a scoping review of global evidence</title>
-      <link>https://doi.org/10.1057/s41599-026-09681-9</link>
-      <guid>doi:10.1057/s41599-026-09681-9</guid>
-      <description>Humanities and Social Sciences Communications — Climate change is increasingly influencing patterns of migration and displacement across the planet. However, the gendered dimensions of climate-induced migration remain underexplored. This scoping review seeks to map and synthesize the existing global evidence on the drivers of climate-induced female migration. Specifically, this review considers how environmental, socio-economic, and institutional factors influence female migration due to climate change. The review follows the PRISMA-ScR framework and the methodology of Arksey and O’Malley (2005) and considers peer-reviewed studies published</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Testing the sensitivity of Urban Green Space access estimates to the definition of “Urban Green Space” and “Access” in a mid-sized Swedish city</title>
-      <link>https://doi.org/10.1080/13549839.2026.2742958</link>
-      <guid>doi:10.1080/13549839.2026.2742958</guid>
-      <description>Local Environment — Urban Green Space (UGS) is an umbrella term for a disparate range of nature-based urban features providing a broad range of ecosystem services (ES) for diverse communities. From the perspective of equity, the appropriate measure of accessibility is intertwined with the UGS definition: what counts as UGS; how is access to be measured and access for whom (or what purpose)? While it is well understood that different definitions of UGS and distance can affect accessibility measures for individual residences, how sensitive are studies of equity to these definitions? Does the aggregation of socioeco</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Medical video analysis with deep learning: a systematic review of segmentation, classification and object detection tasks</title>
-      <link>https://doi.org/10.65206/pajes.99098</link>
-      <guid>doi:10.65206/pajes.99098</guid>
-      <description>Pamukkale University Journal of Engineering Sciences — Medical image analysis, particularly in modalities such as ultrasound and endoscopy, is a subject of ongoing research, constantly updated by the development of deep learning techniques. However, much of the current research in this field focuses on static images that lack spatial and temporal information following the clinical examination process. In medical images, video-based data such as ultrasound and endoscopy, change over time can be a significant indicator. Deep learning models that address the temporal dimension can better capture structural changes and abnormalities by considering the</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Environmental Impacts and Sustainable Remediation of Informal E-Waste Recycling: An Integrated Review of Metals, Microplastics and Emerging Contaminants</title>
-      <link>https://doi.org/10.51584/ijrias.2026.11110075</link>
-      <guid>doi:10.51584/ijrias.2026.11110075</guid>
-      <description>International Journal of Research and Innovation in Applied Science — Informal recycling of waste electrical and electronic equipment (e-waste) supports material recovery and livelihoods, but dismantling, cable stripping, open burning, thermal treatment, acid leaching and disposal can release metals and metalloids, e-waste-derived plastic particles, hazardous additives and combustion-related contaminants. This narrative review synthesises evidence published from 2021 to 2026 on the environmental impacts, behaviour and remediation of these contaminants, particularly in African informal recycling settings. A targeted literature search was conducted using PubMed an</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Avoiding wildfire disasters: a four-step methodology for building a conceptual framework</title>
-      <link>https://doi.org/10.1007/s11069-026-08519-6</link>
-      <guid>doi:10.1007/s11069-026-08519-6</guid>
-      <description>Natural Hazards — People and organizations routinely take actions to avoid wildfire disasters, but gaps remain in easily accessible, documented examples and the tools to incorporate them into actionable frameworks rooted in the mindset that people, and not wildfires, lead to wildfire disasters. This paper follows a four-step methodology for building a preliminary conceptual framework for avoiding wildfire disasters: (1) developing a preliminary conceptual framework based on current knowledge and published literature, while identifying key factors or enablers for avoiding wildfire disasters, (2) for a given regi</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Early childhood urbanism: an assemblage-based neighbourhood analysis of infant–toddler environments in a Sri Lankan secondary city</title>
-      <link>https://doi.org/10.1080/19463138.2026.2770391</link>
-      <guid>doi:10.1080/19463138.2026.2770391</guid>
-      <description>International Journal of Urban Sustainable Development — Although child-friendly city initiatives have shaped urban planning, they have largely focused on school-aged children, with limited attention to the everyday spatial needs of children aged 0–3. This study examines how neighbourhood socio-material configurations shape urban environments for infants and toddlers in Moratuwa, Sri Lanka. The research uses the Speculative Pluriversal Imaginary Research Assemblage Loop (SPIRAL) to analyse early childhood environments across five nodes: Stories, Materiality, Policies, Politics and Narratives. Data collection included caregiver surveys (n = 50), in-d</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Turning climate risk into resilience through flood insurance uptake and the adaptive capacity of urban households in Accra</title>
-      <link>https://doi.org/10.1007/s44327-026-00437-3</link>
-      <guid>doi:10.1007/s44327-026-00437-3</guid>
-      <description>Discover Cities — Flooding in Accra is a recurrent and intensifying hazard, driven by rapid urbanization, infrastructure deficits, and climate variability. While structural flood management has received considerable attention, the role of financial risk transfer in shaping household-level adaptation remains underexplored in low-income urban contexts. Despite repeated flood events and rising losses, household access to flood insurance remains limited. This paper addresses this gap by examining household perceptions of flood insurance, the socio-economic and institutional factors associated with willingness to ad</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Let the ocean in: harnessing oceanic cooling and human-centered approaches for climate resilience in coastal cities</title>
-      <link>https://doi.org/10.3389/frsc.2026.2016433</link>
-      <guid>doi:10.3389/frsc.2026.2016433</guid>
-      <description>Frontiers in Sustainable Cities — Cities are increasingly exposed to intensifying heat extremes, yet current adaptation approaches remain predominantly land-based, relying on green and blue infrastructure such as urban vegetation and freshwater bodies. While these measures provide important local cooling benefits, they often overlook the broader potential of ocean–urban interactions and the role of human-centered adaptation in building comprehensive climate resilience, which is vital given that over half of cities are coastal and these areas are growing faster than inland regions. Here, we propose an integrated perspective arg</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Population Change, Environmental Change and the Future of Health in Aotearoa New Zealand: Why prevention and equity matter more than ever</title>
-      <link>https://doi.org/10.26686/zp8wjs92</link>
-      <guid>doi:10.26686/zp8wjs92</guid>
-      <description>Policy Quarterly — For Aotearoa New Zealand’s health system to be effective in the future, it must prepare for an ageing population, ethnic diversification, volatile migration patterns and environmental disruption. These demographic and environmental pressures interact directly to determine future health service needs, exposing the unsustainability of a purely reactive, treatment-focused health model. Meeting these future needs demands action beyond the health sector, driven by a focus on prevention and health equity, which in turn requires political and fiscal trade-offs. Meaningful action on the broader determ</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Flood exposure and perinatal depression symptoms in low- and middle-income countries: A multi-country population-based study</title>
-      <link>https://doi.org/10.21203/rs.3.rs-11870460/v1</link>
-      <guid>doi:10.21203/rs.3.rs-11870460/v1</guid>
-      <description>Research Square — Floods are among the most frequent climate-related hazards in low- and middle-income countries, yet population-based evidence on their effects on maternal mental health is limited. We examined the association between flood exposure and perinatal depression symptoms in Bangladesh, Mozambique and Nepal, and its variation across countries and flood characteristics. We pooled data on 6,889 pregnant or recently postpartum women from the 2022 Bangladesh, 2022 Nepal and 2022–2023 Mozambique Demographic and Health Surveys, linking survey clusters to Dartmouth Flood Observatory records for the 12 month</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Smart City Initiatives and Prospects for Climate-Resilient Urban Food Systems in South Africa: A Systematic Review</title>
-      <link>https://doi.org/10.36096/ijbes.v8i7.1506</link>
-      <guid>doi:10.36096/ijbes.v8i7.1506</guid>
-      <description>International Journal of Business Ecosystem and Strategy (2687-2293) — Climate change significantly drives South African food systems into disarray. This article contributes to discussions on strategies towards ensuring that cities can absorb climate shocks while maintaining equitable access to nutrition. Underpinned by the Urban Food System Strategy and Resilience Approach and drawing on a systematic literature review of 85 texts identified in Scopus and the Web of Science, this article explores how smart cities can be harnessed for climate-resilient food systems and identifies the challenges of leveraging smart cities for food system transformation in South Afr</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Thermal management materials based on covalent or non-covalent adaptable networks</title>
-      <link>https://doi.org/10.1007/s44562-026-00020-7</link>
-      <guid>doi:10.1007/s44562-026-00020-7</guid>
-      <description>Thermal Functional Materials — Electronic devices are experiencing rapid development, featuring continuous improvements in power capacity, density and integration degree. Under such circumstances, insufficient thermal management acts as a major bottleneck hindering device performance and reliability. Besides, the accelerated upgrading of electronic devices has brought large amounts of electronic waste annually, causing great burden to the environment. However, conventional thermal management materials are incapable of meeting all the rigorous demands of next-generation electronic packaging simultaneously, such as high therm</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Environmental fate, molecular interactions, and human health implications of PCBs, PAHs, and PFAS</title>
-      <link>https://doi.org/10.1186/s12982-026-03201-5</link>
-      <guid>doi:10.1186/s12982-026-03201-5</guid>
-      <description>Discover Public Health — Polychlorinated biphenyls (PCBs), polycyclic aromatic hydrocarbons (PAHs), and per- and polyfluoroalkyl substances (PFAS) remain among the most critical environmental contaminants worldwide, exhibiting exceptional resistance to degradation, long-range atmospheric and aquatic transport, and pronounced bioaccumulation across ecological and human systems. This review provides an integrated synthesis of their environmental fate, molecular interactions, and human health implications, drawing on peer-reviewed studies identified through a literature search of PubMed, Web of Science, Scopus, and Googl</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>A Quantitative Safety Governance Framework for Artificial Intelligence-Driven Fire Protection Systems in Smart Buildings</title>
-      <link>https://doi.org/10.56578/jemse050409</link>
-      <guid>doi:10.56578/jemse050409</guid>
-      <description>Journal of Engineering Management and Systems Engineering — The growing sophistication of smart buildings has necessitated the use of artificial intelligence (AI), Internet of Things (IoT), and automated fire protection systems to improve safety and operational effectiveness. This paper advances a quantitative safety governance model of an AI-driven fire protection system for smart buildings. In order to evaluate the suggested quantitative safety governance framework, a computational simulation has been created in the R programming language. The simulation engine was run on 10,000 distinct synthetic safety conditions, each of which represented differen</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Diary matching and the spatial distribution of synthetic travel demand: behavioural representation learning within eqasim</title>
-      <link>https://doi.org/10.21203/rs.3.rs-11832649/v1</link>
-      <guid>doi:10.21203/rs.3.rs-11832649/v1</guid>
-      <description>Research Square — The assignment of daily plans to synthetic individuals largely determines the travel demand used in transport planning and policy evaluation. Matching procedures based on categorical attributes may separate individuals with similar travel behaviour at the boundaries of age or income classes, and agreement at the aggregate level may conceal differences in local demand patterns. We propose Behaviour-Supervised Latent Matching (BSLM), an encoder-decoder approach that learns a 16-dimensional representation of personal, household and residential attributes, supervised by observed travel behaviour. </description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Biodiversity-climate-society-nexus approach for urban mobility planning – A participatory policy implementation simulation in the City of Lahti, Finland</title>
-      <link>https://doi.org/10.1016/j.cities.2026.107766</link>
-      <guid>doi:10.1016/j.cities.2026.107766</guid>
-      <description>Cities — The intertwined challenges of climate change and biodiversity loss, and the international commitments to halt them, require urgent environmental sustainability actions from cities while also maintaining urban livability. Decarbonization of the transport sector, including the promotion of a shift to active mobility, is a central strategy for many cities pursuing climate neutrality. However, there is limited understanding of how different sustainability objectives, such as emissions reduction, climate change adaptation, and biodiversity protection, can be integrated in practice in ways that gene</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
