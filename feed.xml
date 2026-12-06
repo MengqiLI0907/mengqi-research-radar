@@ -5,7 +5,7 @@
     <description>New papers on wildfire smoke, mobility, environmental justice and GeoAI, curated from OpenAlex.</description>
     <link>https://openalex.org/</link>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 19:25:37 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 19:24:55 GMT</lastBuildDate>
     <item>
       <title>Optimization of Urban Shortest Path Considering Traffic Congestion and Air Quality Using ICAW and Genetic Algorithm (Case Study: Tehran)</title>
       <link>https://doi.org/10.5829/ije.2027.40.01a.08</link>
@@ -133,6 +133,27 @@
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>A system-level analysis of how mobility trends jointly reshape public transport financing</title>
+      <link>https://doi.org/10.1016/j.trip.2026.102413</link>
+      <guid>doi:10.1016/j.trip.2026.102413</guid>
+      <description>Transportation Research Interdisciplinary Perspectives — Public transport financing is increasingly exposed to long-term trends affecting mobility, yet existing research typically examines these trends in isolation and offers limited insight into how they jointly shape financial sustainability. In particular, there is no structured understanding of how their effects on mobility systems translate into public transport financing dynamics. This paper shows that long-term trends affecting mobility influence public transport financing in fundamentally different ways. The study contributes a finance-centred, system-level framework for analysing how multip</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Climate Adaptation Economics</title>
+      <link>https://doi.org/10.5281/zenodo.24850739</link>
+      <guid>doi:10.5281/zenodo.24850739</guid>
+      <description>Zenodo (CERN European Organization for Nuclear Research) — For more than three decades, climate economics has centered primarily on the economics of mitigation—evaluating carbon pricing, emissions abatement trajectories, and clean-energy transitions. While mitigation remains essential for limiting long-term global warming, escalating physical climate hazards—including extreme heat, intensifying floods, prolonged droughts, coastal storm surges, and compounding supply-chain disruptions—are already reshaping capital stocks, labor productivity, sovereign fiscal balances, and human development trajectories. Despite the macroeconomic scale of these impacts,</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The right call: a study of emergency managers’ storm response decision making</title>
+      <link>https://doi.org/10.1007/s11069-026-08497-9</link>
+      <guid>doi:10.1007/s11069-026-08497-9</guid>
+      <description>Natural Hazards — In the days leading to a hurricane or tropical storm’s landfall, emergency managers (EMs) make critical response decisions meant to protect lives and property while minimizing avoidable consequences. Often these choices are made under stressful conditions with decision making constrained by insufficient time, incomplete information, cognitive constraints, and organizational limits. Shifting storm characteristics, expanding coastal populations, growing dependence on vulnerable critical infrastructure, and rising recovery costs are increasing the risks hurricanes and tropical storms pose for coa</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Understanding human mobility patterns in the 2025 California wildfires using mobile phone location data</title>
       <link>https://doi.org/10.1016/j.compenvurbsys.2026.102567</link>
       <guid>doi:10.1016/j.compenvurbsys.2026.102567</guid>
@@ -186,6 +207,13 @@
       <link>https://doi.org/10.1007/s44327-026-00454-2</link>
       <guid>doi:10.1007/s44327-026-00454-2</guid>
       <description>Discover Cities — Urban climate adaptation in cities of the Global South unfolds through uneven infrastructures, differentiated legal recognition and unequal capacities to move or remain. This Perspective introduces a research agenda for the Discover Cities Collection on Urban Climate Change Adaptation in the Global South, using a relational adaptation nexus to connect justice, informality and climate-induced mobility. Building on relational vulnerability, climate justice, mobility justice and comparative urbanism, its specific contribution is to trace how adaptation decisions alter rights, resources and feasib</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Smart Manufacturing for Energy Conservation: YOLO-Based Real-Time Steam Detection and Dynamic Fan Control in Steel Plant Operations</title>
+      <link>https://doi.org/10.3390/en19235906</link>
+      <guid>doi:10.3390/en19235906</guid>
+      <description>Energies — Steam exhauster fans (SEFs) in the continuous casting processes of iron and steel-making plants are critical for operational safety, yet they represent a significant source of industrial energy consumption and air pollution. Traditional SEF operations rely heavily on inefficient manual interventions or static two-pattern control (e.g., 50% or 100% speed). Lacking real-time environmental feedback, these rigid approaches frequently lead to excessive airflow and severe energy waste. To advance sustainable plant operations and maximize energy efficiency, this study proposes an AI-driven Vision-Bas</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -249,6 +277,27 @@
       <link>https://doi.org/10.21203/rs.3.rs-11342484/v1</link>
       <guid>doi:10.21203/rs.3.rs-11342484/v1</guid>
       <description>Research Square — Background: Racial/ethnic and socioeconomic disparities in science achievement emerge early in childhood. Increasing research indicates that family socioeconomic status’s (SES) connections with academic development vary by race/ethnicity, but scant work has examined the socioeconomic gradient in science achievement. A failure to consider how intersecting social positions shape science learning can obscure meaningful variation in patterns denoting educational risk and resilience across native- and immigrant-origin children from diverse racial/ethnic backgrounds. Objective and Method: Using nati</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Spatial modeling of the socioeconomic and health determinants of low birth weight across Florida counties</title>
+      <link>https://doi.org/10.1038/s41598-026-80698-5</link>
+      <guid>doi:10.1038/s41598-026-80698-5</guid>
+      <description>Scientific Reports — Low birth weight (LBW), defined as a birth weight of less than 2,500 g among new-born infants, is one of the earliest indicators of population health and contributes substantially to long-term health disparities. In Florida, it affects about 1 in 11 births. County-level analyses of its social determinants often rely on a single global regression model or, increasingly, on geographically weighted regression (GWR), which maps locally varying coefficients but rarely tests whether the underlying relationships actually vary across space. This study quantifies the socioeconomic and health factors as</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Older disabled New Zealanders and access to health and disability services throughout the Covid-19 pandemic and beyond: A qualitative study</title>
+      <link>https://doi.org/10.11157/anzswj-vol38iss4id1364</link>
+      <guid>doi:10.11157/anzswj-vol38iss4id1364</guid>
+      <description>Aotearoa New Zealand Social Work — INTRODUCTION: Older disabled people in Aotearoa New Zealand have long faced systemic inequities in health care and disability services, now worsened by the Covid-19 pandemic. This group remains overlooked in health policy and service planning research. This study gives voice to older disabled individuals, explores the impact of government-mandated Covid-19 protective measures, and offers recommendations for improving service equity and disaster preparedness. METHODS: Using a qualitative interpretative description approach, we conducted in-depth interviews with 21 disabled participants aged 50 </description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Beyond the Fire: A Systems-Level Approach to Addressing Legacy and Post-Disaster Soil Contamination in Los Angeles</title>
+      <link>https://doi.org/10.15365/1932-7048.1433</link>
+      <guid>doi:10.15365/1932-7048.1433</guid>
+      <description>Cities and the Environment — The 2025 Los Angeles fires drew widespread public attention to contamination in urban soil, yet media coverage largely framed the situation as a disaster-specific problem rather than an enduring environmental health challenge. This commentary argues that an isolated framing of soil contamination obscures the persistent and complex role that legacy soil contamination plays in urban soil pollution in the United States. We present the Los Angeles Urban Soil Social Impact Collaborative as a model for systems-level solutions to urban soil contamination, including lead. We demonstrate how systems-le</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -446,55 +495,6 @@
       <guid>doi:10.3390/economies14120605</guid>
       <description>Economies — Tourism is a significant sector of the national economy with substantial economic, social, and environmental impacts. Its post-COVID-19 recovery is essential for reducing regional disparities and supporting sustainable development. This study evaluates the development of tourism in Slovak regions during 2017–2025 and identifies regional performance differences using cluster analysis. The methodology is based on secondary statistical data on accommodation establishments, tourist arrivals, overnight stays, and revenues at the district level. Hierarchical cluster analysis was applied to identify </description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>PM 2.5 Composition, Sources, Chemistry and SOA Formation over Manila: Insights from ASIA-AQ</title>
-      <link>https://doi.org/10.5194/ar-2026-55</link>
-      <guid>doi:10.5194/ar-2026-55</guid>
-      <description>Preprint / source unavailable — Despite organic aerosol (OA) contributing to urban air pollution and negative human health impacts, its sources and evolution in urban environments remain undercharacterized, especially in the developing world. A major reason is that most urban OA is formed in the atmosphere from gaseous volatile organic compound (VOC) precursors (secondary organic aerosol, SOA), rather than directly emitted (primary organic aerosol, POA). This work analyzes aircraft data acquired over the Philippines during the NASA Airborne and Satellite Investigation of Asian Air Quality (ASIA-AQ) field campaign in February</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Proximity to waste sites and health inequality in England - implications for planning, permitting and incident response</title>
-      <link>https://doi.org/10.6084/m9.figshare.35199201</link>
-      <guid>doi:10.6084/m9.figshare.35199201</guid>
-      <description>Figshare — The waste sector provides a necessary service to their local communities, but regulatory noncompliance can impact on public health. Waste sites are also vulnerable to fire and can exacerbate fire smoke toxicity. To improve consideration and protection of public health during pollution incidents, it is important to understand consider local population vulnerability. We therefore analyze geographical distribution of permitted waste sites of different classifications (landfill, energy from waste, etc) in England compared to the index of multiple deprivation and several health inequality indicator</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Transboundary Impacts of Global and Regional Biomass Burning on UK Air Quality: Insights From a High‐Resolution MUSICAv0 UK Simulation</title>
-      <link>https://doi.org/10.1029/2026jd047280</link>
-      <guid>doi:10.1029/2026jd047280</guid>
-      <description>Journal of Geophysical Research Atmospheres — Regional air quality models provide insights into local pollution and exposure, but limitations in representing large‐scale atmospheric processes and long‐range transport can introduce inconsistencies across spatial scales, which can be addressed using multi‐scale chemical transport models. We develop the first UK‐specific regionally refined grid (UKne30×16; ∼7 km), alongside a global uniform grid (ne60; ∼56 km), within the Multi‐Scale Infrastructure for Chemistry and Aerosols version 0 (MUSICAv0). MUSICAv0 with the refined configuration reproduces the spatial patterns of annual mean surface (</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Climate Variability and Socio-Ecological Transformation: Indigenous Knowledge, Environmental Vulnerability and Community Adaptation in Bayelsa State, Nigeria</title>
-      <link>https://doi.org/10.47772/ijriss.2026.101100654</link>
-      <guid>doi:10.47772/ijriss.2026.101100654</guid>
-      <description>International Journal of Research and Innovation in Social Science — This study investigated the impacts of climate variability on the natural environment and indigenous adaptation strategies in Bayelsa State, Nigeria. Although a considerable body of research has examined climate change, vulnerability, and indigenous knowledge in Nigeria, existing studies have paid limited sociological attention to how environmental transformations affect socially organized livelihood systems and why communities with substantial indigenous environmental knowledge continue to experience high vulnerability. Anchored on Vulnerability Theory and Resilience Theory, the study adopted</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Global indicator availability and exposure inequalities in lung cancer prevention among women: a cross-national ecological study</title>
-      <link>https://doi.org/10.1186/s12889-026-30639-8</link>
-      <guid>doi:10.1186/s12889-026-30639-8</guid>
-      <description>BMC Public Health — Selected global datasets quantify exposures and lung cancer burden, but their suitability for studying inequalities among women is unclear. We assessed indicator availability and national exposure inequalities within a WHO Health Inequality Data Repository-centred source framework. We conducted a cross-national ecological study of 197 countries and territories using indicators from 2019 to 2022. Female smoking and age-standardised female lung cancer incidence were sex-specific; clean-fuel access and ambient PM2.5 were population-level context measures. A structured audit assessed 18 components</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Multiscale Associations Between Coastal Land-Based Aquaculture Intensive Transitions and Adjacent Water Quality in Zhangzhou, China</title>
-      <link>https://doi.org/10.3390/jmse14232301</link>
-      <guid>doi:10.3390/jmse14232301</guid>
-      <description>Journal of Marine Science and Engineering — Assessing how coastal land-based aquaculture intensification relates to surrounding water quality is important for evaluating sector sustainability. This study examined multiscale associations between changes in adjacent water quality and three dimensions of aquaculture: scale, system composition by level of intensification, and transition pathways. Four systems were distinguished: extensive, semi-intensive, intensive, and integrated-use. Aquaculture indicators were related to in situ measurements and four Sentinel-2 variables: the normalized difference chlorophyll index (NDCI), a turbidity pr</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Flash flood hazard assessment under climate change using satellite imagery, HEC-HMS and GIS-based AHP in Wadi El-Natrun, Egypt</title>
-      <link>https://doi.org/10.1038/s41598-026-75974-3</link>
-      <guid>doi:10.1038/s41598-026-75974-3</guid>
-      <description>Scientific Reports — Flash floods pose a significant hazard in arid and semi-arid regions, where intense rainfall can rapidly generate surface runoff, damaging buildings, bridges, transportation systems, and cultural heritage sites. Wadi El-Natrun, located in the western Nile Delta of Egypt, experiences low annual rainfall; however, it remains susceptible to flash floods due to episodic intense rainfall events, hydrological conditions, and the presence of important Coptic monasteries. This study applies an established flash-flood hazard mapping approach, rather than developing a new model, to produce an integrated</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>

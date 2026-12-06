@@ -1,47 +1,20 @@
 {
   "meta": {
-    "generated_at": "2026-12-05T19:25:37Z",
+    "generated_at": "2026-12-06T19:24:55Z",
     "mode": "openalex_sync",
     "source": "OpenAlex",
     "query_count": 12,
     "failed_queries": 0,
     "new_ids": [
-      "doi:10.58806/ijmir.2026.v3i11n06",
-      "doi:10.1016/j.trd.2026.105761",
-      "doi:10.3390/land15122361",
-      "doi:10.64898/2026.12.01.26369419",
-      "doi:10.1039/d6em00746e",
-      "doi:10.64898/2026.11.25.26368983",
-      "https://openalex.org/W7242546259",
-      "doi:10.1080/20964471.2026.2726000",
-      "doi:10.36948/ijfmr.2026.v08i06.93230",
-      "doi:10.3390/rs18234191",
-      "doi:10.31220/agrirxiv.2026.00529",
-      "https://openalex.org/W7222912551",
-      "doi:10.17613/b0mv9-6m405",
-      "doi:10.5194/isprs-archives-l-m-1-2026-567-2026",
-      "doi:10.1371/journal.pclm.0001121",
-      "doi:10.17613/tvbfw-p7011",
-      "doi:10.34257/ljrhss228597uk",
-      "doi:10.21203/rs.3.rs-11040009/v1",
-      "doi:10.59978/ar04040024",
-      "doi:10.1007/s44327-026-00454-2",
-      "doi:10.55003/eth.430407",
-      "doi:10.5152/forestist.2026.26066",
-      "doi:10.12681/morf.10234",
-      "doi:10.21203/rs.3.rs-11342484/v1",
-      "doi:10.3390/biology15232257",
-      "doi:10.64403/6883vt79",
-      "doi:10.1016/j.compenvurbsys.2026.102567",
-      "doi:10.64403/y2hah430",
-      "doi:10.3389/fmtec.2026.1966861",
-      "doi:10.64403/t75che78",
-      "doi:10.3390/economies14120605",
-      "doi:10.1080/19475705.2026.2770371",
-      "doi:10.5281/zenodo.24773670",
-      "doi:10.3390/civileng7040087",
-      "doi:10.31875/2755-8398.2026.02.10",
-      "doi:10.1029/2026jd047280"
+      "doi:10.5281/zenodo.24850739",
+      "doi:10.65405/9wx2mm74",
+      "doi:10.1016/j.srs.2026.100559",
+      "doi:10.1007/s11069-026-08497-9",
+      "doi:10.1016/j.trip.2026.102413",
+      "doi:10.3390/en19235906",
+      "doi:10.1038/s41598-026-80698-5",
+      "doi:10.11157/anzswj-vol38iss4id1364",
+      "doi:10.15365/1932-7048.1433"
     ]
   },
   "papers": [
@@ -4550,7 +4523,7 @@
       "id": "doi:10.64898/2026.11.25.26368983",
       "title": "Beyond PM2.5 Mass: Cognitive Function a Decade After Midlife Exposure to Individual PM2.5 Components and Trace Elements",
       "authors": [
-        "Lina V Dimitrov",
+        "Lina Valentina Dimitrov",
         "Shifan Yan",
         "Haomin Li",
         "Ruby C. Hickman",
@@ -6132,6 +6105,29 @@
       "first_seen": "2026-11-26"
     },
     {
+      "id": "doi:10.65405/9wx2mm74",
+      "title": "A COMPARATIVE STUDY OF AODV AND OLSR FOR DISASTER MONITORING USING WIRELESS SENSOR NETWORKS IN LIBYA",
+      "authors": [
+        "Anwar Saleh Ahmed Al-Bishari"
+      ],
+      "journal": "Comprehensive Journal of Science",
+      "date": "2026-11-25",
+      "doi": "10.65405/9wx2mm74",
+      "url": "https://doi.org/10.65405/9wx2mm74",
+      "oa_url": "https://cjos.histr.edu.ly/index.php/journal/article/download/2693/2379",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "This study presents a comparative performance analysis of routing protocols for Wireless Sensor Networks (WSNs) in natural disaster monitoring applications. The primary objective is to evaluate protocol efficiency in satisfying the stringent real-time data communication requirements of early warning systems. The evaluation focuses on critical Quality of Service (QoS) metrics—specifically average end-to-end delay and network throughput—which are vital for reliable, time-sensitive data transmission during emergencies. The Ad hoc On-Demand Distance Vector (AODV) and Optimized Link State Routing (OLSR) protocols were evaluated using the OPNET Modeler simulator, modeling network topologies of 20 and 40 static sensor nodes under controlled environmental conditions tailored to disaster scenarios. The quantitative simulation results indicate that OLSR consistently outperforms AODV across both network densities. OLSR completely eliminated the initial delay spikes observed in AODV and maintained superior latency stability throughout network operation, achieving a steady-state delay of ∼ 0.00026 s (a 29.7% delay reduction compared to AODV's ∼ 0.00037 s at 20 nodes). Conversely, AODV exhibited severe setup delays (> 0.00110 s at 20 nodes and > 0.00060 s at 40 nodes) along with a 2-minute routing discovery lag (0 bps). Furthermore, OLSR demonstrated substantially higher network capacity, maintaining a sustained throughput of ∼ 260 kbps at 20 nodes and ∼ 480 kbps at 40 nodes, whereas AODV stabilized at significantly lower rates of ∼ 50 kbps and ∼ 130 kbps, respectively. These findings demonstrate that OLSR is a more resilient and effective routing choice for WSN-based disaster monitoring. By providing rapid initialization and continuous high-capacity data transmission, OLSR enhances early warning capabilities, offering practical baseline guidelines for designing emergency monitoring WSNs in vulnerable regions like Libya.",
+      "categories": [
+        "justice",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-06"
+    },
+    {
       "id": "doi:10.63156/multi05",
       "title": "Differential Vulnerability To Flooding In The Peri-Urban Mefou Watershed Of Yaounde: Anthropogenic Factors And Governance Challenges",
       "authors": [
@@ -6485,6 +6481,30 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-05"
+    },
+    {
+      "id": "doi:10.3390/en19235906",
+      "title": "Smart Manufacturing for Energy Conservation: YOLO-Based Real-Time Steam Detection and Dynamic Fan Control in Steel Plant Operations",
+      "authors": [
+        "Seung-Pyo Yang",
+        "So-Won Choi",
+        "Eul‐Bum Lee"
+      ],
+      "journal": "Energies",
+      "date": "2026-12-04",
+      "doi": "10.3390/en19235906",
+      "url": "https://doi.org/10.3390/en19235906",
+      "oa_url": "https://www.mdpi.com/1996-1073/19/23/5906/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Steam exhauster fans (SEFs) in the continuous casting processes of iron and steel-making plants are critical for operational safety, yet they represent a significant source of industrial energy consumption and air pollution. Traditional SEF operations rely heavily on inefficient manual interventions or static two-pattern control (e.g., 50% or 100% speed). Lacking real-time environmental feedback, these rigid approaches frequently lead to excessive airflow and severe energy waste. To advance sustainable plant operations and maximize energy efficiency, this study proposes an AI-driven Vision-Based Steam Exhauster Energy Saving System (V-SEES). Leveraging state-of-the-art computer vision, the system employs a YOLOv8m deep learning model for real-time steam object detection, achieving a high average precision (AP@0.5) of 0.864 and an overall mAP@0.5 of 0.852. The AI-detected steam data is subsequently quantified using a hue–saturation–value (HSV) pixel ratio within a designated region of interest. Stabilized via a moving median filter, this visual index acts as a dynamic feedback variable for closed-loop inverter speed control. A comprehensive 16-day field deployment in a fully operational continuous casting plant demonstrated that V-SEES successfully reduced average SEF power consumption from 345.7 kW to 269.9 kW. This 22.0% reduction translates to an estimated annual electricity cost saving of USD 79.1k per casting strand, proving the immense potential of AI-integrated control systems in reducing the carbon footprint of energy-intensive manufacturing. Future work will enhance model robustness across diverse optical conditions and scale the framework for multi-strand validation. Ultimately, this research provides a practical, data-driven framework for heavy-industry energy optimization, directly contributing to the core mission of advancing sustainable industrial energy systems.",
+      "categories": [
+        "smoke",
+        "geoai"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-06"
     },
     {
       "id": "doi:10.3389/fpubh.2026.1991619",
@@ -7656,6 +7676,31 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-17"
+    },
+    {
+      "id": "doi:10.1016/j.trip.2026.102413",
+      "title": "A system-level analysis of how mobility trends jointly reshape public transport financing",
+      "authors": [
+        "Clara Soler",
+        "Sergi Saurí",
+        "Jordi Pons‐Prats",
+        "Cristofor Garcia Gil"
+      ],
+      "journal": "Transportation Research Interdisciplinary Perspectives",
+      "date": "2026-12-05",
+      "doi": "10.1016/j.trip.2026.102413",
+      "url": "https://doi.org/10.1016/j.trip.2026.102413",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2590198226005786/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Public transport financing is increasingly exposed to long-term trends affecting mobility, yet existing research typically examines these trends in isolation and offers limited insight into how they jointly shape financial sustainability. In particular, there is no structured understanding of how their effects on mobility systems translate into public transport financing dynamics. This paper shows that long-term trends affecting mobility influence public transport financing in fundamentally different ways. The study contributes a finance-centred, system-level framework for analysing how multiple trends jointly shape public transport financing by linking them to their effects on mobility systems and examining how these effects interact with key variables shaping costs, revenues, and funding mechanisms. Building on literature-derived evidence, the study combines expert-based prioritisation using fuzzy analytic hierarchy process with qualitative system dynamics modelling. FAHP ranks ageing population (0.0747), vehicle electrification (0.0738), ICT (0.0723), emission reduction commitments (0.0716), and natural disasters (0.0645) highest; the top seven trends account for approximately 50% of total prioritisation weight. The integrated analysis reveals distinct financing roles: ageing populations and natural disasters act mainly as cost pressures; ICT and multimodality improve efficiency and reduce costs; emission reduction commitments and sustainable finance reshape demand and funding capacity; and vehicle electrification combines higher capital with lower operating costs. These findings highlight the need to move beyond isolated analyses towards a system-level understanding of how multiple trends jointly reshape public transport financing and provide policy-relevant insights for developing resilient funding strategies.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-06"
     },
     {
       "id": "doi:10.1016/j.trd.2026.105761",
@@ -11306,6 +11351,51 @@
       "first_seen": "2026-11-23"
     },
     {
+      "id": "doi:10.5281/zenodo.24850739",
+      "title": "Climate Adaptation Economics",
+      "authors": [
+        "Hunter Hughes"
+      ],
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2026-12-05",
+      "doi": "10.5281/zenodo.24850739",
+      "url": "https://doi.org/10.5281/zenodo.24850739",
+      "oa_url": "https://zenodo.org/records/24850740/files/Climate_Adaptation_Economics_Foundational_Research_Report.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "report",
+      "abstract": "For more than three decades, climate economics has centered primarily on the economics of mitigation—evaluating carbon pricing, emissions abatement trajectories, and clean-energy transitions. While mitigation remains essential for limiting long-term global warming, escalating physical climate hazards—including extreme heat, intensifying floods, prolonged droughts, coastal storm surges, and compounding supply-chain disruptions—are already reshaping capital stocks, labor productivity, sovereign fiscal balances, and human development trajectories. Despite the macroeconomic scale of these impacts, the economic analysis of adaptation has historically remained fragmented across disaster risk management, agricultural economics, urban planning, insurance actuarial science, and project-level cost-benefit studies. This foundational research monograph formally establishes Climate Adaptation Economics as a distinct, rigorous, and unified sub-discipline of economic science. Developed by Hunter Hughes, Founder of H Heuristics (DOI: 10.5281/zenodo.24850740), Climate Adaptation Economics is defined as the study of how economic systems, institutions, industries, communities, and infrastructure can allocate resources, develop capabilities, and implement strategies to reduce climate-related vulnerability, strengthen resilience, and sustain economic and human development under changing climatic conditions. The field systematically examines the costs, benefits, investment requirements, economic incentives, development multipliers, and distributional consequences of climate adaptation. Across ten sections, the report constructs the discipline's conceptual taxonomy—distinguishing reactive (ex-post) from proactive (ex-ante) strategies, autonomous from planned adaptation, and systemic resilience from maladaptation—while formalizing dynamic adaptive capital optimization, Real Options valuation under deep uncertainty, and macroeconomic sovereign-risk transmission channels. Integrating empirical valuation through the Triple Dividend of Resilience, market-failure and insurance diagnostics, global adaptation finance architecture, five sectoral deep dives (infrastructure, agriculture, urban labor, water and coastal nature-based solutions, and health), distributional equity analysis, and the H Heuristics Ten-Point Research Agenda, this work provides the theoretical canons, standardized metrics, and institutional roadmap required to operationalize climate adaptation as a core pillar of twenty-first-century economic policy.",
+      "categories": [
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "doi:10.1007/s11069-026-08497-9",
+      "title": "The right call: a study of emergency managers’ storm response decision making",
+      "authors": [
+        "Samuel Adams",
+        "Austin Becker"
+      ],
+      "journal": "Natural Hazards",
+      "date": "2026-12-05",
+      "doi": "10.1007/s11069-026-08497-9",
+      "url": "https://doi.org/10.1007/s11069-026-08497-9",
+      "oa_url": "https://doi.org/10.1007/s11069-026-08497-9",
+      "is_oa": true,
+      "citations": 1,
+      "type": "article",
+      "abstract": "In the days leading to a hurricane or tropical storm’s landfall, emergency managers (EMs) make critical response decisions meant to protect lives and property while minimizing avoidable consequences. Often these choices are made under stressful conditions with decision making constrained by insufficient time, incomplete information, cognitive constraints, and organizational limits. Shifting storm characteristics, expanding coastal populations, growing dependence on vulnerable critical infrastructure, and rising recovery costs are increasing the risks hurricanes and tropical storms pose for coastal communities while making it more difficult for EMs to access decision making data. These shifting parameters mean that EMs often encounter storm impacts and outcomes beyond their previous experience, making it increasingly difficult to bridge data gaps with knowledge and intuition alone. Researchers are developing new, simulation-based tools that can reduce uncertainty and help EMs make better-informed decisions about storm response. However, EMs have been slow to adopt such tools because integrating new data streams and processes can overwhelm emergency personnel who are already struggling to process the information they have. Such tools are more likely to be adopted when EMs perceive these new data sources as useful, pertinent, and easy to integrate into their existing decision workflows. Researchers developing new decision support tools thus need a deeper understanding of the choices EMs make when responding to storms. The tools must reflect the real world needs of EMs, and we need to better define their existing decision making practices. We present findings from ten (10) interviews with emergency management practitioners in the state of Rhode Island, U.S.A., designed to learn more about subjects’ storm-related decision making. Our study identifies prelandfall response choices that EMs make at the local level and explores the data gaps they encounter while making such decisions. We also explore how simulation-based decision support tools help EMs make better decisions in high-stakes, time-constrained, uncertain environments to improve storm outcomes.",
+      "categories": [
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-06"
+    },
+    {
       "id": "doi:10.3390/land15122361",
       "title": "The Spatially Heterogeneous Effects of Internal and External Visual Environmental Features of Gated Communities on Housing Prices: Evidence from Hangzhou, China",
       "authors": [
@@ -11452,6 +11542,90 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-05"
+    },
+    {
+      "id": "doi:10.1038/s41598-026-80698-5",
+      "title": "Spatial modeling of the socioeconomic and health determinants of low birth weight across Florida counties",
+      "authors": [
+        "Md Zakaria Salim",
+        "Abdulla Al Kafy",
+        "Hamad Ahmed Altuwaijri",
+        "Rania Sohail",
+        "M. Shahriar Sonet",
+        "Amani Mohammed Aljohani",
+        "Tekalign Ketema Bahiru"
+      ],
+      "journal": "Scientific Reports",
+      "date": "2026-12-04",
+      "doi": "10.1038/s41598-026-80698-5",
+      "url": "https://doi.org/10.1038/s41598-026-80698-5",
+      "oa_url": "https://www.nature.com/articles/s41598-026-80698-5_reference.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Low birth weight (LBW), defined as a birth weight of less than 2,500 g among new-born infants, is one of the earliest indicators of population health and contributes substantially to long-term health disparities. In Florida, it affects about 1 in 11 births. County-level analyses of its social determinants often rely on a single global regression model or, increasingly, on geographically weighted regression (GWR), which maps locally varying coefficients but rarely tests whether the underlying relationships actually vary across space. This study quantifies the socioeconomic and health factors associated with county LBW rates across all 67 Florida counties in 2021 and directly tests whether these associations are spatially stationary. We combined vital statistics, census, and crime data, screened them for spatial dependence and heteroskedasticity, and compared ordinary least squares (OLS), birth-weighted least squares, spatial lag, spatial error, GWR, and multiscale GWR (MGWR) models using information criteria, residual spatial autocorrelation, and a Monte Carlo test of coefficient stationarity. County LBW rates ranged from 3.33% in Union County to 17.33% in Gadsden County and were spatially clustered (global Moran’s I = 0.184, p = 0.013), with a distinct high-value cluster in the north-central counties. Among the seven candidate predictors, only poverty was robustly associated with county LBW rates ( p = 0.0005), and the global model explained about 27% of the variance. The residuals showed spatial autocorrelation (Moran’s I = 0.120, p = 0.049) and heteroskedasticity, partly because the rates were computed from very different numbers of births and therefore differed in precision. The spatial lag model was preferred on the corrected Akaike information criterion (AICc) and removed the residual autocorrelation, whereas GWR and MGWR did not improve on it, and the Monte Carlo test detected no statistically significant spatial non-stationarity among the predictors. A sensitivity analysis that added the percentage of Hispanic residents left these conclusions unchanged and showed lower LBW rates in counties with larger Hispanic populations, consistent with the Hispanic epidemiological paradox. County LBW in Florida is therefore best understood as shaped by poverty within a globally dependent spatial process rather than by geographically varying relationships, and local regression coefficients should be interpreted with caution in small samples.",
+      "categories": [
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "doi:10.11157/anzswj-vol38iss4id1364",
+      "title": "Older disabled New Zealanders and access to health and disability services throughout the Covid-19 pandemic and beyond: A qualitative study",
+      "authors": [
+        "Natasha Bramwell",
+        "Gretchen Ann Good",
+        "Karen McBride‐Henry",
+        "Tara N. Officer",
+        "Michael Roguski",
+        "Solmaz Nazari Orakani"
+      ],
+      "journal": "Aotearoa New Zealand Social Work",
+      "date": "2026-12-04",
+      "doi": "10.11157/anzswj-vol38iss4id1364",
+      "url": "https://doi.org/10.11157/anzswj-vol38iss4id1364",
+      "oa_url": "https://anzswjournal.nz/anzsw/article/download/1364/1068",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "INTRODUCTION: Older disabled people in Aotearoa New Zealand have long faced systemic inequities in health care and disability services, now worsened by the Covid-19 pandemic. This group remains overlooked in health policy and service planning research. This study gives voice to older disabled individuals, explores the impact of government-mandated Covid-19 protective measures, and offers recommendations for improving service equity and disaster preparedness. METHODS: Using a qualitative interpretative description approach, we conducted in-depth interviews with 21 disabled participants aged 50 or older or the carer of an older disabled person. Data were analysed thematically to identify patterns across experiences. FINDINGS: Four key themes appeared: 1) reduced and compromised access to services; 2) increased isolation and mental health stressors; 3) communication barriers; and 4) positive experiences. These insights are critical to improving access to quality health and disability care and supporting wellbeing during and after the pandemic. CONCLUSION: Older disabled persons reported a desire for both practical and social support during lockdowns. In the ensuing years, problems magnified during the pandemic have persisted. A comprehensive approach is needed to meet the social, health, and practical needs of older disabled New Zealanders. Findings indicate violations of human rights affecting disabled older individuals within Aotearoa New Zealand's health, disability, and social systems. Addressing these failures requires systemic change, including accessible public health messaging, strengthened peer support networks, and targeted mental health resources. Pandemic-era practices can guide creation of more inclusive, resilient services.",
+      "categories": [
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "doi:10.15365/1932-7048.1433",
+      "title": "Beyond the Fire: A Systems-Level Approach to Addressing Legacy and Post-Disaster Soil Contamination in Los Angeles",
+      "authors": [
+        "Monika Teresa Shankar",
+        "Igor Bronz",
+        "Dustin L. Herrmann",
+        "Jennifer Ayla Jay",
+        "Deja McCauley",
+        "Ava Post",
+        "Ambar Rivera",
+        "Cailyn Schmidt"
+      ],
+      "journal": "Cities and the Environment",
+      "date": "2026-12-04",
+      "doi": "10.15365/1932-7048.1433",
+      "url": "https://doi.org/10.15365/1932-7048.1433",
+      "oa_url": "https://digitalcommons.lmu.edu/cgi/viewcontent.cgi?article=1433&context=cate",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "The 2025 Los Angeles fires drew widespread public attention to contamination in urban soil, yet media coverage largely framed the situation as a disaster-specific problem rather than an enduring environmental health challenge. This commentary argues that an isolated framing of soil contamination obscures the persistent and complex role that legacy soil contamination plays in urban soil pollution in the United States. We present the Los Angeles Urban Soil Social Impact Collaborative as a model for systems-level solutions to urban soil contamination, including lead. We demonstrate how systems-level, community-led, and context-specific approaches can address both disaster-related events and legacy contamination by reflecting on the process and strategies employed by the Collaborative. Drawing on lessons learned to date, we propose a framework for effective systems-level solutions characterized by three core tenets: scalability, integration within evolving policy landscapes, and a deep grounding in equity and justice. Urban soil contamination is a systemic public health challenge that demands systemic solutions, making it essential to treat soil as a critical public good in order to achieve just and resilient cities.",
+      "categories": [
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-06"
     },
     {
       "id": "doi:10.65835/aph.2026.2.11",
@@ -11966,6 +12140,32 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-03"
+    },
+    {
+      "id": "doi:10.1016/j.srs.2026.100559",
+      "title": "Leveraging a Pretrained Geospatial Foundation Model for Remote Sensing Spatiotemporal Fusion",
+      "authors": [
+        "Shuai Li",
+        "Di Yang",
+        "Yaqian He",
+        "Wei Liu",
+        "Yichan Li"
+      ],
+      "journal": "Science of Remote Sensing",
+      "date": "2026-12-01",
+      "doi": "10.1016/j.srs.2026.100559",
+      "url": "https://doi.org/10.1016/j.srs.2026.100559",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2666017226001975/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Geospatial foundation models (GeoFMs) are rapidly reshaping Earth observation by providing transferable representations learned from large-scale and multi-sensor remote sensing data. However, their potential for spatiotemporal fusion (STF), a challenging inverse task that requires both cross-sensor alignment and temporal change reconstruction, remains underexplored. In this study, we proposed SimpleDOFA, a GeoFM-driven two-input STF framework that uses the Dynamic One-For-All (DOFA) as a frozen pretrained backbone to predict a Landsat-like image at the target date from one reference Landsat image and one MODIS image at the target date. Following an ablation analysis to determine the loss configuration, we compared SimpleDOFA with its three variants, a trainable vision transformer baseline, and representative STF models. Experiments were conducted on two classic Landsat-MODIS benchmark datasets with contrasting change characteristics, the Coleambally Irrigation Area (CIA) and Lower Gwydir Catchment (LGC). Results showed that pretrained DOFA representations generally improved prediction performance over random initialization, while neither an additional cross-level self-attention mechanism nor partial fine-tuning consistently enhanced prediction accuracy. SimpleDOFA outperformed two representative two-input STF models, GAN-STFM and ECPW-STFN, with PSNR gains of 0.921 and 0.785 dB on the CIA dataset and 0.724 and 0.605 dB on the LGC dataset, respectively. Although three-input STF models provided better performance, SimpleDOFA offered a more flexible two-input alternative with fewer input requirements. These findings highlight the potential of pretrained GeoFM representations as useful priors for STF, while further evaluation across diverse geographic regions and sensor combinations is needed to assess their generalizability.",
+      "categories": [
+        "geoai",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-06"
     },
     {
       "id": "doi:10.18860/cauchy.v11i2.45621",
@@ -13634,219 +13834,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-03"
-    },
-    {
-      "id": "doi:10.5281/zenodo.24708027",
-      "title": "The Geography of Polycrisis Resilience: Spatial Inequality, Regional Vulnerability and the Geography of Global Resilience",
-      "authors": [
-        "Hunter Hughes"
-      ],
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2026-11-18",
-      "doi": "10.5281/zenodo.24708027",
-      "url": "https://doi.org/10.5281/zenodo.24708027",
-      "oa_url": "https://zenodo.org/records/24708028/files/geography-of-polycrisis-resilience.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "report",
-      "abstract": "A foundational monograph establishing that Polycrisis Resilience must be developed geographically—mapping the spatial distribution of exposure, development disparities, and resilience capacity across Sub-Saharan Africa, South Asia, Southeast Asia, MENA, Latin America, and Small Island Developing States, and examining demographic shifts through 2100. Concept developed by Hunter Hughes, Founder of H Heuristics. (Report ID: HH-2026-68, H Heuristics Polycrisis Resilience Series, November 2026).",
-      "categories": [
-        "justice",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "doi:10.1186/s12982-026-03244-8",
-      "title": "Health impacts of water risks through water-borne and vector-borne diseases in informal settlements in the Global South and India",
-      "authors": [
-        "Shreya Malik"
-      ],
-      "journal": "Discover Public Health",
-      "date": "2026-11-17",
-      "doi": "10.1186/s12982-026-03244-8",
-      "url": "https://doi.org/10.1186/s12982-026-03244-8",
-      "oa_url": "https://link.springer.com/content/pdf/10.1186/s12982-026-03244-8.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Abstract Informal settlements concentrate overlapping water risks that undermine health, well-being and livelihood security. This review synthesizes evidence on how water scarcity, poor water quality, flooding, infrastructure deficits and governance gaps interact to shape health outcomes in informal urban communities, with particular attention to water- and vector-borne diseases. The review argues that water risk in informal settlements is not limited to absent supply; it is produced through the co-occurrence of intermittent service, unsafe storage, exposed wastewater, weak drainage, informal vending and hazard-prone settlement locations. These conditions drive faecal-oral transmission, mosquito breeding, contaminated-water contact, reduced hygiene, economic vulnerability and psychosocial stress. The evidence base shows repeated associations between microbiological contamination, inadequate sanitation, shared or poor-quality facilities and disease burdens such as diarrhoea, cholera, typhoid, dysentery, dengue, malaria, chikungunya and leptospirosis. The review also reviews assessment approaches, including household water-insecurity scales, water-quality testing, GIS- and hazard-based flood assessment, facility audits and health impact assessment frameworks. It concludes that reducing water-related health burdens requires integrated action across reliable water supply, sanitation-chain safety, drainage, waste management, flood adaptation, stronger local governance and community-centred monitoring.",
-      "categories": [
-        "justice",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-18"
-    },
-    {
-      "id": "doi:10.1080/19475705.2026.2738978",
-      "title": "Towards multi-hazard assessment: a score-based framework for screening and ranking Italian municipalities",
-      "authors": [
-        "Gabriella Tocchi",
-        "Maria Polese",
-        "Andrea Prota"
-      ],
-      "journal": "Geomatics Natural Hazards and Risk",
-      "date": "2026-11-17",
-      "doi": "10.1080/19475705.2026.2738978",
-      "url": "https://doi.org/10.1080/19475705.2026.2738978",
-      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/19475705.2026.2738978?needAccess=true",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Identifying natural hazard hotspots is essential for disaster risk reduction, yet comparing and aggregating heterogeneous hazards remains challenging due to differences in metrics, spatial-temporal scales, and data availability. This study proposes a transparent, index-based framework for ranking single and multiple natural hazards and identifying multi-hazard hotspots at national and sub-national scales without relying on data-intensive risk modelling. Single-hazard scores are derived by normalising open-source hazard indicators, while multi-hazard scores are obtained by aggregating the individual hazard scores. The framework is applied in Italy as a municipal-scale screening tool for single and multi-hazard hotspot identification considering six natural hazards: earthquakes, floods, landslides, tsunamis, heatwaves, and heavy rainfall. Results show strong differences in the spatial distribution of the considered hazards, with localised hazards such as floods and landslides exhibiting highly skewed distributions, while heatwaves and heavy rainfall display broader territorial diffusion. The highest all-hazard multi-hazard scores are predominantly observed in the Calabria region, where medium-to-high hazard scores simultaneously occur across all considered hazards. The proposed approach provides a scalable and flexible foundation for supporting disaster risk reduction and results can be easily integrated with exposure and vulnerability data to inform more comprehensive risk assessments, particularly in data-constrained contexts.",
-      "categories": [
-        "justice",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-19"
-    },
-    {
-      "id": "doi:10.1371/journal.pclm.0000987",
-      "title": "Bridging the knowledge gaps: A global mapping of capacity building offerings on climate change and health",
-      "authors": [
-        "Jaafar Tfayli",
-        "Sara Kassab",
-        "Zahraa M. Chamseddine",
-        "Shadi S Saleh",
-        "Nour El Arnaout"
-      ],
-      "journal": "PLOS Climate",
-      "date": "2026-11-17",
-      "doi": "10.1371/journal.pclm.0000987",
-      "url": "https://doi.org/10.1371/journal.pclm.0000987",
-      "oa_url": "https://journals.plos.org/climate/article/file?id=10.1371/journal.pclm.0000987&type=printable",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Climate change is an escalating global health threat with disproportionate effects in climate-vulnerable regions. Building capacity at the intersection of climate and health is essential to equip healthcare systems and professionals to assess risks and sustain resilient services. This study maps online publicly accessible capacity-building offerings on climate change and health, focusing on accessibility and applicability to the Middle East and North Africa (MENA) region. A rapid web mapping review identified courses, non-accredited certificates, accredited certificates, and diplomas offered by universities and institutions, excluding master's and PhD programs. Learning outcomes/objectives and metadata (provider type, geography, modality, language, credentialing) were extracted and thematically coded to characterize targeted domains. Twenty-two offerings were identified. Most were courses 82% (n = 18), followed by non-accredited certificates 9% (n = 2), accredited certificates 4.5% (n = 1), and diplomas 4.5% (n = 1). Providers included academic institutions 50% (n = 11), international organizations 27% (n = 6), and e-learning platforms 23% (n = 5). Delivery was predominantly online, 77% (n = 17), with some hybrid, 23% (n = 5) (Fig 2A). Nearly all offerings were in English, 96% (n = 21), with one multilingual; none were in Arabic. Provider geography was largely global (n = 13) or based in the United States (n = 6), with isolated entries from Germany (n = 1), Australia (n = 1), and Kenya (n = 1). No offerings originated from the MENA region. Thematically, programs emphasized climate Change and health policy, governance, leadership, and health impacts, while equity, resilience, competency alignment, applied operations, and stackable credentialing were minimally addressed. Overall, the landscape remains fragmented and rooted in the global north. Key gaps include co-designed, practice-oriented training with climate-vulnerable regions, especially MENA, embedding clear competencies, authentic assessment, and multilingual accessibility.",
-      "categories": [
-        "justice",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-19"
-    },
-    {
-      "id": "doi:10.1080/19475705.2026.2764468",
-      "title": "A forest fire multi-scale adaptive attention network for forest fire risk assessment using multi-source remote sensing data",
-      "authors": [
-        "Na Zhang",
-        "Yongbao Zuo",
-        "Bin He"
-      ],
-      "journal": "Geomatics Natural Hazards and Risk",
-      "date": "2026-11-17",
-      "doi": "10.1080/19475705.2026.2764468",
-      "url": "https://doi.org/10.1080/19475705.2026.2764468",
-      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/19475705.2026.2764468?needAccess=true",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Forest fires pose severe threats to ecosystems, human life and socioeconomic development, rendering effective risk assessment essential for proactive prevention and timely management. Existing approaches generally rely on fixed-scale feature extraction, limiting their ability to simultaneously capture fine-scale spatial details and broad contextual information in complex mountainous environments. This study proposes a forest fire multi-scale adaptive attention network (FMAAN) for forest fire risk assessment. The core multi-scale adaptive module determines appropriate scale combinations and to fuse the corresponding features adaptively, adjusting the effective receptive field for each input sample to capture fire-driving information across spatial scales. Deformable convolutions and a two-stage attention mechanism are further incorporated to enhance geometric adaptability and emphasise critical fire-risk features. The model is evaluated in the Anning River Valley, southwestern Sichuan Province, China. Results demonstrate that FMAAN outperforms all baseline models across multiple evaluation metrics, achieving 90.48% accuracy and an F1-score of 90.99%. Risk maps reveal pronounced seasonal variability and spatial heterogeneity, with high-risk areas concentrated in Xichang, Dechang and Mianning. SHAP-based interpretation further identifies NDII7 and relative humidity as the dominant factors influencing model assessments. FMAAN supports targeted fire prevention and resource allocation and informs forest fire risk assessment in mountainous regions.",
-      "categories": [
-        "justice",
-        "remote"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-19"
-    },
-    {
-      "id": "doi:10.3389/fsufs.2026.1930549",
-      "title": "Estimating agricultural development resilience against hunger in the 21 century",
-      "authors": [
-        "Zhuang Zhang",
-        "You-hua Chen",
-        "Weiwei Cui"
-      ],
-      "journal": "Frontiers in Sustainable Food Systems",
-      "date": "2026-11-17",
-      "doi": "10.3389/fsufs.2026.1930549",
-      "url": "https://doi.org/10.3389/fsufs.2026.1930549",
-      "oa_url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2026.1930549/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Achieving the Sustainable Development Goal of Zero Hunger is becoming more difficult because of growing uncertainties such as climate change and geopolitical conflicts. This study develops a global index, Anti-Hunger Agricultural Development Resilience (AHADR), to measure the resilience of agricultural systems against hunger. AHADR fluctuated throughout 2001–2019 but improved overall, whereas regional inequality in AHADR increased. Most countries exhibit either low-AHADR agglomeration (11.32%) or high-AHADR agglomeration (59.41%). Countries categorized as having medium, high, or very high AHADR tend to experience more dynamic transitions between resilience states, whereas countries with low AHADR usually remain in stable, lower-level resilience states. Extreme droughts have a detrimental effect on AHADR, while the relationships of livestock and fertilizer use with AHADR may be nonlinear.",
-      "categories": [
-        "justice",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-19"
-    },
-    {
-      "id": "doi:10.21203/rs.3.rs-11313410/v1",
-      "title": "Measuring Social Resilience in the Blue Economy through a Composite Index of Indian Marine Fisheries",
-      "authors": [
-        "Fazil Muhammed",
-        "Shashi Kumar R.",
-        "Narendra Kumar Dariya",
-        "Lingamurthy Sathu",
-        "Basavaraj M.S."
-      ],
-      "journal": "Research Square",
-      "date": "2026-11-17",
-      "doi": "10.21203/rs.3.rs-11313410/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11313410/v1",
-      "oa_url": "https://www.researchsquare.com/article/rs-11313410/latest.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "Abstract The study has examined the social resilience of coastal communities within the Blue Economy framework, as well as the enduring challenge of climate vulnerability across India’s marine fisheries. This research employed a quantitative research method and compiled secondary data across nine major maritime states using fisheries census records, socioeconomic surveys, and environmental hazard databases. The research has evaluated coastal states’ capacities across economic, social, and environmental dimensions, their access to post-harvest infrastructure, and the structural factors driving regional disparities. Findings reveal that coastal states exhibit marked divergences in absorbing systemic shocks. Social resilience is significantly higher in southern states than in eastern maritime regions. Kerala’s resilience stems from sustained social investments in education, health, and gender inclusion, whereas Tamil Nadu’s advantage relies on infrastructure and market linkages. In contrast, Odisha and West Bengal face recurring disaster shocks that consistently erode socioeconomic progress. Econometric estimates confirm that per capita income, schooling, and cold-chain infrastructure enhance resilience, while climate shocks significantly diminish it. Recommendations suggest transitioning toward state-specific marine policies, integrating disaster reduction with social protection, and aligning national fisheries funding with local institutional needs to mitigate vulnerability and foster equitable ocean governance.",
-      "categories": [
-        "justice",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-19"
-    },
-    {
-      "id": "doi:10.1007/978-3-032-30069-0_15",
-      "title": "Visual Narratives of Loss and Resilience: COVID-19’s Impact on Food Insecurity, Health, and Gender Dynamics Among Somali Migrants and Refugees in Kitchener-Waterloo",
-      "authors": [
-        "Zack Ahmed",
-        "María Mercedes Eguiguren"
-      ],
-      "journal": "Springer eBooks",
-      "date": "2026-11-17",
-      "doi": "10.1007/978-3-032-30069-0_15",
-      "url": "https://doi.org/10.1007/978-3-032-30069-0_15",
-      "oa_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-30069-0_15.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "book-chapter",
-      "abstract": "This chapter examines how the COVID-19 pandemic reshaped food insecurity, health, and gendered responsibilities among Somali migrants and refugees in Kitchener-Waterloo. Using photovoice, participants documented the everyday effects of rising food prices, disrupted income, and the loss of communal food practices that had long functioned as informal safety nets. Their visual and narrative accounts reveal how shrinking purchasing power, escalating housing costs, and reduced access to culturally appropriate food intensified household vulnerability. The findings also show that food insecurity cannot be understood in isolation from broader emotional and physical strain. Women, particularly single mothers, carried disproportionate caregiving and domestic burdens, while men described the erosion of collective spaces that anchored community identity and support. Their experiences highlight how class, gender, and stage of settlement intersect to shape the impacts of the pandemic. The chapter concludes by outlining policy measures that recognise cultural food needs, expand income and housing supports, and strengthen community-based infrastructures, demonstrating how participatory visual methods can inform equitable and context-specific recovery strategies.",
-      "categories": [
-        "justice",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-17"
-    },
-    {
-      "id": "doi:10.1787/9fc747b3-en",
-      "title": "Territorial performance and policy priorities in Atlantic Canada: A regional attractiveness assessment",
-      "authors": [
-        "OECD"
-      ],
-      "journal": "OECD regional development papers",
-      "date": "2026-11-17",
-      "doi": "10.1787/9fc747b3-en",
-      "url": "https://doi.org/10.1787/9fc747b3-en",
-      "oa_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/11/territorial-performance-and-policy-priorities-in-atlantic-canada_4bf720be/9fc747b3-en.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "report",
-      "abstract": "This paper applies the OECD Regional Attractiveness framework to four Atlantic Canadian sub-regions, Southeast New Brunswick, Halifax Regional Municipality, St. John's and Prince Edward Island, benchmarking more than 30 indicators against Atlantic Canada, Canada and OECD regions. International migration has become the principal driver of population and labour-force growth as new sectoral opportunities reshape the region's economic prospects. The analysis finds a common base of assets, favourable labour-force participation, high tertiary attainment, strong digital connectivity and natural endowments, alongside uneven productivity and innovation and disparities that fall hardest on rural and remote communities. Two thematic deep dives follow: talent migration amid persistent retention challenges, and industrial resilience through export diversification and locally prioritised strategies, drawing on international good-practice examples that demonstrate how policy ambitions can translate into measurable implementation. The paper makes the case for place-based policy that builds on local assets while addressing the barriers constraining communities' capacity to attract and retain talent, investment and economic activity.",
-      "categories": [
-        "justice",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-19"
     },
     {
       "id": "doi:10.1016/j.trip.2026.101861",
