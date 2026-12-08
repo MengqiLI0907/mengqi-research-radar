@@ -1,31 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T00:37:42Z",
+    "generated_at": "2026-12-08T02:36:00Z",
     "mode": "openalex_sync",
     "source": "OpenAlex",
     "query_count": 12,
     "failed_queries": 0,
-    "new_ids": [
-      "doi:10.36948/ijfmr.2026.v08i06.93502",
-      "doi:10.64898/2026.12.02.26369515",
-      "doi:10.5281/zenodo.24853180",
-      "doi:10.1021/acs.est.6c10921",
-      "doi:10.1016/j.cities.2026.107780",
-      "doi:10.5281/zenodo.24849039",
-      "doi:10.70382/tijasdr.v14i2.0122",
-      "https://openalex.org/W7247340532",
-      "https://openalex.org/W7247340747",
-      "doi:10.1021/envhealth.6c00492",
-      "doi:10.1038/s41612-026-01621-3",
-      "doi:10.1038/s41598-026-82857-0",
-      "doi:10.1038/s41467-026-79786-x",
-      "doi:10.3390/futuretransp6060302",
-      "doi:10.36682/sss_2026_6",
-      "doi:10.5281/zenodo.24850841",
-      "doi:10.5281/zenodo.24862670",
-      "doi:10.36910/3083-6255/1-2(3).2026.73-88",
-      "doi:10.3390/technologies14120826"
-    ]
+    "new_ids": []
   },
   "papers": [
     {
