@@ -5,7 +5,7 @@
     <description>New papers on wildfire smoke, mobility, environmental justice and GeoAI, curated from OpenAlex.</description>
     <link>https://openalex.org/</link>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 19:24:55 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:37:42 GMT</lastBuildDate>
     <item>
       <title>Optimization of Urban Shortest Path Considering Traffic Congestion and Air Quality Using ICAW and Genetic Algorithm (Case Study: Tehran)</title>
       <link>https://doi.org/10.5829/ije.2027.40.01a.08</link>
@@ -119,11 +119,32 @@
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Application of the Dynamic Efficiency Coefficient for the Scientific Analysis of Fires in Road Tunnels</title>
+      <link>https://doi.org/10.36682/sss_2026_6</link>
+      <guid>doi:10.36682/sss_2026_6</guid>
+      <description>Bezpečná společnost ... — Road tunnel fires represent some of the most complex, hazardous, and high-risk emergency scenarios encountered in modern transportation and civil infrastructure engineering. The inherent geometrical confinement of tunnels, combined with the limited efficiency or practical absence of natural ventilation, the high concentration of occupants and vehicles, and the potential for massive heat release rates, creates an environment where physical conditions evolve with extreme rapidity. Historical disasters over recent decades, ranging from the Mont Blanc and Tauern tunnel fires to other international</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Contribution of agricultural cooperatives and humanitarian assistance on food security resilience and rural development in Mali</title>
       <link>https://openalex.org/W7238699784</link>
       <guid>https://openalex.org/W7238699784</guid>
       <description>ORBi (University of Liège) — Mali, located in the Sahel region, experiences a persistent food security crisis driven by climate variability, recurrent conflict, displacement, market disruptions, and structural weaknesses in rural systems. The agricultural sector, which supports the majority of households, is highly vulnerable to droughts, erratic rainfall, flooding, and insecurity. These factors undermine agricultural production, food access, and community resilience. The convergence of these stressors restricts rural development and underscores the necessity for evidence-based strategies that integrate immediate assistan</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Satellite retrievals reveal similar pollution frequencies but distinct source patterns between urban and non-urban China</title>
+      <link>https://doi.org/10.1038/s41612-026-01621-3</link>
+      <guid>doi:10.1038/s41612-026-01621-3</guid>
+      <description>npj Climate and Atmospheric Science — Air pollution is commonly regarded as an urban issue, yet it is increasingly prominent in non-urban areas. Here we developed a high-resolution machine-learning-based model to estimate daytime hourly near-surface air pollutant concentrations across China on a 1-km grid from 1 September 2024 to 31 August 2025, enabling the identification of high-pollution zones and comparison of urban and non-urban spatiotemporal patterns in pollution frequency, pollution type, and dominant potential source categories. Results show that non-urban high-pollution frequencies approach urban levels, with PM 2.5 and </description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Multimodal ordinal modeling of CDR-based cognitive and functional severity using structural MRI and clinical data</title>
+      <link>https://doi.org/10.1038/s41598-026-82857-0</link>
+      <guid>doi:10.1038/s41598-026-82857-0</guid>
+      <description>Scientific Reports — Neurodegenerative diseases such as Alzheimer’s disease (AD) require accurate and scalable tools for assessing disease severity, yet current clinical staging remains time-intensive and prone to variability. We propose an attention-enhanced multimodal machine learning framework with ordinal regression for automated CDR-based cognitive and functional severity staging. The framework integrates T1-weighted MRI with demographic and genetic variables and compares unimodal and multimodal architectures using ordinal and non-ordinal prediction heads. Models were trained and validated using cohort-strati</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>AI-Enabled Internet Of Things For Smart Cities: Applications, Challenges, And Future Research Directions - A Review</title>
@@ -133,10 +154,59 @@
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>From high-resolution air pollution to community health and mitigation prioritization: A source-to-health framework using mobile monitoring data</title>
+      <link>https://doi.org/10.64898/2026.12.02.26369515</link>
+      <guid>doi:10.64898/2026.12.02.26369515</guid>
+      <description>medRxiv — Mobile monitoring has been increasingly used for high-resolution air pollution exposure mapping, yet few studies have translated these measurements into quantitative health impacts and source-specific mitigation benefits. This study develops an integrated source-to-health decision-support framework linking exposure assessment, health risk assessment, source apportionment, and quantitative evaluation of mitigation strategies. The framework was demonstrated using a one-year multipollutant mobile monitoring campaign across 70 census tracts in Westchester County, New York. The median temporally we</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Clean Transition Economics</title>
+      <link>https://doi.org/10.5281/zenodo.24849039</link>
+      <guid>doi:10.5281/zenodo.24849039</guid>
+      <description>Zenodo (CERN European Organization for Nuclear Research) — The global economy is undergoing a structural reallocation of capital, technology, industrial capacity, and institutional governance away from carbon-intensive, extractive, and resource-depleting production systems toward cleaner, electrified, and resource-efficient alternatives. While established disciplines—including environmental economics, energy economics, ecological economics, climate economics, and development economics—illuminate discrete dimensions of this shift, none treats the economic mechanics of the transition itself as an integrated, multi-sectoral, general-equilibrium phenomeno</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>РОЗРОБЛЕННЯ МАТЕМАТИЧНОЇ МОДЕЛІ ЕВАКУАЦІЇ ЛЮДЕЙ, ЩО ВРАХОВУЄ ПОТРЕБИ МАЛОМОБІЛЬНОЇ ГРУПИ НАСЕЛЕННЯ</title>
+      <link>https://doi.org/10.36910/3083-6255/1-2(3).2026.73-88</link>
+      <guid>doi:10.36910/3083-6255/1-2(3).2026.73-88</guid>
+      <description>Актуальні питання охорони праці цивільної та техногенної безпеки — Purpose. The aim of this study was to develop a mathematical model for population evacuation designed to minimize evacuation time while simultaneously addressing the specific needs of people with limited mobility. Methodology. The study employed a flow-based approach to population movement and represented the territory as a directed graph. The proposed network model classifies the population into five categories according to mobility level, ranging from relatively mobile individuals to bedridden patients. To formalize the influence of mobility limitations, a specific mobility coefficient was i</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Event-Based Attribution of Ship-Emitted Vanadium-Rich Particles and Their Influence on Coastal Aerosols in the Southern Baltic Sea</title>
+      <link>https://doi.org/10.1021/acs.est.6c10921</link>
+      <guid>doi:10.1021/acs.est.6c10921</guid>
+      <description>Environmental Science &amp; Technology — Ship emissions remain an important source of pollution. Attributing individual plumes of chemically distinct particles to particular ships after long-distance transport remains challenging. During a field campaign at a remote southern Baltic Sea site located 20-40 km from major shipping lanes, individual particles were chemically characterized using single-particle mass spectrometry. Vanadium-rich (V-rich) particles associated with heavy fuel oil (HFO) combustion were identified using a deep learning classifier. During the eight-day evaluation period, a total of 40 HFO-associated V-rich partic</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>A system-level analysis of how mobility trends jointly reshape public transport financing</title>
       <link>https://doi.org/10.1016/j.trip.2026.102413</link>
       <guid>doi:10.1016/j.trip.2026.102413</guid>
       <description>Transportation Research Interdisciplinary Perspectives — Public transport financing is increasingly exposed to long-term trends affecting mobility, yet existing research typically examines these trends in isolation and offers limited insight into how they jointly shape financial sustainability. In particular, there is no structured understanding of how their effects on mobility systems translate into public transport financing dynamics. This paper shows that long-term trends affecting mobility influence public transport financing in fundamentally different ways. The study contributes a finance-centred, system-level framework for analysing how multip</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Climate Change and Physical Activity: Implications for Human Health, Sports Performance and Physical Education</title>
+      <link>https://doi.org/10.36948/ijfmr.2026.v08i06.93502</link>
+      <guid>doi:10.36948/ijfmr.2026.v08i06.93502</guid>
+      <description>International Journal For Multidisciplinary Research — Climate change and environmental degradation increasingly influence human health, physical activity and sports participation. Rising temperatures, high humidity, air pollution, extreme weather events and changing seasonal patterns can alter exercise tolerance, recovery, access to outdoor spaces and the safety of sporting events. This narrative review examines the pathways through which climate-related environmental conditions affect physiological responses, physical activity behaviour, sports performance and physical education. Particular attention is given to heat strain, dehydration, cardiov</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>PROJECT SOVEREIGN GENESIS: A GAIA INITIATIVE MANIFESTO GEN-HEX BIO-SOLAR-MECHATRONICS: RELOCATABLE AIRPORT SAF &amp; VTOL INFRASTRUCTURE</title>
+      <link>https://doi.org/10.5281/zenodo.24853180</link>
+      <guid>doi:10.5281/zenodo.24853180</guid>
+      <description>Zenodo (CERN European Organization for Nuclear Research) — This 7-part open-hardware manifesto establishes the complete philosophical, biomimetic, material-science, and aerospace-logistics blueprint for transforming unused airport buffer land into decentralized, zero-transport Sustainable Aviation Fuel (SAF) and Vertical Take-Off and Landing (VTOL) energy sanctuaries. By replacing centralized fossil refineries, long-haul fuel pipelines, and permanent concrete foundations with relocatable hexagonal modules fabricated on-site via mobile 3D-printing silicate forges and human-drone construction teams, the architecture eliminates fuel transport costs while</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Feedback Loops and Nonlinear Dynamics: Understanding Economic Fluctuations · Complexity in Economic Theory, Chapter Three (Second Edition)</title>
+      <link>https://doi.org/10.5281/zenodo.24862670</link>
+      <guid>doi:10.5281/zenodo.24862670</guid>
+      <description>Zenodo (CERN European Organization for Nuclear Research) — A single, perfectly polished pendulum swings back and forth across the photograph's plane. Its arc is precise; its motion predictable yet endlessly repeating. At the top of its swing, it pauses for an infinitesimal moment — a point of equilibrium before gravity pulls it down again. The chain suspending it from a gold-plated fixture gleams against the cream background, highlighting the subtle shifts in light and shadow as the pendulum travels through its trajectory. The beauty of economic systems lies in their inherent adaptability. While theoretical models often struggle to capture the full dy</description>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -151,6 +221,20 @@
       <link>https://doi.org/10.1007/s11069-026-08497-9</link>
       <guid>doi:10.1007/s11069-026-08497-9</guid>
       <description>Natural Hazards — In the days leading to a hurricane or tropical storm’s landfall, emergency managers (EMs) make critical response decisions meant to protect lives and property while minimizing avoidable consequences. Often these choices are made under stressful conditions with decision making constrained by insufficient time, incomplete information, cognitive constraints, and organizational limits. Shifting storm characteristics, expanding coastal populations, growing dependence on vulnerable critical infrastructure, and rising recovery costs are increasing the risks hurricanes and tropical storms pose for coa</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Crop yield response to drought-pluvial volatility over the contiguous United States</title>
+      <link>https://doi.org/10.1038/s41467-026-79786-x</link>
+      <guid>doi:10.1038/s41467-026-79786-x</guid>
+      <description>Nature Communications — Droughts and floods pose significant threats to agricultural productivity and food security globally. However, the impacts of consecutive drought-flood transitions on crop yields remain poorly understood. Here, we examine corn and soybean crop yield responses to drought-pluvial volatility across the contiguous United States using the superposed epoch analysis. We analyze yield anomalies before, during, and after droughts, pluvials, drought-to-pluvial and pluvial-to-drought transitions. We reveal pronounced regional heterogeneity in vulnerability to these dry-wet sequences. Drought-to-pluvial t</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Clean Development Finance</title>
+      <link>https://doi.org/10.5281/zenodo.24850841</link>
+      <guid>doi:10.5281/zenodo.24850841</guid>
+      <description>Zenodo (CERN European Organization for Nuclear Research) — This research monograph formally establishes Clean Development Finance (CDF)—developed by Hunter Hughes, Founder of H Heuristics—as a distinct economic and financial subfield. Moving beyond fragmented environmental accounting, ESG compliance frameworks, and traditional concessional aid paradigms, Clean Development Finance is defined as the study and application of financial systems, instruments, capital allocation mechanisms, and investment strategies that mobilize, distribute, accessibility-enable, and optimize capital to accelerate sustainable economic development, clean technological adopti</description>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -182,10 +266,24 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>ASSESSING THE IMPACT OF CLIMATE CHANGE ON RURAL LIVELIHOODS AND COMMUNITY RESILIENCE IN NORTHERN NIGERIA</title>
+      <link>https://doi.org/10.70382/tijasdr.v14i2.0122</link>
+      <guid>doi:10.70382/tijasdr.v14i2.0122</guid>
+      <description>International Journal of African Sustainable Development Research — Climate change poses a growing threat to rural livelihoods and community resilience in Northern Nigeria, where households depend heavily on rain-fed agriculture, livestock production, natural resources, and other climate-sensitive economic activities. This study assesses the impact of climate change on rural livelihoods and the capacity of communities to withstand, adapt to, and recover from climate-related stresses. The study focuses on major manifestations of climate change, including rising temperatures, irregular rainfall, prolonged droughts, desertification, flooding, and increasing frequ</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Breast Cancer Vulnerability and Population Exposure Using Gis- Based Multi-Criteria Decision Analysis in Nigeria</title>
       <link>https://doi.org/10.21203/rs.3.rs-11040009/v1</link>
       <guid>doi:10.21203/rs.3.rs-11040009/v1</guid>
       <description>Research Square — Background Breast cancer is the most commonly diagnosed cancer and the leading cause of cancer mortality among women in Nigeria. However, spatial variation in underlying risk-factor exposure across the country remains poorly understood. This study develops a Breast Cancer Vulnerability Index (BCVI) to identify where breast cancer risk factors are most spatially concentrated across Nigeria's 36 states and the Federal Capital Territory. Methods Eleven lifestyle, environmental, and contextual risk criteria, including alcohol consumption, obesity, air pollution, tobacco use, and hormonal contracep</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Where Sight Ends, Silence Begins: CLEG, an Evidence-Sufficiency Discriminator for Vision-Language Models</title>
+      <link>https://openalex.org/W7247340747</link>
+      <guid>https://openalex.org/W7247340747</guid>
+      <description>arXiv — Spatial reasoning in vision-language models (VLMs) presupposes complete local visual observations. In high-stakes observation scenarios, exemplified by disaster-response remote sensing, clouds, smoke, or shadows frequently cause severe local occlusions that deprive the model of reasoning evidence, making unsupported guesses particularly dangerous. We propose CLEG (Claim-Level Evidence Gating), which uses ClaimZoom for aperture-aligned local views and Aperture-Conditioned Witness Statistics (ACWS) to aggregate multi-ring visibility, occlusion, geometric coverage, and context-residual cues, then</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -217,6 +315,20 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>COIN: Training-Free Remote-Sensing Mapping From a Few Labeled Regions via TabPFN In-Context Learning</title>
+      <link>https://openalex.org/W7247340532</link>
+      <guid>https://openalex.org/W7247340532</guid>
+      <description>arXiv — Dense labels for remote-sensing segmentation are expensive, and boundaries such as smoke margins or ecotones are hard to label reliably, whereas an analyst can quickly mark a limited number of regions with confidence. We propose COIN, a training-free method that propagates such labeled regions to a full map: it decomposes each scene into superpixels, describes every region with a compact descriptor, and labels all remaining regions by in-context prediction with a frozen tabular foundation model (TabPFN), using the labeled regions as its context. On twelve hyperspectral smoke scenes, each mappe</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Exploring Gender Disparities in Driving Characteristics and Performance: Evidence from a Regional Emerging Female Driving Culture in Iraq</title>
+      <link>https://doi.org/10.3390/futuretransp6060302</link>
+      <guid>doi:10.3390/futuretransp6060302</guid>
+      <description>Future Transportation — In transitioning societies, gender plays a significant role in understanding individuals’ travel and driving patterns. Whereas numerous studies have examined gender and mobility, fewer are devoted to addressing gender and driving, especially in areas undergoing cultural and demographic changes. This research examined the distinguishing elements of driving characteristics between male and female drivers in Al-Najaf Governorate, Iraq, where the population of female drivers is gradually increasing, although still constrained. A cross-sectional survey was conducted in which a sample of 707 drivers</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Exploring attitudinal cluster behaviour for EV-enabled actions during emergencies</title>
       <link>https://doi.org/10.1016/j.trd.2026.105761</link>
       <guid>doi:10.1016/j.trd.2026.105761</guid>
@@ -235,6 +347,13 @@
       <link>https://doi.org/10.3389/fmtec.2026.1966861</link>
       <guid>doi:10.3389/fmtec.2026.1966861</guid>
       <description>Frontiers in Manufacturing Technology — Introduction Emergency evacuation planning is a critical aspect of disaster risk reduction and resilient infrastructure design. However, conventional evacuation models largely assume uniform mobility and sensory capabilities, rendering them ineffective for persons with disabilities (PwDs). This study presents an AI-based evacuation planning framework that accounts for differences in disability profiles, accessibility constraints, and emergency situations. Methods The framework combines machine learning, reinforcement learning (Proximal Policy Optimization), agent-based modeling, and digital tw</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Domain-Adaptive Relation Extraction Model for the Identification of Railway Safety Risk</title>
+      <link>https://doi.org/10.3390/technologies14120826</link>
+      <guid>doi:10.3390/technologies14120826</guid>
+      <description>Technologies — Identification of railway safety risk (IRSR) aims to discover safety hazards in advance to ensure the safe operation of railway transportation systems. However, most existing models fail to fully explore the interconnection of safety risk factors, usually taking them as independent factors. In addition, the severe lack of domain semantics makes it hard for these models to represent domain data, which directly impairs the final performance. To solve these challenging problems, we introduce the triple knowledge of knowledge graph to model the railway safety risk and recast the IRSR as a relation</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -375,125 +494,6 @@
       <link>https://doi.org/10.1080/19475705.2026.2770371</link>
       <guid>doi:10.1080/19475705.2026.2770371</guid>
       <description>Geomatics Natural Hazards and Risk — Flood disasters pose more severe threats to human lives and socioeconomic development in rural areas than in urban environments. Because single-source monitoring methods cannot capture comprehensive flood information, this study proposes an approach for reconstructing spatiotemporal flood inundation in rural regions by integrating social media, hydrological, and remote sensing data. Given that rural Douyin videos are typically geotagged to specific villages, this approach first mines Douyin data to reconstruct village-scale spatiotemporal flood inundation extent and depth. These reconstruction</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Balancing cost and equity in emergency medical service location planning under uncertainty: a distributionally robust multi-objective optimization framework</title>
-      <link>https://doi.org/10.3389/fpubh.2026.1991619</link>
-      <guid>doi:10.3389/fpubh.2026.1991619</guid>
-      <description>Frontiers in Public Health — Equity has emerged as an increasingly critical consideration in emergency medical service (EMS). However, the majority of existing models focus on minimizing costs. In this paper, we propose a novel distributionally robust multi-objective optimization model to balance the cost and equity in EMS location under uncertain environment. We first consider the Two-Step Floating Catchment Area (2SFCA) based on random demand and travel time to evaluate the spatial accessibility of demand sites. We use distributionally robust value-at-risk (VaR) to bound the maximum absolute deviation of a demand site’s</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>INSTITUTIONAL ACCOUNTABILITY AND PUBLIC INFRASTRUCTURE SUSTAINABILITY IN INDIA: GOVERNANCE FRAGMENTATION AND COORDINATION MECHANISMS</title>
-      <link>https://doi.org/10.34218/jpts_05_02_002</link>
-      <guid>doi:10.34218/jpts_05_02_002</guid>
-      <description>Preprint / source unavailable — Sustainable urban transport is essential for addressing the challenges of rapid urbanisation, traffic congestion, accessibility, and social equity in India. Bus Rapid Transit Systems (BRTS) offer a cost-effective public transport alternative through dedicated corridors, improved service frequency, and enhanced connectivity. However, the performance of such systems depends on effective institutional arrangements, operational management, financial sustainability, and continuity in policy implementation. The Amritsar BRTS has faced difficulties in achieving its intended objectives, raising concer</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Non-Destructive Carbon Verification in Biochar-Amended Constructed Wetlands: A Review and Integrated Multi-Scale Framework</title>
-      <link>https://doi.org/10.3390/ndt4040036</link>
-      <guid>doi:10.3390/ndt4040036</guid>
-      <description>NDT — Constructed wetlands (CWs) are increasingly recognised as low-energy, nature-based systems for wastewater treatment. However, their climate benefits remain uncertain because emissions of methane and nitrous oxide can partly offset carbon sequestration. Biochar amendment may enhance contaminant retention, support microbial processes, and introduce a potentially persistent carbon pool within CWs. Biochar-amended constructed wetlands (BACWs) could therefore combine wastewater treatment with carbon sequestration and climate mitigation. However, carbon storage and long-term persistence remain diffi</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>THE ROLE OF DISASTER MITIGATION FACILITIES IN INCREASING COMMUNITY PREPAREDNESS IN KANANGA VILLAGE, BIMA REGENCY</title>
-      <link>https://openalex.org/W7220000224</link>
-      <guid>https://openalex.org/W7220000224</guid>
-      <description>GEMOVE: Journal of Gender, Movement, and Empowerment — This study aims to analyze the role of disaster mitigation facilities in improving community preparedness in Kananga Village, Bolo District, Bima Regency. A qualitative approach was employed by collecting data through in-depth interviews, field observations, and documentation involving village officials, community members, disaster volunteers, and related institutions. Data were analyzed using a SWOT framework to identify strengths, weaknesses, opportunities, and threats affecting the effectiveness of disaster mitigation. The results indicate that disaster mitigation facilities, both structura</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Membranes for Climate Mitigation and Assessing the State of the Art Carbon Capture Technologies</title>
-      <link>https://openalex.org/W7242546259</link>
-      <guid>https://openalex.org/W7242546259</guid>
-      <description>International Journal of Sustainable Construction Engineering and Technology (Universiti Tun Hussein Onn Malaysia) — Novel solutions are needed to reduce greenhouse gas emissions, in this case carbon dioxide (CO₂), because of the continually escalating climate crisis. In this context, Carbon Capture technology has become a key solution for capturing, transporting, and underground injection of CO₂ to reduce the environmental footprint. This review paper addresses the state-of-the-art membrane separation technology as a powerful technology for CO₂ capture and outlines the advantages of membrane technology when compared with the traditional methods. The simplicity of operation translates to scalability and redu</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>The Italian ports of the Trans-European Transport Network (TEN-T): sustainability, climate resilience and public health implications</title>
-      <link>https://openalex.org/W7222912551</link>
-      <guid>https://openalex.org/W7222912551</guid>
-      <description>Annali dell Istituto Superiore di Sanità — Background. The Trans-European Transport Network (TEN-T) represents a key instrument for achieving sustainable and climate-resilient mobility within the European Union. Seaports, as multimodal nodes connecting maritime, rail and road transport, play a strategic role in this framework, particularly in coastal and densely populated urban areas. Methods. This study provides a policy-oriented analysis of the TEN-T structure, with specific reference to the 46 Italian seaports included in the network. Based on a review of European legislation, institutional documents and scientific literature, the p</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Viability-Constrained Adiabatic Field Flows on Dynamical Spatial-Relational Networks for Post-Catastrophe Governance: A Humanist Evolutionary-EBPM Approach</title>
-      <link>https://doi.org/10.17613/b0mv9-6m405</link>
-      <guid>doi:10.17613/b0mv9-6m405</guid>
-      <description>Zenodo (CERN European Organization for Nuclear Research) — Post-catastrophe urban and regional recovery routinely stalls after emergency physical reconstruction ends because an expansion-era physical, legal, and municipal footprint built for restoration collides with an irreversibly contracting, aging, and displaced human base. Static evidence-based policy making (EBPM) treats spatial infrastructure as a neutral container, evaluates interventions as global equilibrium states under flat aggregate norms, and presupposes intact communal value circulation. Yet empirical reconstruction across northeastern Japan more than fifteen years after the 2011 Great </description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Loss and Damage: Interrogating How Pastoral and Agro-Pastoral Farmers Across East and Central Africa Have Been Adapting to Climate Change</title>
-      <link>https://doi.org/10.5281/zenodo.24773670</link>
-      <guid>doi:10.5281/zenodo.24773670</guid>
-      <description>Zenodo (CERN European Organization for Nuclear Research) — Climate-induced extreme weather events, manifested in severe droughts, altered hydrological regimes, flash floods, and escalating heat stress, are driving profound economic and non-economic Loss and Damage (L&amp;D) across pastoral and agro-pastoral socio-ecological systems in East and Central Africa. This study interrogates the lived experiences, coping mechanisms, and adaptive strategies of livestock-dependent communities across 20 distinct ecological and socio-economic districts spanning 10 countries: Kenya (Kajiado, Turkana), Tanzania (Arusha, Dodoma), Uganda (Moroto, Kotido), Democratic Repub</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>How AI and Spatial Digital Twins Redefine InsurTech Scalability and Risk Resilience: A FinTech Perspective on Catastrophe Risk†</title>
-      <link>https://doi.org/10.31875/2755-8398.2026.02.10</link>
-      <guid>doi:10.31875/2755-8398.2026.02.10</guid>
-      <description>Journal of FinTech and Sustainable Finance — For property insurers, large natural catastrophes are no longer rare events. In 2025, a year with no hurricane landfall in the United States and with global economic losses below the recent average, insured losses nevertheless exceeded USD 100 billion for the sixth consecutive year, driven mainly by severe convective storms and the Los Angeles wildfires. We study how the economics of catastrophe insurance change when artificial intelligence is used alongside 3D spatial digital twins. Our answer points to two effects. One concerns costs: an insurer adopting twins incurs a large technology expen</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Comparative Framework of Vulnerability in Coastal Communities of the Ecuadorian Tropics</title>
-      <link>https://doi.org/10.65835/aph.2026.2.11</link>
-      <guid>doi:10.65835/aph.2026.2.11</guid>
-      <description>Applied Planetary Health — This study conducts a comparative analysis of socio-ecological vulnerability in six coastal communities of the Ecuadorian tropics, integrating mixed methods (quantitative and qualitative). The conceptual framework based on the components of Exposure, Sensitivity, and Adaptive Capacity allowed the construction of a Comparative Coastal Vulnerability Index (CCVI). The results identified three distinct profiles: 1) Critical Vulnerability (Afro-Ecuadorian and indigenous communities), determined by the intersection of high exposure, historical marginality, and eroded adaptive capacities; 2) Moderate</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Gendered struggles in disaster response: analysing south African government policies and risk management in the Durban floods and the impact on women’s lactation.</title>
-      <link>https://doi.org/10.64211/oidaijsd191216</link>
-      <guid>doi:10.64211/oidaijsd191216</guid>
-      <description>OIDA International Journal of Sustainable Development — This qualitative study analyses the effectiveness of South African disaster management policy and practice following the April 2022 Durban floods, focussing on gender-specific impacts for women and infants, especially breastfeeding mothers. Utilising Thomas Birkland’s policy-cycle framework (agenda-setting, policy design, implementation, and evaluation) alongside the Gender and Development (GAD) analytical perspective, the study draws on peer-reviewed literature, governmental reports, and credible datasets to examine whether statutory instruments, such as the Disaster Management Act No. 57 of </description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Regional vulnerability and community resilience are associated with cold- and heat-related cardiovascular mortality in monsoon-affected Taiwan</title>
-      <link>https://doi.org/10.1088/1748-9326/aec579</link>
-      <guid>doi:10.1088/1748-9326/aec579</guid>
-      <description>Environmental Research Letters — Taiwan, influenced by the East Asian monsoon, faces compound temperature–humidity hazards, yet their effects on cardiovascular mortality and interactions with regional vulnerability remain poorly understood, limiting the evidence base for effective adaptation strategies. We conducted a two-stage time-series study of 500 297 cardiovascular deaths across 19 counties in Taiwan (2008–2021), using county-specific quasi-Poisson distributed lag non-linear models pooled by multivariate meta-analysis to estimate temperature-attributable fractions (AFs). Effect modification by the 2008–2021 mean annual </description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Territorial spatial sustainability: A One Health perspective on harmonizing human–nature relationships</title>
-      <link>https://doi.org/10.1177/2754124x261513031</link>
-      <guid>doi:10.1177/2754124x261513031</guid>
-      <description>Transactions in Earth Environment and Sustainability — Ecological degradation and unequal exposure to environmental hazards call for greater attention to sustaining the interconnected health of people, animals, plants and ecosystems. Yet translating this concern into coordinated territorial spatial planning and management remains a challenge. This Perspective develops a One Health framework for territorial spatial sustainability to guide the harmonization of human–nature relationships. First, we structure the framework around health states, health determinants and governance capacity as three interrelated analytical dimensions that clarify whose h</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>A wall-to-wall annotated reference dataset for oil palm mapping and foundation model development in Indonesia</title>
-      <link>https://doi.org/10.1038/s41597-026-08807-7</link>
-      <guid>doi:10.1038/s41597-026-08807-7</guid>
-      <description>Scientific Data — Oil palm cultivation drives significant deforestation in Indonesia, yet reliable sub-meter training data for monitoring remains scarce. We present a freely accessible, hand-annotated geospatial reference dataset of oil palm plantations and related land cover types in Indonesia, produced through expert interpretation of high-resolution satellite imagery from 2019-2025. Unlike existing map products derived from automated classification, this dataset provides wall-to-wall polygon annotations created by trained interpreters, capturing both oil palm maturity stages and visually similar perennial cr</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Dualism and the Idea of Planning: Identity, place, and transformation in resilient social-ecological systems</title>
-      <link>https://doi.org/10.1371/journal.pclm.0001121</link>
-      <guid>doi:10.1371/journal.pclm.0001121</guid>
-      <description>PLOS Climate — The impacts of climate change are intensifying, and ecological systems are becoming increasingly unstable, necessitating transformation of human systems. Planning for adaptation and resilience has the potential to support human well-being through the instability; however, Professional Planning’s intentions and outcomes frequently misalign, leading to maladaptation. This essay examines the ontological conditions underlying this misalignment, asking: What is the problem with planning? By weaving together Val Plumwood’s concept of dualism and C.S. Holling’s resilience theory, we explore why Profe</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Climate Change and Animal Resilience: The Capacity to Adapt and the Limits of Persistence</title>
-      <link>https://doi.org/10.3390/biology15232257</link>
-      <guid>doi:10.3390/biology15232257</guid>
-      <description>Biology — Understanding animal vulnerability to climate change requires examining the mechanisms through which animals respond to climatic and ecological challenges, within the established framework of exposure, sensitivity, and adaptive capacity. Animals have evolved behavioural, physiological, phenological, and spatial responses that can sustain survival and reproduction, although their effectiveness depends on energetic demands, resource availability, ecological interactions, and anthropogenic pressures. We develop an animal-centred mechanistic framework linking climatic conditions to individual resp</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Tourism Performance and Regional Disparities in Slovakia: Trends in Post-Pandemic Recovery (2017–2025)</title>
-      <link>https://doi.org/10.3390/economies14120605</link>
-      <guid>doi:10.3390/economies14120605</guid>
-      <description>Economies — Tourism is a significant sector of the national economy with substantial economic, social, and environmental impacts. Its post-COVID-19 recovery is essential for reducing regional disparities and supporting sustainable development. This study evaluates the development of tourism in Slovak regions during 2017–2025 and identifies regional performance differences using cluster analysis. The methodology is based on secondary statistical data on accommodation establishments, tourist arrivals, overnight stays, and revenues at the district level. Hierarchical cluster analysis was applied to identify </description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
