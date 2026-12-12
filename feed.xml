@@ -5,7 +5,7 @@
     <description>New papers on wildfire smoke, mobility, environmental justice and GeoAI, curated from OpenAlex.</description>
     <link>https://openalex.org/</link>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 04:31:53 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:22:18 GMT</lastBuildDate>
     <item>
       <title>Time- and matrix-dependent redox–physicochemical responses of antibiotics in bulk-particle-depleted ambient PM 2. 5 extracts</title>
       <link>https://doi.org/10.1039/d6em00746e</link>
@@ -147,6 +147,13 @@
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Outdoor Air and Health: An Integrated Assessment of Air Pollution, Population Health and Environmental Risk Perception within the PNC ATLANTE Project. The Palermo Case Study</title>
+      <link>https://openalex.org/W7250304921</link>
+      <guid>https://openalex.org/W7250304921</guid>
+      <description>IRIS UniPA (University of Palermo) — Background The PhD thesis aimed to investigate the relationship between outdoor air pollution and populationhealth in the urban context of Palermo, within the PNC ATLANTE project. The study sought to movebeyond the assessment of pollutant concentrations alone by considering how environmental exposureinteracts with health outcomes, territorial vulnerability, and environmental risk perception. Theoverall purpose was to provide an integrated understanding of the environment–health relationshipand generate locally relevant evidence for environmental health research and prevention. Methods The stud</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Beyond the 1951 Convention: A Doctrinal and Comparative Review of Legal Protection for People Displaced Across Borders in the Context of Climate Change</title>
       <link>https://doi.org/10.34104/ajssls.026.07100730</link>
       <guid>doi:10.34104/ajssls.026.07100730</guid>
@@ -161,10 +168,31 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Healthcare Utilization Following the 2025 LA Fires: Wildfire Smoke Exposure and Evacuation Impacts</title>
+      <link>https://doi.org/10.1021/ehp.6c00717</link>
+      <guid>doi:10.1021/ehp.6c00717</guid>
+      <description>Environmental Health Perspectives — The January 2025 Los Angeles (LA) fires forced evacuations and degraded air quality, with potential impacts on acute healthcare utilization. We aimed to determine whether wildfire smoke exposure or evacuation changed rates of acute emergency department (ED) or inpatient healthcare utilization for multiple health end points following the LA fires. This cohort study spanned November to January 2022–2025, used electronic health record data, and included Kaiser Permanente Southern California (KPSC) members of all ages who met continuous enrollment criteria with available residential address data. </description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Civil Resilience and Civil Defence Education as Components of Population Preparedness</title>
       <link>https://doi.org/10.36682/sss_2026_9</link>
       <guid>doi:10.36682/sss_2026_9</guid>
       <description>Bezpečná společnost ... — The paper examines civil resilience and civil defence education as components of the Slovak Republic’s preparedness for crisis situations and armed conflict. Its aim is to analyse the practical recommendations of the Ministry of Interior of the Slovak Republic, compare them with selected lessons from the war in Ukraine, and propose an educational framework focused on verifiable competencies. The paper is based on qualitative content analysis of publicly available documents and their thematic comparison. It addresses household preparedness, warning systems and information resilience, sheltering</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Social, Economic, and Cultural Drivers of Women's Differential Vulnerability to Climate Change in Rural Chitral, Pakistan</title>
+      <link>https://doi.org/10.5281/zenodo.25033432</link>
+      <guid>doi:10.5281/zenodo.25033432</guid>
+      <description>Perspectives in Social Sciences — Women in the mountainous regions of Pakistan face significant climate-related challenges, yet limited research has examined how social, economic, and cultural factors shape their vulnerability at household and community levels. This study examines these factors among rural women in Upper and Lower Chitral, Khyber Pakhtunkhwa. Using a qualitative approach guided by phenomenology, the study conducted semi-structured, in-depth interviews with 50 women selected through purposive sampling. The data were analyzed using reflexive thematic analysis. The findings show that women's vulnerability arises </description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Spatial modelling of flood susceptibility using geomatics and socio environmental indicators in the Federal Capital Territory of Nigeria</title>
+      <link>https://doi.org/10.1007/s44274-026-01214-0</link>
+      <guid>doi:10.1007/s44274-026-01214-0</guid>
+      <description>Discover Environment — The rapid transformation of landscapes and changing meteorological patterns have significantly increased hydrological hazards in Sub-Saharan African urban centres. This study presents a detailed spatial multi-criteria assessment of flood susceptibility in Nigeria’s Federal Capital Territory (FCT) by integrating advanced geomatics with empirical ground-truth data. Five biophysical and anthropogenic factors, Land Use/Land Cover (LULC), Mean Rainfall, Slope Gradient, Drainage Density, and Digital Elevation, were synthesised using multi-sensor satellite imagery and an Analytical Hierarchy Process </description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -175,6 +203,83 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Design, Modelled Performance and Field Durability of a Three-Channel Electrostatic Aerosol Mass Monitor for an Open-Pit Mine</title>
+      <link>https://doi.org/10.1007/s41810-026-00439-z</link>
+      <guid>doi:10.1007/s41810-026-00439-z</guid>
+      <description>Aerosol Science and Engineering — Airborne particulate matter is an occupational hazard in deep open-pit mining, where restricted ventilation allows total suspended particulate (TSP), PM10 and PM2.5 to accumulate. This paper reports the design, laboratory characterisation and modelled performance of a three-channel electrostatic instrument measuring all three fractions simultaneously from one sampling platform and reporting data in real time over a cellular link. It combines a unipolar corona charger, two inertial-impaction stages with design cut-points of 2.46 and 11.10 µm, and Faraday-cup electrometry behind a common inlet a</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Scaling laws of human mobility persist during extreme floods</title>
+      <link>https://doi.org/10.1103/4c18-7cmc</link>
+      <guid>doi:10.1103/4c18-7cmc</guid>
+      <description>Physical review. E — Although a number of studies have investigated human mobility patterns during natural hazards, mechanistic models that capture mobility dynamics under large-scale perturbations, such as extreme floods, remain scarce. Leveraging mobile phone data and building upon recent insights into universal mobility patterns, we assess whether the general structure of population flows persists during the extreme floods that struck Emilia-Romagna, Italy, in 2023. Our analysis reveals that the relationship between visitor density, distance, and visitation frequency remains robust even under extreme flooding c</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Indus - Source to Sea: A Basin Assessment of Water, Its Use, and Risk in a Changing Climate</title>
+      <link>https://doi.org/10.53055/icimod.1155</link>
+      <guid>doi:10.53055/icimod.1155</guid>
+      <description>Preprint / source unavailable — This comprehensive basin assessment examines the Indus River system from its glacier- and snow-fed headwaters in the Hindu Kush Himalaya to the Indus Delta and Arabian Sea. Bringing together expertise from across the basin's riparian countries, the report evaluates the interconnected challenges of climate change, cryosphere change, water availability, disaster risk, groundwater depletion, ecosystem degradation, and water governance. Using a source-to-sea perspective and the Source–Flow–Use–Risk–Response (SFURR) framework, it provides a shared evidence base and practical pathways for strengthen</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>From farm to planet: coevolution of farmer decision-making and biophysical dynamics in the InSEEDS World–Earth model</title>
+      <link>https://doi.org/10.5194/esd-17-1949-2026</link>
+      <guid>doi:10.5194/esd-17-1949-2026</guid>
+      <description>Earth System Dynamics — Industrialised agricultural systems have contributed to the breach of multiple planetary boundaries, while at the same time becoming increasingly vulnerable to environmental pressures like climate change. Approaches such as regenerative agriculture offer promising alternatives, yet their large-scale adoption depends on complex interactions between social, ecological, and socio-cultural processes that remain challenging to represent jointly in models. Here, we present the InSEEDS (Integrated Social-Ecological rEsilient lanD Systems) model, a theory-informed, process-based model designed to expl</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>A spatially explicit GIS framework for urban fire susceptibility assessment using exposure–vulnerability modeling: The case of Kumanovo</title>
+      <link>https://doi.org/10.3897/jbgs.e185248</link>
+      <guid>doi:10.3897/jbgs.e185248</guid>
+      <description>Journal of the Bulgarian Geographical Society — Urban fires represent complex spatial phenomena shaped by interactions among built-environment characteristics, population distribution, and emergency-response accessibility. Understanding these spatial interactions is increasingly important for supporting urban planning and evidence-based disaster management. This study proposes a GIS-based multi-scale framework for urban fire susceptibility assessment by integrating exposure and vulnerability indicators within a spatially explicit modeling environment. Fire exposure is represented through historical fire incidents, population distribution, b</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Compound Climatic Hazards: A Systematic Analysis of Flood-Linked Disasters in India</title>
+      <link>https://doi.org/10.53941/jhrr.2026.100032</link>
+      <guid>doi:10.53941/jhrr.2026.100032</guid>
+      <description>Journal of Hazards Risk and Resilience — India’s deteriorating flood disasters highlight how compound crises are emerging, where multiple, cascading, and interrelated hazards exacerbate the existing socio-economic and ecological vulnerabilities. This work undertakes a Critical Systematic Literature Review (CSLR) of studies related to compound flood-linked disasters in India between 2000 and 2024, and it adopts a modified PRISMA protocol as a tool to facilitate both methodological transparency and critical depth. Seventy-four peer-reviewed studies indexed in Scopus and Web of Science were coded and analyzed thematically using a system</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Capturing reader-specific annotation biases in ordinal classification: a controlled simulation study</title>
+      <link>https://doi.org/10.1088/1361-6560/aec40c</link>
+      <guid>doi:10.1088/1361-6560/aec40c</guid>
+      <description>Physics in Medicine and Biology — Objective. Inter-reader variability remains a major challenge in medical image classification, particularly for tasks involving ordinal labels, due to subjective interpretation and institutional biases. While deep learning is widely used to automate and standardize such classification tasks, including breast density assessment, handling reader-dependent annotation behavior remains an open problem. This study introduces a controlled setting to assess the extent to which such a variability can be captured by a reader-adaptive model.Approach.This work builds on ReaderAdaptNet, a recently proposed</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Multi-Hazard Risks, Vulnerability, and Resilience</title>
+      <link>https://doi.org/10.53055/icimod.1165</link>
+      <guid>doi:10.53055/icimod.1165</guid>
+      <description>Preprint / source unavailable — This chapter assesses the diverse hazards facing the YBJ Basin, including floods, riverbank erosion, glacial lake outburst floods (GLOFs), landslides, earthquakes, droughts, and heat extremes. It explores how exposure and vulnerability vary across communities and landscapes and highlights the growing risks posed by climate change and infrastructure development. The chapter emphasizes multi-hazard risk management, anticipatory action, inclusive governance, and resilience-building strategies across the basin.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tov Zîne — Issue 09: Climate Crisis and Pregnancy: How Extreme Heat Impacts Maternal and Fetal Biology / İklim Krizi ve Gebelik: Aşırı Sıcakların Anne ve Fetüs Biyolojisine Etkisi / Krîza Avhewayê û Ducanî: Bandora Germahiyên Zêde li ser Biyolojiya Dayik û Pitikê</title>
+      <link>https://doi.org/10.5281/zenodo.25023241</link>
+      <guid>doi:10.5281/zenodo.25023241</guid>
+      <description>Zenodo (CERN European Organization for Nuclear Research) — Issue 09 Abstract (English)As climate change accelerates the frequency and intensity of heatwaves and air pollution, pregnant women and fetuses face acute physiological risks compounded by a 15–20% rise in basal metabolic rate and 30–50% increase in cardiac output. Synthesizing five foundational studies in perinatal epidemiology, biometeorology, environmental health, and planetary health, this issue examines global meta-analyses showing a 5% increase in preterm birth and stillbirth odds per 1°C rise in ambient temperature (Chersich et al., 2020) and compounded heat-plus-PM2.5 disparities acros</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Global Clean Economic Convergence and the Reduction of Human Exposure to Air Pollution and Heat Stress Throughout the 21st Century: How Clean Energy Transitions, Economic Development, Technological Diffusion, Infrastructure Modernization, and International Convergence Can Improve Human Environmental Conditions Through 2126</title>
+      <link>https://doi.org/10.5281/zenodo.24994582</link>
+      <guid>doi:10.5281/zenodo.24994582</guid>
+      <description>Zenodo (CERN European Organization for Nuclear Research) — A 28-page century-scale assessment (2026–2126) demonstrating how Clean Economic Convergence—through clean electrification, universal clean cooking, passive-first cooling, and e-mobility—reduces global PM2.5 and extreme heat exposure by over 90% relative to fragmented stagnation.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>From Lessons to Implementation: A Call to Action for AI Adoption in Extreme Wildfire Management Using the FLAME Framework</title>
+      <link>https://doi.org/10.31223/x56g03</link>
+      <guid>doi:10.31223/x56g03</guid>
+      <description>EarthArXiv (California Digital Library) — Extreme wildfire events (EWEs) overwhelm the suppression, command and communication systems built to contain them, and they are becoming more frequent as climate change dries fuels and the wildland–urban interface expands. Artificial intelligence (AI) and related technologies can now detect, predict and coordinate faster than legacy methods in bounded tasks, yet successive official investigations record the same operational failures. This paper attributes the persistence of these failures to deficits in implementation, in funding models, interoperability, governance and organizational readines</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Relationship of Vulnerability and Risk Perception, with Community Resilience to Natural Disasters: Systematic Review of Scientific Evidence</title>
       <link>https://doi.org/10.14445/23488352/ijce-v13i11p118</link>
       <guid>doi:10.14445/23488352/ijce-v13i11p118</guid>
@@ -182,10 +287,31 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Streets in a Changing Climate: Public Space, Mobility and Everyday Adaptation</title>
+      <link>https://doi.org/10.66659/cryh0g11</link>
+      <guid>doi:10.66659/cryh0g11</guid>
+      <description>Pollution and Diseases — Streets have commonly been planned and evaluated through transport, access, commerce, public-space quality and urban design. Climate change adds a further requirement: streets must remain usable, safe and socially accessible under increasing heat, intense rainfall, drought and seasonal weather stress. This review examines how research interprets streets as both movement corridors and everyday public environments, and how climate adaptation can be incorporated without reducing street design to a single environmental function. The literature is organised around five connected themes: street func</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>A relational model of neighborhood mobility: The role of amenities and cultural alignment</title>
       <link>https://doi.org/10.1371/journal.pone.0362631</link>
       <guid>doi:10.1371/journal.pone.0362631</guid>
       <description>PLoS ONE — Why are some neighborhoods strongly connected while others remain isolated? Although standard explanations focus on demographics, economics, and geography, movement across the city may also depend on cultural styles and amenity mix. This study proposes a relational, cross-national model in which local culture and amenity mix alignment create a “soft infrastructure” of short-term and long-term urban mobility, i.e., symbolic cues and functional features that shape expectations about the character of places. Using ≈650 million Google Places reviews to measure co-visitation between U.S. ZIP codes </description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Internet usage, farmers’ income, and subjective social mobility: Evidence from China</title>
+      <link>https://doi.org/10.1371/journal.pone.0363871</link>
+      <guid>doi:10.1371/journal.pone.0363871</guid>
+      <description>PLoS ONE — Using data from the 2021 Chinese Social Survey (CSS2021), this study examines the associations of internet adoption and distinct internet-use purposes with farmers' income and subjective social mobility (SSM) expectations in rural China. The analysis draws on ordinary least squares(OLS), instrumental-variable specifications, extended regression models(ERM), endogenous switching regression(ESR), and exploratory subgroup comparisons. Internet adoption is associated with approximately 25.5% higher total income and 27.3% higher broadly defined wage and non-agricultural income in the baseline OLS m</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Public Transportation Usage Preferences Based on Passenger Characteristics of BRT Trans Metro Deli</title>
+      <link>https://doi.org/10.55324/josr.v6i1.3628</link>
+      <guid>doi:10.55324/josr.v6i1.3628</guid>
+      <description>Journal Of Social Research — Urban bus services facilitate access to employment and education; however, passengers with different socioeconomic backgrounds and travel patterns may exhibit varying preferences for using these services. This study examined whether gender, educational attainment, occupation, and travel duration were associated with passengers’ reported preferences for using the Trans Metro Deli Bus Rapid Transit (BRT) system in Medan, Indonesia. Data were collected from 143 passengers through a questionnaire survey using a five-point Likert scale to measure passenger preferences. Descriptive statistics were e</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -200,6 +326,20 @@
       <link>https://doi.org/10.1007/s11069-026-08523-w</link>
       <guid>doi:10.1007/s11069-026-08523-w</guid>
       <description>Natural Hazards — Accurate burned-area maps are essential for post-event wildfire assessment. This study presents BiLSTM Attention U-Net (BLSTMAU), an attention-enhanced U-Net with a bidirectional long short-term memory (BiLSTM) decoder for post-event burned-area reconstruction from multi-source remote sensing, meteorological and topographic inputs. The model was trained on 179 wildfire events from the Kaggle archive and evaluated on five held-out Chinese cases across four regions. A post-event dBAI channel is used as an auxiliary input; therefore, the experiments assess reconstruction rather than causal early </description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Datengrundlage für die gekoppelte Simulation von Verkehr, Laden und Stromnetz</title>
+      <link>https://doi.org/10.14279/depositonce-27050</link>
+      <guid>doi:10.14279/depositonce-27050</guid>
+      <description>DepositOnce — Simulation studies of electric vehicle charging during power outages need inputs that couple travel, charging and the power grid. This document gives the inputs, assumptions and settings of two cases prepared with EVCN-Simulator, an agent based simulator of electric vehicle charging networks. The first case couples the Sioux Falls road benchmark with the six bus Roy Billinton Test System in six connected districts. The second case represents Berlin at metropolitan scale, with a present day and a 2030 configuration built from a transport scenario, the federal charging station register, land use</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Exploring Gender Based Socio-economic Mobility and Poverty Status: A Case Study of Kurigram, Bangladesh</title>
+      <link>https://doi.org/10.38157/ss.v8i1.793</link>
+      <guid>doi:10.38157/ss.v8i1.793</guid>
+      <description>Society &amp; Sustainability — Kurigram is a geographically marginalized district, located in the northern part of Bangladesh, where frequent natural disasters, poor infrastructure, limited access to education and healthcare services, and acute poverty are persistent challenges for rural households. This study explores the relationship between socio-economic mobility and poverty status, focusing on men and women of Kurigram. This study aligns with the United Nations’ Goal 1, which aims to eradicate poverty in all its forms. An exploratory qualitative design is used to understand the contextual reality. The study is based on</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -221,41 +361,6 @@
       <link>https://doi.org/10.37284/eajenr.9.4.6522</link>
       <guid>doi:10.37284/eajenr.9.4.6522</guid>
       <description>East African Journal of Environment and Natural Resources — This article is a critical review and conceptual extension of Chapter 5, “Remaking Communities” (pp. 109–134), in Rik Scarce’s Creating Sustainable Communities (2015), a work of environmental sociology. It argues that stewardship scholarship has developed a rich account of agency and capacity but an underdeveloped account of burden, meaning who bears the financial, physical, legal, and opportunity costs of stewardship, and of benefit, meaning whom the resulting environmental improvement serves. Following a critical interpretive design, the review reads the chapter against four Kenyan cases sel</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Vulnerability and resilience of urban water systems: a global review through the DPSIR socio-ecological lens</title>
-      <link>https://doi.org/10.1080/1573062x.2026.2773488</link>
-      <guid>doi:10.1080/1573062x.2026.2773488</guid>
-      <description>Urban Water Journal — Urban water systems (UWS) experience rapid urbanisation, climate change, infrastructure decline, and fragmented governance, yet research on their vulnerability and resilience lacks integration across socio-economic, ecological, technical, and institutional dimensions. The Drivers–Pressures–State–Impacts–Responses (DPSIR) framework, informed by socio-ecological systems thinking, is applied to synthesise evidence on UWS vulnerability and resilience, focused on the Global South and informal systems. The review documents a shift from an engineering focus on vulnerability and resilience to a broade</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Ch3 - Water Extremes and Shared Risk: Hazards, Exposure, Vulnerability, and Responses in the Ganges Basin</title>
-      <link>https://doi.org/10.53055/icimod.1172</link>
-      <guid>doi:10.53055/icimod.1172</guid>
-      <description>Preprint / source unavailable — This chapter examines water-related hazards and shared risks across the Ganges Basin, from Himalayan headwaters to the Bay of Bengal delta. It explores how floods, glacial lake outburst floods, landslides, droughts, heatwaves, and coastal hazards interact with patterns of exposure and social vulnerability to create complex and interconnected risks. Using recent case studies from Nepal, India, and Bangladesh, the chapter highlights the growing influence of climate change, expanding infrastructure, and human settlement in hazard-prone areas. It emphasizes the need for multi-hazard early warning </description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Co-habitable watersheds: a programmatic principle for governing hydroclimatic extremes in a metacoupled Europe</title>
-      <link>https://doi.org/10.3389/frwa.2026.1968714</link>
-      <guid>doi:10.3389/frwa.2026.1968714</guid>
-      <description>Frontiers in Water — European water resilience policy is built for single hazards on stationary baselines, but hazards can no longer be treated as single, stationary, or local. Floods, droughts, and drought–flood whiplash sequences increasingly co-occur within and across basins, and basins themselves are metacoupled social-ecological systems that link internally, with their neighbors, and with distant basins through, e.g., long-distance water transfers, virtual water, supply chains, and atmospheric teleconnections. The European Water Resilience Strategy (EWRS), adopted in June 2025, is the most significant reposit</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Dynamics of epigenomic landscape in response to environmental cues: implications for growth, differentiation, and adaptation</title>
-      <link>https://doi.org/10.3389/fcell.2026.1924518</link>
-      <guid>doi:10.3389/fcell.2026.1924518</guid>
-      <description>Frontiers in Cell and Developmental Biology — Living organisms continuously encounter environmental fluctuations, including temperature extremes, variable nutrient availability, hypoxia, toxic exposures, and biotic challenges. Environmental variability shapes organismal development and performance through regulatory processes that connect external cues with genome function. Therefore integrative study linking environmental signals, cellular sensing and signal transduction, epigenomic reconfiguration, transcriptional responses, and adaptive phenotypes in plants and animals is the need of the hour. Temperature fluctuations, nutrient availab</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Advancing Resilience Operationalization in Urban Planning: A Systematic Review of Methodological Approaches, Applications, and Challenges</title>
-      <link>https://doi.org/10.3390/land15122400</link>
-      <guid>doi:10.3390/land15122400</guid>
-      <description>Land — The increasing exposure of cities to complex risks and uncertainties has intensified the need to translate urban resilience from concept into actionable planning practice, yet its operationalization within urban planning remains insufficiently understood and inconsistently applied. Following the PRISMA framework, this study systematically reviewed 71 empirical studies published between 2010 and 2025, examining methodological approaches, resilience applications, and key challenges in operationalization. The findings identify three main methodological families: (a) indicator-based assessment app</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -364,59 +469,10 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Integrated Local Strategies for Sustainable Soil Organic Matter Management in Sahelian Agroecosystems: A Review</title>
-      <link>https://doi.org/10.7759/s44497-026-00414-z</link>
-      <guid>doi:10.7759/s44497-026-00414-z</guid>
-      <description>Cureus Journal of Agriculture and Food Science — Tropical ferruginous soils throughout the Sahel are degraded, with low organic matter and erosion vulnerability, undermining agricultural productivity and food security. Although several Sahel-focused reviews have already addressed land degradation and restoration options more broadly, few have specifically synthesized the diversity of local Soil Organic Matter (SOM) management practices and linked them systematically to their observed effects on soil fertility and ecosystem functioning. We aim to review local SOM management practices in Sahelian agroecosystems, synthesizing typologies of SOM </description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Reframing net-zero transitions in the global south: sustainable consumption and production pathways beyond the green investment paradox</title>
-      <link>https://doi.org/10.1177/27538931261514723</link>
-      <guid>doi:10.1177/27538931261514723</guid>
-      <description>Journal of Tropical Futures Sustainable Business Governance &amp;amp Development — Net-zero ambitions coexist with persistent emissions, ecological degradation and inequality, particularly across diverse Global South countries facing constrained development and financial conditions. This article examines mechanisms underlying the green investment paradox and develops a sustainable consumption and production (SCP) framework for transformative pathways in the Global South. An integrative critical review synthesised interdisciplinary literature through structured searches, conceptual comparison and thematic analysis to identify mechanisms and transformative pathways across sect</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Extreme Heat, Urban Financial Resilience, and Rural Income: Evidence from 295 Chinese Cities</title>
-      <link>https://doi.org/10.21203/rs.3.rs-11656078/v1</link>
-      <guid>doi:10.21203/rs.3.rs-11656078/v1</guid>
-      <description>Research Square — Extreme heat is an increasingly important source of rural income risk in China, yet whether local financial systems can buffer its income consequences remains unclear. This paper examines the relationship between extreme heat and rural income across 295 Chinese prefecture-level cities from 2010 to 2024, and asks whether urban financial resilience moderates that relationship. We construct an entropy-weighted financial resilience index along three dimensions (resistance, recovery, and renewal) using 12 indicators, and estimate two-way fixed-effects models with city and year fixed effects. After </description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Integrating Resilience, Circular Economy, and Nature-Based Solutions in Urban Regeneration: Pathways Toward Low-Carbon and Climate-Adaptive European Cities</title>
-      <link>https://doi.org/10.3390/land15122387</link>
-      <guid>doi:10.3390/land15122387</guid>
-      <description>Land — Urban regeneration presents opportunities to address climate risks, resource-intensive development and socio-spatial inequalities. However, urban resilience, circular economy and nature-based solutions (NBSs) are often addressed through partially disconnected planning and policy approaches. This study develops an integrated conceptual framework for low-carbon and climate-adaptive European urban regeneration through a critical synthesis of interdisciplinary literature on sustainability, spatial planning and governance. The framework proposes a five-stage decision-making process encompassing pla</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Climate-Induced Disasters and Sustainable Peace: Institutional Capacity and Humanitarian Governance in India</title>
-      <link>https://doi.org/10.64388/ire1726551</link>
-      <guid>doi:10.64388/ire1726551</guid>
-      <description>Iconic Research and Engineering Journals — Climate-induced disasters are increasingly recognized as significant stressors for social stability and governance, yet their relationship with sustainable peace is often framed in deterministic or normative terms. This paper argues that disasters do not inherently produce either conflict or peace; rather, their long-term implications for sustainable peace are mediated by the quality of institutional capacity and humanitarian governance. Focusing on India, the study critically examines how state response mechanisms shape social trust, distributional outcomes, and post-disaster stability. The p</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Spatiotemporal malaria transmission dynamics under temperature-sensitive mosquito ecology: an age-structured reaction-diffusion model</title>
-      <link>https://doi.org/10.1038/s41598-026-81595-7</link>
-      <guid>doi:10.1038/s41598-026-81595-7</guid>
-      <description>Scientific Reports — We formulate and study a spatially explicit, age-structured malaria transmission model that couples human–mosquito interaction with spatial diffusion under homogeneous Neumann (no-flux) boundary conditions. The human population is divided into susceptible \(S_h\) , protected \(P_h\) , infected children under five \(I_c\) , infected older individuals \(I_y\) , and recovered \(R_h\) , while mosquitoes are partitioned into susceptible \(S_m\) and infected \(I_m\) . Temperature variability enters explicitly through the transmission probabilities and vector demographic rates \(b_1(T)\) , \(b_2(T)\)</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>From Climate Distress to Environmental Engagement: A mixed-methods study of the impacts of participatory media on supporting youth mental health, emotional resilience, and leadership for climate action</title>
-      <link>https://doi.org/10.21203/rs.3.rs-11816487/v1</link>
-      <guid>doi:10.21203/rs.3.rs-11816487/v1</guid>
-      <description>Research Square — Background. As climate crises and digital saturation escalate, adolescents are particularly vulnerable to the negative mental health impacts of environmental degradation. At the same time, their voices remain largely excluded from the research and policy-making processes that shape their environments. In response, we conducted a participatory intervention to understand the psychosocial dimensions of climate distress and to develop a youth-led framework for strengthening environmental engagement, leadership efficacy, and emotional resilience. Methods. Grounded in the youth participatory action </description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Shifting perspectives in pollutant prioritization: A three-dimensional framework integrating occupational risk, dilution demand, and global health burden</title>
-      <link>https://doi.org/10.1016/j.cscee.2026.101537</link>
-      <guid>doi:10.1016/j.cscee.2026.101537</guid>
-      <description>Case Studies in Chemical and Environmental Engineering — Wastewater treatment requires multidimensional assessment because pollutants that dominate one perspective may not dominate another, yet existing tools are applied independently. This study introduces the three-dimensional environmental health assessment framework (3D-EHAF), integrating probabilistic human health risk assessment, a risk-based grey water footprint (RB-GWF), and life-cycle impact assessment (LCIA) as complementary, non-aggregated dimensions. The framework was applied to a full-scale upflow anaerobic sludge blanket (UASB) reactor system using annual monitoring data for As, Cd, Cr</description>
+      <title>Haze-Induced Stress and Anxiety Among Public School Educators: An Islamic Educational Management Perspective</title>
+      <link>https://doi.org/10.34125/injies.v3i2.184</link>
+      <guid>doi:10.34125/injies.v3i2.184</guid>
+      <description>INJIES Journal of Islamic Education Studies — Recurring smoke haze episodes (kabut asap) pose acute physical hazards alongside psychological strain that can disrupt educators’ daily functioning and instructional focus. Grounded in an Islamic educational management perspective, safeguarding educator well-being during environmental disturbances is essential to sustaining pedagogical continuity and holistic mentorship. This exploratory descriptive study measured self-reported haze-related stress and anxiety indicators among school personnel and formulated strategic implications for educator well-being management. Ten participants—comprising </description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -438,62 +494,6 @@
       <link>https://doi.org/10.1038/s41598-026-83251-6</link>
       <guid>doi:10.1038/s41598-026-83251-6</guid>
       <description>Scientific Reports — Rapid urbanisation in developing countries is intensifying pressure on urban road safety. However, conventional crash analysis frameworks are constrained by planar spatial distortion, frequency-only risk estimation, static cross-sectional assumptions, and spatial stationarity constraints. To address these methodological limitations, this study proposes an integrated spatial-analytical framework to assess urban road safety dynamics. The methodology utilizes a five-year empirical dataset of 32,624 georeferenced accident records (2020–2024) sourced from the Khyber Pakhtunkhwa rescue 1122 Departme</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>RISCOS CLIMÁTICOS, GESTÃO E RESILIÊNCIA TERRITORIAL: PREPARAÇÃO DAS ESTRUTURAS SOCIAIS, URBANAS E RURAIS PARA ENFRENTAR AS MUDANÇAS CLIMÁTICAS E OS EVENTOS EXTREMOS: CLIMATE RISK, MANAGEMENT AND TERRITORIAL RESILIENCE: PREPARING SOCIAL, URBAN AND RURAL SYSTEMS TO FACE CLIMATE CHANGE AND EXTREME EVENTS</title>
-      <link>https://openalex.org/W7249055777</link>
-      <guid>https://openalex.org/W7249055777</guid>
-      <description>Revista Brasileira de Meio Ambiente &amp; Sustentabilidade — Climate change and natural climate variability increase the challenges of protecting populations, productive systems, and urban and rural infrastructure. In Southern Brazil, droughts, intense rainfall, floods, flash floods, hail, severe winds, convective storms, tornadoes, and mass movements may occur sequentially or in combination, affecting housing, health, mobility, energy, water supply, agriculture, and local economies. This paper examines territorial preparedness for these risks, focusing on the states of Santa Catarina, Paraná, and Rio Grande do Sul. Its technical references include the </description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>And why do you care? A discourse analysis on the EU’s motivations towards climate migration and displacement</title>
-      <link>https://doi.org/10.1016/j.geoforum.2026.104933</link>
-      <guid>doi:10.1016/j.geoforum.2026.104933</guid>
-      <description>Geoforum — The discourse on climate migration and displacement – situated within social, political, and academic debates – is fragmented, shaped by competing ideas and perspectives across empirical and theoretical dimensions. Human geography and related fields have engaged only limitedly with institutions, particularly multi-scalar entities like the European Union, and the governance challenges they face. Applying discursive institutionalism, this study analyses European Commission discourses on climate migration and displacement, examining the motivations articulated for engagement and how climate hazar</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Climate-resilient cities in Sub-Saharan Africa: synergistic UHI mitigation through cool pavements, green roofs, and biodiversity</title>
-      <link>https://doi.org/10.1038/s42949-026-00498-8</link>
-      <guid>doi:10.1038/s42949-026-00498-8</guid>
-      <description>npj Urban Sustainability — Urban heat islands (UHIs) increasingly threaten urban sustainability in Sub-Saharan Africa, where climate change interacts with rapid urbanization, socioeconomic inequality, and constrained governance capacity to create interconnected challenges characteristic of the urban polycrisis. This study investigates the combined potential of cool pavements, urban biodiversity, and green roofs to mitigate urban heat in Douala, Cameroon, while assessing their implications for climate equity and sustainable urban development. Landsat 8-9 imagery and ArcGIS Pro were used to examine spatial thermal pattern</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Neighborhood-level food insecurity and colorectal cancer incidence in Texas: a spatial ecological analysis</title>
-      <link>https://doi.org/10.1007/s10552-026-02285-3</link>
-      <guid>doi:10.1007/s10552-026-02285-3</guid>
-      <description>Cancer Causes &amp; Control — PURPOSE: Colorectal cancer (CRC) remains a leading cause of cancer morbidity and mortality in the USA. This study examined the association between census tract-level food insecurity and CRC incidence in Texas, while accounting for rural-urban classification and CRC screening prevalence. METHODS: We conducted a spatial ecological analysis of CRC incidence across 6,808 census tracts in Texas from 2017 to 2021. Tract-level CRC cases from the Texas Cancer Registry were linked with time-varying food insecurity estimates from Feeding America's Map the Meal Gap and rural and urban classifications bas</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Principles for Integrating Social Drivers and Exposure Assessment into Policy: A Review of Socio-economic Status, Social, Cultural and Mobility Capital, and Exposure to Environmental Pollutants in Europe</title>
-      <link>https://doi.org/10.5281/zenodo.24923876</link>
-      <guid>doi:10.5281/zenodo.24923876</guid>
-      <description>Zenodo (CERN European Organization for Nuclear Research) — Exposure to environmental pollutants is a major determinant of population health in Europe, yet environmental burdens and their health consequences are distributed unevenly across society. This review synthesises European evidence on the relationships between socio-economic status, social, cultural and mobility capital, and exposure to environmental pollutants, and derives principles for integrating social drivers and exposure assessment into policy. A structured review of the Scopus database identified 46 studies addressing socio-economic and spatial inequalities in exposure, time-activity an</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Early Life Conditions and Mobility Function Trajectories Among Chinese Middle-Aged and Older Adults: A Longitudinal Study From Life Course Perspective</title>
-      <link>https://doi.org/10.1177/01640275261516504</link>
-      <guid>doi:10.1177/01640275261516504</guid>
-      <description>Research on Aging — This study adopts a life course perspective to explore age-varying associations between early life conditions and later life mobility trajectories among Chinese middle-aged and older adults. We applied latent class trajectory modeling to 9,576 participants from the China Health and Retirement Longitudinal Study (2011-2018) and 2014 Life History Survey. Multinomial logistic regression and age-stratified analyses assessed these associations with early life conditions, adjusting for adulthood characteristics. Four trajectories emerged: "High Mobility and Remain Stable" (50.3%), "Moderate Mobility</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>The Persistence of Dowry in Rural Bangladesh: Structural Drivers and Social Realities</title>
-      <link>https://doi.org/10.1080/00472336.2026.2768979</link>
-      <guid>doi:10.1080/00472336.2026.2768979</guid>
-      <description>Journal of Contemporary Asia — This article explains why dowry persists and expands in rural Bangladesh despite legal reforms, rising girls’ education, and decades of development intervention. Drawing on ethnographic research in Santhia Upazila in rural northern Bangladesh, it argues that dowry is not merely a historical remnant, but an adaptive institution embedded in structural violence, political economy, kinship, and religion. Dowry is culturally legitimised as securing daughters’ protection and honour, while also functioning as economic capital for men’s employment and status mobility. Hypergamy, patrilocality, conserv</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Landscape as Recovery Infrastructure in Post-War Habitat Design by Architecture Students</title>
-      <link>https://doi.org/10.58830/ozgur.pub1668.c7310</link>
-      <guid>doi:10.58830/ozgur.pub1668.c7310</guid>
-      <description>Özgür Yayınları eBooks — Post-war reconstruction is commonly organised around shelter, infrastructure, water and sanitation, health services, mobility, and access. Although contemporary recovery frameworks increasingly recognise the interdependence of buildings, settlements, infrastructure, and public space, landscape is still often treated as a secondary component of reconstruction. This article examines an unexpected pattern that emerged in an online architectural design studio conducted with students at the Islamic University of Gaza. The studio project, HOME AFTER HOME: Regenerating the Palestinian Habitat from th</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
