@@ -5,7 +5,7 @@
     <description>New papers on wildfire smoke, mobility, environmental justice and GeoAI, curated from OpenAlex.</description>
     <link>https://openalex.org/</link>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 04:22:18 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 03:04:03 GMT</lastBuildDate>
     <item>
       <title>Time- and matrix-dependent redox–physicochemical responses of antibiotics in bulk-particle-depleted ambient PM 2. 5 extracts</title>
       <link>https://doi.org/10.1039/d6em00746e</link>
@@ -39,13 +39,6 @@
       <link>https://doi.org/10.32604/cmc.2026.088973</link>
       <guid>doi:10.32604/cmc.2026.088973</guid>
       <description>Computers, materials &amp; continua/Computers, materials &amp; continua (Print) — Fire threatens human life, property, and ecosystems, and recent years have seen frequent fire incidents worldwide. Video surveillance combined with deep learning has become a common strategy for fire and smoke detection. However, existing detectors often lose accuracy and robustness when targets are small, amorphous, or blurred against complex outdoor backgrounds. Here, it proposes lightweight backbone with attention mechanisms-context aware feature fusion (LBAM-CAFF), a robust outdoor fire and smoke detection network that integrates FasterNet, channel-prior convolutional attention, and contex</description>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>From Energy Poverty to Just Urban Transition: Mapping the Knowledge Evolution of Energy Justice and Social Resilience (2011–2026)</title>
-      <link>https://doi.org/10.32604/ee.2026.085545</link>
-      <guid>doi:10.32604/ee.2026.085545</guid>
-      <description>Energy Engineering — Rapid urbanization, climate change, and the accelerating energy transition are reshaping urban governance while exacerbating inequalities in energy access, vulnerability, and resilience. To address the increasing fragmentation of academic research in the fields of energy poverty, energy justice, and social resilience, this study employs bibliometric analysis and knowledge graph methods to analyze 403 articles from the Web of Science database between 2011 and 2026, systematically tracing the development of this interdisciplinary field. The study uses the CiteSpace visualization tool to examine </description>
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -84,27 +77,6 @@
       <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>DELINEATION OF AGRICULTURAL FIELD BOUNDARIES USING MACHINE LEARNING: BASED ON THE CASE OF THE ZHETYSAI DISTRICT, KAZAKHSTAN</title>
-      <link>https://doi.org/10.30892/gtg.68448-1929</link>
-      <guid>doi:10.30892/gtg.68448-1929</guid>
-      <description>GeoJournal of Tourism and Geosites — Accurate delineation of agricultural field boundaries is essential for agro-production monitoring, irrigation management, and sustainable land use planning. Manual digitization is labour-intensive and poorly scalable, while conventional segmentation algorithms are sensitive to spectral heterogeneity and weak inter-field contrast. The Zhetysai district of southern Kazakhstan – where approximately 45-50% of irrigated farmland exhibits salinization – exemplifies the urgent demand for automated field mapping. This study evaluates the Meta AI Segment Anything Model (SAM) with Low-Rank Adaptation (L</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>MORE MONUMENTS, MORE TOURISTS? EXAMINING HERITAGE-TOURISM RELATIONSHIPS ACROSS ROMANIAN COUNTIES</title>
-      <link>https://doi.org/10.30892/gtg.68457-1938</link>
-      <guid>doi:10.30892/gtg.68457-1938</guid>
-      <description>GeoJournal of Tourism and Geosites — Cultural heritage is an important territorial resource for tourism development, yet the relationship between the distribution of listed heritage assets and tourism activity remains insufficiently understood. This study examines the geographical relationships between listed cultural heritage and tourism in Romania, focusing on territorial disparities and long-term changes. The analysis covers all 41 Romanian counties and the Municipality of Bucharest, combining 30,147 entries from the 2015 List of Historic Monuments with tourism statistics for 2001-2025. The methodological framework integrates </description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>The EGSAct Project – Towards a white paper on geodetic surveying in Europe</title>
-      <link>https://openalex.org/W7204411194</link>
-      <guid>https://openalex.org/W7204411194</guid>
-      <description>UWE Research Repository (UWE Bristol) — The European Geodetic Surveyors Act (EGSAct) is a strategic initiative led by the Council of European Geodetic Surveyors (CLGE) aimed at producing a solid basis to support European regulations that promote trust in geodetic surveying. This project seeks to bridge the gap between professional practice, academic research, and policy development by systematically documenting the role of geodetic surveying in contemporary European society. Surveying underpins critical domains such as property rights, spatial planning, environmental governance, and digital infrastructure. Despite its foundational r</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Decarbonization Part 2: Monitoring particulate pollutants and PPPs in Morelos, Mexico</title>
       <link>https://doi.org/10.35429/jea.2026.13.34.3.1.11</link>
       <guid>doi:10.35429/jea.2026.13.34.3.1.11</guid>
@@ -115,14 +87,14 @@
       <title>Strengthening Indonesia’s Maritime Defence: Smuggling Vulnerabilities in the Dynamics of Lobster Seed Governance</title>
       <link>https://doi.org/10.31629/jmps.v3i3.8819</link>
       <guid>doi:10.31629/jmps.v3i3.8819</guid>
-      <description>Journal of Maritime Policy Science. — Illegal trade in lobster pueruli (Benih Bening Lobster, BBL) presents interconnected challenges for fisheries governance, coastal livelihoods, and Indonesia’s maritime defense. This study examines how changes in BBL utilization policies, legal market access, and commodity traceability create potential vulnerabilities that may be exploited by smuggling networks. Using a descriptive qualitative approach, the research analyzes regulations, administrative records, scientific publications, and official enforcement disclosures from 2015 to 2026. Sukabumi is examined as an upstream production and gov</description>
+      <description>Journal of Maritime Policy Science — Illegal trade in lobster pueruli (Benih Bening Lobster, BBL) presents interconnected challenges for fisheries governance, coastal livelihoods, and Indonesia’s maritime defense. This study examines how changes in BBL utilization policies, legal market access, and commodity traceability create potential vulnerabilities that may be exploited by smuggling networks. Using a descriptive qualitative approach, the research analyzes regulations, administrative records, scientific publications, and official enforcement disclosures from 2015 to 2026. Sukabumi is examined as an upstream production and gov</description>
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>From Maritime Picture to Customs Risk Picture: Strengthening Indonesian Customs through Maritime Domain Awareness</title>
       <link>https://doi.org/10.31629/jmps.v3i3.8736</link>
       <guid>doi:10.31629/jmps.v3i3.8736</guid>
-      <description>Journal of Maritime Policy Science. — Indonesia’s customs administration operates at the intersection of maritime mobility, trade facilitation, border protection, and revenue assurance, yet its risk systems are still primarily organized around declarations, manifests, entities, and transactions rather than the wider maritime operating picture. This article develops a conceptual model for transforming Maritime Domain Awareness into a Customs Risk Picture that can support earlier, more contextual, and more explainable targeting of vessels, voyages, cargoes, and commercial actors. The study applies a structured integrative review of </description>
+      <description>Journal of Maritime Policy Science — Indonesia’s customs administration operates at the intersection of maritime mobility, trade facilitation, border protection, and revenue assurance, yet its risk systems are still primarily organized around declarations, manifests, entities, and transactions rather than the wider maritime operating picture. This article develops a conceptual model for transforming Maritime Domain Awareness into a Customs Risk Picture that can support earlier, more contextual, and more explainable targeting of vessels, voyages, cargoes, and commercial actors. The study applies a structured integrative review of </description>
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -133,18 +105,11 @@
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Between emergency and reconstruction: Territorial impacts and climate adaptation challenges after hurricane John in Guerrero</title>
-      <link>https://doi.org/10.35429/h.2026.4.16.35</link>
-      <guid>doi:10.35429/h.2026.4.16.35</guid>
-      <description>ECORFAN eBooks — This chapter analyses the territorial, human, and socioeconomic impacts caused by Hurricane John (2024) in the state of Guerrero, with a particular focus on the municipalities of Acapulco and Coyuca de Benítez, within a context of increasing intensity and frequency of extreme hydrometeorological events. Using a territorial and comparative approach, the chapter examines the meteorological characteristics of the event, patterns of differentiated impacts, and the structural vulnerability conditions that shaped the magnitude of damage. The findings show that although Hurricane John exhibited lower</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>PROTECTION OF FAMILIES AFFECTED BY THE MOUNT SEMERU ERUPTION: A DISASTER FIQH PERSPECTIVE ON THE MDMC LUMAJANG RESPONSE</title>
-      <link>https://doi.org/10.22373/al-ijtimaiyyah.v12i2.36334</link>
-      <guid>doi:10.22373/al-ijtimaiyyah.v12i2.36334</guid>
-      <description>Jurnal Al-Ijtimaiyyah — The 2021 eruption of Mount Semeru not only destroyed homes but also severed the social and economic networks of thousands of families in Lumajang Regency, demanding a disaster response grounded in Islamic normative principles alongside technical capacity. Muhammadiyah, through the Himpunan Putusan Tarjih (HPT), has formulated Disaster Fiqh as an ethical framework to safeguard the rights of disaster victims, yet studies examining how far humanitarian organizations’ field practices align with this framework at the family level remain scarce. This study analyzes the forms of family protection pro</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Desplazamiento y movilidad climática, género y negociación territorial: escenarios de justicia socioecológica en La Guajira colombiana</title>
+      <link>https://doi.org/10.18800/debatesensociologia.202602.001</link>
+      <guid>doi:10.18800/debatesensociologia.202602.001</guid>
+      <description>Debates en Sociología — This study examines how displacements and mobilities linked to the climate crisis generate spaces of conflict, negotiation and agency for women in Colombian Guajira, and the conditions that may steer territorial trajectories toward socio-ecological justice. From feminist political ecology and an intersectional perspective, it analyses the interaction between climate crisis, gender, displacement, extractivism and energy transition, identifying conditions for permanence, adaptive mobility or Wayúu reterritorialization through qualitative and prospective analysis, multiscalar actor mapping and fi</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Outdoor Air and Health: An Integrated Assessment of Air Pollution, Population Health and Environmental Risk Perception within the PNC ATLANTE Project. The Palermo Case Study</title>
@@ -161,6 +126,48 @@
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>GeoAI for Africa: A Systematic Survey of Data Gaps, Methods, and the Path Toward Inclusive Geospatial Intelligence</title>
+      <link>https://doi.org/10.31223/x5r82r</link>
+      <guid>doi:10.31223/x5r82r</guid>
+      <description>EarthArXiv (California Digital Library) — Geospatial Artificial Intelligence (GeoAI) combines Earth observation, machine learning and scalable computing to analyze spatial data at scale, but its development in Africa is constrained by data scarcity, geographic bias and uneven access to infrastructure. Following PRISMA 2020 guidelines, we systematically reviewed 138 publications on GeoAI in Africa appearing between 2016 and May 2026, across agriculture, urban development, climate and environment, disaster response and public health. Agriculture (31.2%) and urban development (27.5%) dominate, reflecting food security and rapid urban gro</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Beyond the Poacher Narrative: Green Criminology, Conservation Power, and Wildlife Trafficking in the Sundarbans Bangladesh</title>
+      <link>https://doi.org/10.21203/rs.3.rs-11748065/v1</link>
+      <guid>doi:10.21203/rs.3.rs-11748065/v1</guid>
+      <description>Research Square — Green criminology has shifted attention from the poacher to the institutional arrangements that define, permit, and punish environmental harm, yet quantitative evidence on how conservation authority is distributed across different categories of offenders remains scarce, particularly in the context of South Asian mangrove landscapes. This study examines wildlife trafficking and conservation enforcement in the Sundarbans of southwestern Bangladesh through an incident-level analysis of 100 recorded trafficking and enforcement cases drawn from Bagerhat, Satkhira, and Khulna districts. Each inciden</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>When knowledge cannot authorise action: Epistemic exclusion in flood governance in Piura, Peru</title>
+      <link>https://doi.org/10.1016/j.geoforum.2026.104932</link>
+      <guid>doi:10.1016/j.geoforum.2026.104932</guid>
+      <description>Geoforum — Flood risk governance increasingly relies on technical forecasting, probabilistic modelling and expert-led early warning systems. While these arrangements are intended to improve preparedness and accountability, they also establish the evidentiary formats and procedural thresholds through which environmental knowledge acquires institutional force. Drawing on ethnographic research in Peru’s lower Piura valley, this paper examines how vernacular hydrological reasoning guides local action while remaining unable to authorise formal intervention. Residents living along the Piura River anticipate fl</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Network analysis of climate, air pollution, and cataract surgical volume using fuzzy cognitive maps</title>
+      <link>https://doi.org/10.3389/fpubh.2026.1931978</link>
+      <guid>doi:10.3389/fpubh.2026.1931978</guid>
+      <description>Frontiers in Public Health — Background The growing need for senile cataract surgery increasingly outpaces ophthalmic medical resources. Although cataract surgery is generally scheduled electively, short-term adverse environmental conditions may create logistical and accessibility barriers for older patients and contribute to fluctuations in the number of procedures performed. This study uses a data-driven network modeling approach to characterize how environmental factors are associated with executed daily cataract surgical volume, providing a macroscopic reference for capacity management. Methods We analyzed 14,086 elec</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Extreme cold, tropical cyclones, and compound die-offs in a coastal sentinel species: a 50-year spatiotemporal analysis of Florida manatee mortality</title>
+      <link>https://doi.org/10.21203/rs.3.rs-11913111/v1</link>
+      <guid>doi:10.21203/rs.3.rs-11913111/v1</guid>
+      <description>Research Square — Background Extreme weather harms wildlife, yet its effects on animals are rarely investigated with the same rigorous attribution methods applied to human excess mortality studies. The Florida manatee (Trichechus manatus latirostris) is a cold-intolerant herbivore central to the seagrass estuaries it shares with coastal communities. It meets the same cold, harmful algal blooms, and storms as people, with greater exposure and fewer defenses, making it a One Health sentinel. We asked how much manatee mortality is attributable to extreme cold and to tropical cyclones, and where cause-specific risk</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Informing Monitoring Strategies for Summertime Ozone and PM 2.5 using TEMPO HCHO</title>
+      <link>https://doi.org/10.1029/2026gl125528</link>
+      <guid>doi:10.1029/2026gl125528</guid>
+      <description>Geophysical Research Letters — Formaldehyde (HCHO) can be a valuable indicator of photochemical activity because it is a key intermediate in atmospheric hydrocarbon oxidation and has documented correlations with surface ozone and organic aerosol. Building on prior airborne studies of this relationship, high‐precision HCHO column measurements from the Tropospheric Emissions: Monitoring of Pollution (TEMPO) geostationary satellite offer unique opportunities for satellite‐driven air quality assessment. We compare TEMPO HCHO columns with surface O 3 and PM 2.5 monitors across five major US cities: New York, Houston, Los Angeles</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Application of the Dynamic Efficiency Coefficient for the Scientific Analysis of Fires in Road Tunnels</title>
       <link>https://doi.org/10.36682/sss_2026_6</link>
       <guid>doi:10.36682/sss_2026_6</guid>
@@ -172,6 +179,20 @@
       <link>https://doi.org/10.1021/ehp.6c00717</link>
       <guid>doi:10.1021/ehp.6c00717</guid>
       <description>Environmental Health Perspectives — The January 2025 Los Angeles (LA) fires forced evacuations and degraded air quality, with potential impacts on acute healthcare utilization. We aimed to determine whether wildfire smoke exposure or evacuation changed rates of acute emergency department (ED) or inpatient healthcare utilization for multiple health end points following the LA fires. This cohort study spanned November to January 2022–2025, used electronic health record data, and included Kaiser Permanente Southern California (KPSC) members of all ages who met continuous enrollment criteria with available residential address data. </description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Development of a Real-Time IoT Framework for Early Household Hazard Detection and Autonomous Emergency Response Using Edge-Based Hybrid Decision Fusion</title>
+      <link>https://doi.org/10.37815/rte.v38n2.1508</link>
+      <guid>doi:10.37815/rte.v38n2.1508</guid>
+      <description>Revista Tecnológica - ESPOL — Gas leaks, fires, and overheating are household hazards that threaten lives and property, but current IoT-based safety systems are mostly passive, alert-based, and cloud-connected, leading to delayed responses, false alarms, and vulnerability to network outages. This paper presents a real-time IoT system that combines environmental sensors (gas, flame, smoke, temperature, motion) with an edge computing device (ESP32) running a new Hybrid Hazard Detection and Autonomous Response Algorithm (HHDARA). The proposed hybrid method uses weighted decision fusion, temporal persistence filtering, and a s</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Underground Space Environment and Energy: A Systematic Review Towards Healthy, Comfortable, and Low-Carbon Development</title>
+      <link>https://doi.org/10.3390/buildings16244933</link>
+      <guid>doi:10.3390/buildings16244933</guid>
+      <description>Buildings — The rapid expansion of underground spaces, driven by global urbanization and sustainable development goals, has transformed them from ancillary facilities into critical assets for transportation, commerce, and large-scale energy storage. This systematic literature review, conducted and reported in accordance with the PRISMA 2020 protocol, examines peer-reviewed publications from 2015 to 2026. A structured search of Web of Science and ScienceDirect yielded 112 and 197 candidate records, respectively; after two-stage screening (automated database screening followed by manual review) and duplicat</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -189,10 +210,52 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Transportation equity, natural hazards, and disasters: a scoping review</title>
+      <link>https://doi.org/10.1080/01441647.2026.2772497</link>
+      <guid>doi:10.1080/01441647.2026.2772497</guid>
+      <description>Transport Reviews — As climate-related hazards intensify, transportation systems play a central role in shaping who is exposed to risk, who can respond, and how mobility and access change after disruption. This scoping review synthesises 88 studies to assess how equity and justice are conceptualised, what outcomes are measured, what mechanisms are identified to explain inequities, and where findings agree or disagree across hazards and disaster phases. Most studies examined equity through population-based comparisons (57 of 88), while only 13 explicitly applied an equity or justice framework. The literature docum</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Power Outages and Home Mechanical Ventilation: A Narrative Review of Clinical Vulnerability and Health System Disaster Preparedness</title>
+      <link>https://doi.org/10.7759/cureus.121001</link>
+      <guid>doi:10.7759/cureus.121001</guid>
+      <description>Cureus — Home mechanical ventilation (HMV), including noninvasive ventilation (NIV) and tracheostomy positive-pressure ventilation (TPPV), supports patients with chronic respiratory failure, particularly those with neuromuscular diseases. Power outages and natural disasters can disrupt not only ventilator operation but also airway suction, secretion management, communication, transportation, and access to health care. This narrative review critically synthesized evidence from observational studies, disaster reports, caregiver surveys, intervention studies, and clinical guidelines to examine clinical vu</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Compact High-Generativity Archival Seeds for Re-Expanding Relational Spacetimes: Unifying Generative Grammars and Dynamical-Substantive Carriers</title>
+      <link>https://doi.org/10.17613/cnwpv-66b04</link>
+      <guid>doi:10.17613/cnwpv-66b04</guid>
+      <description>Zenodo (CERN European Organization for Nuclear Research) — Contemporary scientific repositories, municipal observatories, and cultural heritage institutions face an acute structural paradox of memory: storage capacity expands exponentially while the living capacity to regenerate functional socio-ecological, urban, and epistemic systems under shifted historical conditions steadily erodes. Conventional archival engineering equates preservation with accumulating high-volume static snapshots, verbatim event dumps, and frozen museum facades. When climate phases drift, demographic cohorts turn over, urban rents shift, or technological substrates mutate, mas</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Aligning the concerns of community members, environmental data, and policy for local climate action</title>
+      <link>https://doi.org/10.1088/2752-5309/aecd13</link>
+      <guid>doi:10.1088/2752-5309/aecd13</guid>
+      <description>Environmental Research Health — Communities across the United States (and globally) are contemplating large-scale transitions to address pollution that negatively impacts human health (e.g., particulate matter) or contributes to climate change (e.g., carbon dioxide). These transitions are also opportunities for local municipalities to design systems that simultaneously protect public health and address public concerns about their environments – if such concerns can make it onto policymakers’ agendas. Literature indicates that not all residents’ voices, especially those in low-income and (historically) disadvantaged communiti</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Spatial modelling of flood susceptibility using geomatics and socio environmental indicators in the Federal Capital Territory of Nigeria</title>
       <link>https://doi.org/10.1007/s44274-026-01214-0</link>
       <guid>doi:10.1007/s44274-026-01214-0</guid>
       <description>Discover Environment — The rapid transformation of landscapes and changing meteorological patterns have significantly increased hydrological hazards in Sub-Saharan African urban centres. This study presents a detailed spatial multi-criteria assessment of flood susceptibility in Nigeria’s Federal Capital Territory (FCT) by integrating advanced geomatics with empirical ground-truth data. Five biophysical and anthropogenic factors, Land Use/Land Cover (LULC), Mean Rainfall, Slope Gradient, Drainage Density, and Digital Elevation, were synthesised using multi-sensor satellite imagery and an Analytical Hierarchy Process </description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>A SOCIO-ECONOMIC ASSESSMENT OF DOMESTIC LABOR MOBILITY AND REMITTANCE FLOWS IN INDIA ACROSS PERIODIC CONFLICT WAVES (2000–2026)</title>
+      <link>https://doi.org/10.5281/zenodo.25045428</link>
+      <guid>doi:10.5281/zenodo.25045428</guid>
+      <description>Zenodo (CERN European Organization for Nuclear Research) — In India, internal migration occurs on a huge scale. During 2000 – 2026, India has seen major shifts related to ethno-religious and political conflicts. Hence, this study assesses the structural and behavioral shifts in internal labor migration and household remittance systems in India. Focusing only on classic migration paradigms that prioritize regional wage differentials as the sole driver of demographic shifts, this article attempts to analyze regional conflict cycles as macroeconomic forces. For this, the author uses a mixed-methods empirical framework to combine macro-level datasets from</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>From global sustainability benchmarks to local urban forest governance: A comparative SDG-based analysis applied to Lisbon</title>
+      <link>https://doi.org/10.1016/j.cities.2026.107886</link>
+      <guid>doi:10.1016/j.cities.2026.107886</guid>
+      <description>Cities — Cities play a central role in advancing global sustainability agendas, yet their strategic approaches, governance capacities and implementation pathways vary significantly. This study examines how 30 cities ranked highly on the Planet pillar of the Arcadis Sustainable Cities Index operationalise sustainability strategies, with the aim of identifying urban forest and green infrastructure governance practices that may be transferable to Lisbon. The study combines a Systematic Literature Review (SLR) with a Systematic Document Analysis (SDA) of municipal strategies, plans and official reports. Ur</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -217,45 +280,24 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>The Indus - Source to Sea: A Basin Assessment of Water, Its Use, and Risk in a Changing Climate</title>
-      <link>https://doi.org/10.53055/icimod.1155</link>
-      <guid>doi:10.53055/icimod.1155</guid>
-      <description>Preprint / source unavailable — This comprehensive basin assessment examines the Indus River system from its glacier- and snow-fed headwaters in the Hindu Kush Himalaya to the Indus Delta and Arabian Sea. Bringing together expertise from across the basin's riparian countries, the report evaluates the interconnected challenges of climate change, cryosphere change, water availability, disaster risk, groundwater depletion, ecosystem degradation, and water governance. Using a source-to-sea perspective and the Source–Flow–Use–Risk–Response (SFURR) framework, it provides a shared evidence base and practical pathways for strengthen</description>
+      <title>Detection of Coccidioides spp. on air filters installed on residential evaporative cooler intakes in the southern San Joaquin Valley, California</title>
+      <link>https://doi.org/10.64898/2026.12.07.772090</link>
+      <guid>doi:10.64898/2026.12.07.772090</guid>
+      <description>bioRxiv (Cold Spring Harbor Laboratory) — Ambient air in the San Joaquin Valley (SJV), California, frequently exhibits high levels of a range of hazards, including criteria air pollutants, wildfire smoke, dust, and airborne pathogens. Residents who draw outdoor air through evaporative coolers to cool their homes may be at increased risk of exposure to ambient airborne hazards, including the fungal pathogen Coccidioides immitis, which is endemic to the region and causes coccidioidomycosis when inhaled. DNA was extracted from supplemental air filters installed on evaporative cooler intakes (average runtime of 514 hours; SD: 395 hours) a</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>From farm to planet: coevolution of farmer decision-making and biophysical dynamics in the InSEEDS World–Earth model</title>
-      <link>https://doi.org/10.5194/esd-17-1949-2026</link>
-      <guid>doi:10.5194/esd-17-1949-2026</guid>
-      <description>Earth System Dynamics — Industrialised agricultural systems have contributed to the breach of multiple planetary boundaries, while at the same time becoming increasingly vulnerable to environmental pressures like climate change. Approaches such as regenerative agriculture offer promising alternatives, yet their large-scale adoption depends on complex interactions between social, ecological, and socio-cultural processes that remain challenging to represent jointly in models. Here, we present the InSEEDS (Integrated Social-Ecological rEsilient lanD Systems) model, a theory-informed, process-based model designed to expl</description>
+      <title>SURAKSHIT MARG: A SUSTAINABLE AND TRANSFORMATIVE FRAMEWORK FOR ENHANCED NIGHT – TIME ROAD SAFETY IN INDIA</title>
+      <link>https://doi.org/10.5281/zenodo.25050940</link>
+      <guid>doi:10.5281/zenodo.25050940</guid>
+      <description>Zenodo (CERN European Organization for Nuclear Research) — India's road-safety challenge extends beyond driver behaviour and vehicle technology to the fundamental issueof maintaining safe and visible road guidance during night-time and low-visibility conditions. Inadequateillumination, adverse weather, wet road surfaces and reduced visibility can significantly affect the ability ofdrivers to identify road boundaries, curves and critical roadway geometry. This paper presents Surakshit Marg:a sustainable and transformative framework for enhanced night-time road safety in india, an innovativeframework designed to strengthen conventional road delineation </description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>A spatially explicit GIS framework for urban fire susceptibility assessment using exposure–vulnerability modeling: The case of Kumanovo</title>
-      <link>https://doi.org/10.3897/jbgs.e185248</link>
-      <guid>doi:10.3897/jbgs.e185248</guid>
-      <description>Journal of the Bulgarian Geographical Society — Urban fires represent complex spatial phenomena shaped by interactions among built-environment characteristics, population distribution, and emergency-response accessibility. Understanding these spatial interactions is increasingly important for supporting urban planning and evidence-based disaster management. This study proposes a GIS-based multi-scale framework for urban fire susceptibility assessment by integrating exposure and vulnerability indicators within a spatially explicit modeling environment. Fire exposure is represented through historical fire incidents, population distribution, b</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Compound Climatic Hazards: A Systematic Analysis of Flood-Linked Disasters in India</title>
-      <link>https://doi.org/10.53941/jhrr.2026.100032</link>
-      <guid>doi:10.53941/jhrr.2026.100032</guid>
-      <description>Journal of Hazards Risk and Resilience — India’s deteriorating flood disasters highlight how compound crises are emerging, where multiple, cascading, and interrelated hazards exacerbate the existing socio-economic and ecological vulnerabilities. This work undertakes a Critical Systematic Literature Review (CSLR) of studies related to compound flood-linked disasters in India between 2000 and 2024, and it adopts a modified PRISMA protocol as a tool to facilitate both methodological transparency and critical depth. Seventy-four peer-reviewed studies indexed in Scopus and Web of Science were coded and analyzed thematically using a system</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capturing reader-specific annotation biases in ordinal classification: a controlled simulation study</title>
-      <link>https://doi.org/10.1088/1361-6560/aec40c</link>
-      <guid>doi:10.1088/1361-6560/aec40c</guid>
-      <description>Physics in Medicine and Biology — Objective. Inter-reader variability remains a major challenge in medical image classification, particularly for tasks involving ordinal labels, due to subjective interpretation and institutional biases. While deep learning is widely used to automate and standardize such classification tasks, including breast density assessment, handling reader-dependent annotation behavior remains an open problem. This study introduces a controlled setting to assess the extent to which such a variability can be captured by a reader-adaptive model.Approach.This work builds on ReaderAdaptNet, a recently proposed</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Multi-Hazard Risks, Vulnerability, and Resilience</title>
-      <link>https://doi.org/10.53055/icimod.1165</link>
-      <guid>doi:10.53055/icimod.1165</guid>
-      <description>Preprint / source unavailable — This chapter assesses the diverse hazards facing the YBJ Basin, including floods, riverbank erosion, glacial lake outburst floods (GLOFs), landslides, earthquakes, droughts, and heat extremes. It explores how exposure and vulnerability vary across communities and landscapes and highlights the growing risks posed by climate change and infrastructure development. The chapter emphasizes multi-hazard risk management, anticipatory action, inclusive governance, and resilience-building strategies across the basin.</description>
+      <title>Relational Generative Event-Spacetime Archives for Evolutionary Policy Optimization: History-Driven Semantics and Discrete-to-Field Bridging</title>
+      <link>https://doi.org/10.17613/9g744-7xp57</link>
+      <guid>doi:10.17613/9g744-7xp57</guid>
+      <description>Zenodo (CERN European Organization for Nuclear Research) — Evolutionary policy optimization in socio-ecological and urban governance routinely relies on flat state-action-reward-next-state replay buffers or mutable administrative tables that discard historical lineage, contextual scope, dissent records, and multi-scale relational structure. Such flat storage architectures induce systematic manifestational aliasing: identical cross-sectional indicators conceal opposite dynamical trajectories, such as post-crisis craft recovery versus slow structural hollowing, collapsing credit assignment and locking adaptive optimizers onto destructive interventions. </description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -343,24 +385,10 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Health-system adaptation strategies for maternal and child health under climate stress in Africa: a systematic review</title>
-      <link>https://doi.org/10.3389/fgwh.2026.1976060</link>
-      <guid>doi:10.3389/fgwh.2026.1976060</guid>
-      <description>Frontiers in Global Women s Health — Climate change is increasingly recognised as an important influence on maternal and child health outcomes in Africa, where health systems face compounding stressors from floods, droughts, heatwaves, and shifting disease burdens. This systematic review examines adaptation strategies within African health systems to safeguard maternal and child health under climate stress. An initial search yielded 1,367 records from 2010 to 2026, distributed across Scopus (673), Google Scholar (256), and Web of Science (438). Of these, 33 studies met the criteria and were included. Of these, 14 examined adaptat</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Transforming sustainable agriculture through digital soil mapping and artificial intelligence</title>
-      <link>https://doi.org/10.14719/pst.16758</link>
-      <guid>doi:10.14719/pst.16758</guid>
-      <description>Plant Science Today — Digital soil mapping (DSM) and artificial intelligence (AI) are two innovative methodologies that can be applied for efficient soil evaluation, soil management and sustainable agricultural practices. This literature review considers recent developments in the field of DSM and AI and their joint application to soil characterisation and monitoring. Major DSM data sources such as remote sensing, geographic information system (GIS), digital elevation models (DEMs), proximal soil sensing, climate data and environmental factors are considered in relation to soil property prediction. Applications of </description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Who Carries the Load? Community Stewardship, Environmental Justice, and Institutional Responsibility from the Hudson River to Kenya</title>
-      <link>https://doi.org/10.37284/eajenr.9.4.6522</link>
-      <guid>doi:10.37284/eajenr.9.4.6522</guid>
-      <description>East African Journal of Environment and Natural Resources — This article is a critical review and conceptual extension of Chapter 5, “Remaking Communities” (pp. 109–134), in Rik Scarce’s Creating Sustainable Communities (2015), a work of environmental sociology. It argues that stewardship scholarship has developed a rich account of agency and capacity but an underdeveloped account of burden, meaning who bears the financial, physical, legal, and opportunity costs of stewardship, and of benefit, meaning whom the resulting environmental improvement serves. Following a critical interpretive design, the review reads the chapter against four Kenyan cases sel</description>
+      <title>A spatiotemporal detection framework for hurricane mobility using connected vehicle data, points of interest, and H3 indexing</title>
+      <link>https://doi.org/10.1016/j.trt.2026.100044</link>
+      <guid>doi:10.1016/j.trt.2026.100044</guid>
+      <description>Transportation Research Today — Understanding how travel changes during hurricanes is important for evacuation planning and emergency response. Many mobility studies rely on qualitative descriptions or data intensive machine learning, which are difficult to apply when few storm events are available. This study quantifies hurricane related mobility changes using about 280,000 Connected Vehicle (CV) trips from Hillsborough, Orange, and Bay Counties, Florida, over a unified September 27–30, 2022 window covering Hurricane Ian's approach, landfall, and recovery. Trip endpoints were matched to eight Point of Interest categories fr</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -467,34 +495,6 @@
       <guid>doi:10.3390/su182412553</guid>
       <description>Sustainability — As coastal nuclear power plant (NPP) siting expands in archipelago environments, existing district-level shelter evaluations fail to resolve building shielding heterogeneity, cross-island evacuation constraints, and phase-dependent shifts in shelter functions. This study develops a building-level multi-attribute decision-making framework for the planned Jin-Qi-Men NPP (Zhejiang, China). Eighteen candidate buildings across three towns are evaluated against five criteria—Distance to NPP, Shelter Capacity Value, Wind Direction Risk, Building Shielding Effectiveness, and Evacuation Travel Time inc</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Haze-Induced Stress and Anxiety Among Public School Educators: An Islamic Educational Management Perspective</title>
-      <link>https://doi.org/10.34125/injies.v3i2.184</link>
-      <guid>doi:10.34125/injies.v3i2.184</guid>
-      <description>INJIES Journal of Islamic Education Studies — Recurring smoke haze episodes (kabut asap) pose acute physical hazards alongside psychological strain that can disrupt educators’ daily functioning and instructional focus. Grounded in an Islamic educational management perspective, safeguarding educator well-being during environmental disturbances is essential to sustaining pedagogical continuity and holistic mentorship. This exploratory descriptive study measured self-reported haze-related stress and anxiety indicators among school personnel and formulated strategic implications for educator well-being management. Ten participants—comprising </description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Spatial and distributional impacts of Low Emission Zones using a dynamic transport simulator</title>
-      <link>https://doi.org/10.1016/j.tranpol.2026.104589</link>
-      <guid>doi:10.1016/j.tranpol.2026.104589</guid>
-      <description>Transport Policy — Low Emission Zones (LEZs) are widely implemented in European cities to improve air quality by restricting access for the most polluting vehicles. However, their effects on air quality, travel behavior, road congestion, and social inequalities often remain difficult to predict due to the interdependence of travelers’ decisions. This paper evaluates the LEZ implemented in the Greater Paris area using METROPOLIS2, a dynamic agent-based transport simulator. METROPOLIS2 models equilibrium travel decisions – mode, departure time and route choice – across large-scale road networks for millions of age</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Transforming Human Settlements for Environment, Sustainability, Health, Climate Resilience, and Equity in the 21st Century: A Social-Ecological-Infrastructural-Urban Systems Science</title>
-      <link>https://doi.org/10.1021/acs.est.6c10317</link>
-      <guid>doi:10.1021/acs.est.6c10317</guid>
-      <description>Environmental Science &amp; Technology — The world's sustainable development goals include advancing resource sustainability within planetary boundaries, human health, greenhouse gas (GHG) mitigation, climate resilience, and social equity. A new interdisciplinary social-ecological-infrastructural-urban system (SEIUS) science has emerged that views human settlements and associated physical provisioning systems as a singular action arena that can simultaneously advance these multiple goals. The key provision systems that supply energy, mobility, water, food, shelter (built materials), and waste management services are dominant drivers </description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Multiscale network-constrained spatial modeling and analysis for urban road safety dynamics</title>
-      <link>https://doi.org/10.1038/s41598-026-83251-6</link>
-      <guid>doi:10.1038/s41598-026-83251-6</guid>
-      <description>Scientific Reports — Rapid urbanisation in developing countries is intensifying pressure on urban road safety. However, conventional crash analysis frameworks are constrained by planar spatial distortion, frequency-only risk estimation, static cross-sectional assumptions, and spatial stationarity constraints. To address these methodological limitations, this study proposes an integrated spatial-analytical framework to assess urban road safety dynamics. The methodology utilizes a five-year empirical dataset of 32,624 georeferenced accident records (2020–2024) sourced from the Khyber Pakhtunkhwa rescue 1122 Departme</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
