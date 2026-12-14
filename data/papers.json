@@ -1,29 +1,21 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T03:04:03Z",
+    "generated_at": "2026-12-14T02:43:41Z",
     "mode": "openalex_sync",
     "source": "OpenAlex",
     "query_count": 12,
-    "failed_queries": 0,
+    "failed_queries": 7,
     "new_ids": [
-      "doi:10.37815/rte.v38n2.1508",
-      "doi:10.64898/2026.12.07.772090",
-      "doi:10.1080/01441647.2026.2772497",
-      "doi:10.7759/cureus.121001",
-      "doi:10.3389/fpubh.2026.1931978",
-      "doi:10.21203/rs.3.rs-11913111/v1",
-      "doi:10.31223/x5r82r",
-      "doi:10.17613/cnwpv-66b04",
-      "doi:10.5281/zenodo.25050940",
-      "doi:10.1088/2752-5309/aecd13",
-      "doi:10.17613/9g744-7xp57",
-      "doi:10.1029/2026gl125528",
-      "doi:10.21203/rs.3.rs-11748065/v1",
-      "doi:10.1016/j.geoforum.2026.104932",
-      "doi:10.18800/debatesensociologia.202602.001",
-      "doi:10.5281/zenodo.25045428",
-      "doi:10.3390/buildings16244933",
-      "doi:10.1016/j.cities.2026.107886"
+      "doi:10.22379/anc.2180",
+      "doi:10.1016/j.ecoenv.2026.121179",
+      "doi:10.3390/pollutants6040074",
+      "doi:10.14279/depositonce-27051",
+      "doi:10.5194/egusphere-2026-7837",
+      "doi:10.3389/feart.2026.1976365",
+      "doi:10.1038/s41598-026-83843-2",
+      "doi:10.30955/gnj.08849",
+      "doi:10.31224/9050",
+      "doi:10.1136/bmjopen-2026-118703"
     ]
   },
   "papers": [
@@ -712,6 +704,34 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-05"
+    },
+    {
+      "id": "doi:10.5194/egusphere-2026-7837",
+      "title": "AeroCrossFormer: Reconstructing hourly aerosol extinction profiles from geostationary satellite observations",
+      "authors": [
+        "Sijia Li",
+        "Yulong Fan",
+        "Fuzhong Weng",
+        "Xinghua Qiu",
+        "Jian Gao",
+        "Jing Wei"
+      ],
+      "journal": "Preprint / source unavailable",
+      "date": "2026-12-11",
+      "doi": "10.5194/egusphere-2026-7837",
+      "url": "https://doi.org/10.5194/egusphere-2026-7837",
+      "oa_url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-7837/egusphere-2026-7837.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "preprint",
+      "abstract": "The vertical distribution of atmospheric aerosols plays a critical role in aerosol transport, air quality, and climate, yet its continuous characterization remains challenging because active lidar observations provide detailed vertical information but are spatially sparse and temporally discontinuous. Here, we develop AeroCrossFormer, a deep-learning framework that leverages CALIOP-derived aerosol extinction profiles, Himawari-8 aerosol optical depth (AOD), and three-dimensional meteorological and aerosol composition information to reconstruct spatially continuous, hourly aerosol extinction coefficient (AEC) profiles across 22 vertical layers from the surface to 14 km over East Asia in 2021. By explicitly capturing dependencies across altitude layers and interactions among multisource environmental variables, AeroCrossFormer effectively learns the complex vertical and cross-feature relationships underlying aerosol distributions. The model achieved a sample-based cross-validated coefficient of determination (CV-R2) of 0.78 and a root mean square error (RMSE) of 0.061 km⁻1; spatially blocked cross-validation yielded CV-R2 values of 0.55–0.68 across increasing block sizes, indicating good spatial generalization capability. AeroCrossFormer also consistently outperformed benchmark machine- and deep-learning models, improving CV-R2 by approximately 3–28 % and reducing RMSE by 5–24 %. Applications to dust storms, wildfires, and haze pollution further demonstrated its ability to resolve distinct aerosol vertical structures and sub-daily evolution, including the eastward transport of elevated dust layers, persistent wildfire-related aerosol layers, and highly variable near-surface aerosol accumulation during haze. Overall, AeroCrossFormer provides a new data-driven modelling framework that advances satellite aerosol profiling from sparse orbital snapshots toward spatially continuous, hourly characterization of aerosol vertical structures, offering new opportunities to investigate aerosol dynamics, transport, and regional air quality.",
+      "categories": [
+        "smoke",
+        "mobility",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-14"
     },
     {
       "id": "doi:10.36682/sss_2026_6",
@@ -2022,6 +2042,36 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-03"
+    },
+    {
+      "id": "doi:10.1136/bmjopen-2026-118703",
+      "title": "Climate-related exposures, maternal physical and psychological outcomes, and community-focused adaptation strategies: a scoping review",
+      "authors": [
+        "Yuni Purwatiningsih",
+        "Esti Nugraheny",
+        "Debri Rizki Faisal",
+        "Bunga Astria Paramashanti",
+        "Suparmi Suparmi",
+        "Siti Masitoh",
+        "Yunefit Ulfa",
+        "Sinta Dewi Lestyoningrum"
+      ],
+      "journal": "BMJ Open",
+      "date": "2026-12-01",
+      "doi": "10.1136/bmjopen-2026-118703",
+      "url": "https://doi.org/10.1136/bmjopen-2026-118703",
+      "oa_url": "https://bmjopen.bmj.com/content/bmjopen/16/12/e118703.full.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "OBJECTIVE: To map the range of maternal physical, pregnancy and birth outcomes, and psychological health outcomes associated with climate-related exposures in maternal populations, and to describe the characteristics of reported community-focused adaptation strategies and related responses. DESIGN: A scoping review was conducted in accordance with the Arksey and O'Malley framework and Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews (PRISMA-ScR) guidelines. Systematic searches of PubMed, Scopus, Web of Science and ScienceDirect, comprising an original search in May 2025 and an updated search in September-October 2026, identified peer-reviewed studies published between 2015 and 2026. Quantitative, qualitative and mixed-methods studies examining climate-related exposures in relation to maternal physical, pregnancy and birth, or psychological health outcomes or reporting adaptation strategies, were included and synthesised narratively. RESULTS: Of 3244 records identified (2320 in the original search and 924 in the updated search), 89 studies met inclusion criteria (55 from the original search and 34 from the updated search). Most examined thermal exposures and acute extreme events. Long-term temperature trends and variability, as well as heatwaves, were predominantly associated with adverse perinatal and maternal physical outcomes, including preterm birth, low birth weight, stillbirth, fetal growth restriction and pregnancy complications. In contrast, hydrometeorological disasters and wildfires such as floods, cyclones and bushfires more frequently clustered with maternal psychological outcomes, including anxiety, depressive symptoms and post-traumatic stress, while studies of non-specific climate change exposure consistently reported climate-related worry and distress. Only 14 studies reported community-focused adaptation strategies, which were largely descriptive and rarely evaluated for effectiveness. CONCLUSION: Temporally differentiating climate exposures clarifies maternal exposure-outcome patterns: thermal exposures, whether chronic or acute, align with adverse perinatal and maternal physical outcomes, while hydrometeorological disasters and wildfires cluster with psychological distress. Despite growing evidence of risk, adaptation remains fragmented, underscoring the need for context-sensitive strategies addressing both biological and structural vulnerabilities.",
+      "categories": [
+        "smoke",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-14"
     },
     {
       "id": "doi:10.1038/s41598-026-78880-w",
@@ -3459,6 +3509,31 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-20"
+    },
+    {
+      "id": "doi:10.30955/gnj.08849",
+      "title": "Socioeconomic Capitalization of Urban Extreme Precipitation Risks in Chinese Prefecture‑Level Cities: The Roles of Land Finance and Population Mobility",
+      "authors": [
+        "Wei Li",
+        "Rui Wang",
+        "Ru Li"
+      ],
+      "journal": "Global NEST Journal",
+      "date": "2026-12-12",
+      "doi": "10.30955/gnj.08849",
+      "url": "https://doi.org/10.30955/gnj.08849",
+      "oa_url": "https://cosmos.gnest.org/publication/gnest_08849/gnest_08849.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Against a backdrop of accelerating global warming, extreme precipitation events have grown more frequent and intense across China's urban areas, triggering widespread urban flooding and rising climate vulnerability. This study constructs an unbalanced panel dataset covering 212 Chinese prefecture-level cities from 2010 to 2023 to quantify the relationship of annual extreme precipitation frequency on urban housing prices. Results reveal that each additional annual extreme precipitation event reduces average housing prices by 4.42 Chinese Yuan per square meter, with pronounced spatial heterogeneity. Price discounts driven by precipitation risks are larger in western regions, highly urbanized cities, cities with higher administrative ranks, and non-resource-dependent urban areas. Mechanism tests confirm two core transmission channels. Reliance on land finance amplifies the adverse price impacts of extreme precipitation by constraining investment in flood control infrastructure. Meanwhile, extreme precipitation suppresses housing demand by triggering net population outflows from climate-exposed cities. Triple difference estimates further verify that sponge city low-impact development infrastructure delivers significant risk-mitigating effects exclusively in western cities with weak baseline drainage capacity. This research advances understanding of the socioeconomic consequences of urban hydroclimatic hazards and provides regionally differentiated strategies for climate-resilient urban planning in China.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-14"
     },
     {
       "id": "doi:10.36682/sss_2026_9",
@@ -5483,30 +5558,6 @@
       "first_seen": "2026-11-16"
     },
     {
-      "id": "doi:10.1016/j.nhres.2026.11.002",
-      "title": "Economic, Digital and Informational Barriers to Inclusive Disaster Risk Reduction: A Systematic Review",
-      "authors": [
-        "Siqi Guo",
-        "Rajib Shaw"
-      ],
-      "journal": "Natural Hazards Research",
-      "date": "2026-11-01",
-      "doi": "10.1016/j.nhres.2026.11.002",
-      "url": "https://doi.org/10.1016/j.nhres.2026.11.002",
-      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2666592126001137/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "review",
-      "abstract": "This systematic review examines disaster risk reduction (DRR) through the lens of social vulnerability, focusing on economic vulnerability and on the digital and informational tools and media through which DRR is increasingly delivered. Guided by the PRISMA 2020 framework, a systematic search of the Scopus, Web of Science, and ScienceDirect databases covering publications from 2016 to 2026 yielded 71 studies for inclusion. The review synthesizes evidence showing that digital disparities in connectivity, skills, and technological access shape who is able to benefit from DRR measures. Economic constraints on preparedness, evacuation, and recovery play a similar role, as do inequalities in access to, comprehension of, and capacity to act upon disaster-related information. Although economic vulnerability and digital and informational barriers can be analytically distinguished, the literature demonstrates that they frequently interact and compound one another. A policy addressing only one of them may therefore fail to reduce vulnerability where other barriers persist. The review further finds that while a substantial body of research identifies who is vulnerable, comparatively little attention has been paid to whether and how DRR policies recognize and respond to these vulnerabilities, or meaningfully involve vulnerable populations in decision-making. Based on these findings, the review argues for a shift from identifying vulnerable populations toward examining the responsiveness of DRR policy and practice, and proposes a multidimensional framework for future empirical research on vulnerability, participation, and equity in disaster risk reduction.",
-      "categories": [
-        "mobility",
-        "justice",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-16"
-    },
-    {
       "id": "doi:10.1021/acsestair.5c00277",
       "title": "Evaluation of Smoke Exposure Risk from January 2025 Los Angeles Wildfires Using Crowdsourced Data",
       "authors": [
@@ -5530,6 +5581,30 @@
       ],
       "source": "curated",
       "first_seen": "2026-11-13"
+    },
+    {
+      "id": "doi:10.1016/j.nhres.2026.11.002",
+      "title": "Economic, Digital and Informational Barriers to Inclusive Disaster Risk Reduction: A Systematic Review",
+      "authors": [
+        "Siqi Guo",
+        "Rajib Shaw"
+      ],
+      "journal": "Natural Hazards Research",
+      "date": "2026-11-01",
+      "doi": "10.1016/j.nhres.2026.11.002",
+      "url": "https://doi.org/10.1016/j.nhres.2026.11.002",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2666592126001137/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "review",
+      "abstract": "This systematic review examines disaster risk reduction (DRR) through the lens of social vulnerability, focusing on economic vulnerability and on the digital and informational tools and media through which DRR is increasingly delivered. Guided by the PRISMA 2020 framework, a systematic search of the Scopus, Web of Science, and ScienceDirect databases covering publications from 2016 to 2026 yielded 71 studies for inclusion. The review synthesizes evidence showing that digital disparities in connectivity, skills, and technological access shape who is able to benefit from DRR measures. Economic constraints on preparedness, evacuation, and recovery play a similar role, as do inequalities in access to, comprehension of, and capacity to act upon disaster-related information. Although economic vulnerability and digital and informational barriers can be analytically distinguished, the literature demonstrates that they frequently interact and compound one another. A policy addressing only one of them may therefore fail to reduce vulnerability where other barriers persist. The review further finds that while a substantial body of research identifies who is vulnerable, comparatively little attention has been paid to whether and how DRR policies recognize and respond to these vulnerabilities, or meaningfully involve vulnerable populations in decision-making. Based on these findings, the review argues for a shift from identifying vulnerable populations toward examining the responsiveness of DRR policy and practice, and proposes a multidimensional framework for future empirical research on vulnerability, participation, and equity in disaster risk reduction.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-11-16"
     },
     {
       "id": "doi:10.1111/risa.70396",
@@ -5680,6 +5755,82 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-12"
+    },
+    {
+      "id": "doi:10.1038/s41598-026-83843-2",
+      "title": "Bridging perception and landscape structure: mapping urban streetscape aesthetics as nature’s contributions to people",
+      "authors": [
+        "Douglas William Cirino",
+        "Nicolas Mouquet",
+        "Jean Paul Metzger"
+      ],
+      "journal": "Scientific Reports",
+      "date": "2026-12-12",
+      "doi": "10.1038/s41598-026-83843-2",
+      "url": "https://doi.org/10.1038/s41598-026-83843-2",
+      "oa_url": "https://www.nature.com/articles/s41598-026-83843-2_reference.pdf",
+      "is_oa": true,
+      "citations": 1,
+      "type": "article",
+      "abstract": "Urban streetscapes serve as essential public spaces that shape human perceptions, a sense of community identity, and well-being. An integral aspect of this perception lies in the appreciation of the \"environmental scenic beauty\", which reflects individuals’ personal comfort and sense of connection to their surroundings. Our study investigates the nuanced factors influencing the provision of urban aesthetic ecosystem services, a key non-material benefit with implications for mental well-being and urban quality of life, here framed as a Nature’s Contribution to People (NCP). Employing online surveys, deep learning analyses, and spatial modeling, we bridge ground-level perception with landscape-level features, exploring the intricate interplay between green and built areas in shaping aesthetic preferences in São Paulo’s streets, one of the largest megacities in the Southern Hemisphere and a highly diverse urban environment. We found that the perceived beauty of streets is positively associated with street-level visual heterogeneity and complexity arising from vegetation and built elements, as well as with the three-dimensionality of trees, and not solely with the quantity of greenery. Aesthetic evaluations showed broad agreement across the demographic and socioeconomic groups represented in our sample. Using convolutional neural networks trained on aesthetic scores derived from 420 survey images, we predicted aesthetic scores for 355,168 street images across São Paulo, yielding a map of the scenic beauty ecosystem service of an entire megacity. This aesthetic map uncovers significant mismatches between supply and demand for aesthetic services, exposing urban inequalities. By revealing these drivers and spatial patterns, our framework provides actionable insights for policymakers, linking perception and landscape-level planning and offering a pathway to cultivate more socially equitable and aesthetically meaningful urban environments.",
+      "categories": [
+        "justice",
+        "geoai",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "doi:10.22379/anc.2180",
+      "title": "Stroke in a warming world: why climate change and air pollution must become priorities for the stroke community",
+      "authors": [
+        "José Erivelton de Souza Maciel Ferreira",
+        "Tahissa Frota Cavalcante",
+        "Rafaella Pessoa Moreira"
+      ],
+      "journal": "Acta neurológica colombiana",
+      "date": "2026-12-11",
+      "doi": "10.22379/anc.2180",
+      "url": "https://doi.org/10.22379/anc.2180",
+      "oa_url": "https://actaneurologica.com/index.php/anc/article/download/2180/1944",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Introduction: Stroke prevention has traditionally focused on individual risk factors such as hypertension, diabetes, smoking, dyslipidemia, obesity, physical inactivity, and atrial fibrillation. Although essential, this approach does not fully explain cerebrovascular risk in a context increasingly influenced by climate change and environmental exposures. Contents: Emerging evidence indicates that extreme temperatures, heatwaves, air pollution, fine particulate matter, and wildfire smoke are associated with stroke incidence, mortality, and outcomes. These exposures are unequally distributed and disproportionately affect socially and environmentally vulnerable populations, reinforcing territorial and health inequities. Conclusions: Climate change and air pollution should be incorporated into the clinical, scientific, and policy agenda of the stroke community as environmental, territorial, and modifiable determinants of cerebrovascular disease.",
+      "categories": [
+        "smoke",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "doi:10.3389/feart.2026.1976365",
+      "title": "Monitoring post-fire regeneration in Mediterranean pine forests by combining Sentinel-1 InSAR coherence and Sentinel-2 spectral indices",
+      "authors": [
+        "Nusret Demir",
+        "Göktuğ Yaşar Çukurlu",
+        "Markus P. Eichhorn",
+        "Polychronis Kolokoussis",
+        "Atticus E. L. Stovall"
+      ],
+      "journal": "Frontiers in Earth Science",
+      "date": "2026-12-11",
+      "doi": "10.3389/feart.2026.1976365",
+      "url": "https://doi.org/10.3389/feart.2026.1976365",
+      "oa_url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2026.1976365/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Introduction Forest fires in the Mediterranean basin have increased in extent and intensity, and managers need monitoring tools that remain reliable under smoke and cloud. Optical multispectral sensors such as Sentinel-2 provide well-established burn-severity and vegetation indices, but they fail when there is dense smoke (during the wildfire events) or clouds. C-band Sentinel-1 InSAR coherence is independent of daylight and most atmospheric opacity and is sensitive to the loss of the canopy structure. Methods We analysed five Pinus brutia-dominated fires in Türkiye and Greece (Antalya/Manavgat, Muğla/Mazıköy, Alexandroupoli, Rhodes, and İzmir/Yamanlar) with use of 12-day Sentinel-1 interferometric coherence and Sentinel-2 Level-2A spectral indices at pre-fire, fire, post-fire, and regeneration periods. Results Relative to unburned control forest, post-fire coherence increased by 0.05–0.10 at Antalya/Manavgat, Alexandroupoli, and Rhodes and by 0.18 over the Muğla/Mazıköy burn scar (no control forest available), whereas the change at İzmir/Yamanlar was not significant. Independently, Sentinel-2 Normalized Difference Vegetation Index and Normalized Burn Ratio (normalized difference of the near-infrared and short-wave infrared spectral bands) dropped after each fire, and differential NBR (dNBR) mapped burn severity using the USGS/FIREMON class thresholds. Inside the analysis polygons, mean dNBR was 0.41 at Muğla/Mazıköy, 0.29 at Alexandroupoli, 0.16 at Antalya/Manavgat, 0.10 at Rhodes, and 0.08 at İzmir/Yamanlar. Post-fire coherence change correlated positively with dNBR and separated burned from control forest with AUC values of 0.58–0.81. During the first one to 3 years after the fire, however, coherence over burned stands did not decline as NBR recovered. Discussion The results show that spectral indices and C-band coherence are complementary rather than competitive methodologies: Sentinel-2 quantifies spectral burn severity and photosynthetic recovery when the sky is clear, and Sentinel-1 coherence records fire-driven structural change through cloud and smoke, but it is not, on its own, an indicator of early regeneration.",
+      "categories": [
+        "smoke",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-14"
     },
     {
       "id": "doi:10.1088/2752-5309/aecd13",
@@ -6495,6 +6646,34 @@
       "first_seen": "2026-12-03"
     },
     {
+      "id": "doi:10.1016/j.ecoenv.2026.121179",
+      "title": "Recent advances in understanding air pollutants and adverse birth outcomes with mechanistic and population perspectives",
+      "authors": [
+        "Long Hoang Ngo",
+        "Byung Chul Jee",
+        "Soo Gui Shin",
+        "Yu-Seon Jung",
+        "Sun-Young Jung",
+        "Changhyun Jun",
+        "Eun‐Ju Lee"
+      ],
+      "journal": "Ecotoxicology and Environmental Safety",
+      "date": "2026-12-01",
+      "doi": "10.1016/j.ecoenv.2026.121179",
+      "url": "https://doi.org/10.1016/j.ecoenv.2026.121179",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0147651326015095/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Ambient air pollution is a significant global public health concern. Alongside documented associations with mortality and hospital admissions, growing epidemiological evidence links ambient air pollution exposure with adverse reproductive and neonatal outcomes. Over recent decades, numerous studies have shown the links between prenatal exposure to air pollutants and adverse birth outcomes; however, mixed results have yielded a lack of clear consensus. Advancing prenatal air pollution research necessitates a transition to personalized, high-resolution monitoring and the identification of specific windows of susceptibility. Important uncertainties remain in the interpretation of the association between prenatal exposure to pollutant mixtures and adverse birth outcomes. Additionally, clarifying the biological mechanisms underlying placental dysfunction and fetal sex differences is crucial for linking exposure to broader outcomes, including birth defects and maternal health complications. This systematic review-informed narrative review synthesizes recent evidence (2022–2025) on associations between prenatal ambient air pollution and adverse birth, neonatal, and pregnancy-related outcomes. The synthesized evidence was derived from multi-continent cohort studies, umbrella reviews, systematic reviews, and meta-analyses focusing on particulate matter (PM 2.5 and PM 10 ) and gaseous pollutants (carbon monoxide, ozone, nitric oxide, nitrogen dioxide, and sulfur dioxide). The findings highlight pollutant-specific associations and biologically plausible pathways, including inflammation, oxidative stress, and epigenetic alterations. Critical exposure windows and seasonal variations are identified, with vulnerable populations such as those with low socioeconomic status, pre-existing conditions, or those undergoing assisted reproduction showing heightened susceptibility. Finally, we emphasize the need for interdisciplinary research and policy interventions to mitigate risks and protect maternal and fetal health.",
+      "categories": [
+        "smoke",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-14"
+    },
+    {
       "id": "doi:10.1088/2752-5309/aec3cd",
       "title": "Assessing protective behaviors and acceptability of future interventions for childhood wildfire smoke exposure reduction",
       "authors": [
@@ -6950,6 +7129,35 @@
       "first_seen": "2026-11-16"
     },
     {
+      "id": "doi:10.3390/pollutants6040074",
+      "title": "Environmental Mapping of the Regional Chemical Exposome of Legacy Pollutants and Contaminants of Emerging Concern Across Texas and New Mexico",
+      "authors": [
+        "Temple Uzoma Maduoma",
+        "Oluwaferanmi F. Fadare",
+        "Soglohu Climesia Elikplim",
+        "Blessing I. Apara",
+        "Olukemi O. Ogunyebi",
+        "Wisdom Oghenerurie",
+        "Yvette Baninla",
+        "Wuraola B. Akinbola"
+      ],
+      "journal": "Pollutants",
+      "date": "2026-11-13",
+      "doi": "10.3390/pollutants6040074",
+      "url": "https://doi.org/10.3390/pollutants6040074",
+      "oa_url": "https://www.mdpi.com/2673-4672/6/4/74/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "The environmental chemical exposome encompasses legacy pollutants and emerging contaminants that collectively shape ecological and human health risks. Texas and New Mexico contain petrochemical, agricultural, mining, and energy production regions, yet no quantitative synthesis has characterized exposure research or identified knowledge gaps that limit environmental management. We present a bibliometric and text-mining assessment of research on environmental pollution across both states from 1999 to 2024. A search of Web of Science and PubMed yielded 4936 records, of which 191 met eligibility criteria. Keyword normalization, trend factor and co-occurrence analyses, geospatial mapping, and domain classification characterized the landscape. The most frequent keywords were air pollution, lead, arsenic, and polycyclic aromatic hydrocarbons, reflecting emphasis on legacy contaminants and industrial air pollution. Trend factor analysis revealed growth in PFAS, EDCs, pharmaceuticals, black carbon, microplastics, and nanoplastics during 2020 to 2024; normalization of the log response ratio by period reproduced the ranking (Spearman rho = 0.999). Air (31.9%), soil and sediment (25.7%), and water (25.7%) dominated, whereas health and exposure (16.3%) and environmental justice (11.6%) remained underrepresented. Clusters included Industrial Air Quality and Health (n = 85) and Heavy Metals in Soil and Water (n = 72). Studies concentrated in the Houston Gulf Coast region, while New Mexico contributed 9.4% of publications. Population normalization, however, showed 2.2 times as many studies per resident in New Mexico as in Texas, whereas Texas had 3.2 times as many studies per unit land area. Approximately 82% did not address environmental justice. Persistent gaps include PFAS homologs, 6PPD quinone, flame retardants, neuroactive pharmaceuticals, transboundary waterways, and Indigenous communities. These findings establish an evidence-based framework for prioritizing regional monitoring, biomonitoring, environmental justice research, and regulatory decisions.",
+      "categories": [
+        "smoke",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-14"
+    },
+    {
       "id": "doi:10.21203/rs.3.rs-11127314/v1",
       "title": "Socioeconomic, Environmental, and Digital Determinants of Life Expectancy in Andorra: A Comparative Analysis with EU and EFTA Countries",
       "authors": [
@@ -7292,7 +7500,7 @@
       "date": "2026-12-11",
       "doi": "10.31223/x5r82r",
       "url": "https://doi.org/10.31223/x5r82r",
-      "oa_url": "https://doi.org/10.31223/x5r82r",
+      "oa_url": "https://eartharxiv.org/repository/object/16563/download/28611/",
       "is_oa": true,
       "citations": 0,
       "type": "preprint",
@@ -9716,6 +9924,30 @@
       "first_seen": "2026-12-10"
     },
     {
+      "id": "doi:10.31224/9050",
+      "title": "A Hybrid GWO-PSO Algorithm for Optimizing UAV Swarm Performance in Wildfire Detection and Monitoring",
+      "authors": [
+        "Siddharth Mahesh",
+        "Lillian Wu",
+        "Sophie Yang"
+      ],
+      "journal": "Engineering Archive (engrXiv)",
+      "date": "2026-12-12",
+      "doi": "10.31224/9050",
+      "url": "https://doi.org/10.31224/9050",
+      "oa_url": "https://doi.org/10.31224/9050",
+      "is_oa": true,
+      "citations": 0,
+      "type": "preprint",
+      "abstract": "In recent decades, wildfires have become increasingly frequent and severe. Unmanned aerial vehicle (UAV) technology has emerged as a promising disaster monitoring system, leveraging optimization algorithms that coordinate agent interactions to achieve optimal swarm behaviors. However, direct comparisons of control strategies for UAV-based wildfire detection remain limited. This paper serves as a comparative analysis of the Grey Wolf Optimizer (GWO) and Particle Swarm Optimization (PSO) algorithms in UAVs to determine which is more suitable for early fire source localization and response. As an alternative, we propose a hybrid GWO-PSO (HPWO) algorithm that integrates the strengths of both methods. A MATLAB-based simulation modeling 2D forest terrain was developed, including a Cellular Automata fire model and a wind-driven Gaussian Plume smoke dispersion model. UAVs implementing GWO, PSO, or HPWO are deployed to detect wildfires and are evaluated for convergence speed, clustering, area coverage, and other evaluation metrics. Results indicate HPWO may offer advantages in detection speed and exploitation efficiency, demonstrating its potential in optimizing the speed and accuracy of UAV-based wildfire detection. Attribution: This paper presents the findings of a collaborative research project completed as part of the 2025 Summer Research Academies at the University of California, Santa Barbara.",
+      "categories": [
+        "smoke",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-14"
+    },
+    {
       "id": "doi:10.3389/fpubh.2026.1931978",
       "title": "Network analysis of climate, air pollution, and cataract surgical volume using fuzzy cognitive maps",
       "authors": [
@@ -9942,6 +10174,29 @@
       "first_seen": "2026-12-13"
     },
     {
+      "id": "doi:10.14279/depositonce-27051",
+      "title": "Agentenbasierte Simulation der Resilienz von Ladenetzen für Elektrofahrzeuge bei unterschiedlichen Reaktionen der Fahrenden auf großflächige Stromausfälle",
+      "authors": [
+        "Mohamed Abdelfattah",
+        "T. Hartmann"
+      ],
+      "journal": "DepositOnce",
+      "date": "2026-12-10",
+      "doi": "10.14279/depositonce-27051",
+      "url": "https://doi.org/10.14279/depositonce-27051",
+      "oa_url": "https://depositonce.tu-berlin.de/bitstreams/72c12bc1-eaaa-499a-9de9-3a7babba6d96/download",
+      "is_oa": true,
+      "citations": 2,
+      "type": "article",
+      "abstract": "Large scale power outages remove charging access in affected areas and redirect electric vehicle (EV) drivers to other stations, yet driver responses to such disruptions can change where and when the charging network becomes congested or fails to serve them. Observed charging behaviour during outages remains scarce, so simulation can help examine the service and grid consequences of specified responses during an outage and after restoration. Here we present EVCN-Simulator, a reusable agent based simulator for assessing electric vehicle charging network performance in normal operation and under disruptions. The environment combines established activity based mobility and charging approaches with NetworkX and SciPy for route calculations and pandapower for grid voltage and power line loading calculations. Our implementation coordinates individual daily activities, finite home, workplace and public charging resources, and power outages, carrying vehicle, station and grid states across days. For assessment, we prepare two case studies, comparing normal demand in a synthetic six district case with published work and Berlin's simulated present day and 2030 daily charging energy with published estimates. We use Monte Carlo assessment to examine variation in normal demand and outage effects in both cases. These cases then allow us to test how driver behaviour represented by different response scenarios can influence charging service and grid conditions by simulating an outage of about 31 hours in each case. Results for normal operation in the six district case show that the total system load follows the published daily shape, with a persistent weekly demand pattern across the Monte Carlo runs. In the six district outage scenario, results show that the precautionary response, which combines earlier charging, wider searches for stations and a greater willingness to wait, produces longer waits for charging during the interruption. However, fewer EVs run empty after power restoration than under the routine response, which retains usual charging preferences. For Berlin, simulated mean daily charging energy in the present day case is higher per EV than in published estimates. In the future 2030 scenario with a larger EV fleet and expanded charging infrastructure, our simulated mean daily charging energy is above one published comparison range and below the other, after adjustment for fleet size. During the simulated Berlin outage, routine behaviour concentrates service losses around the affected area, while the precautionary response spreads them across the city. EVCN-Simulator therefore quantifies charging demand, driver service and grid conditions in normal operation and provides a reusable framework for examining the duration and spatial reach of charging service losses under specified case conditions and driver response scenarios. Operators",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-14"
+    },
+    {
       "id": "doi:10.37868/dss.v7.id348",
       "title": "Securing strategic national vital objects in Indonesia: a resilience-based defense framework for Banten Province",
       "authors": [
@@ -10004,7 +10259,7 @@
       "url": "https://doi.org/10.14279/depositonce-27050",
       "oa_url": "https://depositonce.tu-berlin.de/bitstreams/155b3bb0-4f5e-431b-9fa4-031df779b324/download",
       "is_oa": true,
-      "citations": 0,
+      "citations": 2,
       "type": "report",
       "abstract": "Simulation studies of electric vehicle charging during power outages need inputs that couple travel, charging and the power grid. This document gives the inputs, assumptions and settings of two cases prepared with EVCN-Simulator, an agent based simulator of electric vehicle charging networks. The first case couples the Sioux Falls road benchmark with the six bus Roy Billinton Test System in six connected districts. The second case represents Berlin at metropolitan scale, with a present day and a 2030 configuration built from a transport scenario, the federal charging station register, land use data and a proxy distribution grid. For both cases, the document specifies the road and power networks, public, home and workplace charging, the vehicle population and its daily travel, the charging decisions, the driver responses to outages, the grid controls, the recovery policy settings and the random draws, with the source or basis of every value. It also reports the computational requirements and the access to the software and datasets.",
       "categories": [
@@ -13677,261 +13932,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-17"
-    },
-    {
-      "id": "doi:10.22437/jiituj.v10i5.58046",
-      "title": "AIRPORT CAPABILITY, NOT WEATHER ALONE, SHAPES HAZE AND LOW-VISIBILITY IMPACTS ON AVIATION: A SYSTEMATIC REVIEW AND HAZARD–CAPABILITY–OUTCOME FRAMEWORK",
-      "authors": [
-        "Inda Tri Pasa",
-        "Agung Pramono",
-        "Dwi Candra Yuniar",
-        "Kuncoro Adi",
-        "Zusnita Hermala",
-        "Bella Noer Achaddiah",
-        "Veronica Sinta Andayani"
-      ],
-      "journal": "Jurnal Ilmiah Ilmu Terapan Universitas Jambi|JIITUJ|",
-      "date": "2026-10-31",
-      "doi": "10.22437/jiituj.v10i5.58046",
-      "url": "https://doi.org/10.22437/jiituj.v10i5.58046",
-      "oa_url": "https://online-journal.unja.ac.id/JIITUJ/article/download/58046/25975",
-      "is_oa": true,
-      "citations": 0,
-      "type": "review",
-      "abstract": "Haze, fog, smoke, and dust repeatedly reduce visibility at airports, yet evidence on their operational and safety consequences is fragmented across meteorology, environmental science, and aviation engineering. This review aimed to synthesize how haze and low-visibility conditions affect aviation operations and safety, and to identify proposed forecasting and mitigation approaches. We conducted a PRISMA 2020-guided systematic literature review. We searched Scopus in June 2026 (234 records); after applying document-type and open-access filters, we screened 40 records and included 22 articles published in 2016–2026. We appraised quality with the Mixed Methods Appraisal Tool, mapped publication patterns with Bibliometrix and VOSviewer, and synthesized findings through hybrid deductive–inductive thematic analysis. Observational (45.5%) and forecasting (22.7%) studies dominated, mostly single-airport cases in Asia and Europe. Five themes emerged: drivers of visibility deterioration (10 studies), operational impacts (8), safety impacts (7), forecasting and monitoring (5), and technological mitigation (7). Reduced visibility consistently triggered low-visibility procedures, reduced runway capacity, and increased delays, whereas safety effects were inferred rather than measured. Probabilistic and machine-learning forecasts outperformed simple baselines but were rarely linked to operational decisions, and fire-related tropical haze was under-represented. This review's novelty is a hazard–capability–outcome framework showing that airport capability, not meteorology alone, determines the size of visibility-related impacts. Airport operators and regulators should integrate probabilistic visibility forecasts and landing-system upgrades into capacity and safety planning, and haze-prone countries such as Indonesia should link fire and air-quality monitoring with aviation meteorological services.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-16"
-    },
-    {
-      "id": "doi:10.65470/james.v1i4.47",
-      "title": "A Deep Inverse Reinforcement Learning for Adaptive 6G Network Optimization and Disaster Response in Smart Cities",
-      "authors": [
-        "J. Sathish Kumar"
-      ],
-      "journal": "Journal of Advances in Management Engineering and Science (JAMES)",
-      "date": "2026-10-31",
-      "doi": "10.65470/james.v1i4.47",
-      "url": "https://doi.org/10.65470/james.v1i4.47",
-      "oa_url": "https://james.brpublications.com/index.php/James/article/download/47/90",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "It is anticipated that the quick development of 6G mobile communication networks will revolutionise smart cities by making intelligent transportation, healthcare, manufacturing, and residential services possible. Resilient 6G Network Optimisation is necessary to guarantee the continuous operation of vital services in the event of technological malfunctions, human mistake, natural disasters, or terrorist attacks, as societies become more reliant on digital infrastructure. The suggested MaximumEnt-InverseRL system uses a thorough data processing pipeline that includes feature engineering, categorical encoding, feature scaling, outlier detection and removal, and managing missing values in order to overcome this difficulty. To enhance prediction performance, a hybrid feature selection approach that combines ensemble learning and CFS-RF is used. Additionally, to facilitate intelligent network decision-making, the Maximum Entropy Principle (MEP) is combined with Reinforcement Learning (RL) and a Deep Neural Network (DNN)-based reward function within an Inverse Reinforcement Learning (IRL) framework. The suggested MaximumEnt-InverseRL model, which achieves an exceptional accuracy of 95.03%, greatly improves 6G Network Optimisation while enhancing Disaster Response in Smart Cities, according to simulation findings. These results show that the suggested strategy provides a strong and flexible way to preserve resilient 6G infrastructure and guarantee the continuation of vital urban services in the event of unexpected disruptions.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-16"
-    },
-    {
-      "id": "doi:10.1016/j.geopsy.2026.100137",
-      "title": "Climate-related hazards, territory and mental health among older adults in Brazil: Protocol for a systematic review with geopsychiatric framework synthesis",
-      "authors": [
-        "Roberth Steven Gutiérrez-Murillo",
-        "Márcio Lima Grossi",
-        "Simone da Cunha Tourino Barros",
-        "Eliana Mourgues Cogoy",
-        "Jairo Oliveira",
-        "Patricia Krieger Grossi"
-      ],
-      "journal": "Geopsychiatry",
-      "date": "2026-10-30",
-      "doi": "10.1016/j.geopsy.2026.100137",
-      "url": "https://doi.org/10.1016/j.geopsy.2026.100137",
-      "oa_url": "https://www.sciencedirect.com/science/article/pii/S3050713826000914/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "review",
-      "abstract": "Background Climate-related hazards can affect mental health through direct exposure and through disruption of housing, livelihoods, care, mobility, and social support. Brazil’s diverse territories and rapidly aging population make it important to understand both the outcomes reported among older adults and the conditions that shape protection and recovery. Aim To describe a protocol for a systematic review that asks which psychological, psychiatric, psychosocial, and mental health outcomes have been reported among adults aged 60 years or older in Brazil in relation to climate-related hazards or disasters, and how territorial and geopolitical conditions are represented in this evidence. Methods We will search MEDLINE/PubMed, Embase, PsycINFO, Scopus, Web of Science Core Collection, LILACS, SciELO, the Brazilian Digital Library of Theses and Dissertations, and the CAPES Catalogue of Theses and Dissertations. Eligible quantitative, qualitative, and mixed-methods studies will be selected independently by two reviewers. We will use the Mixed Methods Appraisal Tool and synthesize quantitative and qualitative evidence separately before integrating it through a prespecified framework informed by geopsychiatry. This framework will organize reported information on hazard context; territorial and geopolitical conditions; mental health outcomes; and protection and recovery resources. Expected contribution The review will identify where Brazilian evidence has been produced, which groups and hazards remain underrepresented, and how care continuity, social protection, governance, and local context are reported in relation to later-life mental health. If the available evidence is sufficiently informative, the synthesis will also identify cautiously framed priorities for research and practice.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-16"
-    },
-    {
-      "id": "doi:10.21203/rs.3.rs-11540644/v1",
-      "title": "GeoAI Platform for Natural Language Exploration of Multidimensional Flood Risk Scenarios",
-      "authors": [
-        "Aditya Barve",
-        "Rutvik Deshpande",
-        "Miho Mazereeuw"
-      ],
-      "journal": "Research Square",
-      "date": "2026-10-30",
-      "doi": "10.21203/rs.3.rs-11540644/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11540644/v1",
-      "oa_url": "https://www.researchsquare.com/article/rs-11540644/latest.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "Abstract While many coastal jurisdictions increasingly use flood models that incorporate future climate change projections, floodplain managers, planners and community organizers frequently need to answer questions that draw on multiple data sources and model outputs. A single compound planning question requires stitching together results from inundation outputs, infrastructure records, and so- cioeconomic datasets that currently live in disconnected silos. The need for complex workflows and specialized tooling constrains the questions practitioners can ask and the speed with which they can get the results. This paper presents a geospatial AI platform that addresses this gap through three architectural contributions: (i) A multidimensional scenario store that organizes 141 flood scenarios within a single queryable structure along with other physical and socioeconomic datasets; (ii) A deterministic tool-routed LLM agent that maps compound natural language queries into geospatial tool calls; and (iii) A bidirectional map-chat interface that preserves spatial grounding throughout the analytical workflow.",
-      "categories": [
-        "justice",
-        "geoai"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-16"
-    },
-    {
-      "id": "doi:10.25923/053e-xz69",
-      "title": "NOAA Data, Insurability, and Community Resilience",
-      "authors": [
-        "Sydney Luce",
-        "Lindsey Vogelmann",
-        "Cera Schrems",
-        "Margaret Coates",
-        "Allison R. Crimmins"
-      ],
-      "journal": "NOAA Institutional Repository",
-      "date": "2026-10-29",
-      "doi": "10.25923/053e-xz69",
-      "url": "https://doi.org/10.25923/053e-xz69",
-      "oa_url": "https://repository.library.noaa.gov/view/noaa/77463/noaa_77463_DS1.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "This paper highlights four regional initiatives where innovative solutions providers are using NOAA data to bridge the gap between risk and resilience: Coastal Flooding (Massachusetts): Organizations like InnSure are conducting \"insurability planning\" to help historic coastal towns qualify for coverage by identifying specific structural risks and coordinating regional adaptation actions like building seawalls. Wind & Hail (Alabama): The Strengthen Alabama Homes program utilizes grants to retrofit roofs to \"FORTIFIED\" standards, demonstrating that a 1–2% increase in construction costs can significantly decrease insurance premiums and structural failure rates while boosting home sale prices. Hail and Solar Infrastructure (Sunny States): The company kWh Analytics models hail risks and provides real-time risk mitigation messaging to asset owners to ensure that solar photo-voltaic technologies remain insurable despite evolving weather threats. Wildfire (California & Colorado): Faura used individualized home risk reports to empower homeowners to harden their properties, resulting in better insurer-customer communication and premium discounts of 20% for proactive residents in some cases.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-16"
-    },
-    {
-      "id": "doi:10.1126/sciadv.aei4455",
-      "title": "Fire at the boundary: Airborne toxic metals from the 2025 Los Angeles urban firestorm",
-      "authors": [
-        "Haroula D. Baliaka",
-        "Ryan X. Ward",
-        "Sean M. Raffuse",
-        "B. Ries",
-        "Yumeng Cui",
-        "Dien Wu",
-        "Ruizhe Liu",
-        "Can Barut"
-      ],
-      "journal": "Science Advances",
-      "date": "2026-10-28",
-      "doi": "10.1126/sciadv.aei4455",
-      "url": "https://doi.org/10.1126/sciadv.aei4455",
-      "oa_url": "https://www.science.org/doi/pdf/10.1126/sciadv.aei4455?download=true",
-      "is_oa": true,
-      "citations": 1,
-      "type": "article",
-      "abstract": "Urban fire smoke is chemically distinct from wildland fire smoke yet remains poorly understood. Using real-time airborne trace element measurements during the 2025 Los Angeles Eaton urban firestorm, we show that the plume evolved rapidly as fire transitioned from structures to wildland, tracked hourly by the potassium-to-lead ratio. Compared to wildfire smoke, the urban plume was enriched more than 50-fold in lead, 7-fold in halogens, and 3-fold in arsenic, a toxic mixture linked to burning vehicles, electronics, and building materials, a fundamentally different fuel from conventional wildland vegetation. During peak structural burning, we estimate that approximately 7 million residents (range, 4.3 to 8.0 million) experienced 24-hour lead concentrations exceeding 50 nanograms per cubic meter, over 80 times background levels. Unlike wildfire smoke that has been the focus of decades of air quality research, this plume represents an emerging class of urban fire air pollution that demands revised exposure frameworks and emergency response protocols as fires increasingly burn into cities.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-16"
-    },
-    {
-      "id": "doi:10.1186/s42408-026-00599-w",
-      "title": "Developing a science strategy and science priorities for FireSat, an upcoming high spatial and temporal resolution fire monitoring system",
-      "authors": [
-        "Brian J. Buma",
-        "Ernesto Alvarado",
-        "Jennifer K. Balch",
-        "Kelley C. Barsanti",
-        "N. R. Bjarke",
-        "J. Bratburd",
-        "Nicolas J. Deere",
-        "Andrea Duane"
-      ],
-      "journal": "Fire Ecology",
-      "date": "2026-10-26",
-      "doi": "10.1186/s42408-026-00599-w",
-      "url": "https://doi.org/10.1186/s42408-026-00599-w",
-      "oa_url": "https://link.springer.com/content/pdf/10.1186/s42408-026-00599-w.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "In many regions, wildfires are increasing in frequency, extent, and intensity, with consequences for climate, human health, and ecosystem integrity. Addressing increasing wildfires requires timely, accurate, and management-relevant observations to detect fires, characterize their behavior, and quantify their impacts around the world. This meeting report synthesizes outcomes from three international science workshops held in 2025 that brought together approximately 100 participants from academia, government, non-governmental organizations, and the private sector to develop a coordinated science strategy for FireSat, an upcoming non-governmental satellite constellation dedicated to global fire monitoring. FireSat is designed to provide unprecedented spatial (∼80 m) and temporal (sub-hourly at full deployment) resolution of active fires, enabling improved understanding of large and short-duration fires and detection of small, cool, short-duration, and understory fires that are poorly resolved by existing systems. The report outlines priority scientific opportunities spanning climate and carbon emissions, community health and safety, and ecosystem impacts. It presents a structured research timeline from 2026 to 2030 aligned with FireSat’s phased deployment. Central themes include independent validation, uncertainty characterization, integration with legacy fire datasets, and translation of science advances into operational decision support. By articulating a shared roadmap from data to science to action, this paper aims to foster complementary researcher engagement, guide and encourage investments, foster community, and accelerate the effective use of FireSat to improve fire science, management, and societal outcomes worldwide.",
-      "categories": [
-        "smoke",
-        "remote"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-16"
-    },
-    {
-      "id": "doi:10.66635/wjrp1682",
-      "title": "Artificial Intelligence for Smart Cities and Sustainable Consumption: A Theoretical Perspective",
-      "authors": [
-        "Dr. Subeesh. A V",
-        "Punnya Prakashan A K",
-        "Ranji R"
-      ],
-      "journal": "Journal of Asia Entrepreneurship and Sustainability",
-      "date": "2026-10-23",
-      "doi": "10.66635/wjrp1682",
-      "url": "https://doi.org/10.66635/wjrp1682",
-      "oa_url": "https://asiaentrepreneurshipjournal.com/index.php/jaes/article/download/757/573",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Cities are facing the escalation of pollution, high energy consumption, resource wastage, and consumption patterns that are often not considered in the long term due to the speed of urbanization. Artificial intelligence (AI), as a tool, is increasingly suggested as a method for relieving these pressures, not just as a piece of software, but as a way to run the urban system more efficiently and to make decisions based on data. This paper is a compilation of three works: AI, smart cities, and sustainable living. It builds on the literature review conducted in environmental studies, digital technology, urban governance, and innovation research. The focus is on the use of AI in the transport sector, energy, water supply, waste management, recycling and reuse, e-governance, and consumer behavior. The advantages and disadvantages are evaluated. The case for adoption is complicated by accountability issues if these AI systems go wrong, data privacy and cybersecurity concerns, public trust, unequal access by lower-income groups, and control issues. The paper provides a conceptual approach to the understanding of the use of AI in the support of responsible consumption and sustainable living in smart cities. It portrays AI as a possible means to help make environments cleaner, societies more inclusive, and cities more resilient if it is governed well. The paper concludes with a discussion on future research opportunities and the need for interdisciplinary cooperation in research into AI, sustainability, and smart cities. There is an increasing interest in the development of smart cities, sustainable living, and responsible consumption, which are all related to artificial intelligence. The development of smart cities, sustainable living, and responsible consumption is all on the rise and is related to artificial intelligence.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-16"
-    },
-    {
-      "id": "doi:10.1186/s12982-026-02867-1",
-      "title": "Reframing winter air pollution in Delhi through a health centered governance model for sustainable urban resilience",
-      "authors": [
-        "Abhijit Poddar",
-        "S. R. Rao"
-      ],
-      "journal": "Discover Public Health",
-      "date": "2026-10-14",
-      "doi": "10.1186/s12982-026-02867-1",
-      "url": "https://doi.org/10.1186/s12982-026-02867-1",
-      "oa_url": "https://link.springer.com/content/pdf/10.1186/s12982-026-02867-1.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Every winter, Delhi, India’s capital, faces recurring episodes of severe air pollution, with particulate matter levels far exceeding World Health Organization guidelines. Despite repeated emergency measures, the city’s air quality shows little long-term improvement, highlighting ongoing issues in environmental management and governance. In this comment, we examine the structural and institutional causes of persistent winter air pollution, focusing on the limitations of reactive, short-term measures such as the Graded Response Action Plan (GRAP). We demonstrate that a complex political ecosystem, poor intersectoral coordination, and a lack of integration between indoor and outdoor air quality efforts undermine long-term mitigation, with multiple health consequences. Finally, we present a conceptual framework for the Megacity Environmental Health Governance System (MEHGS), informed by empirical evidence, policy analyses, and comparative urban experiences. By establishing MEHGS on five pillars with cross-sectoral operation, we demonstrate an integrated, health-centered governance that may address persistent gaps in current systems. Furthermore, as MEHGS is informed by successful pollution control strategies from other megacities, we believe that it may serve as a transferable framework for low- and middle-income countries confronting chronic air pollution and related health and environmental risks. However, it requires quantitative validation, contextual adaptation, and local expertise to serve as a “globally relevant and locally fit” model to strengthen urban preparedness for emerging planetary health challenges.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-16"
-    },
-    {
-      "id": "doi:10.59471/raia2026235",
-      "title": "Dispersión de plumas de contaminación atmosférica por incendios forestales: un caso de estudio en el sur de Argentina",
-      "authors": [
-        "Agustín Besteiro",
-        "Rosa Piotrkowski"
-      ],
-      "journal": "Revista Abierta de Informática Aplicada",
-      "date": "2026-10-14",
-      "doi": "10.59471/raia2026235",
-      "url": "https://doi.org/10.59471/raia2026235",
-      "oa_url": "https://raia.revistasuai.ar/index.php/raia/article/download/235/132",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Forest fires pose significant threats to ecosystems, biodiversity, and human health, highlighting the importance of accurate tracking and assessment of their impact. The sources and levels of wildfire contamination were determined using HYSPLIT simulations and NASA MODIS satellite imagery. The forest fire that started in January 2024 in Los Alerces National Park, located in Chubut Province, Argentina, is presented as a case study. By adjusting the simulation with observed data, the biomass was estimated to be 650 Mg/ha, a value consistent with estimates reported in the literature. The distribution and concentration of airborne particulate matter in the affected areas were estimated. Thus, this study assessed contamination levels in nearby areas, revealing significant air quality impacts, with pollution levels exceeding 100 µg/m³. This research adopts a multidisciplinary approach to deepen our understanding of the ecological and human health impacts of forest fires in sensitive ecosystems, with the goal of contributing to more effective conservation strategies and enabling future prevention and mitigation efforts.",
-      "categories": [
-        "smoke",
-        "remote"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-16"
     },
     {
       "id": "doi:10.1016/j.trip.2026.101861",

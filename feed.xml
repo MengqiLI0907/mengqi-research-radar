@@ -5,7 +5,7 @@
     <description>New papers on wildfire smoke, mobility, environmental justice and GeoAI, curated from OpenAlex.</description>
     <link>https://openalex.org/</link>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 03:04:03 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 02:43:41 GMT</lastBuildDate>
     <item>
       <title>Time- and matrix-dependent redox–physicochemical responses of antibiotics in bulk-particle-depleted ambient PM 2. 5 extracts</title>
       <link>https://doi.org/10.1039/d6em00746e</link>
@@ -119,11 +119,53 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Socioeconomic Capitalization of Urban Extreme Precipitation Risks in Chinese Prefecture‑Level Cities: The Roles of Land Finance and Population Mobility</title>
+      <link>https://doi.org/10.30955/gnj.08849</link>
+      <guid>doi:10.30955/gnj.08849</guid>
+      <description>Global NEST Journal — Against a backdrop of accelerating global warming, extreme precipitation events have grown more frequent and intense across China's urban areas, triggering widespread urban flooding and rising climate vulnerability. This study constructs an unbalanced panel dataset covering 212 Chinese prefecture-level cities from 2010 to 2023 to quantify the relationship of annual extreme precipitation frequency on urban housing prices. Results reveal that each additional annual extreme precipitation event reduces average housing prices by 4.42 Chinese Yuan per square meter, with pronounced spatial heterogene</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bridging perception and landscape structure: mapping urban streetscape aesthetics as nature’s contributions to people</title>
+      <link>https://doi.org/10.1038/s41598-026-83843-2</link>
+      <guid>doi:10.1038/s41598-026-83843-2</guid>
+      <description>Scientific Reports — Urban streetscapes serve as essential public spaces that shape human perceptions, a sense of community identity, and well-being. An integral aspect of this perception lies in the appreciation of the "environmental scenic beauty", which reflects individuals’ personal comfort and sense of connection to their surroundings. Our study investigates the nuanced factors influencing the provision of urban aesthetic ecosystem services, a key non-material benefit with implications for mental well-being and urban quality of life, here framed as a Nature’s Contribution to People (NCP). Employing online sur</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Beyond the 1951 Convention: A Doctrinal and Comparative Review of Legal Protection for People Displaced Across Borders in the Context of Climate Change</title>
       <link>https://doi.org/10.34104/ajssls.026.07100730</link>
       <guid>doi:10.34104/ajssls.026.07100730</guid>
       <description>Asian Journal of Social Sciences and Legal Studies — Climate change increasingly shapes human mobility, yet people who cross international borders amid disasters and environmental degradation occupy an uncertain position in international law. This article offers a doctrinal and comparative review of that position. First, it re-examines Article 1A (2) of the 1951 Refugee Convention. It argues that the prevailing view of a total “protection gap” is overstated: the Convention is structurally narrow, not structurally closed. It can apply where disaster intersects with discriminatory denial of relief or with conflict. Second, it codes eight decisions</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>A Hybrid GWO-PSO Algorithm for Optimizing UAV Swarm Performance in Wildfire Detection and Monitoring</title>
+      <link>https://doi.org/10.31224/9050</link>
+      <guid>doi:10.31224/9050</guid>
+      <description>Engineering Archive (engrXiv) — In recent decades, wildfires have become increasingly frequent and severe. Unmanned aerial vehicle (UAV) technology has emerged as a promising disaster monitoring system, leveraging optimization algorithms that coordinate agent interactions to achieve optimal swarm behaviors. However, direct comparisons of control strategies for UAV-based wildfire detection remain limited. This paper serves as a comparative analysis of the Grey Wolf Optimizer (GWO) and Particle Swarm Optimization (PSO) algorithms in UAVs to determine which is more suitable for early fire source localization and response. As an</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>AeroCrossFormer: Reconstructing hourly aerosol extinction profiles from geostationary satellite observations</title>
+      <link>https://doi.org/10.5194/egusphere-2026-7837</link>
+      <guid>doi:10.5194/egusphere-2026-7837</guid>
+      <description>Preprint / source unavailable — The vertical distribution of atmospheric aerosols plays a critical role in aerosol transport, air quality, and climate, yet its continuous characterization remains challenging because active lidar observations provide detailed vertical information but are spatially sparse and temporally discontinuous. Here, we develop AeroCrossFormer, a deep-learning framework that leverages CALIOP-derived aerosol extinction profiles, Himawari-8 aerosol optical depth (AOD), and three-dimensional meteorological and aerosol composition information to reconstruct spatially continuous, hourly aerosol extinction co</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Stroke in a warming world: why climate change and air pollution must become priorities for the stroke community</title>
+      <link>https://doi.org/10.22379/anc.2180</link>
+      <guid>doi:10.22379/anc.2180</guid>
+      <description>Acta neurológica colombiana — Introduction: Stroke prevention has traditionally focused on individual risk factors such as hypertension, diabetes, smoking, dyslipidemia, obesity, physical inactivity, and atrial fibrillation. Although essential, this approach does not fully explain cerebrovascular risk in a context increasingly influenced by climate change and environmental exposures. Contents: Emerging evidence indicates that extreme temperatures, heatwaves, air pollution, fine particulate matter, and wildfire smoke are associated with stroke incidence, mortality, and outcomes. These exposures are unequally distributed and</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Monitoring post-fire regeneration in Mediterranean pine forests by combining Sentinel-1 InSAR coherence and Sentinel-2 spectral indices</title>
+      <link>https://doi.org/10.3389/feart.2026.1976365</link>
+      <guid>doi:10.3389/feart.2026.1976365</guid>
+      <description>Frontiers in Earth Science — Introduction Forest fires in the Mediterranean basin have increased in extent and intensity, and managers need monitoring tools that remain reliable under smoke and cloud. Optical multispectral sensors such as Sentinel-2 provide well-established burn-severity and vegetation indices, but they fail when there is dense smoke (during the wildfire events) or clouds. C-band Sentinel-1 InSAR coherence is independent of daylight and most atmospheric opacity and is sensitive to the loss of the canopy structure. Methods We analysed five Pinus brutia-dominated fires in Türkiye and Greece (Antalya/Manavga</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>GeoAI for Africa: A Systematic Survey of Data Gaps, Methods, and the Path Toward Inclusive Geospatial Intelligence</title>
@@ -301,6 +343,13 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Agentenbasierte Simulation der Resilienz von Ladenetzen für Elektrofahrzeuge bei unterschiedlichen Reaktionen der Fahrenden auf großflächige Stromausfälle</title>
+      <link>https://doi.org/10.14279/depositonce-27051</link>
+      <guid>doi:10.14279/depositonce-27051</guid>
+      <description>DepositOnce — Large scale power outages remove charging access in affected areas and redirect electric vehicle (EV) drivers to other stations, yet driver responses to such disruptions can change where and when the charging network becomes congested or fails to serve them. Observed charging behaviour during outages remains scarce, so simulation can help examine the service and grid consequences of specified responses during an outage and after restoration. Here we present EVCN-Simulator, a reusable agent based simulator for assessing electric vehicle charging network performance in normal operation and under</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Tov Zîne — Issue 09: Climate Crisis and Pregnancy: How Extreme Heat Impacts Maternal and Fetal Biology / İklim Krizi ve Gebelik: Aşırı Sıcakların Anne ve Fetüs Biyolojisine Etkisi / Krîza Avhewayê û Ducanî: Bandora Germahiyên Zêde li ser Biyolojiya Dayik û Pitikê</title>
       <link>https://doi.org/10.5281/zenodo.25023241</link>
       <guid>doi:10.5281/zenodo.25023241</guid>
@@ -445,55 +494,6 @@
       <link>https://doi.org/10.3390/pr14244001</link>
       <guid>doi:10.3390/pr14244001</guid>
       <description>Processes — Tunnel fires are characterized by their sudden occurrence and high hazard. During a tunnel fire, key state variables, including temperature, CO concentration, and wind speed, can change rapidly, potentially threatening human life, disrupting traffic, and causing substantial property losses. Therefore, timely and accurate prediction of fire-state evolution is essential. Deep learning models have been widely applied to tunnel-fire prediction. However, existing models have limited adaptability to scale differences among variables and changes in input distributions, leaving room to improve predict</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Barriers and facilitators to early-life wildfire smoke protection in a rural population: the role of community in research and public health practice</title>
-      <link>https://doi.org/10.1186/s12889-026-30523-5</link>
-      <guid>doi:10.1186/s12889-026-30523-5</guid>
-      <description>BMC Public Health — Background Millions of U.S. families are exposed to unhealthy levels of wildfire smoke (WFS) annually. Interventions to reduce the impacts of WFS on child health are urgently needed, especially for families in vulnerable communities where WFS exposure is high yet resources and opportunities for self-protection are limited. Little is known about parents’ current engagement in protective behaviors, a knowledge gap that challenges development of feasible and acceptable interventions. We aimed to address this gap in a rural community in Washington State with strong concerns about WFS and child hea</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Sequential compound exposure to cold waves and PM2.5 pollution and circulatory emergency ambulance calls: a time-series study in Shijiazhuang, China</title>
-      <link>https://doi.org/10.1186/s13690-026-02155-z</link>
-      <guid>doi:10.1186/s13690-026-02155-z</guid>
-      <description>Archives of Public Health — Cold waves and PM 2.5 pollution can occur as overlapping or closely spaced episodes, but evidence on their associations with acute circulatory outcomes remains limited. This study examined associations between three temporal patterns of compound exposure and circulatory emergency ambulance calls (EACs) in Shijiazhuang, China. Daily EAC counts, meteorological variables, and air pollution data were collected for 2014–2023. Six pollution definitions and four cold-wave definitions yielded 24 combinations. Three scenarios were constructed: overlapping episodes (A), cold wave followed by pollution (</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>A multidimensional regional equity assessment of distributional impacts in the electricity system: the case of Switzerland</title>
-      <link>https://doi.org/10.1088/2753-3751/aecb79</link>
-      <guid>doi:10.1088/2753-3751/aecb79</guid>
-      <description>Environmental Research Energy — Transitions towards decentralized, renewable electricity generation will shift costs and benefits across space, requiring regional equity assessment to anticipate and mitigate socially sensitive trade-offs. We first review 111 publications to synthesize state of the art in regional equity assessment and create a framework to guide researchers in their research design. We then demonstrate this framework using the case of the Swiss electricity system in 2035. We use an electricity sector model with municipality-level resolution to quantify eight scenarios with various renewable energy targets, c</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Rethinking food environments from a healthy urban planning perspective in Latin American cities</title>
-      <link>https://doi.org/10.1016/j.cities.2026.107922</link>
-      <guid>doi:10.1016/j.cities.2026.107922</guid>
-      <description>Cities — Latin American cities show marked intra-urban inequalities in everyday access to healthy food, yet urban planning rarely treats food environments as spatial infrastructure whose distribution and connectivity shape dietary opportunities. We propose an analytical framework that positions food environments as plan-responsive urban infrastructure and demonstrate a spatial diagnostic in the Concepción Metropolitan Area (Chile). The diagnostic combines network-based accessibility to conventional provisioning channels (supermarkets and street markets), field-based assessments of neighbourhood food re</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Determination of Key Barriers and Their Interrelationships in the Humanitarian Supply Chain During Pandemic Disruptions</title>
-      <link>https://doi.org/10.33889/ijmems.2026.11.6.099</link>
-      <guid>doi:10.33889/ijmems.2026.11.6.099</guid>
-      <description>International Journal of Mathematical Engineering and Management Sciences — Resilient supply chains are needed to handle disruptions such as pandemics, disasters, and epidemics, for which knowledge of the key barriers to effective Humanitarian Supply Chain Management is required. This study aims to identify, classify and rank these key barriers and find their interrelationships. Data was collected on covid-19 pandemic from numerous research papers and experts. The barriers were classified and ranked using semantic clustering, Fuzzy Delphi Method and Best Non-fuzzy Performance. The structural relationship amongst the barriers was modelled using TISM (Total Interpretive</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Long-Term Human Development Under Environmental Stress: Economic Adaptation Pathways for Reducing Exposure to Heat, Air Pollution, Water Insecurity, and Ecological Degradation</title>
-      <link>https://doi.org/10.5281/zenodo.24969928</link>
-      <guid>doi:10.5281/zenodo.24969928</guid>
-      <description>Zenodo (CERN European Organization for Nuclear Research) — Environmental conditions are no longer peripheral ecological externalities that developing economies can defer until higher per-capita incomes are reached; they are foundational determinants of labor productivity, public health, cognitive attainment, infrastructure longevity, and fiscal stability. Synthesizing empirical assessments through December 2026 from the ILO, World Bank, HEI/IHME, UNU-INWEH, UN DESA, IEA, WRI, UNEP, and IPBES, this H Heuristics report examines how four interconnected pressures—extreme heat, air pollution, water insecurity, and ecological degradation—shape human develop</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Building-Level Shelter Evaluation for Nuclear Emergencies on Island-Type NPP Sites: A Phase-Dynamic Multi-Scenario MADM Framework for Sustainable Emergency Planning</title>
-      <link>https://doi.org/10.3390/su182412553</link>
-      <guid>doi:10.3390/su182412553</guid>
-      <description>Sustainability — As coastal nuclear power plant (NPP) siting expands in archipelago environments, existing district-level shelter evaluations fail to resolve building shielding heterogeneity, cross-island evacuation constraints, and phase-dependent shifts in shelter functions. This study develops a building-level multi-attribute decision-making framework for the planned Jin-Qi-Men NPP (Zhejiang, China). Eighteen candidate buildings across three towns are evaluated against five criteria—Distance to NPP, Shelter Capacity Value, Wind Direction Risk, Building Shielding Effectiveness, and Evacuation Travel Time inc</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
