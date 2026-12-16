@@ -1,29 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-15T10:20:10Z",
+    "generated_at": "2026-12-16T05:06:15Z",
     "mode": "openalex_sync",
     "source": "OpenAlex",
     "query_count": 12,
     "failed_queries": 0,
-    "new_ids": [
-      "doi:10.17811/jaclr.24997",
-      "doi:10.48550/arxiv.2612.17814",
-      "doi:10.64388/ire1726661",
-      "doi:10.17051/jsies/03.01.06",
-      "doi:10.1038/s43247-026-03949-3",
-      "doi:10.24875/bmhim.25000149",
-      "doi:10.65826/ijai.1.1.2026.2",
-      "doi:10.1088/1748-9326/aece1f",
-      "doi:10.1016/j.jenvman.2026.131609",
-      "doi:10.1080/10962247.2026.2768270",
-      "doi:10.64211/oidaijsd191223",
-      "doi:10.17051/jsies/03.01.05",
-      "doi:10.1007/s44274-026-01285-z",
-      "doi:10.21203/rs.3.rs-11972789/v1",
-      "doi:10.3390/app162412332",
-      "doi:10.5194/acp-26-17861-2026",
-      "doi:10.31224/8975"
-    ]
+    "new_ids": []
   },
   "papers": [
     {
@@ -1497,30 +1479,6 @@
       "first_seen": "2026-11-27"
     },
     {
-      "id": "doi:10.59746/905fyq87",
-      "title": "Intelligent Classification of Environmental Disaster Scenes from UAV Imagery Using Lightweight Attention-Based Deep Learning",
-      "authors": [
-        "Hussein Allawi Tuama Alzerkani"
-      ],
-      "journal": "Journal of Al-Farabi For Engineering Sciences",
-      "date": "2026-12-01",
-      "doi": "10.59746/905fyq87",
-      "url": "https://doi.org/10.59746/905fyq87",
-      "oa_url": "https://alfarabiuc.edu.iq/Journal/index.php/Farabi-Eng/article/download/779/675",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Rapid recognition of disaster scenes from unmanned aerial vehicle (UAV) imagery can shorten the time between an event and the first coordinated response. Work on the AIDERv2 benchmark has focused on very small networks trained from scratch, while pretrained models have been reported with weak results, leaving the potential of a well-trained mobile network unclear. This study classifies UAV images of earthquake damage, fire, flood and normal scenes using the official AIDERv2 split of 16,723 images. Seven ImageNet-pretrained architectures were fine-tuned under one protocol, and EfficientNet-B0 was then refined step by step with stronger augmentation, a class-weighted focal loss, two-stage fine-tuning and four attention modules. All baselines exceeded 97.8% macro-F1 on the test set. The final model, EfficientNet-B0 with focal loss and efficient channel attention (ECA), achieved 98.97% accuracy and 98.85% macro-F1 with 4.01 million parameters and about 21 ms per image on a CPU. It outperformed ConvNeXt-Tiny and ViT-B/16, reduced test errors from 31 to 17 and exceeded the best weighted F1 previously reported on AIDERv2 by 2.37 percentage points. Grad-CAM maps indicate that its decisions rest on smoke, flood water and rubble, which makes it a strong candidate for onboard disaster monitoring.",
-      "categories": [
-        "smoke",
-        "geoai",
-        "resilience",
-        "remote"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-03"
-    },
-    {
       "id": "doi:10.1201/9781003773511-11",
       "title": "Geospatial Data Analysis Using Machine Learning for Managing Disaster",
       "authors": [
@@ -1597,6 +1555,30 @@
       ],
       "source": "curated",
       "first_seen": "2026-11-13"
+    },
+    {
+      "id": "doi:10.59746/905fyq87",
+      "title": "Intelligent Classification of Environmental Disaster Scenes from UAV Imagery Using Lightweight Attention-Based Deep Learning",
+      "authors": [
+        "Hussein Allawi Tuama Alzerkani"
+      ],
+      "journal": "Journal of Al-Farabi For Engineering Sciences",
+      "date": "2026-12-01",
+      "doi": "10.59746/905fyq87",
+      "url": "https://doi.org/10.59746/905fyq87",
+      "oa_url": "https://alfarabiuc.edu.iq/Journal/index.php/Farabi-Eng/article/download/779/675",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Rapid recognition of disaster scenes from unmanned aerial vehicle (UAV) imagery can shorten the time between an event and the first coordinated response. Work on the AIDERv2 benchmark has focused on very small networks trained from scratch, while pretrained models have been reported with weak results, leaving the potential of a well-trained mobile network unclear. This study classifies UAV images of earthquake damage, fire, flood and normal scenes using the official AIDERv2 split of 16,723 images. Seven ImageNet-pretrained architectures were fine-tuned under one protocol, and EfficientNet-B0 was then refined step by step with stronger augmentation, a class-weighted focal loss, two-stage fine-tuning and four attention modules. All baselines exceeded 97.8% macro-F1 on the test set. The final model, EfficientNet-B0 with focal loss and efficient channel attention (ECA), achieved 98.97% accuracy and 98.85% macro-F1 with 4.01 million parameters and about 21 ms per image on a CPU. It outperformed ConvNeXt-Tiny and ViT-B/16, reduced test errors from 31 to 17 and exceeded the best weighted F1 previously reported on AIDERv2 by 2.37 percentage points. Grad-CAM maps indicate that its decisions rest on smoke, flood water and rubble, which makes it a strong candidate for onboard disaster monitoring.",
+      "categories": [
+        "smoke",
+        "geoai",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-03"
     },
     {
       "id": "doi:10.1111/tgis.70471",
