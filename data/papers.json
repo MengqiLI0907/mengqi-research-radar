@@ -1,11 +1,33 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T05:06:15Z",
+    "generated_at": "2026-12-16T20:21:56Z",
     "mode": "openalex_sync",
     "source": "OpenAlex",
     "query_count": 12,
     "failed_queries": 0,
-    "new_ids": []
+    "new_ids": [
+      "doi:10.1021/acs.est.6c10397",
+      "doi:10.48550/arxiv.2612.22019",
+      "doi:10.1080/23311886.2026.2776973",
+      "doi:10.47495/okufbed.1788121",
+      "doi:10.21203/rs.3.rs-11890811/v1",
+      "doi:10.1016/j.jth.2026.102515",
+      "doi:10.1371/journal.pone.0364156",
+      "doi:10.1186/s40677-026-00426-z",
+      "doi:10.1016/j.healthplace.2026.103768",
+      "doi:10.21203/rs.3.rs-11773381/v1",
+      "doi:10.1016/j.cliser.2026.100771",
+      "doi:10.3390/su182412807",
+      "https://openalex.org/W7252495740",
+      "doi:10.21203/rs.3.rs-11959861/v1",
+      "doi:10.3390/rs18244321",
+      "doi:10.61841/gvbzvn94",
+      "doi:10.68973/maruaad.2021593",
+      "doi:10.32999/ksu2786-5118/2026-56-5",
+      "doi:10.53477/2284-9378-26-44",
+      "doi:10.1007/s40864-026-00287-7",
+      "doi:10.22541/essoar.15013956/v1"
+    ]
   },
   "papers": [
     {
@@ -750,6 +772,30 @@
       "first_seen": "2026-12-05"
     },
     {
+      "id": "doi:10.48550/arxiv.2612.22019",
+      "title": "Operational UAV Wildfire Monitoring System over Cellular Networks: Deployment, Evaluation, and Evolution",
+      "authors": [
+        "Panagiotis Kontopoulos",
+        "Ilias Psychogios"
+      ],
+      "journal": "arXiv",
+      "date": "2026-12-14",
+      "doi": "10.48550/arxiv.2612.22019",
+      "url": "https://doi.org/10.48550/arxiv.2612.22019",
+      "oa_url": "https://arxiv.org/pdf/2612.22019",
+      "is_oa": true,
+      "citations": 0,
+      "type": "preprint",
+      "abstract": "Wildfire monitoring for public protection and disaster relief (PPDR) combines aerial sensing, wireless transport, artificial intelligence (AI), event geolocation, and operator interaction in a single operational workflow. Advances in unmanned aerial vehicles (UAVs), computer vision, and cellular communications have enabled wide-area services that complement fixed cameras and ground teams. This paper presents TwinLogic's operational, cloud-centric UAV wildfire-monitoring solution and its planned evolution toward distributed processing through AI-DroneFireSense (AI-DFS) in the 6G-PATH project. The current platform operates over commercial 4G/5G networks and integrates optical and thermal sensing, live video processing, smoke/fire recognition, temporal event confirmation, map-based geolocation, and human decision support. Independent engineering evaluations characterize multi-UAV communication, incident-critical stream prioritization, centralized application response, and the potential of local processing. These measurements are used to interpret the capabilities and limitations of the real-world cloud deployment rather than being presented as 6G-PATH results. Building on this baseline, AI-DFS prepares a common containerized workflow for controlled testing across cloud, edge, and far-edge/user-equipment resources. The paper therefore links an existing PPDR service, supporting engineering evidence, and a future KPI/KVI validation path while keeping established results separate from ongoing project work.",
+      "categories": [
+        "smoke",
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-16"
+    },
+    {
       "id": "doi:10.5194/egusphere-2026-7837",
       "title": "AeroCrossFormer: Reconstructing hourly aerosol extinction profiles from geostationary satellite observations",
       "authors": [
@@ -1400,6 +1446,33 @@
       "first_seen": "2026-12-15"
     },
     {
+      "id": "https://openalex.org/W7252495740",
+      "title": "Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting: Methods, Benchmarks, and Perspectives",
+      "authors": [
+        "Qingsong Xu",
+        "Yao Li",
+        "Jonathan Louis Bamber",
+        "Xiao Xiang Zhu"
+      ],
+      "journal": "arXiv",
+      "date": "2026-12-14",
+      "doi": null,
+      "url": "https://openalex.org/W7252495740",
+      "oa_url": "https://arxiv.org/pdf/2612.23292",
+      "is_oa": true,
+      "citations": 0,
+      "type": "preprint",
+      "abstract": "As climate change intensifies and human exposure expands, effective monitoring and forecasting of natural hazards are increasingly important for disaster risk reduction. Yet monitoring and forecasting have largely developed as separate research streams: monitoring focuses on extracting observed hazard states from Earth observation (EO) data, whereas forecasting seeks to predict their subsequent spatiotemporal evolution. This fragmentation limits systematic comparison across hazards and modelling paradigms and constrains the development of multimodal foundation models. Here, we introduce HazardX, a unified framework for multimodal foundation models in natural hazard monitoring and forecasting. Specifically, HazardX-Monitoring reviews representative monitoring datasets and methods and organizes heterogeneous spatial, spectral, temporal, and cross-sensor EO information within a common multimodal representation paradigm. HazardX-Forecasting reviews natural hazard forecasting datasets and modelling approaches and establishes a multimodal spatiotemporal formulation that integrates evolving hazard states and dynamic forcings with static environmental attributes. HazardX-Bench independently evaluates monitoring and forecasting capabilities across floods, landslides, and wildfires, benchmarking 20 methods on six monitoring datasets and 11 methods on four forecasting datasets. The results show that no single architecture or model scale is consistently optimal; performance instead depends on hazard characteristics, sensing configuration, temporal context, pretraining domain, and downstream adaptation. These findings motivate HazardX-Agent as a perspective on modular hazard intelligence, in which multimodal foundation models serve as reusable components for integrated monitoring, forecasting, and decision support. The HazardX community is publicly available at https://github.com/HydroPML/HazardX.",
+      "categories": [
+        "smoke",
+        "geoai",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-16"
+    },
+    {
       "id": "doi:10.5281/zenodo.25122164",
       "title": "Disaster Resilience and Indigenous Knowledge in the Indian Himalayan Tribal Regions",
       "authors": [
@@ -1848,6 +1921,29 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-04"
+    },
+    {
+      "id": "doi:10.47495/okufbed.1788121",
+      "title": "Occupational Health Risks Under Climate Change",
+      "authors": [
+        "Melike Sultan Açik"
+      ],
+      "journal": "Osmaniye Korkut Ata Üniversitesi Fen Bilimleri Enstitüsü Dergisi",
+      "date": "2026-12-15",
+      "doi": "10.47495/okufbed.1788121",
+      "url": "https://doi.org/10.47495/okufbed.1788121",
+      "oa_url": "https://dergipark.org.tr/en/download/article-file/5260403",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "This study aims to comprehensively examine the direct and indirect effects of climate change on worker health through an interdisciplinary lens. Conducted as a narrative review, the study synthesizes scientific literature published between 1990 and 2024 in both Turkish and English. The findings reveal that climate change poses multifaceted occupational health risks. Outdoor workers are increasingly vulnerable to heat stress, dehydration, kidney disorders, and cardiovascular strain. Air pollution, particularly exposure to particulate matter, ozone, and polycyclic aromatic hydrocarbons (PAHs), elevates the incidence of respiratory and circulatory diseases, while ultraviolet radiation raises the risk of skin cancer. The geographic spread of vector-borne diseases is expanding, and indoor workers face additional threats from inadequate ventilation, toxic building components, and radon gas exposure. These health impacts are further exacerbated by socioeconomic inequalities, particularly in low- and middle-income countries. In this context, there is an urgent need to restructure occupational health policies to be climate-responsive, sector-specific, and equity-oriented. Integrated intervention models that include early warning systems, engineering controls, worker training, and multidimensional risk assessment frameworks are essential for building a resilient and healthy workforce in the face of accelerating climate challenges.",
+      "categories": [
+        "smoke",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-16"
     },
     {
       "id": "doi:10.1038/s43247-026-03949-3",
@@ -2841,6 +2937,35 @@
       "first_seen": "2026-11-20"
     },
     {
+      "id": "doi:10.1021/acs.est.6c10397",
+      "title": "Elemental Tracers of Residential PFAS Contamination Following the 2025 Los Angeles Wildfires",
+      "authors": [
+        "Yumin Zhu",
+        "Aryenne Ysabelle Rodrigo",
+        "Parham Azimi",
+        "Evan Routhier",
+        "Connor I. Olson",
+        "Zhiji Hu",
+        "Ethan J. Sontarp",
+        "Euna Kim"
+      ],
+      "journal": "Environmental Science & Technology",
+      "date": "2026-12-15",
+      "doi": "10.1021/acs.est.6c10397",
+      "url": "https://doi.org/10.1021/acs.est.6c10397",
+      "oa_url": "https://pubs.acs.org/esthag/article-pdf/doi/10.1021/acs.est.6c10397/69509732/acs.est.6c10397.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Per- and polyfluoroalkyl substances (PFAS) are widespread in urban environments, but effects of wildland-urban interface (WUI) fires on their distribution and mobility are poorly understood. Following the 2025 Los Angeles, USA wildfires, we detected up to 46 out of 57 targeted PFAS in residential areas. Some locations exceeded residential soil screening levels for a few legacy PFAS, but guidelines are not available for most analytes. PFAS enrichment in ash relative to soil from the same households was greater in the burned zones compared to unburned regions, suggesting accelerated precursor transformation in WUI fires. Summed PFAS concentrations in ash spanned 3 orders of magnitude due to variability in one \"ultrashort\" compound (trifluoroacetic acid: TFA). TFA comprised 69-85% of the summed PFAS and reached a peak of 19,000 ng/g in ash. Samples with the highest TFA concentrations had higher organic matter content (Spearman's ρ=0.62 to 0.71), indicating incomplete (lower temperature) combustion and potential thermolysis of diverse fluoropolymers in the urban environment. By contrast, samples enriched in refractory mineral elements had the lowest TFA concentrations, indicating high combustion temperatures (>600 °C) sufficient for partial mineralization (loss) to inorganic fluoride. This study shows WUI fires may transform or mobilize diverse PFAS present in urban environments.",
+      "categories": [
+        "smoke",
+        "mobility"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-16"
+    },
+    {
       "id": "doi:10.5194/acp-26-17861-2026",
       "title": "Wintertime VOC concentration measurements in a Northern traffic supersite demonstrate the role of anthropogenic terpene emissions in VOC chemistry",
       "authors": [
@@ -2857,7 +2982,7 @@
       "date": "2026-12-14",
       "doi": "10.5194/acp-26-17861-2026",
       "url": "https://doi.org/10.5194/acp-26-17861-2026",
-      "oa_url": "https://doi.org/10.5194/acp-26-17861-2026",
+      "oa_url": "https://acp.copernicus.org/articles/26/17861/2026/acp-26-17861-2026.pdf",
       "is_oa": true,
       "citations": 0,
       "type": "article",
@@ -3772,6 +3897,129 @@
       "first_seen": "2026-11-20"
     },
     {
+      "id": "doi:10.21203/rs.3.rs-11890811/v1",
+      "title": "Giving Birth Up a Tree: When Extreme Weather Events Lead to Extreme Measures",
+      "authors": [
+        "Inês Raimundo"
+      ],
+      "journal": "Research Square",
+      "date": "2026-12-15",
+      "doi": "10.21203/rs.3.rs-11890811/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11890811/v1",
+      "oa_url": "https://www.researchsquare.com/article/rs-11890811/v1.pdf?c=1797345241000",
+      "is_oa": true,
+      "citations": 0,
+      "type": "preprint",
+      "abstract": "Extreme weather events such as cyclones and floods, increasingly intensified by climate change, can force pregnant women to give birth in highly unusual and precarious locations. In Mozambique, recurrent displacement linked to environmental disasters and armed conflict has affected families and communities, particularly in areas with limited access to essential services. In such circumstances, survival often depends on difficult decisions about whether, when and where to evacuate, whether voluntarily through family or community decisions or following directives from state or humanitarian authorities. Displacement, however, does not necessarily ensure safety. Limited infrastructure and service capacity can constrain responses to complex emergencies. Health facilities, including maternity services, may be damaged, destroyed or rendered inaccessible, leaving pregnant women with few safe options for childbirth. It is within this context of disrupted services and constrained choices that reports of women giving birth in trees during floods acquire particular significance. This striking phenomenon raises important questions about disaster preparedness and humanitarian response. What happens to maternal health services when rising floodwaters make health facilities inaccessible, and how can emergency preparedness better address the specific needs of pregnant women? Although “maternity wards in trees” may initially appear extraordinary, such reports highlight a broader challenge: safeguarding reproductive health when conventional health infrastructure is overwhelmed or inaccessible. The article therefore moves beyond these unusual childbirth experiences to examine what they reveal about maternal health, disaster preparedness and adaptive capacity. Drawing on literature, disaster reports and media documentation, it considers whether such events represent extreme adaptation, isolated episodes, or signs of systemic failure. Ultimately, these experiences underscore the need to rethink how safe maternity care can be maintained in increasingly hazardous and climate-vulnerable environments.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "doi:10.1016/j.healthplace.2026.103768",
+      "title": "How lived experiences within the food environment shapes fruit and vegetable access and choices in Nueva Ecija, the Philippines",
+      "authors": [
+        "Ilana Rachel Cliffer",
+        "Apple Espino",
+        "Arnan B. Araza",
+        "Diana Jean Umali",
+        "Ma Shiela Anunciado",
+        "Abigail Pabro",
+        "Emilita Monville‐Oro",
+        "Imelda Angeles‐Agdeppa"
+      ],
+      "journal": "Health & Place",
+      "date": "2026-12-15",
+      "doi": "10.1016/j.healthplace.2026.103768",
+      "url": "https://doi.org/10.1016/j.healthplace.2026.103768",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S1353829226001632/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Fruit and vegetable (FV) consumption is low in the Philippines, despite their importance for a healthy diet and prevention of chronic diseases. Food environments, the contexts in which people acquire and consume foods, influence consumption practices, and are experienced differently based on individuals’ economic and social circumstances. We used geographic information systems (GIS) to track daily movements and record data on FV availability and consumption, conducted in-depth interviews, and used photovoice to engage people in self-directed photo documentation and discussion of their food environments. We elicited vendor and consumer (including adolescents) lived experiences in Nueva Ecija (rural and urban) to understand drivers of FV purchase, sales, and consumption, and explore visual context as a tool for sharing experiences. Five factors summarize how food environments relate to FV sales, acquisition and consumption among adolescents and adults: 1) spatial patterns and mobility reveal structural barriers that limit FV access – those with higher mobility indices were exposed to a larger variety of FV; 2) home and community gardens facilitate FV consumption; 3) seasonality and climate vulnerability drive affordability and purchasing patterns; 4) social systems and informal food exchange strengthen access to FV; 5) food safety, quality, and cultural preferences are key in reinforcing diets rich in FV. To ensure sustained increases in FV consumption in Nueva Ecija, policies should focus on climate-resilient agriculture, strengthen mobile retail, support home and community gardens, improve infrastructure and trade policies for price stabilization, and enforce good agricultural practices and food safety regulations.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "doi:10.21203/rs.3.rs-11773381/v1",
+      "title": "Dilemmas Imposed by Climate Change on Amazon's Transport Security",
+      "authors": [
+        "Cláudio Fabian Szlafsztein"
+      ],
+      "journal": "Research Square",
+      "date": "2026-12-15",
+      "doi": "10.21203/rs.3.rs-11773381/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11773381/v1",
+      "oa_url": "https://www.researchsquare.com/article/rs-11773381/v1.pdf?c=1797348914000",
+      "is_oa": true,
+      "citations": 0,
+      "type": "preprint",
+      "abstract": "The Amazon region, characterized by its vast territory, dense river network, and rich biodiversity, also plays a strategic role in Brazil's natural resource-based economy, particularly through exports to and from the region, despite its underdeveloped infrastructure. Climate change and associated extreme hydrometeorological events—primarily heavy rainfall, floods, droughts, and erosion—have become significant disruptors of transportation in the region, particularly affecting the integration and efficiency of road and river networks. This study examines how these factors affect transportation system security, intensify isolation in the Amazon, and create challenges for adapting to changing conditions. An analysis of government documents and academic literature shows that climate change significantly impedes the safe movement of goods and people, increases transportation costs, and exacerbates social isolation. Severe droughts increasingly undermine inland river transport, traditionally vital to local communities and regional commerce, by impeding navigability, limiting access to essential services, and disrupting supply chains. At the same time, flooding and erosion disrupt road networks, which are already vulnerable because they are unpaved, poorly maintained, and environmentally contentious, further exposing their structural weaknesses. Climate change presents challenges for government transportation safety policies in the Amazon—including the introduction of new modes of transport, road paving, and river dredging—which are already under pressure from environmental concerns and value-chain development. The findings underscore the urgent need for climate-adaptive transportation planning in Amazonia and call for integrated policy approaches that account for environmental resilience, infrastructure investment, and socioeconomic inclusion.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "doi:10.21203/rs.3.rs-11959861/v1",
+      "title": "Drought and violence shape aspirations to migrate across Latin America",
+      "authors": [
+        "Daniela Mariana Yáñez",
+        "Roman Hoffmann"
+      ],
+      "journal": "Research Square",
+      "date": "2026-12-15",
+      "doi": "10.21203/rs.3.rs-11959861/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11959861/v1",
+      "oa_url": "https://www.researchsquare.com/article/rs-11959861/v1.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "preprint",
+      "abstract": "Climate change can have important implications for human mobility, particularly in Latin America, where high levels of migration intersect with widespread exposure to climatic hazards. While research has mainly focused on direct environmental and economic impacts, climate change may also influence mobility through its effects on violence and insecurity. We analyse these relationships using longitudinal data from Latinobarómetro surveys comprehensively covering 18 Latin American countries (2002–2024, n = 345,314), linking respondents’ migration aspirations and experiences of crime to subnational drought conditions. Fixed-effects and structural equation models show that both drought and crime are associated with higher migration aspirations. Mediation analyses indicate that violence constitutes an important pathway linking drought to migration aspirations, with a stronger mediating role than economic precarity. Women respond more strongly to violence than men, highlighting the gendered nature of the climate–violence–migration nexus. Effects vary substantially across national and subnational contexts, underscoring the importance of considering climate, violence, and socioeconomic conditions jointly when assessing climate-related mobility.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "doi:10.53477/2284-9378-26-44",
+      "title": "Environmental Security Risk Management on NATO’s Eastern Flank: Challenges, Vulnerabilities and Resilience Directions",
+      "authors": [
+        "Georgiana ȘOUCALIUC"
+      ],
+      "journal": "BULLETIN OF CAROL I NATIONAL DEFENCE UNIVERSITY",
+      "date": "2026-12-15",
+      "doi": "10.53477/2284-9378-26-44",
+      "url": "https://doi.org/10.53477/2284-9378-26-44",
+      "oa_url": "https://revista.unap.ro/index.php/bulletin/article/download/2433/2365",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "This article examines the ways in which environmental degradation and the effects of climate change can exacerbate existing security vulnerabilities and risks on NATO’s eastern flank. The research adopts the concept of environmental security and assumes that environmental phenomena become security-relevant when they interact with strategic, infrastructural, energy, and institutional vulnerabilities. The methodology is based on document analysis and a case study focused on Romania and the Danube–Port of Constanța corridor during the 2022–2024 period. The analysis explores the relationship between hazard, exposure, vulnerability, effects on security functions, and resilience measures. The findings highlight the compound nature of these risks and their impact on mobility, logistics, critical infrastructure, and operational continuity. The article emphasizes the need to integrate environmental risks into strategic planning, develop resilient infrastructure, increase logistical and energy redundancy, strengthen civil-military cooperation, and improve institutional capacity to respond to complex crises.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-16"
+    },
+    {
       "id": "doi:10.24875/bmhim.25000149",
       "title": "Comparación de tres epidemias por dengue en el Estado de Jalisco, México, en un departamento de urgencias pediátricas",
       "authors": [
@@ -3842,6 +4090,30 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-15"
+    },
+    {
+      "id": "doi:10.1080/23311886.2026.2776973",
+      "title": "Intersecting crises: a systematic review of internal migration, climate change, and pandemic impacts",
+      "authors": [
+        "Udyama Chirammal Ramakrishnan",
+        "Anton Rozhkov"
+      ],
+      "journal": "Cogent Social Sciences",
+      "date": "2026-12-14",
+      "doi": "10.1080/23311886.2026.2776973",
+      "url": "https://doi.org/10.1080/23311886.2026.2776973",
+      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/23311886.2026.2776973?needAccess=true",
+      "is_oa": true,
+      "citations": 0,
+      "type": "review",
+      "abstract": "Internal migration is influenced by a set of internal and external factors, with climate change playing a significant role for over a decade. The COVID-19 pandemic further intensified this relationship, altering lifestyle and activity patterns. This study systematically reviews literature from 2018 to 2024, using PRISMA and bibliometric analysis, to examine the links between internal migration, climate change, and public health. The analysis is based on articles from the Scopus and Web of Science databases. Findings reveal key themes and critical gaps, particularly the lack of integrated studies related to internal migration in the context of the COVID-19 pandemic, with reference to socio-demographic, economic, and environmental factors. This study highlights the gaps in urban recovery dynamics due to the pandemic as a combined outcome of lifestyle changes in relation to social- economic, environmental, and pandemic factors. Despite the global increase in internal migration, the interplay of these factors remains underexplored, particularly in emerging economies and marginalized communities. Additionally, immobility, driven by economic insecurity, social exclusion, and limited welfare access, remains overlooked, further impacting both migrants and non-migrants (absence of migration). Addressing these challenges requires interdisciplinary approaches and comprehensive datasets that help identify the evolution of internal migration, informing the development of inclusive policies and sustainable urban development.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-16"
     },
     {
       "id": "doi:10.61536/escalate.v4i4.1070",
@@ -6139,6 +6411,30 @@
       "first_seen": "2026-12-12"
     },
     {
+      "id": "doi:10.22541/essoar.15013956/v1",
+      "title": "Smoke Plume Days by Racial and Ethnic Group and Monitored PM2.5 on Plume Days in the United States During the 2026 Wildfire Season",
+      "authors": [
+        "Mohsen Nikfarjam",
+        "Ehsan Nikfarjam"
+      ],
+      "journal": "ESS Open Archive",
+      "date": "2026-12-14",
+      "doi": "10.22541/essoar.15013956/v1",
+      "url": "https://doi.org/10.22541/essoar.15013956/v1",
+      "oa_url": "https://essopenarchive.org/doi/pdf/10.22541/essoar.15013956/v1",
+      "is_oa": true,
+      "citations": 0,
+      "type": "other",
+      "abstract": "For each of the 145 days from 1 May to 22 September of the 2026 wildfire season, we tested whether a medium or heavy smoke plume drawn by National Oceanic and Atmospheric Administration (NOAA) Hazard Mapping System analysts lay over each of 6,234,988 census blocks. These blocks held all 2010 residents of the contiguous United States and the District of Columbia, and we averaged the day counts on 2010 census block populations held fixed. The average resident lived under such a plume on 20.9 of the 145 days: 23.1 days for non-Hispanic White residents, 22.4 for non-Hispanic Black, 20.7 for non-Hispanic American Indian and Alaska Native, 15.3 for non-Hispanic Asian, 12.8 for Hispanic, and 17.0 for all residents other than non-Hispanic White (pooled). The pooled group’s ratio to non-Hispanic White residents was 0.73 (leave-one-state-out range 0.71 to 0.84, a state-dependence diagnostic). Among other single groups, the ratio for this plume class was largest for non-Hispanic Black residents, 0.97 (range 0.95 to 0.98), and smallest for Hispanic residents, 0.56 (range 0.52 to 0.70). Against the same 145 days of 2021 to 2025 in the same product, 2026 ranked third highest of six years for all residents and for the pooled group (all-resident values 10.8 to 37.7 days in 2021 to 2025). The Midwest had the highest regional mean, 36.9 days; the pooled group’s ratio was 1.00 there, 1.01 in the Northeast, 0.86 in the South, and 0.45 in the West. We also used the 1,096 monitors, including 19 in Alaska or Hawaii, that reported preliminary 24-hour fine particulate matter (PM 2.5) values to the US Environmental Protection Agency (EPA) AirNow system on at least 116 of the 145 days. Across 1,043 of them, the median of each monitor’s mean on medium or heavy plume days minus its mean on days with no drawn plume was 6.9 µg/m 3. Of their 23,299 medium or heavy plume monitor-days, 1,876 (8 percent) were above 35 µg/m 3, the level of the US 24-hour standard. Plume days, dated in Coordinated Universal Time, were paired with local monitor dates by calendar date. Plume presence is analyst-drawn and not a surface concentration; the product does not attribute a plume to a fire or separate smoke aloft from smoke at the surface, and days without a drawn plume may still include smoke. Monitors describe their own sites, not air at homes. Data came from the NOAA Office of Satellite and Product Operations, US EPA AirNow and its reporting agencies, and the US Census Bureau via the IPUMS National",
+      "categories": [
+        "smoke",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-16"
+    },
+    {
       "id": "doi:10.1038/s41598-026-83843-2",
       "title": "Bridging perception and landscape structure: mapping urban streetscape aesthetics as nature’s contributions to people",
       "authors": [
@@ -7920,6 +8216,30 @@
       "first_seen": "2026-12-15"
     },
     {
+      "id": "doi:10.3390/rs18244321",
+      "title": "RS-BDNet: A Parameter-Efficient Hybrid CNN–Transformer with Network for Multi-Hazard Building Damage Assessment",
+      "authors": [
+        "Asmae Mouradi",
+        "Shruti Kshirsagar"
+      ],
+      "journal": "Remote Sensing",
+      "date": "2026-12-14",
+      "doi": "10.3390/rs18244321",
+      "url": "https://doi.org/10.3390/rs18244321",
+      "oa_url": "https://www.mdpi.com/2072-4292/18/24/4321/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Timely and accurate building damage assessment is essential for effective disaster response and recovery planning. Recent advances in deep learning have improved the identification and classification of damaged buildings using pre- and post-disaster satellite imagery. However, many high-performing approaches rely on ensembles of independently trained models, resulting in large numbers of learned parameters and multiple model checkpoints. To address this challenge, we propose RS-BDNet, a parameter-efficient hybrid Convolutional Neural Network (CNN)–Transformer architecture for joint building localization and damage severity assessment. The proposed framework integrates Siamese ResNet-34 U-Net and Swin-Tiny branches to capture complementary local structural features and broader spatial contextual information from bi-temporal satellite imagery. Bidirectional cross-attention is employed to model changes between pre- and post-disaster observations, while CNN–Transformer feature fusion, building-guided damage prediction, and auxiliary ordinal supervision support the classification of buildings into four damage severity categories. The proposed architecture is independently trained and evaluated on six datasets, including the multi-hazard xBD benchmark and five event-specific datasets covering earthquakes, volcanic eruptions, tornadoes, hurricanes, and floods. Experimental results show that RS-BDNet achieves a damage Macro-F1 score of 0.7756 on xBD using a single model with 55.3 million learned parameters, corresponding to reductions in total parameter count of 96.0%, 94.2%, and 89.5% relative to the examined first-, second-, and third-place xView2 ensemble checkpoint collections, respectively. In this study, parameter efficiency refers specifically to learned parameter count, rather than overall computational efficiency. These findings demonstrate the potential of combining convolutional and Transformer-based representations within a single network while substantially reducing the number of learned parameters.",
+      "categories": [
+        "geoai",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-16"
+    },
+    {
       "id": "doi:10.32569/resilience.1719664",
       "title": "Examining the Integration of Information Systems and Emerging Technologies into Effective Disaster Risk Management",
       "authors": [
@@ -8688,6 +9008,77 @@
       "first_seen": "2026-12-13"
     },
     {
+      "id": "doi:10.1016/j.jth.2026.102515",
+      "title": "“I become tired and sick”: Traffic congestion and healthcare access for older adults and wheelchair users in Dhaka, Bangladesh",
+      "authors": [
+        "Selim Jahangir",
+        "Ajay Bailey",
+        "Md Musleh Uddin Hasan",
+        "Shanawez Hossain"
+      ],
+      "journal": "Journal of Transport & Health",
+      "date": "2026-12-15",
+      "doi": "10.1016/j.jth.2026.102515",
+      "url": "https://doi.org/10.1016/j.jth.2026.102515",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2214140526002641/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Introduction Urban traffic congestion impedes access to public and other transportation modes and also access to workplaces, health care, and social interactions. Based on 60 semi-structured in-depth interviews, the study aims to explore the perceptions of older adults and wheelchair users on the impacts of traffic congestion on their health and healthcare access in Dhaka, Bangladesh. Methods The study employed qualitative research methods such as visual surveys and in-depth interviews to explore the intricate relationships between urban traffic congestion and health and healthcare access of older adults and wheelchair users. An interpretative thematic analysis approach was used to analyse the data. Results The study found that traffic congestion, along with inappropriately managed transportation systems adversely impacts the physical and mental health of these vulnerable groups. Besides, participants’ age, gender, disability, and low income impact the accessibility of public transportation which influences their health and well-being. The study also brings forth the negotiating strategies to address the challenges to accessing public transportation and healthcare services. Conclusion The study would facilitate policymakers, public health experts and urban planners in understanding the health impact of urban traffic congestion on older adults and people with wheelchairs. An inclusive transportation policy is essential for safe and efficient access to public transportation for all ages and groups.",
+      "categories": [
+        "mobility",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "doi:10.32999/ksu2786-5118/2026-56-5",
+      "title": "OLESHKY DURING THE HOLODOMOR OF 1932–1933: FROM GENOCIDE TO GENOCIDE",
+      "authors": [
+        "Наталя Миколаївна Кузовова"
+      ],
+      "journal": "South Archive (Historical Sciences)",
+      "date": "2026-12-15",
+      "doi": "10.32999/ksu2786-5118/2026-56-5",
+      "url": "https://doi.org/10.32999/ksu2786-5118/2026-56-5",
+      "oa_url": "https://pahs.journal.kspu.edu/index.php/pahs/article/download/201/190",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Objective. This paper aims to reconstruct the local experience of the Holodomor of 1932–1933 and the contemporary Russian occupation of Oleshky (formerly Tsiurupynsk). Within the conceptual framework of “from genocide to genocide,” it examines the historical continuity of imperial practices of violence against the Ukrainian population, aimed at destroying the foundations of its social, economic, and cultural life. Particular attention is paid to the mechanisms used to orchestrate the artificial famine, forms of peasant resistance, civilian survival strategies, and manifestations of contemporary occupation policies. Research Methods. The methodological framework draws on Raphael Lemkin’s concept of Soviet genocide, Amartya Sen’s theory of food security and access to resources, and Alex de Waal’s approaches to analysing famine as an instrument of political violence. The study employs microhistorical and comparative-historical approaches, together with methods of critical analysis and comparison of different types of sources. The source base comprises archival materials from the State Archives of Kherson Oblast and the Archive of the Security Service of Ukraine (SBU) in Kherson Oblast; demographic data from Harvard University’s MAPA Digital Atlas; press publications; oral testimonies of Holodomor eyewitnesses; as well as oral history interviews and journalistic investigations conducted between 2023 and 2026. Results. For the first time, archival criminal case files from the SBU Office in Kherson Oblast containing records of investigative actions involving residents of Oleshky (then Tsiurupynsk) in 1931 are introduced into scholarly circulation. These materials have made it possible to deepen the reconstruction of peasant resistance and Soviet repression on the eve of Holodomor. The study establishes that mass starvation in the Oleshky district (now part of Kherson Raion) in 1932–1933 resulted from a combination of state measures involving the forced requisitioning of food supplies, the imposition of fines in kind, and the deprivation of peasants’ access to the means of subsistence. It identifies and documents forms of armed peasant resistance, particularly the uprisings of 1930–1931 in Solontsi and Kardashynka, as well as the repression of their participants. The study reconstructs everyday survival practices and traces the persecution of the Ukrainian intelligentsia through the example of the playwright Mykola Kulish. Analysis of events between 2022 and 2026 reveals contemporary mechanisms of pressure on the civilian population of Oleshky, including the destruction of infrastructure following the blowing up of the Kakhovka Hydroelectric Power Plant, the imposition of a humanitarian blockade, the mining of routes, the dismantling of monuments to Holodomor victims, and the creation of life-threatening conditions. The study also highlights the role of volunteer and military initiatives, as well as evacuation missions, in",
+      "categories": [
+        "mobility",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "doi:10.3390/su182412807",
+      "title": "Electric Vehicle-Assisted Heatwave Evacuation for Heat-Vulnerable Residents: A Deep Reinforcement Learning Framework",
+      "authors": [
+        "Sang Jin Kweon",
+        "Seokho Yoon",
+        "Seong Wook Hwang"
+      ],
+      "journal": "Sustainability",
+      "date": "2026-12-14",
+      "doi": "10.3390/su182412807",
+      "url": "https://doi.org/10.3390/su182412807",
+      "oa_url": "https://www.mdpi.com/2071-1050/18/24/12807/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Urban heatwave adaptation requires timely access to cooling shelters for residents who need transportation assistance. However, previous studies have mainly focused on cooling shelter planning and accessibility, with limited attention to operational evacuation planning under changing heat conditions. This study proposes an electric vehicle (EV) evacuation framework that integrates shuttle routing, cooling shelter assignment, and charging decisions for heat-vulnerable residents. Resident groups are assigned fixed evacuation priorities based on their mean Heat Vulnerability Index (HVI) scores. Scenario-specific heat-index conditions determine target pickup times, referred to as soft pickup deadlines. The mixed-integer programming formulation jointly determines shuttle routes, shelter assignments, and charging schedules. It minimizes total EV travel time and pickup tardiness subject to passenger, battery capacity, and shelter capacity constraints. To address the computational challenges of the routing problem, we develop a deep reinforcement learning approach that supports rapid evacuation plan generation and incorporates shelter capacities through feasibility masking in the case study. We evaluate solution quality and computation time using synthetic benchmark experiments. We then examine evacuation performance under four heatwave scenarios in a case study of Ulsan Metropolitan City, Republic of Korea. Under the most severe scenario, the generated plans exhibit substantial pickup tardiness, particularly among lower-priority residents. This result highlights the challenges of meeting time-sensitive evacuation needs while accounting for differences in resident vulnerability. The proposed framework provides a computational basis for examining transportation assistance and cooling shelter access under varying heat conditions, with implications for urban heatwave preparedness and adaptation planning.",
+      "categories": [
+        "mobility",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-16"
+    },
+    {
       "id": "doi:10.1016/j.aap.2026.108927",
       "title": "An empirical comparison of statistical, machine learning, and deep learning models for horizontal curve crash severity prediction",
       "authors": [
@@ -8726,28 +9117,6 @@
       "citations": 0,
       "type": "article",
       "abstract": "Forced migration and the displacement of human populations have constituted a persistent socio-political issue throughout history. In response, the 1951 Convention relating to the Status of Refugees, supplemented by the 1967 Protocol, established a foundational international legal framework to safeguard those fleeing danger, defining a refugee as an individual who cannot or will not return to their country of origin due to a credible fear of persecution based on race, religion, nationality, social group membership, or political affiliation. This definition excludes, however, individuals displaced by environmental disruption, and as climate change and anthropogenic degradation increasingly drive forced mobility, a growing number of “eco-refugees” remains legally unprotected. Against this backdrop, this paper examines the intricate relationship between borders, refugeeism, and climate change in Amitav Ghosh’s novel Gun Island (2019). Specifically, the study explores the gendered dimensions of environmental precarity, highlighting how the novel depicts the shared vulnerability of women and nature. Furthermore, it investigates how Ghosh’s narrative blurs the ontological boundaries between humans and non-humans by drawing parallels between the forced migration of human and non-human animals. Ultimately, as I shall argue, the novel offers a productive framework for reconceptualizing ontological and political borders. To this end, the study adopts an interdisciplinary methodology, integrating literary criticism with insights from ecofeminism, border and migration studies, postcolonial theory, and animal studies.",
-      "categories": [
-        "mobility",
-        "justice"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-15"
-    },
-    {
-      "id": "doi:10.5281/zenodo.25138170",
-      "title": "The Metabolism of a Fragile Civilization - Crib Notes on Energy, Overshoot, and Human Dependence",
-      "authors": [
-        "Tadeusz W. Patzek"
-      ],
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2026-12-12",
-      "doi": "10.5281/zenodo.25138170",
-      "url": "https://doi.org/10.5281/zenodo.25138170",
-      "oa_url": "https://zenodo.org/records/25138171/files/CribnotesonenergyandclimateP1.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "This document originated from the questions prepared by Dr. Nate Hagens for our conversation on The Great Simplification, published on May 6, 2026, as Episode 219, Power, Overshoot, and Climate with Tad Patzek. The actual conversation did not follow this script exactly but covered some the same intellectual territory. Subsequently expanded and updated, these notes constitute a compact, quantitative, and interdisciplinary introduction to the central ideas developed in my two freely available books, E4: Earth, Environment, Energy, and Economics and The Power We Unleashed: Thermal Civilization, Climate Upheaval, and the Future of Human Agency. The overarching question is deceptively simple: How did humanity become so powerful, so numerous, and so prosperous, while simultaneously becoming so vulnerable to the consequences of its own success? To understand our present predicament, we must begin with the most basic human needs and wants: adequate food, clean water, shelter, physical security, companionship, good health, and opportunities to improve our lives and those of our children. Beyond these necessities, we aspire to greater comfort, knowledge, freedom, recognition, and personal fulfillment. Self-interest and the desire for self-improvement are entirely consistent with these aspirations. They are powerful motivations underlying human ingenuity, economic activity, technological innovation, and social organization. The predicament arises from the physical and institutional means through which modern societies pursue these aspirations. Over the past two centuries, humanity has increasingly equated self-improvement with material consumption, economic prosperity with increasing energy throughput, and collective progress with perpetual economic growth. The unprecedented availability of fossil energy has enabled this transformation. An average American now commands approximately 10,000 watts of continuous primary power, roughly one hundred times the metabolic power of a human body. This enormous energetic subsidy sustains agriculture, sanitation, healthcare, education, scientific research, transportation, and the complex institutions upon which modern life depends. Modern civilization is therefore best understood as a vast, far-from-equilibrium metabolic system sustained by continuous flows of energy, water, food, minerals, and information. These notes illustrate this metabolism through quantitative examples of cities, universities, hospitals, agriculture, industrial production, and the global energy system, revealing the often invisible physical foundations of activities that conventional economic accounting represents primarily in monetary terms. The explosive expansion of artificial intelligence introduces an additional layer of industrial metabolism. The largest hyperscale AI computing campuses are being designed for electrical power demands of several gigawatts each. If all US data center projects currently under construction or in planning were completed and operated continuously at full capacity, the aggregate primary thermal power requirements of US data centers could exceed one terawatt,",
       "categories": [
         "mobility",
         "justice"
@@ -10474,6 +10843,133 @@
       "first_seen": "2026-12-15"
     },
     {
+      "id": "doi:10.1186/s40677-026-00426-z",
+      "title": "Cascading hazards, contested futures: media analysis of the 2025 Blatten disaster in the Swiss Alps",
+      "authors": [
+        "Veruska Muccione",
+        "Raphael Neukom",
+        "Saeid Ashraf Vaghefi",
+        "Nadine Strauß",
+        "Christian Huggel"
+      ],
+      "journal": "Geoenvironmental Disasters",
+      "date": "2026-12-15",
+      "doi": "10.1186/s40677-026-00426-z",
+      "url": "https://doi.org/10.1186/s40677-026-00426-z",
+      "oa_url": "https://doi.org/10.1186/s40677-026-00426-z",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Background The 2025 ice-rock avalanche that destroyed the Swiss Alpine village of Blatten in May 2025 represents an important example of high-altitude cascading event. It also received wide media attention. This study analyses how the Blatten disaster was represented in Swiss news media, examining descriptions of the hazard cascade, disaster response strategies, dominant themes, and broader media frames. Using a large corpus of news articles, the study combines structured large language model extraction with human validation, topic modelling, and framing synthesis to analyse multilingual media coverage at scale. Results Swiss media consistently portrayed Blatten as a cascading high-mountain disaster involving rock slope failure, glacier collapse, debris flows, river damming, lake formation, and downstream flood risk. Coverage highlighted a broad portfolio of disaster risk management measures, including monitoring, early warning, evacuation, emergency interventions, financial assistance, insurance, reconstruction, and possible relocation. Topic modelling revealed that reporting extended well beyond the physical hazard to include community disruption, governance, funding, tourism, insurance, and long-term recovery. Topic associations further showed that climate change coverage was more closely connected to measures such as monitoring, hazard mapping, insurance, and community disruption than to reconstruction. Framing analysis identified competing narratives in which successful emergency management coexisted with debates over reconstruction and retreat, cultural identity, financial responsibility, and the future habitability of Alpine communities. Climate change emerged as an overarching but contested frame, appearing both as a driver of increasing mountain hazards and as the subject of scientific, political, and societal debate. Conclusions The Blatten disaster was represented not only as a cascading natural hazard but also as a catalyst for broader debates on climate change adaptation and the future of mountain communities. While immediate disaster risk reduction was predominantly portrayed as successful emergency management, longer-term responses were framed through competing perspectives on rebuilding, retreat, and responsibility. Financial aspects, such as donations and insurance, also constitute a large share of news coverage, highlighting debates on long-term resilience that are common in media discourse analysis and research on hazard management under a changing climate. The study also highlights the importance of analysing social aspects of high altitude disasters such as Blatten, which tend to receive much less attention in scientific research than the underlying physical processes. Integrating computational text with qualitative framing analysis provides a scalable approach for examining media discourses of these disasters and can support interdisciplinary research on high-altitude risks, disaster risk management, and long-term adaptation. Clinical trial number Not applicable.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "doi:10.1016/j.cliser.2026.100771",
+      "title": "The heat is on: Co-designing a climate adaptation strategy for home care workers’ health",
+      "authors": [
+        "Tiziano Gerosa",
+        "Sara Levati",
+        "Isabel Baumann",
+        "Remo Fortunato",
+        "Martina S. Ragettli",
+        "Davide Marzorati",
+        "Andrea Baldassari",
+        "Francesca Cellina"
+      ],
+      "journal": "Climate Services",
+      "date": "2026-12-15",
+      "doi": "10.1016/j.cliser.2026.100771",
+      "url": "https://doi.org/10.1016/j.cliser.2026.100771",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2405880726001391/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Climate change is increasing the frequency, duration, and intensity of heatwaves, creating challenges for occupational health and societal resilience. Home care professionals are particularly exposed due to mobility, demanding tasks, and limited control over thermal conditions. However, adaptation responses in the home care sector remain underdeveloped, due to the difficulty of accounting for heterogeneous climatic, organizational, and operational contexts. This study developed a stakeholder-driven heat adaptation strategy for home care professionals through a participatory Design Thinking approach across Southern and North-Eastern Switzerland. Home care professionals, organizational representatives, and policy actors participated in parallel workshops to identify challenges and co-create adaptation measures, followed by a Delphi process for measure selection and refinement. Individual-level measures were operationalized through a mobile-based climate service integrating meteorological information, heat alerts, guidance, and tools. During summer 2025, the application was tested among home care professionals from participating organizations, with usability assessed through an online questionnaire. The field test showed engagement with the application, with different contents accessed at least occasionally by 21.7% to 76.4% of participants. Weather alerts and hydration guidance were among the most used and valued features. Exploratory heterogeneity analyses suggested only differences in the use of specific strategy components across age groups. These findings illustrate how participatory approaches can translate adaptive capacities into feasible heat protection strategies and user-oriented climate services that accommodate heterogeneous needs while remaining relevant across settings.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "doi:10.61841/gvbzvn94",
+      "title": "Implication of Covid-19 on Pastoral Livelihoods in the Eastern Pamirs",
+      "authors": [
+        "Daler Kaziev"
+      ],
+      "journal": "Central Asia and the Caucasus",
+      "date": "2026-12-15",
+      "doi": "10.61841/gvbzvn94",
+      "url": "https://doi.org/10.61841/gvbzvn94",
+      "oa_url": "https://ca-c.org/index.php/cac/article/download/1979/1708",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Pastoral communities and their everyday livelihoods acrossthe drylands of Asia and Africa have been significantly affected by the Covid-19 public health crisis. These impactshave also been strongly felt among the population in theEastern Pamirs (Murghab District) in Tajikistan wheretranshumance remain essential means of existence. Throughout the pandemic (2020–2021), with the team of international scholars, I stayed in contact with selected members of pastoral communities using digital ethnography orremote data collection. This enables us to stay informedabout the evolving dynamics of the pandemic in the regions. Assigned to different village areas, members of pasture userassociations (PUA), tour operators, and local residents reported on the impacts of the pandemic on their day-to-day livelihoods. As a result, the Covid-19 pandemic followed by aseries of other regional events have had multi-layered implications undermining pastoral resilience, restricting mobility along fragile borders, weakening cross-cultural relationships and uncertainty. I examine state and local responses,the effects of containment measures on mobility, the changesin trade relations, the external interventions, and their efforts to assist mountain population. The global pandemicalso coincided with regional political turmoil and border tensions that came after pandemic, and it further affected localtrade, mobility, and socio-cultural networks with neighboringcountries. This study aimed to fill the knowledge gap in regional studies that was disrupted since the pandemic. Thesituation of mobility and exchange over borders, nonetheless, have much improved since then",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "doi:10.68973/maruaad.2021593",
+      "title": "FROM CRISES TO A PREPAREDNESS UNION: THE SECURITISATION OF EUROPEAN INTEGRATION",
+      "authors": [
+        "Orhan Göktepe"
+      ],
+      "journal": "Marmara Avrupa araştırmaları dergisi/Marmara Üniversitesi Avrupa Araştırmaları Enstitüsü Avrupa araştırmaları dergisi",
+      "date": "2026-12-15",
+      "doi": "10.68973/maruaad.2021593",
+      "url": "https://doi.org/10.68973/maruaad.2021593",
+      "oa_url": "https://dergipark.org.tr/en/download/article-file/6353165",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "This study examines the European Union’s transition from a reactive, sectoral approach to crisis management to a Preparedness Union model based on anticipation, prevention, preparedness, and resilience. Its scope is limited to the effects of the euro area sovereign debt crisis, irregular migration movements, the COVID-19 pandemic, and Russia’s war against Ukraine on EU crisis governance, as well as the institutional and political consequences of the 2024 Niinistö Report and the 2025 European Preparedness Union Strategy. The study aims to determine whether the Preparedness Union is merely a technical arrangement intended to improve crisis-management capacity or an emerging institutional direction that may reshape the objectives and policy fields of European integration around security. The research employs document analysis and theoretical policy analysis within a qualitative research design. EU policy documents, strategy papers, legislation, and relevant academic literature are assessed through the perspectives of integration through crises, securitization, and resilience. The study concludes that the Preparedness Union does not entail a comprehensive supranational transfer of national-security competences to the EU level. Instead, it connects different fields—including health, energy, critical infrastructure, digital systems, transport, internal security, and defense—through common risk assessments, preparedness standards, and coordination mechanisms. This process is conceptualized as “security-based horizontal integration.”",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "doi:10.1007/s40864-026-00287-7",
+      "title": "Construction of Key Index System for Operational Safety Performance of Rail Transit Stations Based on Hybrid Weighted Techniques and K-means Approach",
+      "authors": [
+        "Chengyu Hong",
+        "Han Lu",
+        "Wei-bin Chen",
+        "Xiangsheng Chen",
+        "Linshuang Zhao",
+        "K. K. Pabodha M. Kannangara",
+        "Xianwen Huang"
+      ],
+      "journal": "Urban Rail Transit",
+      "date": "2026-12-15",
+      "doi": "10.1007/s40864-026-00287-7",
+      "url": "https://doi.org/10.1007/s40864-026-00287-7",
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s40864-026-00287-7.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "As key transportation hubs, rail transit stations are in urgent need of a scientific and targeted safety operation evaluation system to address emerging risks. This study aims to construct an evaluation index system for operational safety performance (EIS‑OSP) for rail transit stations, encompassing five core dimensions. A mixed-methods research framework is adopted, combining literature analysis, expert questionnaires, analytic hierarchy process (AHP), technique for order preference by similarity to ideal solution (TOPSIS), principal component analysis, and K-means clustering. The evaluation index system for operational safety performance encompasses five core dimensions including structural performance, environmental performance, energy consumption performance, pedestrian flow performance, and emergency performance, with a total of 67 indicators. Weight calculation and validation via AHP and TOPSIS confirm that structural performance is the dominant core dimension, followed by emergency and energy consumption performance, while environmental and pedestrian flow performance are relatively secondary. Cluster analysis identifies three typical expert evaluation logics closely linked to professional backgrounds: structural-traffic oriented (prioritizing structural stability and traffic efficiency), environmental-energy oriented (focusing on spatial comfort and energy utilization), and emergency risk oriented (concentrating on high-risk emergency scenarios and disaster-causing factors). Core indicators with weights ≥ 0.5 (e.g., concrete stress, heating equipment thermal efficiency, human factors) are identified as critical monitoring targets, while medium-weight indicators (0.3–0.5) and low-weight indicators (< 0.3) form hierarchical supplementary systems. This study improves conventional single-weight evaluation methods, enriches the theory of station safety assessment, and provides a practical evaluation tool for station safety management.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-16"
+    },
+    {
       "id": "doi:10.1088/1748-9326/aece1f",
       "title": "Spatially compounding extreme precipitation disproportionately disrupts intercity human mobility",
       "authors": [
@@ -10488,7 +10984,7 @@
       "date": "2026-12-14",
       "doi": "10.1088/1748-9326/aece1f",
       "url": "https://doi.org/10.1088/1748-9326/aece1f",
-      "oa_url": "https://doi.org/10.1088/1748-9326/aece1f",
+      "oa_url": "https://iopscience.iop.org/article/10.1088/1748-9326/aece1f/pdf",
       "is_oa": true,
       "citations": 0,
       "type": "article",
@@ -10522,6 +11018,34 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-15"
+    },
+    {
+      "id": "doi:10.1371/journal.pone.0364156",
+      "title": "Geospatial AI in cancer: Visualizing community health outcomes",
+      "authors": [
+        "Ahmed Fadiel",
+        "Geralyn Chong",
+        "Punit Malpani",
+        "Parmanand Sinha",
+        "Hakizumwami Birali Runesha",
+        "Kenneth D. Eichenbaum",
+        "Kunle O. Odunsi"
+      ],
+      "journal": "PLoS ONE",
+      "date": "2026-12-14",
+      "doi": "10.1371/journal.pone.0364156",
+      "url": "https://doi.org/10.1371/journal.pone.0364156",
+      "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0364156&type=printable",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Geographic Information Systems benefit public health research by identifying communities with high disease burden and providing a clear visualization of health patterns. Traditional analysis relies on individual-level risk factors and descriptive statistics, often masking how disease progression varies across communities. To address this gap, our Intelligent Catchment Analysis Tool provides geospatial artificial intelligence and a machine-learning platform that can identify health outcomes from demographic and environmental data with built-in visualization, statistical modeling, and machine learning. This paper introduces iCAT 2.0, an expanded version containing multi-source public datasets, mutation data, and deeper analytical frameworks. This includes census demographics, state cancer registries, and county health indicators for the University of Chicago Comprehensive Cancer Center's catchment area, which serves 8 million residents. The platform includes spatial-temporal analysis, multivariate and hotspot mapping, and expanded user data integration. These enhancements use spatial autocorrelation analysis and advanced explainable machine learning to support evidence-based interventions across diverse populations.",
+      "categories": [
+        "justice",
+        "geoai"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-16"
     },
     {
       "id": "doi:10.1038/s41598-026-83821-8",
@@ -11072,7 +11596,7 @@
       "url": "https://doi.org/10.14279/depositonce-27051",
       "oa_url": "https://depositonce.tu-berlin.de/bitstreams/72c12bc1-eaaa-499a-9de9-3a7babba6d96/download",
       "is_oa": true,
-      "citations": 2,
+      "citations": 3,
       "type": "article",
       "abstract": "Large scale power outages remove charging access in affected areas and redirect electric vehicle (EV) drivers to other stations, yet driver responses to such disruptions can change where and when the charging network becomes congested or fails to serve them. Observed charging behaviour during outages remains scarce, so simulation can help examine the service and grid consequences of specified responses during an outage and after restoration. Here we present EVCN-Simulator, a reusable agent based simulator for assessing electric vehicle charging network performance in normal operation and under disruptions. The environment combines established activity based mobility and charging approaches with NetworkX and SciPy for route calculations and pandapower for grid voltage and power line loading calculations. Our implementation coordinates individual daily activities, finite home, workplace and public charging resources, and power outages, carrying vehicle, station and grid states across days. For assessment, we prepare two case studies, comparing normal demand in a synthetic six district case with published work and Berlin's simulated present day and 2030 daily charging energy with published estimates. We use Monte Carlo assessment to examine variation in normal demand and outage effects in both cases. These cases then allow us to test how driver behaviour represented by different response scenarios can influence charging service and grid conditions by simulating an outage of about 31 hours in each case. Results for normal operation in the six district case show that the total system load follows the published daily shape, with a persistent weekly demand pattern across the Monte Carlo runs. In the six district outage scenario, results show that the precautionary response, which combines earlier charging, wider searches for stations and a greater willingness to wait, produces longer waits for charging during the interruption. However, fewer EVs run empty after power restoration than under the routine response, which retains usual charging preferences. For Berlin, simulated mean daily charging energy in the present day case is higher per EV than in published estimates. In the future 2030 scenario with a larger EV fleet and expanded charging infrastructure, our simulated mean daily charging energy is above one published comparison range and below the other, after adjustment for fleet size. During the simulated Berlin outage, routine behaviour concentrates service losses around the affected area, while the precautionary response spreads them across the city. EVCN-Simulator therefore quantifies charging demand, driver service and grid conditions in normal operation and provides a reusable framework for examining the duration and spatial reach of charging service losses under specified case conditions and driver response scenarios. Operators",
       "categories": [
@@ -11145,7 +11669,7 @@
       "url": "https://doi.org/10.14279/depositonce-27050",
       "oa_url": "https://depositonce.tu-berlin.de/bitstreams/155b3bb0-4f5e-431b-9fa4-031df779b324/download",
       "is_oa": true,
-      "citations": 2,
+      "citations": 3,
       "type": "report",
       "abstract": "Simulation studies of electric vehicle charging during power outages need inputs that couple travel, charging and the power grid. This document gives the inputs, assumptions and settings of two cases prepared with EVCN-Simulator, an agent based simulator of electric vehicle charging networks. The first case couples the Sioux Falls road benchmark with the six bus Roy Billinton Test System in six connected districts. The second case represents Berlin at metropolitan scale, with a present day and a 2030 configuration built from a transport scenario, the federal charging station register, land use data and a proxy distribution grid. For both cases, the document specifies the road and power networks, public, home and workplace charging, the vehicle population and its daily travel, the charging decisions, the driver responses to outages, the grid controls, the recovery policy settings and the random draws, with the source or basis of every value. It also reports the computational requirements and the access to the software and datasets.",
       "categories": [
@@ -13420,519 +13944,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-19"
-    },
-    {
-      "id": "doi:10.1007/978-3-032-36101-1_34",
-      "title": "Cargo Bikes as a Resilient Transport Mode in Emergency Scenarios",
-      "authors": [
-        "Daniel Weiss",
-        "Johannes Gruber"
-      ],
-      "journal": "Lecture notes in mobility",
-      "date": "2026-11-18",
-      "doi": "10.1007/978-3-032-36101-1_34",
-      "url": "https://doi.org/10.1007/978-3-032-36101-1_34",
-      "oa_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-36101-1_34.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "conference-paper",
-      "abstract": "In crises such as power outages, natural disasters, or security-related disruptions, mobility systems must function under decentralized and resource-constrained conditions. Cargo bikes offer a promising yet underexplored contribution to resilience. They require no fuel or license, involve relatively low costs, and can be operated without specialized training, which makes them accessible to both emergency services and communities. E-cargo bikes equipped with energy recuperation further increase their usability when infrastructures fail. This study examines the resilience potential of cargo bikes in diverse emergency scenarios, focusing on their role as complementary assets in crisis logistics. Using a qualitative multiple case study approach, it evaluates their performance along four criteria: operational resilience and suitability, institutional and community integration, contextual versatility, and cost and scalability. Findings indicate that cargo bikes cannot replace motorized transport but can fill critical gaps in last-mile delivery of essential goods, decentralized communication, and small-scale energy provision. Their independence from fuel supply chains, ease of deployment, and adaptability across different contexts position them as a low-threshold and cost-effective tool for strengthening systemic resilience in crisis response.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-18"
-    },
-    {
-      "id": "doi:10.1007/978-3-032-36101-1_42",
-      "title": "Employing BIM Based IFC to Develop Digital Twin Models for Intelligent Bridge Operation and Maintenance",
-      "authors": [
-        "Bokolo Anthony",
-        "Ankur Shukla",
-        "Rossella Bisio",
-        "Isabelle Tardy",
-        "Wojciech Zdzarski",
-        "Moussa Issa",
-        "Lepage Pierre Yves"
-      ],
-      "journal": "Lecture notes in mobility",
-      "date": "2026-11-18",
-      "doi": "10.1007/978-3-032-36101-1_42",
-      "url": "https://doi.org/10.1007/978-3-032-36101-1_42",
-      "oa_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-36101-1_42.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "conference-paper",
-      "abstract": "Railway assets such as bridges are important for the transport sector. Although railway bridge infrastructure across Europe has been operating for decades. The operation and maintenance of bridges are dependent on available data from official records and Internet of Things (IoT). Thus, as part of the EU-RAIL FP1 MOTIONAL project a prototype is implemented in Python programming based on Building Information Modeling (BIM) in Industry Foundation Classes (IFC) by seamlessly extracting data collected by IoT sensors for bridge operation. Additionally, this paper contributes to enhance bridge maintenance while preserving the safety and health of railway bridges. Finally, this article provides insights into bridge inspectors on the usefulness of BIM based IFC to improve the resilience and sustainability of bridges. Our findings suggest that the integration of BIM based IFC enables the development of digital twins that assist bridge inspectors to engage in the maintenance of bridges for enhancing the operational performance, lifecycle management and efficiency.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-18"
-    },
-    {
-      "id": "doi:10.1007/978-3-032-36101-1_8",
-      "title": "Designing Climate Resilience: A Policy Lab Approach to Climate Adaptation in Swedish Transport Systems",
-      "authors": [
-        "Gunnel Göransson",
-        "Jens Portinson Hylander",
-        "Alicia Smedberg"
-      ],
-      "journal": "Lecture notes in mobility",
-      "date": "2026-11-18",
-      "doi": "10.1007/978-3-032-36101-1_8",
-      "url": "https://doi.org/10.1007/978-3-032-36101-1_8",
-      "oa_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-36101-1_8.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "conference-paper",
-      "abstract": "Climate change increasingly challenges transport infrastructure, demanding adaptive governance across administrative levels. This project examines a design-driven policy lab involving four Swedish municipalities, a regional municipal association, and a reference group representing local, regional, and national authorities. Through facilitated exercises and tailored manuals, local officials identified barriers, mapped stakeholders, and jointly developed actionable adaptation strategies. The policy lab generated ten policy recommendations spanning national, regional, and local levels, and introduced a “climate adaptation flower” as a communication tool illustrating key components of effective planning and implementation. Overall, the findings show that policy labs strengthen adaptive capacity by fostering shared language, cross-level relationships, and structured collaborative methods. Key recommendations include allocating time for problem formulation, using existing collaborative arenas, making goal conflicts explicit, and treating design as a means of organizing collective inquiry.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-18"
-    },
-    {
-      "id": "doi:10.1007/978-3-032-36101-1_28",
-      "title": "Operational Resilience of Road Systems When Disruptions Arise",
-      "authors": [
-        "Fatimah Yusuf",
-        "Liz Varga",
-        "Manu Sasidharan",
-        "Yuchun Tang",
-        "SHAOLEI BAI"
-      ],
-      "journal": "Lecture notes in mobility",
-      "date": "2026-11-18",
-      "doi": "10.1007/978-3-032-36101-1_28",
-      "url": "https://doi.org/10.1007/978-3-032-36101-1_28",
-      "oa_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-36101-1_28.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "conference-paper",
-      "abstract": "Climate change driven hazards, including intense rainfall, flooding, and heatwaves, increasingly threaten road transport, disrupting mobility. As infrastructure age faster than they can be upgraded, the inability to respond swiftly to emerging threats results in cascading risks across the interdependent services like emergency response and healthcare. This research adopts a systems thinking approach to investigate how operational resilience of the road systems can be enhanced during such disruptions. While previous studies have examined transport resilience to hazards, few have considered system interdependencies, especially in disaster scenarios. This research addresses this gap by placing roads within broader network of societal functions, where localised failures of critical components can lead to systemic breakdowns. Through comparative case studies from the UK and selected Global South countries, we analyse good practices and persistent limitations in resilience planning. The results highlight the importance of data-informed decision-making, inclusive governance and multi-level coordination in building resilient road networks. We propose a four-stage framework - sense, anticipate, adapt, and recover, creating greater adaptive capacity. This work contributes to growing calls urging transport professionals and policymakers to embrace whole system approaches amid pressing climatic, social, and infrastructure challenges.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-18"
-    },
-    {
-      "id": "doi:10.1007/978-3-032-36101-1_10",
-      "title": "Resilient Urban Logistics for Disaster Response: Evaluating the Valencia Living Lab in the DISCO Project",
-      "authors": [
-        "Alberto Moreno",
-        "Gabriel Ferrús",
-        "Ángel Navarro",
-        "Javier Gala",
-        "Noemí Monterde",
-        "Carolina Navarro"
-      ],
-      "journal": "Lecture notes in mobility",
-      "date": "2026-11-18",
-      "doi": "10.1007/978-3-032-36101-1_10",
-      "url": "https://doi.org/10.1007/978-3-032-36101-1_10",
-      "oa_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-36101-1_10.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "conference-paper",
-      "abstract": "The València Living Lab was established in response to the flash floods of 29 October 2024, which caused 230 fatalities and severe disruption across key municipalities in the province of València. Developed under the EU-funded DISCO project, the Living Lab aimed to test a scalable, sustainable logistics model for crisis response through a combination of infrastructure reuse, digital coordination, and green last-mile distribution. This paper presents an evaluation of the Living Lab’s approach considering three key aspects: a temporary logistics hub in Alcàsser, repurposing an unused warehouse following DISCOBAY principle; a web platform for community-based aid requests; and electric vehicle deployment for grouped last-mile deliveries. Results show that demand aggregation through the digital platform improved routing efficiency, more than 40% regarding other facilities, optimizing delivery time and reducing emissions to 54,88% in KgCO 2 /km, despite operating in a post-disaster context. A review of relevant literature on disaster logistics and urban Living Labs frames the analysis. The findings underline the effectiveness of coordinated, digitally supported logistics in climate emergencies and offer actionable insights for integrating resilience into urban mobility systems.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-18"
-    },
-    {
-      "id": "doi:10.1007/978-3-032-36101-1_13",
-      "title": "Simulation Framework to Evaluate Link Criticality in Multimodal Freight Transport Networks Using Operational Metrics",
-      "authors": [
-        "Sathvik Gadiraju",
-        "Srijith Balakrishnan",
-        "Lóránt Antal Tavasszy",
-        "Jan Kiel",
-        "Merve Seher Cebeci"
-      ],
-      "journal": "Lecture notes in mobility",
-      "date": "2026-11-18",
-      "doi": "10.1007/978-3-032-36101-1_13",
-      "url": "https://doi.org/10.1007/978-3-032-36101-1_13",
-      "oa_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-36101-1_13.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "conference-paper",
-      "abstract": "Growing geopolitical risks and climate extremes have renewed interest in strengthening the resilience of transport networks to safeguard economic competitiveness and stability. A key step in network resilience planning is identifying critical components. While link criticality has been widely studied, freight networks present challenges due to their multimodal, multi-commodity nature. This study introduces a simulation framework to evaluate link criticality in multimodal freight networks at a transnational scale, balancing accuracy with computational efficiency. The framework integrates mode-choice and routing algorithms while preserving operational characteristics. It combines a traditional transport model for baseline simulation with a link criticality analysis algorithm to assess disruptions. By iteratively removing links, the model quantifies network-wide impacts using operations-based metrics. A case study on the North Sea-Rhine-Mediterranean (NSRM) corridor demonstrates the method’s practicality and computational efficiency. The framework enables planners and policymakers to prioritise resilience investments, strengthening resilience and sustainability in freight transport systems.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-18"
-    },
-    {
-      "id": "doi:10.21203/rs.3.rs-11640660/v1",
-      "title": "Assessment of Particulate Matter Emissions from Corn-Milling Sites in Cape Coast Metropolitan, Southern Ghana",
-      "authors": [
-        "Christiana Odumah Hood",
-        "Isaac Mensah",
-        "Francis Nkrumah",
-        "Washington Sam Entsie",
-        "Richard Sangmor",
-        "Sarah Amoah",
-        "Aaron Antwi"
-      ],
-      "journal": "Research Square",
-      "date": "2026-11-18",
-      "doi": "10.21203/rs.3.rs-11640660/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11640660/v1",
-      "oa_url": "https://www.researchsquare.com/article/rs-11640660/latest.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "Food milling operations in informal urban markets of Sub-Saharan Africa generate substantial particulate matter (PM) emissions, yet longitudinal, size-resolved data on PM dynamics and associated occupational health risks remain scarce for Ghanaians. A 10-month longitudinal observational study (March–December 2024) was conducted at two commercial milling markets in Cape Coast, Ghana: Kotokoroba and Kingsway. IQAir AirVisual Outdoor monitors deployed at breathing height (1.5 m) recorded PM₁, PM₂.₅, and PM₁₀ continuously at 5-minute intervals. Data were analysed using descriptive statistics, Pearson correlations, t-tests, time-series decomposition, and occupational health risk assessment (ADD and HQ) following U.S. EPA methodology. Mean PM₂.₅ were 27.0 µg/m³ (Kotokoroba) and 28.9 µg/m³ (Kingsway), exceeding the WHO 24-hour guideline (15 µg/m³) on 61% and 92% of monitored days, and the Ghana EPA standard (25 µg/m³) on 44% and 78% of days. Mean PM₁₀ of 53.5 and 57.5 µg/m³ exceeded WHO limits on 50% and 43% of days. Seasonal peaks were observed during grain milling (June–August) at Kotokoroba (~ 30 µg/m³ PM₂.₅) and spice milling (December) at Kingsway (~ 35 µg/m³ PM₂.₅). Hazard Quotients exceeded 1.0 for PM₂.₅ (1.80 and 1.93) and PM₁₀ at both sites. Strong inter-fraction correlations ( r = 0.82–0.95, p-value ≤ 0.00) confirm shared milling emission sources. PM concentrations persistently exceed national and international guidelines, posing chronic occupational health risks. Wet processing, local exhaust ventilation, and staggered milling schedules are recommended. The study highlights the need for industry-specific PM standards. Limitations include absence of chemical composition analysis, no indoor–outdoor comparison, and no humidity correction for OPC readings.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-20"
-    },
-    {
-      "id": "doi:10.1111/pce.71061",
-      "title": "Heavy Metal Uptake, Signalling, Detoxification and Environmental Adaptation in Plants: Mechanistic Insights and Emerging Mitigation Strategies",
-      "authors": [
-        "Hossam Saad EL-BELTAGI",
-        "Karim M. Hassan",
-        "Adel Abdel-Sabour REZK",
-        "Wael Fathi Shehata",
-        "Mohamed Abd El-Hamed Nasser",
-        "Othman Al‐Dossary",
-        "Bader Alsubaie",
-        "Mohamed K. Abou El-Nasr"
-      ],
-      "journal": "Plant Cell & Environment",
-      "date": "2026-11-18",
-      "doi": "10.1111/pce.71061",
-      "url": "https://doi.org/10.1111/pce.71061",
-      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/pce.71061",
-      "is_oa": true,
-      "citations": 0,
-      "type": "review",
-      "abstract": "Heavy metal contamination has emerged as a widespread environmental problem that threatens ecosystem functioning, biodiversity and plant performance across natural and managed ecosystems. Toxic elements, including cadmium (Cd), lead (Pb), nickel (Ni), zinc (Zn), aluminium (Al) and other potentially hazardous metals, can accumulate in plant tissues, disrupting growth, development, physiological processes and cellular homoeostasis while posing risks to ecological and human health through trophic transfer. Understanding the mechanisms underlying metal uptake, transport, sequestration and detoxification is therefore essential for increasing plant resilience in metal-stressed environments. This review synthesises current knowledge of plant responses to heavy metal stress, integrating physiological, biochemical, cellular, genetic and molecular mechanisms that contribute to tolerance and adaptation. Particular attention is given to the factors regulating metal accumulation and distribution within plants, including species and genotypic variation, soil physicochemical properties, rhizosphere processes, microbial associations and environmental conditions. This review also evaluates recent advances in strategies to mitigate heavy metal toxicity, including nutrient-based approaches, soil amendments, beneficial microorganisms, biostimulants, phytoremediation technologies, rhizosphere engineering and nanotechnology-assisted interventions. Emerging evidence indicates that plant responses to heavy metals are highly species-specific and strongly shaped by plant-microbe-soil interactions, emphasising the importance of integrated and context-dependent management approaches. Despite substantial progress, significant knowledge gaps remain regarding the regulation of metal partitioning, long-term adaptive responses, cross-tolerance mechanisms and the identification of critical thresholds for maintaining plant health under diverse environmental conditions. Future research integrating multiomics technologies, microbiome engineering, molecular breeding and precision remediation strategies will provide new opportunities to strengthen plant resilience and reduce the ecological risks associated with heavy metal contamination. By consolidating current advances and future directions, this review offers a comprehensive framework for understanding plant adaptation to heavy metal stress and for supporting sustainable ecosystem management in contaminated environments.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-20"
-    },
-    {
-      "id": "https://openalex.org/W7237377850",
-      "title": "Beyond Environmental Awareness: Community Resilience and the Social Dimensions of Wildfire Risk Mitigation in Eastern Indonesia",
-      "authors": [
-        "Benico Ritiauw",
-        "Hendra Suhry",
-        "Geane Jelitha Rante Tondok",
-        "Jekunda Adriana Emola",
-        "Gabrielle A. Latusuay",
-        "Gratia Stefany Latuputty",
-        "Gracia Nadine Tuanakotta",
-        "Surya Sanjaya"
-      ],
-      "journal": "Jurnal Penelitian dan Pengabdian kepada Masyarakat",
-      "date": "2026-11-18",
-      "doi": null,
-      "url": "https://openalex.org/W7237377850",
-      "oa_url": "https://ejournal.selectaedukasi.id/index.php/jppm/article/download/82/66",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Wildfire risk mitigation is frequently framed through environmental education and institutional intervention, although access to information does not necessarily translate into collective capacity for protection. This study examines how community resilience is socially constituted through the interplay of environmental knowledge, social relations, and institutional engagement in Eastern Indonesia. Using JAGA LESANE, an educational initiative involving university students, local government representatives, and residents in Lesane, Masohi, Maluku, as an empirical point of departure, the study adopts an interpretive qualitative case study design. Data will be generated through in-depth interviews, focus group discussions, field observations, and documentary analysis, and examined using reflexive thematic analysis. The analysis will explore how local knowledge, social trust, community networks, and institutional relationships enable or constrain collective responses to wildfire-related environmental and health risks. Rather than treating environmental awareness as an immediate pathway to preparedness, the study conceptualizes community resilience as a relational process shaped by the mobilization of bonding, bridging, and linking social capital alongside institutional support. By situating this inquiry in Eastern Indonesia, the study seeks to extend environmental sociology and community-based disaster research beyond individual awareness and technical approaches, foregrounding the social conditions under which environmental knowledge can be translated into collective protective capacity.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-23"
-    },
-    {
-      "id": "doi:10.1007/s44163-026-02678-y",
-      "title": "Intelligent UAV technologies for public safety applications: a structured narrative review and future research directions",
-      "authors": [
-        "Aliyu Nuhu Shuaibu",
-        "Danjuma D. Dajab",
-        "Tanko Ishaya",
-        "Kishak Cinfwat",
-        "Agu Collins",
-        "Emmanuel Kasai Akut",
-        "Nentawe Yusuf Gurumdimma",
-        "Emmanuel Ogbonnaya Okorie"
-      ],
-      "journal": "Discover Artificial Intelligence",
-      "date": "2026-11-17",
-      "doi": "10.1007/s44163-026-02678-y",
-      "url": "https://doi.org/10.1007/s44163-026-02678-y",
-      "oa_url": "https://link.springer.com/content/pdf/10.1007/s44163-026-02678-y.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "review",
-      "abstract": "The rapid advancement of Intelligent Unmanned Aerial Vehicle (UAV) technologies has significantly expanded their role in modern public safety and security operations within emerging smart city ecosystems. Advances in Artificial Intelligence (AI), the Internet of Things (IoT), edge computing, autonomous navigation, swarm intelligence, and next-generation wireless communications have enabled UAVs to evolve from conventional aerial surveillance platforms into intelligent cyber-physical systems capable of real-time sensing, analytics, and decision support. This study presents a structured narrative review, supported by a PRISMA-inspired literature selection process, synthesizing evidence from 89 studies published between 2020 and 2026. The review examines the application of intelligent UAVs across disaster management, emergency communications, search-and-rescue, border surveillance, infrastructure inspection, healthcare delivery, traffic monitoring, crowd management, and intelligent firefighting. It further analyses enabling technologies including AI-driven computer vision, thermal and multisensor imaging, edge intelligence, Internet of Drones (IoD), Internet of Public Safety Things (IoPST), blockchain-assisted communication, digital twins, and collaborative UAV swarms. The review distinguishes currently deployable technologies, such as AI-enabled vision systems, thermal imaging, edge computing, and 5G communications, from emerging technologies, including 6G-enabled aerial intelligence, federated learning, quantum sensing, blockchain-secured UAV ecosystems, and fully autonomous swarm coordination. In addition, it critically discusses the technical, operational, ethical, and regulatory challenges affecting UAV deployment, including limited flight endurance, cybersecurity threats, communication reliability, privacy protection, explainability of AI systems, and airspace governance. Based on the synthesized evidence, the review identifies key research gaps and future directions related to energy-efficient UAV architectures, trustworthy and explainable AI, resilient communication networks, secure autonomous operations, and sustainable smart public safety ecosystems. In summary, the findings indicate that intelligent UAV technologies have the potential to become integral components of future public safety infrastructures as enabling technologies, regulatory frameworks, and autonomous capabilities continue to mature.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-19"
-    },
-    {
-      "id": "doi:10.3389/fclim.2026.1917521",
-      "title": "Staying under climate change: review of drivers, outcomes and intersectional dimensions of immobility",
-      "authors": [
-        "Sheetal Patil",
-        "Aditi Apparaju",
-        "Rinchen Angmu Lama",
-        "Chandni Singh"
-      ],
-      "journal": "Frontiers in Climate",
-      "date": "2026-11-16",
-      "doi": "10.3389/fclim.2026.1917521",
-      "url": "https://doi.org/10.3389/fclim.2026.1917521",
-      "oa_url": "https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2026.1917521/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Climate change is increasingly framed as a driver of human migration, yet migration is not a universal response to climate stress. Many individuals and households remain in place despite climatic, economic, and social risks, raising important questions about why people stay, under what conditions, and with what consequences. This paper undertakes an exploratory review of the literature on human immobility in the context of climate change. It addresses a gap in existing scholarship, which has often examined trapped populations, voluntary staying, gendered immobility, or livelihood outcomes separately, through case-based studies, without systematically synthesising the drivers, outcomes, and intersectional dimensions of immobility together. Drawing on cross-disciplinary literature across migration studies, climate change adaptation, human geography, disaster studies, and development research, the paper argues that staying is not merely the absence of migration, but a dynamic and socially produced process shaped by both agency and constraint. Environmental, social, economic, institutional, and psychological drivers interact to shape decisions to stay, and produce outcomes ranging from livelihood stability, social cohesion, and in-situ adaptation; to poverty, care burdens, psychosocial stress, and heightened risk exposure. These processes are socially differentiated by gender, age, class, caste, race, and intra-household relations. We suggest using the term “staying” in place of “trapped” or “left behind.” The word “staying” does not assume in advance whether people who remain are victims of circumstances or are making free choices, and hence a less value-laden framing for understanding immobility under climate change.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-17"
-    },
-    {
-      "id": "doi:10.55092/sc20260020",
-      "title": "Robotic search and rescue in earthquake-collapsed buildings: capabilities, evidence gaps, and a roadmap for human-multi-robot rescue",
-      "authors": [
-        "Defeng Xu",
-        "Feifei Sun",
-        "Songhang He",
-        "Xiangdian Chen",
-        "Yuqing Gao",
-        "Haiying Wang",
-        "Zhen Wang"
-      ],
-      "journal": "Smart Construction",
-      "date": "2026-11-16",
-      "doi": "10.55092/sc20260020",
-      "url": "https://doi.org/10.55092/sc20260020",
-      "oa_url": "https://pdf.elspublishing.com/paper/journal/open/SC/2026/sc20260020.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Following an earthquake, rescue robots must search for and assist trapped individuals in complex environments characterized by unstable rubble, narrow cavities, darkness, dust, and unreliable communications. This paper reviews the technical evidence for seven categories of robots within the seven-stage mission chain of search and rescue (SAR) in building collapse scenarios, covering unmanned aerial vehicles (UAVs); tracked, wheeled, and reconfigurable robots; quadrupedal robots; snake-like and continuum robots; humanoid and hybrid robots; heavy-duty engineering robots; and casualty evacuation and medical transport robots. This paper evaluates representative “platform-sensor-mission” capabilities across two independent dimensions: validation maturity (E0–E4) and relevance to collapse rescue scenarios (S0–S4). The study clearly distinguishes between signals indicating the possible presence of trapped individuals, 3D positioning information usable to guide excavation operations, and the actual execution of subsequent rescue operations. Currently, evidence of field applications is primarily concentrated on tasks such as site entry, reconnaissance, mapping, visual search, and the detection of vital signs through rubble. In contrast, evidence regarding sustained communication, supply delivery, close-range manipulation of casualties, casualty management, evacuation, and mission handoffs is significantly lacking. This leads to the identification of three major gaps: the transition from search and detection to rescue operations; the coordinated transition between different platforms; and the assurance of safe deployment. The roadmap proposed in this paper emphasizes that human-supervised robot teams should share rescue information while preserving its uncertainty; maintain communication links where feasible; hand off tasks to appropriately equipped robots; and obtain authorization before performing critical operations involving safety. End-to-end evaluations should quantify information loss during task handoffs, positioning uncertainty, resilience following team failures, and the level of protection provided to trapped individuals.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-18"
-    },
-    {
-      "id": "doi:10.5194/egusphere-2026-6618",
-      "title": "Identifying surface-level O 3 photochemical regimes using meteorology-adjusted satellite observations and statistical and machine learning models in South Korea",
-      "authors": [
-        "Chaoreum Kang",
-        "Hyung Joo Lee"
-      ],
-      "journal": "Preprint / source unavailable",
-      "date": "2026-11-16",
-      "doi": "10.5194/egusphere-2026-6618",
-      "url": "https://doi.org/10.5194/egusphere-2026-6618",
-      "oa_url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-6618/egusphere-2026-6618.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "Ground-level ozone (O3) is a persistent urban and regional air quality challenge because its production responds nonlinearly to nitrogen oxides (NOx) and volatile organic compounds (VOCs) and is strongly influenced by meteorological conditions. The satellite-based ratio of formaldehyde (HCHO) to nitrogen dioxide (NO2) (i.e., HCHO/NO2) is a reliable indicator of O3 photochemical regimes that distinguishes whether O3 production is NOx-limited or NOx-saturated; however, the corresponding regime thresholds remain poorly constrained. A new framework was developed to identify refined regime thresholds by integrating ground and satellite observations, while accounting for meteorological variability using statistical and machine learning models. When applied to O3 air pollution in South Korea from 2019 to 2023, the framework revealed robust O3 photochemical regimes based on province-specific regime thresholds with 34 % lower uncertainty than conventional approaches. In addition, the regime thresholds reasonably captured regional characteristics of O3 responses to NO2 perturbations, with the scenario-specific correlations of 0.57–0.75. A meta-analysis indicated that a unified nationwide regime threshold was not feasible and that applying the regional regime thresholds of 1.8–3.9 provided a more reasonable basis for O3 photochemical regime inferences. The framework provides transferable, meteorology-adjusted guidance for designing region-specific NOx and VOC control strategies, supporting more effective O3 air quality management.",
-      "categories": [
-        "smoke",
-        "remote"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-18"
-    },
-    {
-      "id": "doi:10.5525/gla.thesis.86352",
-      "title": "‘Lest we forget’: archiving oral histories in the wake of 21st Century mass shooting",
-      "authors": [
-        "Casey Bumgarner Moore"
-      ],
-      "journal": "Enlighten: Theses (The University of Glasgow)",
-      "date": "2026-11-16",
-      "doi": "10.5525/gla.thesis.86352",
-      "url": "https://doi.org/10.5525/gla.thesis.86352",
-      "oa_url": "https://theses.gla.ac.uk/86352/3/2025MoorePhD.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "dissertation",
-      "abstract": "This study is the first to compare the creation of the largest mass shooting repositories in America. In addition, it explores the narratives held in one collection to determine the impact of a mass shooting on a campus community. It does so by expanding the Niner Nation Remembers Oral History Project, held by the University of North Carolina, Charlotte, into a longitudinal study. By returning to ten original narrators and adding new voices from former students and faculty, this research thematically analyzes accounts of living through a university mass shooting. Using the University of North Carolina, Charlotte as a case study, this thesis examines the impact of mass shooting on survivors and the community through the lenses of safety and security on campus, as well as community recovery. It also explores collective memory and student voices of activism in the aftermath. It concludes by evaluating the use of archives and archivist activism in social justice movements and using examples of crisis oral history's utility in the public history sphere, postulates how narratives of trauma might be used by future generations.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-19"
-    },
-    {
-      "id": "doi:10.1007/s40171-026-00513-y",
-      "title": "Multidimensional Flexibility in Sustainable Urban Logistics: Consumer Acceptance and Market Viability of E-Cargo Delivery",
-      "authors": [
-        "Idiano D’Adamo",
-        "Simona Desideri",
-        "Massimo Gastaldi",
-        "Chiara Grosso",
-        "Giulia Pascolini"
-      ],
-      "journal": "Global Journal of Flexible Systems Management",
-      "date": "2026-11-15",
-      "doi": "10.1007/s40171-026-00513-y",
-      "url": "https://doi.org/10.1007/s40171-026-00513-y",
-      "oa_url": "https://link.springer.com/content/pdf/10.1007/s40171-026-00513-y.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Abstract Sustainable urban logistics requires innovative solutions that reconcile operational efficiency and economic viability while complying with sustainable mobility requirements. This study investigates the role of multidimensional flexibility in enabling sustainable last-mile urban logistics, with a specific focus on electric cargo bikes used in last-mile urban logistics. Grounded in the Flexible Systems Management perspective, the analysis examines operational, social, and economic dimensions of flexibility, combining consumer perceptions with implications for logistics systems based on data from an online survey of 412 respondents in Italy. The results indicate a positive perception of goods deliveries by electric vehicles and high social acceptance, despite limited direct experience. Environmental benefits, particularly reduced pollution and noise, are widely recognised, especially among younger respondents and women. Regression analysis shows that environmental perception significantly enhances social acceptance, whereas operational barriers reduce it. However, environmental attitudes do not translate into a greater willingness to pay, confirming a persistent attitude–behaviour gap and highlighting that the economic viability of sustainable last-mile logistics cannot rely solely on consumer environmental preferences. Eco-labels emerge as the most effective incentive to promote sustainable delivery choices, while personal bicycle use remains low. These findings point to the need for a systemic transition integrating technological, organisational, and policy dimensions. The study applies a Flexible Systems Management perspective to interpret consumer perceptions across operational, economic, and social dimensions of sustainable urban logistics. Light electric vehicles emerge as strategic assets for resilient and sustainable urban logistics. These findings support the achievement of Sustainable Development Goals 11 and 13 by promoting efficient, inclusive, and low-emission urban mobility.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-16"
-    },
-    {
-      "id": "doi:10.1038/s41598-026-79663-z",
-      "title": "Machine-learning-based landslide susceptibility mapping using an InSAR-Refined Inventory in the Mandi district, Northwestern Himalaya, India",
-      "authors": [
-        "Akshay Raj Manocha",
-        "Tran Trung Hieu",
-        "Łukasz Pawlik",
-        "Paweł Kroh",
-        "Nguyen Cong Quan"
-      ],
-      "journal": "Scientific Reports",
-      "date": "2026-11-15",
-      "doi": "10.1038/s41598-026-79663-z",
-      "url": "https://doi.org/10.1038/s41598-026-79663-z",
-      "oa_url": "https://www.nature.com/articles/s41598-026-79663-z_reference.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Landslides triggered by intense monsoon rainfall and active tectonics pose a persistent threat to transportation corridors and settlements in the Mandi district of the Northwestern Himalaya. Most existing susceptibility assessments for this region rely on historical inventories that do not include currently moving. This study tests whether refining a historical landslide inventory with Interferometric Synthetic Aperture Radar (InSAR) improves machine-learning susceptibility mapping in Mandi district. Sentinel-1A data from January 2023 to December 2024 (59 ascending and 43 descending acquisitions) were processed with Persistent Scatterer (StaMPS) and Small Baseline Subset (MintPy) interferometry. Active deformation areas were used to refine the Geological Survey of India’s Bhukosh inventory of 968 landslides, which consists mainly of slides, by adding 1,685 InSAR-derived landslide points, including 36 field-verified new landslides. Twelve uncorrelated topographic, hydrological, geological, climatic, and anthropogenic conditioning factors were selected using Pearson correlation and variance inflation factor analysis. Four machine learning algorithms, Extreme Gradient Boosting (XGB), Random Forest, Logistic Regression, and Multilayer Perceptron, were trained and compared using a nested spatial block cross-validation framework across block sizes of 1,000–10,000 m. XGB achieved the best performance at an optimal block size of 2000 m, and the InSAR-based XGB model generally showed higher ROC-AUC and PR-AUC, along with lower ECE and Brier scores, indicating improved discrimination, calibration, and probabilistic accuracy across spatial validation scales (at 2 km: ROC-AUC 0.887 vs 0.878; expected calibration error 0.067 vs 0.097). SHAP and Mean Decrease Accuracy (MDA) plots identified distance to roads and slope as the dominant predisposing factors. . The map was categorized into five susceptibility zones using a curvature-based break-point detection approach, with a success rate of AUC of 0.909, indicating very good discrimination of areas with different susceptibility levels. The map represents susceptibility to slide-type landslides. Areas outside the AOA accounted for only 1.1% of the study region, indicating that the model can be reliably applied across most of the study area. These results demonstrate that coupling InSAR-derived deformation with machine learning substantially improves the completeness and calibration of the model of landslide susceptibility mapping, offering a scalable approach for hazard mitigation and land-use planning in tectonically active Himalayan terrain.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-16"
-    },
-    {
-      "id": "doi:10.48550/arxiv.2611.20036",
-      "title": "Machine Learning for Near Real-Time Identification of Wildfire Burned Areas",
-      "authors": [
-        "Khoi Nguyen",
-        "Adam W. Bargteil",
-        "Milton Halem"
-      ],
-      "journal": "arXiv",
-      "date": "2026-11-15",
-      "doi": "10.48550/arxiv.2611.20036",
-      "url": "https://doi.org/10.48550/arxiv.2611.20036",
-      "oa_url": "https://arxiv.org/pdf/2611.20036",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "In this article, we present a near real-time method that estimates burned probability anywhere in the world using satellite images. Our approach takes advantage of the state-of-the-art pix2pix model to translate a preprocessed index calculated from Landsat 8/9 images into an approximate of USGS Burn Probability indicating per pixel burn probability. Since this is a machine learning-based approach, it can be automated with a minimum amount of human intervention with significantly less time delays and geographic restrictions compared to other contemporary methods. We include results from our experiments and compare our approximation with the USGS Burn Probability using RMSE score.",
-      "categories": [
-        "smoke",
-        "remote"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-21"
-    },
-    {
-      "id": "doi:10.1016/j.aftran.2026.100135",
-      "title": "Integrating transport planning and infrastructure to reduce urban flood risk in Accra, Ghana",
-      "authors": [
-        "Anthony Komla Dovlo",
-        "Chunho Yeom"
-      ],
-      "journal": "African Transport Studies",
-      "date": "2026-11-14",
-      "doi": "10.1016/j.aftran.2026.100135",
-      "url": "https://doi.org/10.1016/j.aftran.2026.100135",
-      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2950196226000591/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Accra's repeated urban flooding has been predominantly attributed to rainfall variability and inadequate drainage; however, the structural role of transport infrastructure influencing flood exposure remains empirically underexplored. This study examines the spatial and statistical relationships between transport infrastructure characteristics and flood occurrence across thirty road segments in the Accra Metropolitan Area (AMA), drawing on data from the National Disaster Management Organization (NADMO), the Ghana Meteorological Agency (GMet), and the Department of Urban Roads for the period 2010–2023. A quantitative cross-sectional design combining Pearson correlation analysis and ordinary least squares (OLS) multiple regression was employed to evaluate how road elevation, distance to drainage infrastructure, and annual rainfall jointly predict flood frequency. The regression model explained 93.4% of the variation in flood events (adjusted R 2 = 0.927). Road elevation emerged as the strongest individual predictor ( r = −0.941, p < 0.001), while distance to drainage infrastructure showed a strong positive relationship with flood frequency ( r = 0.898, p < 0.001). Temporal analysis (2010−2023) further revealed a divergence between rainfall levels and flood occurrences, indicating that infrastructure configuration is also a key structural driver of recurrent inundation, alongside rainfall and unregulated urban development practices. Arterial roads concentrated the highest flood exposure (41% of events), with flood conditions reducing average travel speeds by 68% and increasing commute times by 174%. The results support repositioning transport planning as a core instrument of urban flood containment, through transport–drainage co-design mandates, integrated spatial governance, and targeted resilience retrofitting of major road corridors.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-16"
-    },
-    {
-      "id": "doi:10.5281/zenodo.24222394",
-      "title": "Urban-Grid: Modeling City Traffic, Emergency Response Coverage, and Earthquake Evacuation",
-      "authors": [
-        "Bryan White"
-      ],
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2026-11-14",
-      "doi": "10.5281/zenodo.24222394",
-      "url": "https://doi.org/10.5281/zenodo.24222394",
-      "oa_url": "https://doi.org/10.5281/zenodo.24222394",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "Urban-Grid (v5.2.0) is an open-source metropolitan infrastructure, transportation, and emergency-resilience simulator built to analyze everyday vehicle traffic, emergency-medical station placement, seismic bridge fragility, and disaster evacuation together on real city street maps. Conventionally, traffic engineers, ambulance dispatch planners, and earthquake engineers run disconnected models—missing how morning rush-hour bottlenecks, concurrent busy 911 calls, or closed river spans compound each other during emergencies. Urban-Grid imports authentic OpenStreetMap road networks and GTFS transit routes so users can explore car-by-car IDM/MOBIL traffic dynamics, stochastic hypercube queueing for four-minute NFPA 1710 response, Cascadia Mw 9.0 seismic bridge damage and 90-day utility recovery, and contraflow highway evacuation alongside post-quake fire spread inside one 3D GPU workbench. On a 32.555 lane-km urban corridor, microscopic traffic ramped cleanly up to 25,830 vehicles/hr with zero crashes; four-apparatus queueing siting lifted expected 4-minute coverage to 81.95% with 100% second-due backup; and seismic bridge retrofits boosted 90-day lifeline recovery from 99.57% to 99.76% while evacuating 4,188 residents without fire overruns (t90 = 33.79 min). CRV Science Apps Hub: https://crvscience.com/appsCanonical Preprint URL: https://crvscience.com/apps/preprints/urban-grid-microscopic-traffic-resilienceMaster Concept DOI: 10.5281/zenodo.24222394Repository: https://github.com/bpwhite/crvscience-urban-grid",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-16"
-    },
-    {
-      "id": "doi:10.1016/j.cosrev.2026.101099",
-      "title": "Unmanned aerial vehicles path planning in the presence of jamming: A comprehensive survey and research directions",
-      "authors": [
-        "Layth Abu Aram",
-        "Omar Eldesouky",
-        "Gabriele Oligeri",
-        "Roberto Di Pietro"
-      ],
-      "journal": "Computer Science Review",
-      "date": "2026-11-14",
-      "doi": "10.1016/j.cosrev.2026.101099",
-      "url": "https://doi.org/10.1016/j.cosrev.2026.101099",
-      "oa_url": "https://www.sciencedirect.com/science/article/pii/S1574013726002078/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Unmanned Aerial Vehicles (UAVs) are increasingly deployed in civilian and military missions, yet their operation in denied environments is severely challenged by radio-frequency (RF) jamming that disrupts Global Positioning System (GPS) and communication links. This survey presents an adversary-centric review of UAV path planning under jamming, examining how threat-model assumptions influence algorithm design across single-UAV and swarm systems. Unlike existing surveys, we introduce a unified, algorithm-centric taxonomy that organizes UAV path-planning algorithms into five families: classical, optimization-based, machine learning, game/control-theoretic, and hybrid methods. We also propose a three-dimensional framework that characterizes jammers by their operational characteristics, mobility, and the UAV’s knowledge of the adversary. Combining these dimensions yields four representative adversary models (E1–E4) of increasing planning difficulty. Using a PRISMA-guided methodology, we systematically review 78 studies and classify them according to the proposed adversary models. The qualitative synthesis is complemented by a quantitative cross-study analysis of reported results, baselines, and gains, together with an analysis of evaluation-metric coverage. Our findings show that research has expanded beyond static known jammers to address uncertain and mobile adversaries, while static reactive jamming remains comparatively underexplored. Moreover, only a small fraction of studies evaluate link quality under interference or assess operational safety, underscoring the need for consistent and comparable evaluation practices. Finally, we identify key research challenges, including resource-aware planning, realistic validation, standardized benchmarks, and adaptive planning, and outline future directions for resilient UAV navigation in contested RF environments.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-16"
     },
     {
       "id": "doi:10.1016/j.trip.2026.101861",
