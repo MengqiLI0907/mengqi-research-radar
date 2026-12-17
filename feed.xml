@@ -5,12 +5,12 @@
     <description>New papers on wildfire smoke, mobility, environmental justice and GeoAI, curated from OpenAlex.</description>
     <link>https://openalex.org/</link>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 20:21:56 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:16:06 GMT</lastBuildDate>
     <item>
       <title>Time- and matrix-dependent redox–physicochemical responses of antibiotics in bulk-particle-depleted ambient PM 2. 5 extracts</title>
       <link>https://doi.org/10.1039/d6em00746e</link>
       <guid>doi:10.1039/d6em00746e</guid>
-      <description>Environmental Science Processes &amp; Impacts — Antibiotic residues are increasingly recognized as constituents of airborne particulate matter, yet little is known about how the chemically accessible fraction of ambient PM2.5 modifies their redox and physicochemical behavior under mixed-contaminant conditions. Here, tetracycline, trimethoprim, streptomycin, and erythromycin were examined individually and as a four-antibiotic mixture in bulk-particle-depleted aqueous extracts of ambient PM2.5. Five per-compound antibiotic concentrations (0.06-600 µM), three PM2.5 mass-equivalent extract levels (6, 24, and 120 µg mL-1), and four interaction t</description>
+      <description>Environmental Science: Processes &amp; Impacts — Antibiotic residues are increasingly recognized as constituents of airborne particulate matter, yet little is known about how the chemically accessible fraction of ambient PM2.5 modifies their redox and physicochemical behavior under mixed-contaminant conditions. Here, tetracycline, trimethoprim, streptomycin, and erythromycin were examined individually and as a four-antibiotic mixture in bulk-particle-depleted aqueous extracts of ambient PM2.5. Five per-compound antibiotic concentrations (0.06-600 µM), three PM2.5 mass-equivalent extract levels (6, 24, and 120 µg mL-1), and four interaction t</description>
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -119,6 +119,48 @@
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Integrated Simulation Framework for Evaluating Freight Corridor Resilience Under Wildfire Disruption</title>
+      <link>https://doi.org/10.1007/s13753-026-00790-2</link>
+      <guid>doi:10.1007/s13753-026-00790-2</guid>
+      <description>International Journal of Disaster Risk Science — Transport networks are increasingly vulnerable to climate-related hazards, with wildfires posing a significant threat to infrastructure and mobility, particularly in regions with dense forest coverage and high traffic volumes. Understanding how wildfires disrupt transportation systems is crucial for designing effective resilience strategies. However, existing planning tools often lack the capacity to simulate the dynamic interactions between fire behavior and traffic flow, limiting the ability of transport planners and logistics stakeholders to anticipate, mitigate, and adapt to disruptions. T</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Beyond detection: cooperative multiagent reasoning for rapid onboard EO crisis response</title>
+      <link>https://doi.org/10.1117/12.3134343</link>
+      <guid>doi:10.1117/12.3134343</guid>
+      <description>Small Satellites Systems and Services Symposium (4S) — Rapid identification of hazardous events is essential for next-generation Earth Observation (EO) missions supporting disaster response. However, current monitoring pipelines remain largely ground-centric, introducing latency due to downlink limitations, multi-source data fusion constraints, and the computational cost of exhaustive scene analysis. This work proposes a hierarchical multiagent architecture for onboard EO processing under strict resource and bandwidth constraints. The system enables the exploitation of complementary multimodal observations by coordinating specialized AI agents wit</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Transforming Climate Risk Assessment and Disaster Management in Bangladesh through Artificial Intelligence, Geospatial Technologies, and Environmental Sustainability</title>
+      <link>https://doi.org/10.51244/ijrsi.2026.1311000310</link>
+      <guid>doi:10.51244/ijrsi.2026.1311000310</guid>
+      <description>International journal of research and scientific innovation — The study has explored the potential of using Artificial Intelligence (AI), Geographic Information Systems (GIS), and Remote Sensing to revolutionize the process of climate-risk assessment and disaster management in Bangladesh, while also advancing environmental sustainability. The study is an interdisciplinary, qualitative dominant research design and focuses on applications, success and institutional issues related to new geospatial technologies. It aimed to assess the feasibility of using AI-based predictive modelling and geographical analysis from satellites for enhancing environmental mon</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Compound drivers and spatial connectivity led to the devastating debris flood in the village of La Bérarde, June 2024, French Alps</title>
+      <link>https://doi.org/10.5194/nhess-26-6539-2026</link>
+      <guid>doi:10.5194/nhess-26-6539-2026</guid>
+      <description>Natural hazards and earth system sciences — On the evening of 21 June 2024, a debris flood inundated the village of La Bérarde, located at the heart of the Écrins mountain range in the French Alps. More than 200 000 m 3 of materials were deposited in place of the village. People were evacuated on time but many buildings were destroyed and buried. The event was understood to be driven by a 10-year return period rain combined with a 20-year snowmelt and the drainage of a supra-glacial lake, with potentially more internal water storage in the Bonne Pierre glacier. While we do not have direct observation of the supraglacial lake drainage, w</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Disability-inclusive disaster preparedness in Philippine barangays: a mixed-methods study of strengths, gaps, and implications for STEAM-based community learning</title>
+      <link>https://doi.org/10.3389/feduc.2026.1996902</link>
+      <guid>doi:10.3389/feduc.2026.1996902</guid>
+      <description>Frontiers in Education — Disability-inclusive disaster preparedness requires accessible facilities, responsive assistance, accessible communication, meaningful participation, and coordinated community action. However, local disaster-preparedness initiatives may provide general preparedness mechanisms without consistently addressing the specific accessibility, communication, and assistance requirements of persons with disabilities. This study assessed disability-inclusive disaster preparedness initiatives in Barangay Poblacion, Ubay, Bohol; Barangay Poblacion Ward III, Minglanilla, Cebu; and Barangay San Isidro, Palomp</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Air Quality Prediction for Location without Air-Quality Measuring Equipment: Using Physics-Informed Machine Learning with Geospatial Data amongst other Datasets</title>
+      <link>https://doi.org/10.18745/uhra.herts.ac.uk.00027682</link>
+      <guid>doi:10.18745/uhra.herts.ac.uk.00027682</guid>
+      <description>University of Hertfordshire Research Archive (University of Hertfordshire) — Accurate air quality monitoring is essential for public health management, yet high operational costs create a systemic "measurement blind spot," leaving many of UK postcodes without high-resolution data. This thesis addresses this spatial gap by developing a "theory-guided" air quality prediction framework designed for locations entirely devoid of monitoring equipment. Adopting an objectivist quantitative paradigm, the study leverages multi-modal datasets—including meteorological, road traffic, and geospatial information—to train a Physics-Informed Neural Network (PiNN). Unlike conventional "</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Occupational Health Risks Under Climate Change</title>
       <link>https://doi.org/10.47495/okufbed.1788121</link>
       <guid>doi:10.47495/okufbed.1788121</guid>
@@ -143,7 +185,7 @@
       <title>How lived experiences within the food environment shapes fruit and vegetable access and choices in Nueva Ecija, the Philippines</title>
       <link>https://doi.org/10.1016/j.healthplace.2026.103768</link>
       <guid>doi:10.1016/j.healthplace.2026.103768</guid>
-      <description>Health &amp; Place — Fruit and vegetable (FV) consumption is low in the Philippines, despite their importance for a healthy diet and prevention of chronic diseases. Food environments, the contexts in which people acquire and consume foods, influence consumption practices, and are experienced differently based on individuals’ economic and social circumstances. We used geographic information systems (GIS) to track daily movements and record data on FV availability and consumption, conducted in-depth interviews, and used photovoice to engage people in self-directed photo documentation and discussion of their food env</description>
+      <description>Health &amp; Place — Fruit and vegetable (FV) consumption is low in the Philippines, despite their importance for a healthy diet and prevention of chronic diseases. Food environments, the contexts in which people acquire and consume foods, influence consumption practices, and are experienced differently based on individuals' economic and social circumstances. We used geographic information systems (GIS) to track daily movements and record data on FV availability and consumption, conducted in-depth interviews, and used photovoice to engage people in self-directed photo documentation and discussion of their food env</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -189,6 +231,13 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Time-Series AI Models for Detecting Stealthy DNS Flood Attacks</title>
+      <link>https://doi.org/10.15123/qh1s-k221</link>
+      <guid>doi:10.15123/qh1s-k221</guid>
+      <description>UEL Research Repository (University of East London) — Stealthy DNS flood attacks are a new type of Distributed Denial of Service (DDoS) attack characterised by low-rate, temporally distributed queries designed to evade threshold-based detection. Unlike traditional DNS floods that produce visible traffic spikes, stealth floods mimic legitimate user behaviour, making them difficult to detect. This research examined time-series artificial intelligence (AI) models to identify these evasive patterns in simulated DNS traffic. A synthetic DNS dataset of 50,000 records was developed over one month to support reproducibility. The temporally structured rec</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Cascading hazards, contested futures: media analysis of the 2025 Blatten disaster in the Swiss Alps</title>
       <link>https://doi.org/10.1186/s40677-026-00426-z</link>
       <guid>doi:10.1186/s40677-026-00426-z</guid>
@@ -224,6 +273,34 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>When Heat Meets Air Pollution on the Same Day: Joint Heat and PM2.5 Days and Mortality Across 81 Provinces of Türkiye, 2013-2023</title>
+      <link>https://doi.org/10.1088/2515-7620/aecf26</link>
+      <guid>doi:10.1088/2515-7620/aecf26</guid>
+      <description>Environmental Research Communications — Heat and fine particulate matter (PM2.5) can occur on the same day,but whether the monthly frequency of such joint-exposure days is associated with mortality is unclear. We analyzed 4,455 province-months across the 81 provinces of Türkiye in the warm seasons (May to September) of 2013 to 2023.A joint day was a day on which population-weighted daily maximum temperature exceeded the province- and calendar-day-specific 95th percentile for 1991 to 2020 and 24-hour mean PM2.5 exceeded the World Health Organization guideline of 15 μg/m³.Poisson pseudo-maximum-likelihood models included monthly heat-</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Staying, leaving, belonging</title>
+      <link>https://doi.org/10.25365/thesis.82606</link>
+      <guid>doi:10.25365/thesis.82606</guid>
+      <description>University of Vienna — Die DANA-Überschwemmungen vom Oktober 2024 in der Region Valencia in Spanien, verursachten schwere Schäden und beeinträchtigten das Leben zahlreicher Bewohner. Diese Arbeit untersucht, wie gemeinschaftliche Beziehungen, Ortsverbundenheit und lokale Diskurse die Entscheidungen beeinflussten, nach der Katastrophe zu bleiben, zurückzukehren oder umzusiedeln. Während bestehende Forschungsarbeiten zur Mobilität nach Katastrophen häufig wirtschaftliche und ökologische Faktoren betonen, hebt diese Studie die Bedeutung sozialer und emotionaler Dimensionen für die Mobilitätsentscheidungen der Betroffen</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Urban Shrinkage and Agricultural Economic Resilience in China: Empirical Evidence from Double Machine Learning</title>
+      <link>https://doi.org/10.3390/agriculture16242764</link>
+      <guid>doi:10.3390/agriculture16242764</guid>
+      <description>Agriculture — Changes in population mobility and regional development patterns have drawn growing attention to the agricultural implications of urban shrinkage. Using balanced panel data for 290 prefecture-level cities in China from 2012 to 2023, this paper applies double machine learning (DML) to examine the relationship between urban shrinkage and agricultural economic resilience. Urban shrinkage is measured by the average annual proportional decline in nighttime light intensity relative to the base year, while agricultural economic resilience is measured using a dimensionless entropy-weighted composite i</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>EVENT FREQUENCY AND AFFECTED-PERSON LOAD: A ONE-YEAR DESCRIPTIVE ANALYSIS OF SAKOM-NOTIFIED EMERGENCY INCIDENTS IN A TURKISH PROVINCE</title>
+      <link>https://doi.org/10.53446/actamednicomedia.2006469</link>
+      <guid>doi:10.53446/actamednicomedia.2006469</guid>
+      <description>Acta Medica Nicomedia — Objective: The frequency of emergency incidents does not always correspond to the number of people affected. This study aimed to describe the type, spatio-temporal distribution, affected-person load, and initial health care access pathways of emergency incidents notified to a Provincial Health Disaster Coordination Centre (SAKOM) during 2025. Methods: This retrospective descriptive study included routine incident records from Kocaeli Provincial SAKOM between 1 January and 31 December 2025. Incident types, temporal and spatial distributions, affected-person counts, and recorded health care acce</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Where should cities plant trees first? An AHP-based framework integrating air quality, ecosystem services, population density and social equity</title>
       <link>https://doi.org/10.1016/j.jenvman.2026.131609</link>
       <guid>doi:10.1016/j.jenvman.2026.131609</guid>
@@ -248,6 +325,13 @@
       <title>Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting: Methods, Benchmarks, and Perspectives</title>
       <link>https://openalex.org/W7252495740</link>
       <guid>https://openalex.org/W7252495740</guid>
+      <description>arXiv — As climate change intensifies and human exposure expands, effective monitoring and forecasting of natural hazards are increasingly important for disaster risk reduction. Yet monitoring and forecasting have largely developed as separate research streams: monitoring focuses on extracting observed hazard states from Earth observation (EO) data, whereas forecasting seeks to predict their subsequent spatiotemporal evolution. This fragmentation limits systematic comparison across hazards and modelling paradigms and constrains the development of multimodal foundation models. Here, we introduce Hazard</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting: Methods, Benchmarks, and Perspectives</title>
+      <link>https://doi.org/10.48550/arxiv.2612.23292</link>
+      <guid>doi:10.48550/arxiv.2612.23292</guid>
       <description>arXiv — As climate change intensifies and human exposure expands, effective monitoring and forecasting of natural hazards are increasingly important for disaster risk reduction. Yet monitoring and forecasting have largely developed as separate research streams: monitoring focuses on extracting observed hazard states from Earth observation (EO) data, whereas forecasting seeks to predict their subsequent spatiotemporal evolution. This fragmentation limits systematic comparison across hazards and modelling paradigms and constrains the development of multimodal foundation models. Here, we introduce Hazard</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -411,90 +495,6 @@
       <guid>doi:10.5281/zenodo.25122164</guid>
       <description>Zenodo (CERN European Organization for Nuclear Research) — The Indian Himalayan Region is an intricate socio-ecological environment where geological processes and the extremes of climate meet with a patchwork of tribal societies. This chapter questions the disproportionate exposure to hazard that Scheduled Tribe communities face and proposes that their Indigenous Knowledge Systems (IKS) are not only adapting strategies to it but are themselves components of the overall sound social ecological system. They are still sidelined in the national disaster policy agendas, despite having millennia-old adaptive experience, and are often seen as demographic foo</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Assessing Climate-Induced Flood and Heat Risks in Australian Coastal Cities Using Remote Sensing and Predictive Modelling: A Transferable Framework for New Zealand</title>
-      <link>https://doi.org/10.54536/ajec.v5i3.8946</link>
-      <guid>doi:10.54536/ajec.v5i3.8946</guid>
-      <description>American Journal of Environment and Climate — Australia’s coastal cities are becoming more exposed to both flooding and extreme heat, but these two hazards are typically evaluated individually, and there is no integrated city-scale method to show where double exposure occurs (or is likely to occur in the future) among socially disadvantaged populations. This research fills that gap by applying an integrated open-data approach to six coastal cities (Sydney, Melbourne, Brisbane, Perth, Adelaide and Hobart). Its methodological novelty lies in combining machine-learning flood susceptibility mapping (Random Forest), satellite-based heat risk m</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Socioeconomic Capitalization of Urban Extreme Precipitation Risks in Chinese Prefecture‑Level Cities: The Roles of Land Finance and Population Mobility</title>
-      <link>https://doi.org/10.30955/gnj.08849</link>
-      <guid>doi:10.30955/gnj.08849</guid>
-      <description>Global NEST Journal — Against a backdrop of accelerating global warming, extreme precipitation events have grown more frequent and intense across China's urban areas, triggering widespread urban flooding and rising climate vulnerability. This study constructs an unbalanced panel dataset covering 212 Chinese prefecture-level cities from 2010 to 2023 to quantify the relationship of annual extreme precipitation frequency on urban housing prices. Results reveal that each additional annual extreme precipitation event reduces average housing prices by 4.42 Chinese Yuan per square meter, with pronounced spatial heterogene</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Bridging perception and landscape structure: mapping urban streetscape aesthetics as nature’s contributions to people</title>
-      <link>https://doi.org/10.1038/s41598-026-83843-2</link>
-      <guid>doi:10.1038/s41598-026-83843-2</guid>
-      <description>Scientific Reports — Urban streetscapes serve as essential public spaces that shape human perceptions, a sense of community identity, and well-being. An integral aspect of this perception lies in the appreciation of the "environmental scenic beauty", which reflects individuals’ personal comfort and sense of connection to their surroundings. Our study investigates the nuanced factors influencing the provision of urban aesthetic ecosystem services, a key non-material benefit with implications for mental well-being and urban quality of life, here framed as a Nature’s Contribution to People (NCP). Employing online sur</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Beyond the 1951 Convention: A Doctrinal and Comparative Review of Legal Protection for People Displaced Across Borders in the Context of Climate Change</title>
-      <link>https://doi.org/10.34104/ajssls.026.07100730</link>
-      <guid>doi:10.34104/ajssls.026.07100730</guid>
-      <description>Asian Journal of Social Sciences and Legal Studies — Climate change increasingly shapes human mobility, yet people who cross international borders amid disasters and environmental degradation occupy an uncertain position in international law. This article offers a doctrinal and comparative review of that position. First, it re-examines Article 1A (2) of the 1951 Refugee Convention. It argues that the prevailing view of a total “protection gap” is overstated: the Convention is structurally narrow, not structurally closed. It can apply where disaster intersects with discriminatory denial of relief or with conflict. Second, it codes eight decisions</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>A Hybrid GWO-PSO Algorithm for Optimizing UAV Swarm Performance in Wildfire Detection and Monitoring</title>
-      <link>https://doi.org/10.31224/9050</link>
-      <guid>doi:10.31224/9050</guid>
-      <description>Engineering Archive (engrXiv) — In recent decades, wildfires have become increasingly frequent and severe. Unmanned aerial vehicle (UAV) technology has emerged as a promising disaster monitoring system, leveraging optimization algorithms that coordinate agent interactions to achieve optimal swarm behaviors. However, direct comparisons of control strategies for UAV-based wildfire detection remain limited. This paper serves as a comparative analysis of the Grey Wolf Optimizer (GWO) and Particle Swarm Optimization (PSO) algorithms in UAVs to determine which is more suitable for early fire source localization and response. As an</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Street‐ to Space‐Based Observations for Quantifying Air Pollution in New York City: Insights From Portable Instruments, Satellites, and Numerical Models</title>
-      <link>https://doi.org/10.1029/2026jd047768</link>
-      <guid>doi:10.1029/2026jd047768</guid>
-      <description>Journal of Geophysical Research Atmospheres — New York City (NYC), the most populous US city, faces significant air pollution challenges and related health impacts. This study uses data from the Portable Atmospheric Composition Kit (PACK) backpack deployed in Summer 2023 across the NYC area to quantify air pollution levels at street‐scale typically experienced by a resident of NYC. Across multiple walks and rides (bike, bus and subway) over a 4‐week period (22 July–16 August 2023), PM 2.5 medians varied between 5 and 35 μg m −3, while ozone medians varied between 10 and 65 ppbv. Underground subway platforms had the highest measured PM 2.5</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Climate Refugees and the Future of International Refugee Law: Need for a New Legal Framework</title>
-      <link>https://doi.org/10.5281/zenodo.25111636</link>
-      <guid>doi:10.5281/zenodo.25111636</guid>
-      <description>Zenodo (CERN European Organization for Nuclear Research) — Climate change has emerged as one of the most significant humanitarian and legal challenges of the twenty-first century. Rising sea levels, prolonged droughts, desertification, floods, cyclones, wildfires, and other climate-induced disasters have forced millions of people to abandon their homes, livelihoods, and communities. Despite the increasing scale of climate-induced displacement, international refugee law does not presently recognize persons displaced solely by environmental or climatic factors as "refugees" under the Convention Relating to the Status of Refugees, 1951, and its 1967 Prot</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Recent Environmental Change in Central Asia</title>
-      <link>https://doi.org/10.1007/978-3-032-37985-6_2</link>
-      <guid>doi:10.1007/978-3-032-37985-6_2</guid>
-      <description>Advances in geographical and environmental sciences — Relative to other regions in Eurasia, Central Asia has received limited attention from the scientific community, as had been noted repeatedly in past assessment reports of the Intergovernmental Panel on Climate Change. In this chapter, we illustrate how that once very sparse literature on the changes in Central Asia has been increasing. We highlight notable studies published from 2020 through early 2026 that have sought to shed more light on the complex dynamics that have been unfolding in this vast but still understudied region. The research themes include the following: impacts of changing c</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Real-Time Optimal Evacuation Route Generation for a Deep Underground Railway Station: A Graph-Based Method and Agent-Based Evaluation Under Passage Closure Scenarios</title>
-      <link>https://doi.org/10.3390/app162412332</link>
-      <guid>doi:10.3390/app162412332</guid>
-      <description>Applied Sciences — Deep underground railway stations impose long, multi-level egress paths, and a single closed passage can force evacuees to backtrack across several levels. This study presents a real-time evacuation route generation method for such stations and evaluates its benefit through agent-based simulation. The station is represented as a survey-based graph, and a next-hop field toward all exits is recomputed in every 1 s update cycle by a multi-source Dijkstra search whose costs combine stair weighting, current and predicted congestion and a fire-proximity penalty, while declared closures are hard cons</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Extreme cold event risk reduction in King County, Washington: practitioner perspectives on emergency response</title>
-      <link>https://doi.org/10.1088/2752-5309/aecdae</link>
-      <guid>doi:10.1088/2752-5309/aecdae</guid>
-      <description>Environmental Research Health — Periods of very low temperatures, referred to as extreme cold events, can negatively impact public health and disrupt critical infrastructure, even in areas with generally temperate climates. The article describes results from a 2025 workshop that was held to investigate perceptions of extreme cold event impacts on human health, susceptible populations, and responses, in and around King County, Washington. The workshop included representatives from response agencies, including emergency management, public health, social services, utilities, and non-governmental organizations. Participants were</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>AeroCrossFormer: Reconstructing hourly aerosol extinction profiles from geostationary satellite observations</title>
-      <link>https://doi.org/10.5194/egusphere-2026-7837</link>
-      <guid>doi:10.5194/egusphere-2026-7837</guid>
-      <description>Preprint / source unavailable — The vertical distribution of atmospheric aerosols plays a critical role in aerosol transport, air quality, and climate, yet its continuous characterization remains challenging because active lidar observations provide detailed vertical information but are spatially sparse and temporally discontinuous. Here, we develop AeroCrossFormer, a deep-learning framework that leverages CALIOP-derived aerosol extinction profiles, Himawari-8 aerosol optical depth (AOD), and three-dimensional meteorological and aerosol composition information to reconstruct spatially continuous, hourly aerosol extinction co</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Numerical Investigation of Fire Spread Evolution Under Representative Traffic Scenarios Considering Tunnel Slope and Vehicle Spacing</title>
-      <link>https://doi.org/10.3390/fluids11120324</link>
-      <guid>doi:10.3390/fluids11120324</guid>
-      <description>Fluids — The longitudinal slope of tunnels significantly affects the temperature distribution during tunnel fires and influences the spread of fire between vehicles. Based on current Chinese regulations, representative fire scenarios were generated using VISSIM, and the evolution of vehicle fire spread in sloped tunnels was investigated using Computational Fluid Dynamics (CFD) simulations. The effects of various tunnel slopes (α = 0%, 0.5%, 1.5%, 2.5%, 3.5%, and 5.0%) and distances between the initial fire and the leading queued vehicle (D = 10–45 m) on fire spread time, ignition sequence, and tunnel t</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,35 +1,79 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T20:21:56Z",
+    "generated_at": "2026-12-17T17:16:06Z",
     "mode": "openalex_sync",
     "source": "OpenAlex",
     "query_count": 12,
     "failed_queries": 0,
     "new_ids": [
-      "doi:10.1021/acs.est.6c10397",
-      "doi:10.48550/arxiv.2612.22019",
-      "doi:10.1080/23311886.2026.2776973",
-      "doi:10.47495/okufbed.1788121",
-      "doi:10.21203/rs.3.rs-11890811/v1",
-      "doi:10.1016/j.jth.2026.102515",
-      "doi:10.1371/journal.pone.0364156",
-      "doi:10.1186/s40677-026-00426-z",
-      "doi:10.1016/j.healthplace.2026.103768",
-      "doi:10.21203/rs.3.rs-11773381/v1",
-      "doi:10.1016/j.cliser.2026.100771",
-      "doi:10.3390/su182412807",
-      "https://openalex.org/W7252495740",
-      "doi:10.21203/rs.3.rs-11959861/v1",
-      "doi:10.3390/rs18244321",
-      "doi:10.61841/gvbzvn94",
-      "doi:10.68973/maruaad.2021593",
-      "doi:10.32999/ksu2786-5118/2026-56-5",
-      "doi:10.53477/2284-9378-26-44",
-      "doi:10.1007/s40864-026-00287-7",
-      "doi:10.22541/essoar.15013956/v1"
+      "doi:10.18745/uhra.herts.ac.uk.00027682",
+      "doi:10.1007/s13753-026-00790-2",
+      "doi:10.1088/2515-7620/aecf26",
+      "doi:10.25365/thesis.82606",
+      "doi:10.3390/agriculture16242764",
+      "doi:10.1117/12.3134343",
+      "doi:10.48550/arxiv.2612.23292",
+      "doi:10.51244/ijrsi.2026.1311000310",
+      "doi:10.15123/qh1s-k221",
+      "doi:10.5194/nhess-26-6539-2026",
+      "doi:10.3389/feduc.2026.1996902",
+      "doi:10.53446/actamednicomedia.2006469"
     ]
   },
   "papers": [
+    {
+      "id": "doi:10.1007/s13753-026-00790-2",
+      "title": "Integrated Simulation Framework for Evaluating Freight Corridor Resilience Under Wildfire Disruption",
+      "authors": [
+        "Fereshteh Jafari Shahdani",
+        "Raquel Ortega Hita",
+        "Son N. Dang",
+        "Gonzalo Durán Piñeiro",
+        "Jose Campos Matos",
+        "Higinio González Jorge"
+      ],
+      "journal": "International Journal of Disaster Risk Science",
+      "date": "2026-12-16",
+      "doi": "10.1007/s13753-026-00790-2",
+      "url": "https://doi.org/10.1007/s13753-026-00790-2",
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s13753-026-00790-2.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Transport networks are increasingly vulnerable to climate-related hazards, with wildfires posing a significant threat to infrastructure and mobility, particularly in regions with dense forest coverage and high traffic volumes. Understanding how wildfires disrupt transportation systems is crucial for designing effective resilience strategies. However, existing planning tools often lack the capacity to simulate the dynamic interactions between fire behavior and traffic flow, limiting the ability of transport planners and logistics stakeholders to anticipate, mitigate, and adapt to disruptions. This study introduces an integrated simulation framework that couples FlamMap with SUMO to assess transport network resilience under wildfire-induced disruption. Applied to the Porto-Vigo corridor, a key freight and passenger route between Portugal and Spain, the tool evaluates the impact of wildfire on road closures, congestion, travel time, emissions, and overall network performance. Three wildfire resilience measures are assessed: firebreak construction, forest mass management, and an early warning digital system. The developed framework is applied to assess how wildfires affect network performance and to evaluate the effectiveness of these three resilience measures in maintaining mobility and logistic flows within the analyzed corridor. The analysis focuses on the disruption phase using operational traffic indicators, including average travel time, average speed, lost time, and CO 2 emissions for both light and heavy vehicles. Findings show that even partial network disruptions affect performance, particularly for freight traffic. Vegetation management effectively prevents fire spread and maintains baseline travel speeds, trip durations, and emission levels, while firebreaks and early warnings reduce travel delays and speed reductions compared with the unmitigated/unadapted to wildfire scenario. The framework’s open-source, modular design makes it transferable across regions and hazard types, supporting future applications that integrate real-world logistics data for more comprehensive cost-benefit assessments.",
+      "categories": [
+        "smoke",
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "doi:10.18745/uhra.herts.ac.uk.00027682",
+      "title": "Air Quality Prediction for Location without Air-Quality Measuring Equipment: Using Physics-Informed Machine Learning with Geospatial Data amongst other Datasets",
+      "authors": [
+        "Ismail Abiodun Sulaimon"
+      ],
+      "journal": "University of Hertfordshire Research Archive (University of Hertfordshire)",
+      "date": "2026-12-15",
+      "doi": "10.18745/uhra.herts.ac.uk.00027682",
+      "url": "https://doi.org/10.18745/uhra.herts.ac.uk.00027682",
+      "oa_url": "https://uhra.herts.ac.uk/id/eprint/27682/1/20032009%20SULAIMON%20Ismail%20%20Thesis%20-%20Final.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "dissertation",
+      "abstract": "Accurate air quality monitoring is essential for public health management, yet high operational costs create a systemic \"measurement blind spot,\" leaving many of UK postcodes without high-resolution data. This thesis addresses this spatial gap by developing a \"theory-guided\" air quality prediction framework designed for locations entirely devoid of monitoring equipment. Adopting an objectivist quantitative paradigm, the study leverages multi-modal datasets—including meteorological, road traffic, and geospatial information—to train a Physics-Informed Neural Network (PiNN). Unlike conventional \"black-box\" learners, the proposed PiNN architecture embeds partial differential equations (PDEs) derived from Air Pollution Dispersion Theory, Chemical Transport Models (CTM), and Urban Canyon Theory (UCT) directly into the loss function. This mechanistic inductive bias constrains the model’s hypothesis space to physically plausible solutions, enhancing extrapolative reliability in sensor-poor regions. Experimental results demonstrate that PiNN consistently outperforms Artificial Neural Networks (ANN), Support Vector Machines (SVM), and Extreme Gradient Boosting (XGBoost) across six of the seven pollutants studied. On average, PiNN achieved a superior Root Mean Squared Error (RMSE) of 8.078 μg/m³ and a coefficient of determination (R2) of 0.927. Notably, CTM constraints yielded a 32% accuracy improvement over no-theory baselines for particulate matter. However, XGBoost retained a competitive advantage for ozone (O3), indicating that current physical priors may insufficiently capture complex photochemical kinetics. Robustness evaluations confirm that the PiNN architecture significantly reduces the generalisation gap (Out-of-Region RMSE = 9.521) compared to purely data-driven ensemble learners (OOR-RMSE = 10.361), while exhibiting superior resistance to input noise and overfitting. SHAP interpretability analysis identified traffic density (21.5%), temperature (18.9%), and humidity (15.3%) as the primary universal drivers of air quality, aligning model outputs with established atmospheric science. This research provides a scalable methodological bridge between deterministic atmospheric modelling and deep learning, offering a technical pathway toward environmental justice in underserved, unmonitored communities.",
+      "categories": [
+        "smoke",
+        "mobility",
+        "justice",
+        "geoai"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-17"
+    },
     {
       "id": "doi:10.1016/j.jenvman.2026.131609",
       "title": "Where should cities plant trees first? An AHP-based framework integrating air quality, ecosystem services, population density and social equity",
@@ -67,7 +111,7 @@
         "Tania Busch Isaksen",
         "Jamie Vickery"
       ],
-      "journal": "Environmental Research Health",
+      "journal": "Environmental Research: Health",
       "date": "2026-12-11",
       "doi": "10.1088/2752-5309/aecdae",
       "url": "https://doi.org/10.1088/2752-5309/aecdae",
@@ -754,7 +798,7 @@
         "Aslı Baysal",
         "Nisa Kok"
       ],
-      "journal": "Environmental Science Processes & Impacts",
+      "journal": "Environmental Science: Processes & Impacts",
       "date": "2027-01-01",
       "doi": "10.1039/d6em00746e",
       "url": "https://doi.org/10.1039/d6em00746e",
@@ -1473,6 +1517,33 @@
       "first_seen": "2026-12-16"
     },
     {
+      "id": "doi:10.48550/arxiv.2612.23292",
+      "title": "Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting: Methods, Benchmarks, and Perspectives",
+      "authors": [
+        "Qingsong Xu",
+        "Yao Li",
+        "Jonathan Louis Bamber",
+        "Xiao Xiang Zhu"
+      ],
+      "journal": "arXiv",
+      "date": "2026-12-14",
+      "doi": "10.48550/arxiv.2612.23292",
+      "url": "https://doi.org/10.48550/arxiv.2612.23292",
+      "oa_url": "https://arxiv.org/pdf/2612.23292",
+      "is_oa": true,
+      "citations": 0,
+      "type": "preprint",
+      "abstract": "As climate change intensifies and human exposure expands, effective monitoring and forecasting of natural hazards are increasingly important for disaster risk reduction. Yet monitoring and forecasting have largely developed as separate research streams: monitoring focuses on extracting observed hazard states from Earth observation (EO) data, whereas forecasting seeks to predict their subsequent spatiotemporal evolution. This fragmentation limits systematic comparison across hazards and modelling paradigms and constrains the development of multimodal foundation models. Here, we introduce HazardX, a unified framework for multimodal foundation models in natural hazard monitoring and forecasting. Specifically, HazardX-Monitoring reviews representative monitoring datasets and methods and organizes heterogeneous spatial, spectral, temporal, and cross-sensor EO information within a common multimodal representation paradigm. HazardX-Forecasting reviews natural hazard forecasting datasets and modelling approaches and establishes a multimodal spatiotemporal formulation that integrates evolving hazard states and dynamic forcings with static environmental attributes. HazardX-Bench independently evaluates monitoring and forecasting capabilities across floods, landslides, and wildfires, benchmarking 20 methods on six monitoring datasets and 11 methods on four forecasting datasets. The results show that no single architecture or model scale is consistently optimal; performance instead depends on hazard characteristics, sensing configuration, temporal context, pretraining domain, and downstream adaptation. These findings motivate HazardX-Agent as a perspective on modular hazard intelligence, in which multimodal foundation models serve as reusable components for integrated monitoring, forecasting, and decision support. The HazardX community is publicly available at https://github.com/HydroPML/HazardX.",
+      "categories": [
+        "smoke",
+        "geoai",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-17"
+    },
+    {
       "id": "doi:10.5281/zenodo.25122164",
       "title": "Disaster Resilience and Indigenous Knowledge in the Indian Himalayan Tribal Regions",
       "authors": [
@@ -1582,31 +1653,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-22"
-    },
-    {
-      "id": "doi:10.71317/kjard.2.11.2026.1065",
-      "title": "An Integrated Computer Vision–Digital Twin Framework for Structural Health Monitoring and Comparative Environmental Risk Assessment of Reinforced Concrete Bridges Toward Sustainable Urban Development",
-      "authors": [
-        "Aftab Ahmad Khan",
-        "Shahzeb Iqbal"
-      ],
-      "journal": "Kashmir Journal of Academic Research and Development",
-      "date": "2026-11-17",
-      "doi": "10.71317/kjard.2.11.2026.1065",
-      "url": "https://doi.org/10.71317/kjard.2.11.2026.1065",
-      "oa_url": "https://rjsaonline.org/index.php/KJARD/article/download/1065/1500",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "The progressive deterioration of reinforced concrete (RC) bridges driven by aging, increasing traffic demands, and aggressive environmental exposure presents significant challenges to structural reliability, infrastructure resilience, and sustainable urban development. This study presents an integrated computer vision–digital twin (CV–DT) framework incorporating Mask R-CNN with a ResNet-50 feature pyramid network (FPN) for automated defect segmentation, structural condition assessment, and comparative environmental risk evaluation. A dataset comprising 6,000 annotated images collected from 12 RC bridges was utilized, representing cracking, concrete spalling, exposed reinforcement, and intact concrete surfaces. The proposed deep learning model was trained and evaluated using a 70:15:15 dataset partition, enabling pixel-level defect localization and quantitative damage characterization. The model achieved a precision of 93.1%, recall of 90.4%, and mean average precision (mAP@0.5) of 94.2%, while image-based crack-width estimation demonstrated a mean absolute error of 0.18 mm. Subsequently, segmented defects and associated damage indicators were integrated into a bridge information modeling–enabled digital twin to facilitate spatial deterioration mapping, condition visualization, and risk-informed maintenance planning. Comparative environmental risk assessment was performed using a multi-criteria decision-making approach based on the Analytic Hierarchy Process (AHP), incorporating chloride exposure, flood susceptibility, temperature variability, and traffic-related pollution. The assessment identified substantial environmental vulnerability differences, with high-exposure bridges exhibiting an average composite risk index of 0.76 compared with 0.39 for low-exposure bridges. Furthermore, a scenario-based life-cycle assessment indicated that preventive maintenance strategies informed by integrated structural and environmental risk indicators could reduce greenhouse gas emissions by approximately 18% relative to conventional reactive maintenance practices. Cross-bridge validation and sensitivity analyses were considered to evaluate model transferability and environmental risk-ranking robustness. The findings highlight the potential of combining instance segmentation, digital twin technology, and environmental risk modeling to improve structural deterioration assessment and infrastructure decision-making. The proposed framework provides a scalable approach for intelligent bridge asset management, optimized maintenance prioritization, reduced environmental impacts, and the long-term sustainability of urban transportation networks.",
-      "categories": [
-        "mobility",
-        "justice",
-        "geoai",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-19"
     },
     {
       "id": "doi:10.1016/j.ijdrr.2026.106282",
@@ -1734,6 +1780,31 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-21"
+    },
+    {
+      "id": "doi:10.71317/kjard.2.11.2026.1065",
+      "title": "An Integrated Computer Vision–Digital Twin Framework for Structural Health Monitoring and Comparative Environmental Risk Assessment of Reinforced Concrete Bridges Toward Sustainable Urban Development",
+      "authors": [
+        "Aftab Ahmad Khan",
+        "Shahzeb Iqbal"
+      ],
+      "journal": "Kashmir Journal of Academic Research and Development",
+      "date": "2026-11-17",
+      "doi": "10.71317/kjard.2.11.2026.1065",
+      "url": "https://doi.org/10.71317/kjard.2.11.2026.1065",
+      "oa_url": "https://rjsaonline.org/index.php/KJARD/article/download/1065/1500",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "The progressive deterioration of reinforced concrete (RC) bridges driven by aging, increasing traffic demands, and aggressive environmental exposure presents significant challenges to structural reliability, infrastructure resilience, and sustainable urban development. This study presents an integrated computer vision–digital twin (CV–DT) framework incorporating Mask R-CNN with a ResNet-50 feature pyramid network (FPN) for automated defect segmentation, structural condition assessment, and comparative environmental risk evaluation. A dataset comprising 6,000 annotated images collected from 12 RC bridges was utilized, representing cracking, concrete spalling, exposed reinforcement, and intact concrete surfaces. The proposed deep learning model was trained and evaluated using a 70:15:15 dataset partition, enabling pixel-level defect localization and quantitative damage characterization. The model achieved a precision of 93.1%, recall of 90.4%, and mean average precision (mAP@0.5) of 94.2%, while image-based crack-width estimation demonstrated a mean absolute error of 0.18 mm. Subsequently, segmented defects and associated damage indicators were integrated into a bridge information modeling–enabled digital twin to facilitate spatial deterioration mapping, condition visualization, and risk-informed maintenance planning. Comparative environmental risk assessment was performed using a multi-criteria decision-making approach based on the Analytic Hierarchy Process (AHP), incorporating chloride exposure, flood susceptibility, temperature variability, and traffic-related pollution. The assessment identified substantial environmental vulnerability differences, with high-exposure bridges exhibiting an average composite risk index of 0.76 compared with 0.39 for low-exposure bridges. Furthermore, a scenario-based life-cycle assessment indicated that preventive maintenance strategies informed by integrated structural and environmental risk indicators could reduce greenhouse gas emissions by approximately 18% relative to conventional reactive maintenance practices. Cross-bridge validation and sensitivity analyses were considered to evaluate model transferability and environmental risk-ranking robustness. The findings highlight the potential of combining instance segmentation, digital twin technology, and environmental risk modeling to improve structural deterioration assessment and infrastructure decision-making. The proposed framework provides a scalable approach for intelligent bridge asset management, optimized maintenance prioritization, reduced environmental impacts, and the long-term sustainability of urban transportation networks.",
+      "categories": [
+        "mobility",
+        "justice",
+        "geoai",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-11-19"
     },
     {
       "id": "doi:10.5198/jtlu.2026.2873",
@@ -3940,7 +4011,7 @@
       "is_oa": true,
       "citations": 0,
       "type": "article",
-      "abstract": "Fruit and vegetable (FV) consumption is low in the Philippines, despite their importance for a healthy diet and prevention of chronic diseases. Food environments, the contexts in which people acquire and consume foods, influence consumption practices, and are experienced differently based on individuals’ economic and social circumstances. We used geographic information systems (GIS) to track daily movements and record data on FV availability and consumption, conducted in-depth interviews, and used photovoice to engage people in self-directed photo documentation and discussion of their food environments. We elicited vendor and consumer (including adolescents) lived experiences in Nueva Ecija (rural and urban) to understand drivers of FV purchase, sales, and consumption, and explore visual context as a tool for sharing experiences. Five factors summarize how food environments relate to FV sales, acquisition and consumption among adolescents and adults: 1) spatial patterns and mobility reveal structural barriers that limit FV access – those with higher mobility indices were exposed to a larger variety of FV; 2) home and community gardens facilitate FV consumption; 3) seasonality and climate vulnerability drive affordability and purchasing patterns; 4) social systems and informal food exchange strengthen access to FV; 5) food safety, quality, and cultural preferences are key in reinforcing diets rich in FV. To ensure sustained increases in FV consumption in Nueva Ecija, policies should focus on climate-resilient agriculture, strengthen mobile retail, support home and community gardens, improve infrastructure and trade policies for price stabilization, and enforce good agricultural practices and food safety regulations.",
+      "abstract": "Fruit and vegetable (FV) consumption is low in the Philippines, despite their importance for a healthy diet and prevention of chronic diseases. Food environments, the contexts in which people acquire and consume foods, influence consumption practices, and are experienced differently based on individuals' economic and social circumstances. We used geographic information systems (GIS) to track daily movements and record data on FV availability and consumption, conducted in-depth interviews, and used photovoice to engage people in self-directed photo documentation and discussion of their food environments. We elicited vendor and consumer (including adolescents) lived experiences in Nueva Ecija (rural and urban) to understand drivers of FV purchase, sales, and consumption, and explore visual context as a tool for sharing experiences. Five factors summarize how food environments relate to FV sales, acquisition and consumption among adolescents and adults: 1) spatial patterns and mobility reveal structural barriers that limit FV access - those with higher mobility indices were exposed to a larger variety of FV; 2) home and community gardens facilitate FV consumption; 3) seasonality and climate vulnerability drive affordability and purchasing patterns; 4) social systems and informal food exchange strengthen access to FV; 5) food safety, quality, and cultural preferences are key in reinforcing diets rich in FV. To ensure sustained increases in FV consumption in Nueva Ecija, policies should focus on climate-resilient agriculture, strengthen mobile retail, support home and community gardens, improve infrastructure and trade policies for price stabilization, and enforce good agricultural practices and food safety regulations.",
       "categories": [
         "mobility",
         "justice",
@@ -6389,6 +6460,32 @@
       "first_seen": "2026-11-13"
     },
     {
+      "id": "doi:10.1117/12.3134343",
+      "title": "Beyond detection: cooperative multiagent reasoning for rapid onboard EO crisis response",
+      "authors": [
+        "Alejandro D. Mousist",
+        "Pedro Delgado de Robles Martín",
+        "Raquel Lladro Climent",
+        "Julian Cobos Aparicio"
+      ],
+      "journal": "Small Satellites Systems and Services Symposium (4S)",
+      "date": "2026-12-16",
+      "doi": "10.1117/12.3134343",
+      "url": "https://doi.org/10.1117/12.3134343",
+      "oa_url": "https://arxiv.org/pdf/2603.19858",
+      "is_oa": true,
+      "citations": 2,
+      "type": "conference-abstract",
+      "abstract": "Rapid identification of hazardous events is essential for next-generation Earth Observation (EO) missions supporting disaster response. However, current monitoring pipelines remain largely ground-centric, introducing latency due to downlink limitations, multi-source data fusion constraints, and the computational cost of exhaustive scene analysis. This work proposes a hierarchical multiagent architecture for onboard EO processing under strict resource and bandwidth constraints. The system enables the exploitation of complementary multimodal observations by coordinating specialized AI agents within an event-driven decision pipeline. AI agents can be deployed across multiple nodes in a distributed setting, such as satellite platforms. An Early Warning agent generates fast hypotheses from onboard observations and selectively activates domain-specific analysis agents, while a Decision agent consolidates the evidence to issue a final alert. The architecture combines vision-language models, traditional remote sensing analysis tools, and role-specialized agents to enable structured reasoning over multimodal observations while minimizing unnecessary computation. A proof-of-concept implementation was executed on the engineering model of an edge-computing platform currently deployed in orbit, using representative satellite data. Experiments on wildfire and flood monitoring scenarios show that the proposed routing-based pipeline significantly reduces computational overhead while maintaining coherent decision outputs, demonstrating the feasibility of distributed agent-based reasoning for future autonomous EO constellations.",
+      "categories": [
+        "smoke",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-17"
+    },
+    {
       "id": "https://openalex.org/W7250304921",
       "title": "Outdoor Air and Health: An Integrated Assessment of Air Pollution, Population Health and Environmental Risk Perception within the PNC ATLANTE Project. The Palermo Case Study",
       "authors": [
@@ -6567,88 +6664,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-13"
-    },
-    {
-      "id": "doi:10.1186/s12889-026-30523-5",
-      "title": "Barriers and facilitators to early-life wildfire smoke protection in a rural population: the role of community in research and public health practice",
-      "authors": [
-        "Javier Silva",
-        "Aileen R. Andrade-Torres",
-        "Corbin J. Schuster",
-        "Jessica L. Black",
-        "Jari Tavira",
-        "Virginia Yelechin",
-        "Aaliyah Villa",
-        "Karolynn Tom"
-      ],
-      "journal": "BMC Public Health",
-      "date": "2026-12-08",
-      "doi": "10.1186/s12889-026-30523-5",
-      "url": "https://doi.org/10.1186/s12889-026-30523-5",
-      "oa_url": "https://doi.org/10.1186/s12889-026-30523-5",
-      "is_oa": true,
-      "citations": 2,
-      "type": "article",
-      "abstract": "Background Millions of U.S. families are exposed to unhealthy levels of wildfire smoke (WFS) annually. Interventions to reduce the impacts of WFS on child health are urgently needed, especially for families in vulnerable communities where WFS exposure is high yet resources and opportunities for self-protection are limited. Little is known about parents’ current engagement in protective behaviors, a knowledge gap that challenges development of feasible and acceptable interventions. We aimed to address this gap in a rural community in Washington State with strong concerns about WFS and child health. Methods We drafted a survey informed by community advisory board (CAB) meetings and the Risks, Attitudes, Norms, Abilities and Self-regulation (RANAS) framework for environmental health behavior change, to collect data on N = 11 hypothesized barriers and facilitators to WFS reduction behaviors (i.e., potential predictors). Additional survey content assessed sources of WFS information and interest in potential future resources. Surveys were pilot tested with 13 community members (including CAB members) for local relevance and face validity and administered with the support of local college students at community events and online, in English and Spanish. Linear regression with robust standard errors estimated associations between z-scores of potential predictors and total action score, a sum of frequencies of protective actions (N = 6) taken in past smoke events. Predictors of each individual action were analyzed in secondary analyses. Results This convenience sample included N = 199 parents; 84.8% were Hispanic, 55.3% were born in Mexico, and 58.8% had an annual income < 40 K. The most frequent protective action was staying indoors, and the least was leaving the region, with 54.8% and 1.5% reporting doing so “often,” respectively. Impacts on child health in past WFS events and observations of other community members taking actions were most strongly associated with action scores (ß=0.91 [95% CI: 0.50, 1.31] and 0.67 [95% CI: 0.16, 1.18] per standard deviation, respectively). Chronic health conditions, general WFS knowledge, and practical knowledge about WFS mitigation also predicted more actions. Associations with individual actions were largely consistent with analyses of total action scores. Conclusions These novel data described the actions parents take to protect their families from WFS and barriers to actions not taken in a vulnerable community. We identified several predictors of protective actions, some which could be targeted in future interventions, including WFS related knowledge and social norms.",
-      "categories": [
-        "smoke",
-        "justice"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-10"
-    },
-    {
-      "id": "doi:10.1186/s13690-026-02155-z",
-      "title": "Sequential compound exposure to cold waves and PM2.5 pollution and circulatory emergency ambulance calls: a time-series study in Shijiazhuang, China",
-      "authors": [
-        "Siyuan Chen",
-        "M J Li",
-        "Yishan Ding",
-        "Ning Xu",
-        "Mingyang Guan",
-        "Fengge Chen",
-        "Junwang Tong",
-        "Mengfei Kou"
-      ],
-      "journal": "Archives of Public Health",
-      "date": "2026-12-08",
-      "doi": "10.1186/s13690-026-02155-z",
-      "url": "https://doi.org/10.1186/s13690-026-02155-z",
-      "oa_url": "https://doi.org/10.1186/s13690-026-02155-z",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Cold waves and PM 2.5 pollution can occur as overlapping or closely spaced episodes, but evidence on their associations with acute circulatory outcomes remains limited. This study examined associations between three temporal patterns of compound exposure and circulatory emergency ambulance calls (EACs) in Shijiazhuang, China. Daily EAC counts, meteorological variables, and air pollution data were collected for 2014–2023. Six pollution definitions and four cold-wave definitions yielded 24 combinations. Three scenarios were constructed: overlapping episodes (A), cold wave followed by pollution (B), and pollution followed by a cold wave (C). Separate quasi-Poisson distributed lag models estimated associations over lag 0–21 days, with linear exposure bases for binary indicators and a cross-basis controlling delayed nonlinear temperature associations. Model fit was compared using QAIC. Exploratory cumulative classification-based RERI estimates were evaluated with Benjamini–Hochberg false discovery rate correction. A total of 82,714 circulatory EACs were recorded. Positive cumulative associations were observed for selected exposure definitions. For example, the P2T2 combination under Scenario A had a cumulative relative risk of 1.150 (95% CI: 1.015–1.302). Several Scenario C combinations showed positive cumulative associations and FDR-significant positive RERI estimates, while negative additive contrasts were also observed. Estimates varied across disease outcomes and demographic subgroups, with substantial uncertainty for some sparse combinations. Most reported estimates changed little under several alternative adjustment specifications, although exposure lag windows and inter-event intervals affected some estimates. Between-scenario differences in association strength or duration were not formally tested. Selected overlapping and sequential cold-wave–PM 2.5 exposure definitions were associated with increased circulatory EACs. These findings support further investigation of compound exposure histories but do not establish a causal effect of exposure order or a ranking of scenarios by risk. Sparse exposure information and model uncertainty warrant cautious interpretation.",
-      "categories": [
-        "smoke",
-        "justice"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-10"
-    },
-    {
-      "id": "doi:10.1088/2753-3751/aecb79",
-      "title": "A multidimensional regional equity assessment of distributional impacts in the electricity system: the case of Switzerland",
-      "authors": [
-        "Sanni Kunnas",
-        "Giacomo Rubino",
-        "Evelina Trutnevyte"
-      ],
-      "journal": "Environmental Research Energy",
-      "date": "2026-12-08",
-      "doi": "10.1088/2753-3751/aecb79",
-      "url": "https://doi.org/10.1088/2753-3751/aecb79",
-      "oa_url": "https://iopscience.iop.org/article/10.1088/2753-3751/aecb79/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Transitions towards decentralized, renewable electricity generation will shift costs and benefits across space, requiring regional equity assessment to anticipate and mitigate socially sensitive trade-offs. We first review 111 publications to synthesize state of the art in regional equity assessment and create a framework to guide researchers in their research design. We then demonstrate this framework using the case of the Swiss electricity system in 2035. We use an electricity sector model with municipality-level resolution to quantify eight scenarios with various renewable energy targets, cross-border net transfer capacities, and wind power deployment. We study the distributional impacts of key model outputs from the perspective of five justice principles: fiscal and economic capability for total system costs, sufficiency for renewable electricity production, Rawlsian vulnerability for air pollution, egalitarian creation of employment, and utilitarian minimization of land use. We find that none of our modeled scenarios consistently increases or decreases regional equity across all examined impacts, implying trade-offs. The study highlights the equity-promoting role of decentralized technologies like rooftop solar PV, under certain technological circumstances and justice perspectives. The overall framework can be applied to other countries and energy issues around the world, contributing to the design of more nuanced and contextualized equity assessments.",
-      "categories": [
-        "smoke",
-        "justice"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-11"
     },
     {
       "id": "doi:10.1002/esp4.70145",
@@ -7149,30 +7164,86 @@
       "first_seen": "2026-11-16"
     },
     {
-      "id": "doi:10.3389/frsus.2026.1997548",
-      "title": "Multisource remote sensing and geospatial analysis of vineyard wildfire impacts and exposure: the 2019 Kincade Fire",
+      "id": "doi:10.1186/s12889-026-30523-5",
+      "title": "Barriers and facilitators to early-life wildfire smoke protection in a rural population: the role of community in research and public health practice",
       "authors": [
-        "Parastoo Farajpoor",
-        "Mahla Ardebili Pour",
-        "Mohammad Ghiasi",
-        "Mohammadreza Narimani"
+        "Javier Silva",
+        "Aileen R. Andrade-Torres",
+        "Corbin J. Schuster",
+        "Jessica L. Black",
+        "Jari Tavira",
+        "Virginia Yelechin",
+        "Aaliyah Villa",
+        "Karolynn Tom"
       ],
-      "journal": "Frontiers in Sustainability",
-      "date": "2026-10-27",
-      "doi": "10.3389/frsus.2026.1997548",
-      "url": "https://doi.org/10.3389/frsus.2026.1997548",
-      "oa_url": "https://www.frontiersin.org/journals/sustainability/articles/10.3389/frsus.2026.1997548/pdf",
+      "journal": "BMC Public Health",
+      "date": "2026-12-08",
+      "doi": "10.1186/s12889-026-30523-5",
+      "url": "https://doi.org/10.1186/s12889-026-30523-5",
+      "oa_url": "https://doi.org/10.1186/s12889-026-30523-5",
       "is_oa": true,
       "citations": 2,
       "type": "article",
-      "abstract": "Working agricultural landscapes are often treated as background to wildfire disasters, even though they are managed fuel mosaics, productive assets, and parts of regional infrastructure systems. We examine vineyard wildfire impacts and exposure during the electrically initiated 2019 Kincade Fire in Sonoma County, California, using an open, event-anchored geospatial framework spanning 4,581 vineyard fields (8,813.2 ha), wildland vegetation, surveyed structures, roads, overhead smoke, and post-fire greenness. Sentinel-2 spectral response, OpenET evapotranspiration, gridMET fire weather, USDA soils, USGS terrain, NOAA smoke polygons, an ignition-date OpenStreetMap network, and three-dimensional data inventories were analyzed at their native decision scales. Vineyard pixels displayed substantially lower descriptive dNBR than wildland pixels inside the perimeter (means 0.130 and 0.337, respectively). Yet this landscape contrast did not identify a universal vineyard firebreak effect. A segment-clustered boundary model yielded a small negative contrast at 100 m (tau = −0.0166) but changed across bandwidths, failed slope continuity, disappeared in a 100 m donut specification, and produced a large wrong-signed placebo estimate. A 250 m spatial generalized additive model showed a negative vineyard-fraction association: after conditioning on location, terrain, and water use, the joint-smooth coefficient was −0.111, and residual Moran’s I was 0.611. Beyond direct spectral impact, all mapped vineyards intersected overhead smoke on at least 1 day (mean 7.78 potential smoke-days per field), 34.2% of road-network nodes were dead ends, and vineyards within the perimeter showed a larger greenness deficit through 2021 (recovery ratios 0.815 inside and 0.854 outside). Lower immediate spectral change did not establish vine survival or recovery of agricultural function. The study offers a reproducible urban–rural informatics template that separates descriptive contrasts, conditional associations, exposure indicators, and recovery evidence for decision-making in working landscapes.",
+      "abstract": "Background Millions of U.S. families are exposed to unhealthy levels of wildfire smoke (WFS) annually. Interventions to reduce the impacts of WFS on child health are urgently needed, especially for families in vulnerable communities where WFS exposure is high yet resources and opportunities for self-protection are limited. Little is known about parents’ current engagement in protective behaviors, a knowledge gap that challenges development of feasible and acceptable interventions. We aimed to address this gap in a rural community in Washington State with strong concerns about WFS and child health. Methods We drafted a survey informed by community advisory board (CAB) meetings and the Risks, Attitudes, Norms, Abilities and Self-regulation (RANAS) framework for environmental health behavior change, to collect data on N = 11 hypothesized barriers and facilitators to WFS reduction behaviors (i.e., potential predictors). Additional survey content assessed sources of WFS information and interest in potential future resources. Surveys were pilot tested with 13 community members (including CAB members) for local relevance and face validity and administered with the support of local college students at community events and online, in English and Spanish. Linear regression with robust standard errors estimated associations between z-scores of potential predictors and total action score, a sum of frequencies of protective actions (N = 6) taken in past smoke events. Predictors of each individual action were analyzed in secondary analyses. Results This convenience sample included N = 199 parents; 84.8% were Hispanic, 55.3% were born in Mexico, and 58.8% had an annual income < 40 K. The most frequent protective action was staying indoors, and the least was leaving the region, with 54.8% and 1.5% reporting doing so “often,” respectively. Impacts on child health in past WFS events and observations of other community members taking actions were most strongly associated with action scores (ß=0.91 [95% CI: 0.50, 1.31] and 0.67 [95% CI: 0.16, 1.18] per standard deviation, respectively). Chronic health conditions, general WFS knowledge, and practical knowledge about WFS mitigation also predicted more actions. Associations with individual actions were largely consistent with analyses of total action scores. Conclusions These novel data described the actions parents take to protect their families from WFS and barriers to actions not taken in a vulnerable community. We identified several predictors of protective actions, some which could be targeted in future interventions, including WFS related knowledge and social norms.",
       "categories": [
         "smoke",
-        "resilience",
-        "remote"
+        "justice"
       ],
       "source": "openalex",
-      "first_seen": "2026-11-16"
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "doi:10.1186/s13690-026-02155-z",
+      "title": "Sequential compound exposure to cold waves and PM2.5 pollution and circulatory emergency ambulance calls: a time-series study in Shijiazhuang, China",
+      "authors": [
+        "Siyuan Chen",
+        "M J Li",
+        "Yishan Ding",
+        "Ning Xu",
+        "Mingyang Guan",
+        "Fengge Chen",
+        "Junwang Tong",
+        "Mengfei Kou"
+      ],
+      "journal": "Archives of Public Health",
+      "date": "2026-12-08",
+      "doi": "10.1186/s13690-026-02155-z",
+      "url": "https://doi.org/10.1186/s13690-026-02155-z",
+      "oa_url": "https://doi.org/10.1186/s13690-026-02155-z",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Cold waves and PM 2.5 pollution can occur as overlapping or closely spaced episodes, but evidence on their associations with acute circulatory outcomes remains limited. This study examined associations between three temporal patterns of compound exposure and circulatory emergency ambulance calls (EACs) in Shijiazhuang, China. Daily EAC counts, meteorological variables, and air pollution data were collected for 2014–2023. Six pollution definitions and four cold-wave definitions yielded 24 combinations. Three scenarios were constructed: overlapping episodes (A), cold wave followed by pollution (B), and pollution followed by a cold wave (C). Separate quasi-Poisson distributed lag models estimated associations over lag 0–21 days, with linear exposure bases for binary indicators and a cross-basis controlling delayed nonlinear temperature associations. Model fit was compared using QAIC. Exploratory cumulative classification-based RERI estimates were evaluated with Benjamini–Hochberg false discovery rate correction. A total of 82,714 circulatory EACs were recorded. Positive cumulative associations were observed for selected exposure definitions. For example, the P2T2 combination under Scenario A had a cumulative relative risk of 1.150 (95% CI: 1.015–1.302). Several Scenario C combinations showed positive cumulative associations and FDR-significant positive RERI estimates, while negative additive contrasts were also observed. Estimates varied across disease outcomes and demographic subgroups, with substantial uncertainty for some sparse combinations. Most reported estimates changed little under several alternative adjustment specifications, although exposure lag windows and inter-event intervals affected some estimates. Between-scenario differences in association strength or duration were not formally tested. Selected overlapping and sequential cold-wave–PM 2.5 exposure definitions were associated with increased circulatory EACs. These findings support further investigation of compound exposure histories but do not establish a causal effect of exposure order or a ranking of scenarios by risk. Sparse exposure information and model uncertainty warrant cautious interpretation.",
+      "categories": [
+        "smoke",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "doi:10.1088/2753-3751/aecb79",
+      "title": "A multidimensional regional equity assessment of distributional impacts in the electricity system: the case of Switzerland",
+      "authors": [
+        "Sanni Kunnas",
+        "Giacomo Rubino",
+        "Evelina Trutnevyte"
+      ],
+      "journal": "Environmental Research Energy",
+      "date": "2026-12-08",
+      "doi": "10.1088/2753-3751/aecb79",
+      "url": "https://doi.org/10.1088/2753-3751/aecb79",
+      "oa_url": "https://iopscience.iop.org/article/10.1088/2753-3751/aecb79/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Transitions towards decentralized, renewable electricity generation will shift costs and benefits across space, requiring regional equity assessment to anticipate and mitigate socially sensitive trade-offs. We first review 111 publications to synthesize state of the art in regional equity assessment and create a framework to guide researchers in their research design. We then demonstrate this framework using the case of the Swiss electricity system in 2035. We use an electricity sector model with municipality-level resolution to quantify eight scenarios with various renewable energy targets, cross-border net transfer capacities, and wind power deployment. We study the distributional impacts of key model outputs from the perspective of five justice principles: fiscal and economic capability for total system costs, sufficiency for renewable electricity production, Rawlsian vulnerability for air pollution, egalitarian creation of employment, and utilitarian minimization of land use. We find that none of our modeled scenarios consistently increases or decreases regional equity across all examined impacts, implying trade-offs. The study highlights the equity-promoting role of decentralized technologies like rooftop solar PV, under certain technological circumstances and justice perspectives. The overall framework can be applied to other countries and energy issues around the world, contributing to the design of more nuanced and contextualized equity assessments.",
+      "categories": [
+        "smoke",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-11"
     },
     {
       "id": "doi:10.21203/rs.3.rs-11040009/v1",
@@ -7390,7 +7461,7 @@
         "Esther Min",
         "Christine T. Loftus"
       ],
-      "journal": "Environmental Research Health",
+      "journal": "Environmental Research: Health",
       "date": "2026-11-30",
       "doi": "10.1088/2752-5309/aec3cd",
       "url": "https://doi.org/10.1088/2752-5309/aec3cd",
@@ -8018,6 +8089,32 @@
       "first_seen": "2026-11-16"
     },
     {
+      "id": "doi:10.3389/frsus.2026.1997548",
+      "title": "Multisource remote sensing and geospatial analysis of vineyard wildfire impacts and exposure: the 2019 Kincade Fire",
+      "authors": [
+        "Parastoo Farajpoor",
+        "Mahla Ardebili Pour",
+        "Mohammad Ghiasi",
+        "Mohammadreza Narimani"
+      ],
+      "journal": "Frontiers in Sustainability",
+      "date": "2026-10-27",
+      "doi": "10.3389/frsus.2026.1997548",
+      "url": "https://doi.org/10.3389/frsus.2026.1997548",
+      "oa_url": "https://www.frontiersin.org/journals/sustainability/articles/10.3389/frsus.2026.1997548/pdf",
+      "is_oa": true,
+      "citations": 2,
+      "type": "article",
+      "abstract": "Working agricultural landscapes are often treated as background to wildfire disasters, even though they are managed fuel mosaics, productive assets, and parts of regional infrastructure systems. We examine vineyard wildfire impacts and exposure during the electrically initiated 2019 Kincade Fire in Sonoma County, California, using an open, event-anchored geospatial framework spanning 4,581 vineyard fields (8,813.2 ha), wildland vegetation, surveyed structures, roads, overhead smoke, and post-fire greenness. Sentinel-2 spectral response, OpenET evapotranspiration, gridMET fire weather, USDA soils, USGS terrain, NOAA smoke polygons, an ignition-date OpenStreetMap network, and three-dimensional data inventories were analyzed at their native decision scales. Vineyard pixels displayed substantially lower descriptive dNBR than wildland pixels inside the perimeter (means 0.130 and 0.337, respectively). Yet this landscape contrast did not identify a universal vineyard firebreak effect. A segment-clustered boundary model yielded a small negative contrast at 100 m (tau = −0.0166) but changed across bandwidths, failed slope continuity, disappeared in a 100 m donut specification, and produced a large wrong-signed placebo estimate. A 250 m spatial generalized additive model showed a negative vineyard-fraction association: after conditioning on location, terrain, and water use, the joint-smooth coefficient was −0.111, and residual Moran’s I was 0.611. Beyond direct spectral impact, all mapped vineyards intersected overhead smoke on at least 1 day (mean 7.78 potential smoke-days per field), 34.2% of road-network nodes were dead ends, and vineyards within the perimeter showed a larger greenness deficit through 2021 (recovery ratios 0.815 inside and 0.854 outside). Lower immediate spectral change did not establish vine survival or recovery of agricultural function. The study offers a reproducible urban–rural informatics template that separates descriptive contrasts, conditional associations, exposure indicators, and recovery evidence for decision-making in working landscapes.",
+      "categories": [
+        "smoke",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-11-16"
+    },
+    {
       "id": "doi:10.21203/rs.3.rs-11461959/v1",
       "title": "Agreement between Sentinel-1 C-band backscatter change and Sentinel-2 burn severity indices across land-cover types in a low-biomass transitional eco-region",
       "authors": [
@@ -8214,6 +8311,29 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-15"
+    },
+    {
+      "id": "doi:10.51244/ijrsi.2026.1311000310",
+      "title": "Transforming Climate Risk Assessment and Disaster Management in Bangladesh through Artificial Intelligence, Geospatial Technologies, and Environmental Sustainability",
+      "authors": [
+        "Saima Ferdos"
+      ],
+      "journal": "International journal of research and scientific innovation",
+      "date": "2026-12-16",
+      "doi": "10.51244/ijrsi.2026.1311000310",
+      "url": "https://doi.org/10.51244/ijrsi.2026.1311000310",
+      "oa_url": "https://rsisinternational.org/journals/ijrsi/uploads/vol13-iss11-pg4180-4187-202612_pdf.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "The study has explored the potential of using Artificial Intelligence (AI), Geographic Information Systems (GIS), and Remote Sensing to revolutionize the process of climate-risk assessment and disaster management in Bangladesh, while also advancing environmental sustainability. The study is an interdisciplinary, qualitative dominant research design and focuses on applications, success and institutional issues related to new geospatial technologies. It aimed to assess the feasibility of using AI-based predictive modelling and geographical analysis from satellites for enhancing environmental monitoring, disaster preparedness, and climate resilience. Secondary sources of data used included peer-reviewed journal articles, government publications, international development reports, satellite-based research, and climate-risk assessments. The used instruments of this study were Documentary analysis, structured matrix for literature review and evidence extraction using a comparison matrix. The data collection process involved identifying, screening, and categorizing relevant publications and institutional documents. Thematic synthesis, analysis of geospatial and predictive-model reported results and comparison were used to analyze collected evidence. The results show that machine-learning algorithms, satellite images, and GIS-based vulnerability mapping are effective in improving flood forecasting, cyclone impact assessment, land-use monitoring, and disaster preparedness. However, challenges to effective implementation include the lack of integrated data, inadequate technology infrastructure, institutional coordination and access to early-warning information, which are not equal. The study concludes that the use of AI and geospatial technologies together with inclusive environmental governance can help toward sustainable DRR and climate-resilient development in Bangladesh.",
+      "categories": [
+        "justice",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-17"
     },
     {
       "id": "doi:10.3390/rs18244321",
@@ -9053,6 +9173,28 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-16"
+    },
+    {
+      "id": "doi:10.15123/qh1s-k221",
+      "title": "Time-Series AI Models for Detecting Stealthy DNS Flood Attacks",
+      "authors": [
+        "Taiwo Oluwatosin Olawuni"
+      ],
+      "journal": "UEL Research Repository (University of East London)",
+      "date": "2026-12-15",
+      "doi": "10.15123/qh1s-k221",
+      "url": "https://doi.org/10.15123/qh1s-k221",
+      "oa_url": "https://uel-repository.worktribe.com/preview/743705/2026_D.DataSc_Olawuni.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "dissertation",
+      "abstract": "Stealthy DNS flood attacks are a new type of Distributed Denial of Service (DDoS) attack characterised by low-rate, temporally distributed queries designed to evade threshold-based detection. Unlike traditional DNS floods that produce visible traffic spikes, stealth floods mimic legitimate user behaviour, making them difficult to detect. This research examined time-series artificial intelligence (AI) models to identify these evasive patterns in simulated DNS traffic. A synthetic DNS dataset of 50,000 records was developed over one month to support reproducibility. The temporally structured records include both benign (normal) and malicious (harmful or unwanted) behaviour. To capture temporal behaviours relevant to time-series modelling, domain knowledge informed the engineering of statistical and behavioural features. These features include entropy (a measure of randomness in domain names), NXDOMAIN rates (the frequency of non-existent domains in query responses), time-to-live (TTL; how long DNS records are cached), queries per minute (the rate of DNS requests), rolling entropy (randomness measured over a moving window), and failed queries (unsuccessful DNS lookups). Nine AI models were assessed: supervised learning (Random Forest, XGBoost), deep learning (LSTM, BiLSTM, GRU, BiGRU, TCN), and unsupervised anomaly detection (Isolation Forest, Autoencoder). Although deep learning models are well-suited to sequential data, Random Forest and XGBoost achieved the highest overall performance (accuracy = 0.9983, recall = 0.9995). Their success stems from effective feature engineering, which organised temporal behaviours into a form readily leveraged by ensemble tree-based methods, thereby reducing the relative advantage of deep sequential models. Among deep learning techniques, BiGRU achieved the highest recall, indicating its effectiveness in identifying subtle stealth patterns. In conclusion, time-series-informed AI modelling significantly improves the detection of stealth DNS flood attacks, particularly through hybrid methods that combine the interpretability and stability of ensemble techniques with the temporal sensitivity of deep learning models. Furthermore, this research provides a reproducible, privacy-preserving modelling pipeline and establishes a baseline for further exploration of AI-driven DNS intrusion detection from a time-series perspective.",
+      "categories": [
+        "mobility",
+        "geoai"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-17"
     },
     {
       "id": "doi:10.3390/su182412807",
@@ -10843,6 +10985,64 @@
       "first_seen": "2026-12-15"
     },
     {
+      "id": "doi:10.5194/nhess-26-6539-2026",
+      "title": "Compound drivers and spatial connectivity led to the devastating debris flood in the village of La Bérarde, June 2024, French Alps",
+      "authors": [
+        "Simon Filhol",
+        "Clément Misset",
+        "Noélie Bontemps",
+        "Diego Cusicanqui",
+        "Emmanuel Paquet",
+        "Marie Dumont",
+        "Olivier Gagliardini",
+        "Pascal Lacroix"
+      ],
+      "journal": "Natural hazards and earth system sciences",
+      "date": "2026-12-16",
+      "doi": "10.5194/nhess-26-6539-2026",
+      "url": "https://doi.org/10.5194/nhess-26-6539-2026",
+      "oa_url": "https://doi.org/10.5194/nhess-26-6539-2026",
+      "is_oa": true,
+      "citations": 3,
+      "type": "article",
+      "abstract": "On the evening of 21 June 2024, a debris flood inundated the village of La Bérarde, located at the heart of the Écrins mountain range in the French Alps. More than 200 000 m 3 of materials were deposited in place of the village. People were evacuated on time but many buildings were destroyed and buried. The event was understood to be driven by a 10-year return period rain combined with a 20-year snowmelt and the drainage of a supra-glacial lake, with potentially more internal water storage in the Bonne Pierre glacier. While we do not have direct observation of the supraglacial lake drainage, we found a number of evidences pointing to its likely role in destabilizing and triggering sediment transport from the Bonne Pierre fan. This work required an interdisciplinary approach to establish the set of scientific elements to reconstruct the event's chronology and rarity. We found that the combination of moderate magnitude drivers is not sufficient to explain the impacts observed. The location of the village on an alluvial fan directly connected to the source of sediments was also key to understanding the magnitude of the impacts. This event took place in a region particularly sensitive to climate change, where physical processes of the cryosphere at play are subject to alteration in a changing climate (e.g. precipitation amount and phase). The recent paradigm of compound events helps reconsider the nature of this event and suggests possible approaches in anticipating new up-coming compound events in an era in which the Alps are entering a phase of renewed paraglacial adjustments. Nevertheless, compound events remain difficult to forecast as they may be generated by diverse combinations of low to moderate magnitude hazards associated with specific geographical, geomorphological, cryospheric, and meteorological onsets.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "doi:10.3389/feduc.2026.1996902",
+      "title": "Disability-inclusive disaster preparedness in Philippine barangays: a mixed-methods study of strengths, gaps, and implications for STEAM-based community learning",
+      "authors": [
+        "Ricio Milo Salibay",
+        "Lecar Marie M. Maghanoy",
+        "Luanne Mae C. Balucan",
+        "Jojie S. Golisao",
+        "Janine A. Casas",
+        "Lanie L. Empleo",
+        "Jessa Gabasa",
+        "Jobel L. Antopina"
+      ],
+      "journal": "Frontiers in Education",
+      "date": "2026-12-16",
+      "doi": "10.3389/feduc.2026.1996902",
+      "url": "https://doi.org/10.3389/feduc.2026.1996902",
+      "oa_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1996902/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Disability-inclusive disaster preparedness requires accessible facilities, responsive assistance, accessible communication, meaningful participation, and coordinated community action. However, local disaster-preparedness initiatives may provide general preparedness mechanisms without consistently addressing the specific accessibility, communication, and assistance requirements of persons with disabilities. This study assessed disability-inclusive disaster preparedness initiatives in Barangay Poblacion, Ubay, Bohol; Barangay Poblacion Ward III, Minglanilla, Cebu; and Barangay San Isidro, Palompon, Leyte, and examined their implications for STEAM-based community learning. A descriptive, multi-site integrative mixed-methods design was used, involving 201 participants: 180 survey respondents and 21 additional purposively selected interview participants who were separate from the survey respondents. Open-ended survey responses and field observations conducted by 10 researchers provided supplementary evidence. Findings indicated favorable assessments of community awareness (M = 4.73), inclusiveness (M = 4.70), community support (M = 4.90), and recognition (M = 4.60), while accessibility (M = 4.21) was comparatively lower. General disaster-preparedness mechanisms were more visible than consistently established disability-responsive programs and services across the selected barangays. Qualitative and observational findings further identified challenges involving emergency assistance, evacuation accessibility, communication, meaningful participation, volunteer preparedness, stakeholder coordination, and resource limitations. Field observations across the three study sites documented evacuation information and early-warning signage in only one setting, while accessible ramps or handrails and clearly identified PWD assistance personnel or procedures were not documented during the observations. Community support, awareness, inclusiveness, and recognition emerged as strengths, while practical accessibility and more systematic disability-responsive preparedness emerged as priority areas for strengthening. These findings informed the development of the Disability-Inclusive STEAM Framework for Classroom and Community Learning (DISFrame C&CL), which translates locally identified disaster-preparedness and accessibility concerns into interdisciplinary opportunities for investigation, problem-solving, design, and community communication across Science, Technology, Engineering, Arts, and Mathematics. The framework connects authentic community challenges with STEAM-based learning while treating disability inclusion and accessibility as cross-cutting design principles. DISFrame C&CL is proposed as an educational and research resource rather than a validated intervention; its feasibility, acceptability, educational outcomes, and potential contribution to disability-inclusive disaster preparedness require future empirical evaluation.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-17"
+    },
+    {
       "id": "doi:10.1186/s40677-026-00426-z",
       "title": "Cascading hazards, contested futures: media analysis of the 2025 Blatten disaster in the Swiss Alps",
       "authors": [
@@ -10968,6 +11168,101 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-16"
+    },
+    {
+      "id": "doi:10.1088/2515-7620/aecf26",
+      "title": "When Heat Meets Air Pollution on the Same Day: Joint Heat and PM2.5 Days and Mortality Across 81 Provinces of Türkiye, 2013-2023",
+      "authors": [
+        "Süleyman Utku Uzun",
+        "Banu Aslan"
+      ],
+      "journal": "Environmental Research Communications",
+      "date": "2026-12-15",
+      "doi": "10.1088/2515-7620/aecf26",
+      "url": "https://doi.org/10.1088/2515-7620/aecf26",
+      "oa_url": "https://iopscience.iop.org/article/10.1088/2515-7620/aecf26/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Heat and fine particulate matter (PM2.5) can occur on the same day,but whether the monthly frequency of such joint-exposure days is associated with mortality is unclear. We analyzed 4,455 province-months across the 81 provinces of Türkiye in the warm seasons (May to September) of 2013 to 2023.A joint day was a day on which population-weighted daily maximum temperature exceeded the province- and calendar-day-specific 95th percentile for 1991 to 2020 and 24-hour mean PM2.5 exceeded the World Health Organization guideline of 15 μg/m³.Poisson pseudo-maximum-likelihood models included monthly heat-only,PM2.5-only, and joint-day counts, province-by-calendar-month and year-month fixed effects,population age structure, and province-clustered standard errors;each coefficient compares a month in which one neutral day is replaced by a day in the given exposure state. The panel captured 1,968,682 deaths. Each additional joint day was associated with a 0.343% higher monthly mortality rate (rate ratio 1.00343, 95% CI 1.00034 to 1.00652; p=0.030).On the multiplicative scale,the joint-day association did not exceed the combined heat-only and PM2.5-only associations (ratio of rate ratios 1.00108, 95% CI 0.99631 to 1.00587). Point estimates exceeded 1 in all 29 alternative specifications,including a humidity-based heat definition (rate ratio 1.00487, 95% CI 1.00164 to 1.00811),but intervals included 1 in several of them. Compared with 124 national monitoring stations, the Copernicus PM2.5 reanalysis underestimated measured concentrations by 12% on average; reclassifying high-PM2.5 days with station data gave rate ratios of 1.00287 to 1.00460. Clustering by province and year-month widened the interval to 0.99662 to 1.01028.A global test suggested departure from linearity, although few months had eight or more joint days. Under province clustering, months with more joint days had modestly higher mortality; under two-way clustering, the data were also compatible with no association. We found no evidence of excess risk beyond the single-hazard associations. These ecological findings support joint-day frequency as a reproducible compound-exposure indicator; they do not establish individual-level effects.",
+      "categories": [
+        "smoke",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "doi:10.25365/thesis.82606",
+      "title": "Staying, leaving, belonging",
+      "authors": [
+        "Yasmine Marie Boukari"
+      ],
+      "journal": "University of Vienna",
+      "date": "2026-12-15",
+      "doi": "10.25365/thesis.82606",
+      "url": "https://doi.org/10.25365/thesis.82606",
+      "oa_url": "https://utheses.univie.ac.at/thesis/81643",
+      "is_oa": true,
+      "citations": 0,
+      "type": "dissertation",
+      "abstract": "Die DANA-Überschwemmungen vom Oktober 2024 in der Region Valencia in Spanien, verursachten schwere Schäden und beeinträchtigten das Leben zahlreicher Bewohner. Diese Arbeit untersucht, wie gemeinschaftliche Beziehungen, Ortsverbundenheit und lokale Diskurse die Entscheidungen beeinflussten, nach der Katastrophe zu bleiben, zurückzukehren oder umzusiedeln. Während bestehende Forschungsarbeiten zur Mobilität nach Katastrophen häufig wirtschaftliche und ökologische Faktoren betonen, hebt diese Studie die Bedeutung sozialer und emotionaler Dimensionen für die Mobilitätsentscheidungen der Betroffenen hervor. Auf der Grundlage von 22 halbstrukturierten Interviews mit Bewohnern sowie zwei Experteninterviews, die neun Monate nach dem Ereignis durchgeführt wurden, stützt sich die Studie auf das Aspiration-Capability-Framework sowie Theorien der Ortsverbundenheit, des Sozialkapitals und der Gemeinschaftsresilienz, um zu untersuchen, wie Mobilitätsentscheidungen durch das Zusammenspiel persönlicher, sozialer und institutioneller Faktoren geprägt werden. Die Ergebnisse zeigen, dass dauerhafte Abwanderung ein Ausnahmephänomen darstellte und vorwiegend unter Neuzugezogenen mit schwächerer Einbindung in die Gemeinschaft auftrat, selbst angesichts materieller Verluste und des Bewusstseins über künftige Hochwasserrisiken. Die Mehrheit der Befragten äußerte den starken Wunsch, in ihrer Gemeinschaft zu bleiben oder dorthin zurückzukehren, getragen von Ortsverbundenheit, starken sozialen Netzwerken und dem Gefühl der Zugehörigkeit. Gemeinschaftliche Solidarität erwies sich besonders in den frühen Phasen der Erholung als bedeutsam, indem sie emotionale Unterstützung und praktische Hilfe bot. Obwohl die institutionellen Reaktionen weitgehend kritisiert wurden und Gefühle des Verlassenseins verbreitet waren, scheinen diese Erfahrungen die kollektive Solidarität unter den Bewohnerinnen und Bewohnern gestärkt zu haben. Diese Arbeit argumentiert, dass Mobilitätsentscheidungen nach Katastrophen nicht auf Risikoexposition oder wirtschaftliche Überlegungen reduziert werden können, da sie tief in sozialen Beziehungen, emotionalen Bindungen an den Ort und geteilten gemeinschaftlichen Narrativen verwurzelt sind. Indem sie sich auf eine europäische klimabedingte Katastrophe konzentriert, leistet diese Studie einen Beitrag zu einem besseren Verständnis der sozialen Dynamiken, die die Mobilität in post-katastrophalen Kontexten prägen.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "doi:10.3390/agriculture16242764",
+      "title": "Urban Shrinkage and Agricultural Economic Resilience in China: Empirical Evidence from Double Machine Learning",
+      "authors": [
+        "Chuanzeng Jiang",
+        "Yanhong Feng",
+        "Huijiao Hu",
+        "Liming Chen"
+      ],
+      "journal": "Agriculture",
+      "date": "2026-12-15",
+      "doi": "10.3390/agriculture16242764",
+      "url": "https://doi.org/10.3390/agriculture16242764",
+      "oa_url": "https://www.mdpi.com/2077-0472/16/24/2764/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Changes in population mobility and regional development patterns have drawn growing attention to the agricultural implications of urban shrinkage. Using balanced panel data for 290 prefecture-level cities in China from 2012 to 2023, this paper applies double machine learning (DML) to examine the relationship between urban shrinkage and agricultural economic resilience. Urban shrinkage is measured by the average annual proportional decline in nighttime light intensity relative to the base year, while agricultural economic resilience is measured using a dimensionless entropy-weighted composite index covering resistance, recovery, and innovation. Higher values of the two indices indicate greater urban shrinkage and stronger underlying resilience capacity, respectively. The baseline results reveal a positive conditional association between urban shrinkage and agricultural economic resilience, with an estimated coefficient of 0.0081 that is statistically significant at the 5% level. This positive association generally persists across alternative specifications, although its magnitude varies. Mechanism analyses provide evidence consistent with agricultural production services and environmental improvement as potential transmission channels rather than establishing causal mediation. Subgroup estimates suggest possible regional variation in this relationship. These findings extend the understanding of agricultural economic resilience in the context of urban–rural restructuring and provide a reference for optimizing resource allocation and developing differentiated agricultural support policies amid population decline.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "doi:10.53446/actamednicomedia.2006469",
+      "title": "EVENT FREQUENCY AND AFFECTED-PERSON LOAD: A ONE-YEAR DESCRIPTIVE ANALYSIS OF SAKOM-NOTIFIED EMERGENCY INCIDENTS IN A TURKISH PROVINCE",
+      "authors": [
+        "Gamze EKREM ÇEBİ",
+        "Ayça ERTAN",
+        "Hüseyin Koçak",
+        "Cüneyt Çalışkan"
+      ],
+      "journal": "Acta Medica Nicomedia",
+      "date": "2026-12-15",
+      "doi": "10.53446/actamednicomedia.2006469",
+      "url": "https://doi.org/10.53446/actamednicomedia.2006469",
+      "oa_url": "https://dergipark.org.tr/en/download/article-file/6279589",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Objective: The frequency of emergency incidents does not always correspond to the number of people affected. This study aimed to describe the type, spatio-temporal distribution, affected-person load, and initial health care access pathways of emergency incidents notified to a Provincial Health Disaster Coordination Centre (SAKOM) during 2025. Methods: This retrospective descriptive study included routine incident records from Kocaeli Provincial SAKOM between 1 January and 31 December 2025. Incident types, temporal and spatial distributions, affected-person counts, and recorded health care access pathways were summarised using counts and percentages. Results: Overall, 663 incidents affecting 3507 individuals were monitored. Traffic accidents were the most frequent incident type (n=216, 32.6%), while food-related incidents accounted for the highest affected-person load (n=2085, 59.5%). Summer had the highest incident frequency (n=243) and affected population (n=1495). Gebze (n=145) and Izmit (n=141) districts had the highest incident counts. For health care access, 61.4% of affected individuals sought outpatient hospital care (93.4% for food-related cases), whereas prehospital Emergency Medical Services transported 90.4% of traffic accident victims. On-scene mortality was 2.9% (n=100), peaking in suspicious deaths (90.9%) and suicide-category incidents (48.2%). Conclusion: Incident frequency and affected-person counts reflect different dimensions of SAKOM notifications. Traffic accidents were the most frequently notified incidents, whereas food-related incidents affected the most persons. These patterns may inform local preparedness and resource planning, although health-system capacity and operational strain were not directly measured.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-17"
     },
     {
       "id": "doi:10.1088/1748-9326/aece1f",
@@ -11805,7 +12100,7 @@
         "Husni Mubarok",
         "Rahmat Rangkuti"
       ],
-      "journal": "INJIES Journal of Islamic Education Studies",
+      "journal": "INJIES: Journal of Islamic Education Studies",
       "date": "2026-12-08",
       "doi": "10.34125/injies.v3i2.184",
       "url": "https://doi.org/10.34125/injies.v3i2.184",
@@ -12122,7 +12417,7 @@
         "Mohammad Hossein Babaei",
         "Stephen D. Wong"
       ],
-      "journal": "Transportation Research Part D Transport and Environment",
+      "journal": "Transportation Research Part D: Transport and Environment",
       "date": "2026-12-04",
       "doi": "10.1016/j.trd.2026.105761",
       "url": "https://doi.org/10.1016/j.trd.2026.105761",
@@ -13653,297 +13948,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-24"
-    },
-    {
-      "id": "doi:10.1007/s44327-026-00421-x",
-      "title": "Protective accessibility for resilient urban mobility under recurrent air threats",
-      "authors": [
-        "Andrii Galkin",
-        "Ganna Samchuk",
-        "Sergey Lyfenko"
-      ],
-      "journal": "Discover Cities",
-      "date": "2026-11-22",
-      "doi": "10.1007/s44327-026-00421-x",
-      "url": "https://doi.org/10.1007/s44327-026-00421-x",
-      "oa_url": "https://link.springer.com/content/pdf/10.1007/s44327-026-00421-x.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Recurrent air threats turn civilian protection into a continuing condition of urban mobility. This study applies GIS-based cumulative-opportunity analysis to define the Protective Shelter Accessibility Index (PSI), a spatial screening measure of the average number of designated shelters reachable from public transport stops through the pedestrian network within 2-, 5- and 15-minute planning horizons. The index is applied to 348 transport analysis zones in Kharkiv and compares a 2019 pre-invasion baseline with a 2024 wartime-adapted operational state. Of 1,212 registered structures screened for the later state, 547 met the eligibility rules used in the network analysis, compared with 87 underground facilities in the baseline. Eligible shelter density increased from 0.25 to 1.56 shelters km⁻². The share of zones with any reachable shelter rose from 28.2% to 51.1% at two minutes, from 35.3% to 54.0% at five minutes and from 45.4% to 61.2% at fifteen minutes. Nevertheless, 135 zones remained without a reachable shelter at fifteen minutes, and the median wartime-adapted zone remained below one reachable shelter per stop. Walking-speed sensitivity defines conservative and upper accessibility bounds. The findings identify critical mobility interfaces where transport, civil-protection and spatial-planning interventions should be coordinated. The analytical sequence is transferable, while warning horizons, facility eligibility and governance arrangements require local validation. The stop-origin specification distinguishes initial shelter coverage from the average availability of reachable alternatives and supports coordinated appraisal of transport and protective infrastructure. Clinical trial Not applicable.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-24"
-    },
-    {
-      "id": "doi:10.59490/jcrfr.2026.0026",
-      "title": "Three roles of evacuation simulation in life-safety-oriented flood disaster management",
-      "authors": [
-        "Tomoyuki Takabatake"
-      ],
-      "journal": "Journal of Coastal and Riverine Flood Risk",
-      "date": "2026-11-21",
-      "doi": "10.59490/jcrfr.2026.0026",
-      "url": "https://doi.org/10.59490/jcrfr.2026.0026",
-      "oa_url": "https://journals.open.tudelft.nl/jcrfr/article/download/9028/6714",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Evacuation simulation links physical hazard analysis with human response by assessing whether populations exposed to coastal and riverine flood hazards can reach safety within the available time. However, because evacuation is a collective process emerging from individual decisions made during infrequent and rapidly evolving events, behavioral realism, validation, and transferability remain challenging. These challenges can foster skepticism about the reliability of evacuation simulation and constrain its broader application. This Short Communication argues that such limitations do not diminish the value of evacuation simulation, but instead clarify the conditions under which it can be applied responsibly. To support this broader use, the paper identifies three complementary roles. In the diagnostic role, evacuation simulation represents current, intended, or likely behavior, informed by surveys, interviews, and participatory methods, and reveals outcomes such as congestion, shelter overcrowding, and difficult-to-evacuate areas. In the experimental role, it serves as a planning laboratory for evaluating alternative scenarios and interventions. By maintaining consistent behavioral assumptions across communities, it can also assess the structural escapability of communities, defined as the capacity of urban form, including street networks, topography, population distribution, and shelter placement, to enable exposed populations to reach safety in time. In the optimization role, it supports the identification of safer routes, shelter allocation, and information strategies, provided that guidance is fair, understandable, and robust to partial compliance. Together, these roles complement predictive applications by supporting risk diagnosis, scenario comparison, and the design of safer evacuation systems for life-safety-oriented flood disaster management.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-23"
-    },
-    {
-      "id": "doi:10.1038/s41598-026-75956-5",
-      "title": "DFlee: a scalable agent-based framework for simulating flood-induced population displacement across multiple flood scenarios",
-      "authors": [
-        "Alireza Jahani",
-        "Michael J. Puma",
-        "L. Harbach",
-        "Maziar Ghorbani",
-        "Diana Suleimenova",
-        "Yani Xue",
-        "Derek Groen"
-      ],
-      "journal": "Scientific Reports",
-      "date": "2026-11-20",
-      "doi": "10.1038/s41598-026-75956-5",
-      "url": "https://doi.org/10.1038/s41598-026-75956-5",
-      "oa_url": "https://www.nature.com/articles/s41598-026-75956-5_reference.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Natural disasters displace millions of people each year, and effective disaster response requires accurate models of population movement. This study presents DFlee, an agent-based model for flood-induced evacuation built on the Flee framework for conflict-driven displacement. DFlee introduces three key extensions: (i) dynamic integration of evolving, location-specific flood conditions into agent decision-making; (ii) risk-sensitive destination selection accounting for flood severity, shelter inundation risk, and accessibility; and (iii) recession-driven short-term return-to-origin. Synthetic scenarios with recurrence intervals ranging from 10 to over 100 years represent minor and major riverine floods, coastal storm surges, and compound flooding. Validation combines empirical comparison against the 2022 Bauchi flood in Nigeria with behavioural validation of three stylised facts: preference for nearby safe destinations, short-term return to origin as flood conditions improve, and heterogeneous evacuation timing. Across scenarios, approximately 84–91% of evacuees select the nearest safe destination, while returns to origin begin promptly as flood conditions recede, with cumulative returns within the simulated window limited by late-peaking displacement dynamics. These behaviours persist across a tenfold increase in population size, and ARCHER2 experiments simulate 16 million agents in under one minute on a single compute node and around five seconds on 32 nodes, supporting uncertainty quantification, scenario exploration, and humanitarian planning.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-21"
-    },
-    {
-      "id": "doi:10.21203/rs.3.rs-11793630/v1",
-      "title": "Forensic BTEX Speciation, Directional Conditional Probability Function (CPF) Plume Characterization, and Concentration-Based Inhalation Carcinogenic Risk Assessment Across 13 Urban Microclimates",
-      "authors": [
-        "Saptarshi Sadhu"
-      ],
-      "journal": "Research Square",
-      "date": "2026-11-20",
-      "doi": "10.21203/rs.3.rs-11793630/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11793630/v1",
-      "oa_url": "https://www.researchsquare.com/article/rs-11793630/latest.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "Speciated monoaromatic hydrocarbons - benzene, toluene, ethylbenzene, and xylenes (BTEX) - govern urban photochemical oxidation while imposing severe carcinogenic inhalation risks. We investigate BTEX speciation, photochemical reactivity, diagnostic emission ratios, Conditional Probability Function (CPF) directional polar vectors, and inhalation health risks across 13 continuous monitoring stations in Kolkata and Howrah during 2024-2025 (721,193 valid observations). Monoaromatic loading (total BTEX) spanned from 8.02 ug/m3 at parkland background (Fort William) to 53.64 ug/m3 in heavy industrial corridors (Ghusuri). Toluene dominated mass loading (41.8-54.2%), whereas m/p-xylene exhibited the highest Ozone Formation Potential (OFP) via maximum incremental reactivity (MIR) metrics. Diagnostic toluene-to-benzene (T/B) mass ratios resolved two distinct source regimes: vehicular-exhaust dominated transport corridors (T/B = 1.6-2.4) in central Kolkata, contrasting with heavy industrial solvent, paint, and metallurgical emissions (T/B = 3.2-6.1) across Howrah foundry clusters. Directional CPF polar plots coupled with boundary-layer wind vectors identified localized point-source plumes from western riverbank petrochemical and coating units. Inhalation health risk modeling reveals alarming benzene carcinogenicity: lifetime cancer risk (LCR) exceeds the USEPA statutory threshold (1.0 x 10^-6) network-wide, reaching an extreme upper bound of 5.8 x 10^-5 in industrial Dasnagar and Ghusuri. These forensic findings demonstrate an urgent need for targeted volatile organic compound containment, vapor recovery retrofits at fueling facilities, and mandatory benzene emission controls across eastern Indian industrial clusters.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-21"
-    },
-    {
-      "id": "doi:10.15388/amed.2026.33.2.23",
-      "title": "Integrating Drone-Based Medical Delivery Systems into Emergency Response in Remote Disaster Zones",
-      "authors": [
-        "Aleksandra Kuliś"
-      ],
-      "journal": "Acta medica Lituanica",
-      "date": "2026-11-20",
-      "doi": "10.15388/amed.2026.33.2.23",
-      "url": "https://doi.org/10.15388/amed.2026.33.2.23",
-      "oa_url": "https://zurnalai.vu.lt/AML/article/download/47892/43492",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Background: Drone-based medical delivery offers the potential of maintaining access to critical resources when roads, healthcare infrastructure, or conventional transport are disrupted. This study aims to synthesise evidence on the role of drones in emergency medical logistics in remote, disaster-affected, and high-risk environments. Materials and Methods: A theoretical-analytical study was conducted using structural-logical, comparative, and content analysis. The analytical source base comprised 65 scientific publications from 2020–2025 selected from an initial set of 168 records. Evidence reliability was considered qualitatively according to methodological transparency, relevance of reported clinical or logistical outcomes, and content completeness; no formal risk-of-bias scoring tool was applied. Results: Drones reduced medical-cargo delivery time by 27–43% in remote settings, improved the arrival-time reliability by 22%, and enabled avoidance of up to 70% of hazardous route segments. They supported supply-chain continuity during infrastructure disruption and improved access in combat and technologically hazardous environments. Their operational advantage is nevertheless constrained by adverse weather, limited payload and range, and dependence on reliable communication links. U-Space integration additionally raises requirements related to certification, digital interoperability, patient safety, data protection, operator liability, and human oversight of autonomous functions. Conclusions: Drones can complement ground and crewed air transport by providing rapid delivery of lightweight, time-critical medical resources wherever conventional routes are delayed or unsafe. Their large-scale use depends on operational reliability, regulatory harmonisation, economic feasibility, and further field validation.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-21"
-    },
-    {
-      "id": "doi:10.1007/s10479-026-07484-4",
-      "title": "A data-driven machine learning approach to typhoon evacuation decision-making and system reliability evaluation of stochastic evacuation networks",
-      "authors": [
-        "Ding‐Hsiang Huang",
-        "Kai-Hsiang Huang",
-        "Yi‐Kuei Lin"
-      ],
-      "journal": "Annals of Operations Research",
-      "date": "2026-11-20",
-      "doi": "10.1007/s10479-026-07484-4",
-      "url": "https://doi.org/10.1007/s10479-026-07484-4",
-      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10479-026-07484-4.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "With the increasing frequency and intensity of typhoon disasters, developing effective evacuation decision-making systems is critical for ensuring public safety. This paper proposes a data-driven approach that integrates machine learning (ML) classification models with system reliability evaluation to support typhoon evacuation operations. We address three key challenges: (1) predicting evacuation necessity based on meteorological data, (2) modeling uncertainty in evacuation networks, and (3) quantifying evacuation feasibility under resource constraints. First, the Synthetic Minority Oversampling Technique (SMOTE) is applied to handle class imbalance in historical typhoon evacuation data, and a Random Forest classifier is trained to automatically predict evacuation requirements. Second, the evacuation operation is modeled as a stochastic evacuation network (SEN) with multistate travel times reflecting road damage uncertainty. Third, system reliability is adopted as a quantitative performance indicator defined as the probability of successfully evacuating all affected residents within time and resource constraints. The methodology is demonstrated using Typhoon Gaemi, which struck Taiwan in 2024, in Dongshi district, Chiayi County. Evacuation commanders can dynamically adjust decisions regarding announcement timing, vehicle allocation, and route selection based on real-time meteorological data and reliability assessments. The integrated approach enables more comprehensive and data-informed evacuation planning to enhance response effectiveness.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-22"
-    },
-    {
-      "id": "doi:10.1061/9780784486948.387",
-      "title": "Optimization of Emergency Bus Bridging under Unplanned Disruptions of Urban Rail Transit",
-      "authors": [
-        "Congcong Xie"
-      ],
-      "journal": "COTA International Conference of Transportation Professionals (CICTP)",
-      "date": "2026-11-19",
-      "doi": "10.1061/9780784486948.387",
-      "url": "https://doi.org/10.1061/9780784486948.387",
-      "oa_url": null,
-      "is_oa": false,
-      "citations": 0,
-      "type": "conference-paper",
-      "abstract": "With the rapid expansion of urban rail transit networks, their role in urban mobility has become more crucial. However, unplanned incidents like equipment failures, external intrusions, and extreme weather frequently cause service disruptions, leading to passenger stranding and surface traffic congestion, thereby weakening system resilience. This study addresses the scheduling of emergency bus bridging under metro disruptions and proposes a network-based bridging strategy that leverages the residual accessibility of rail networks to coordinate emergency resources and enhance evacuation efficiency. Two optimization models are developed: (1) an emergency bus allocation model, solved using integer linear programming to minimize dispatching cost; and (2) a bridging route and passenger assignment model, solved with a genetic algorithm to minimize total passenger travel time through multipath assignment. A case study of Shanghai Metro Line 9 (Qibao Station) demonstrates that the proposed strategy reduces average evacuation time by 25.9%, balances bridging loads, and significantly strengthens system resilience.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-20"
-    },
-    {
-      "id": "doi:10.17148/iarjset.2026.131165",
-      "title": "A Fuzzy Graph Neural Network Framework for Traffic Congestion Classification and Intelligent Advisory in Port Harcourt Metropolis, Nigeria",
-      "authors": [
-        "Tonyeseigha Passman Okpobo",
-        "Christiana Kelechi Okpobo"
-      ],
-      "journal": "IARJSET",
-      "date": "2026-11-19",
-      "doi": "10.17148/iarjset.2026.131165",
-      "url": "https://doi.org/10.17148/iarjset.2026.131165",
-      "oa_url": "https://doi.org/10.17148/iarjset.2026.131165",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "One of the foremost challenges facing rapid urban areas is traffics congestions.In many of these areas, traffic is unmonitored and management is uncoordinated.The study introduces Fuzzy Graph Neural Networks (FGNNs) to the Intelligent Traffic Advisory Model (ITAM) and uses it to classify congestion types and suggest context-aware congestion resolutions in Port Harcourt, Nigeria.The work is based on the outcome of a design science innovation project.The project considers uncertainty in both the nature and level of traffic indicators, and connects road segments with traffic indicators using a fuzzy connected graph.The model represents input features such as traffic volume, weather, recorded traffic, speed and hazards, and output features like congestion.For indicators with uncertainty and fuzziness, Fuzzy logic is used to differentiate among low, moderate and severe congestion.For dependencies among road segments, Graph Neural Networks (GNNs) is employed.The source study implements Python and related ML frameworks, powered by a web-based front-end and a data pipeline integrated with a database.According to the study, training and validation accuracies converged to 91.2% and 92.7%, respectively, after 20 epochs.The model is illustrated as a means to discern congestion categories and suggests alternative routes.One of the evaluation sections reported 98% accuracy, 91% precision, 96% recall and 99% F1 score.The other section reports the average of the above scores as 92%, 90%, 88%, and 89%, respectively.Discrepancies in the above reported results are to be verified against the original experimental records prior to publishing in a journal.The study outlines an FGNN framework to specify the context and provides a detailed methodology for the evaluation and validation of models and recommendations for improving validation that includes available data, comparative baseline models, assessment of uncertainty, and preparation for field operation.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-21"
-    },
-    {
-      "id": "doi:10.1371/journal.pone.0363150",
-      "title": "A proximity‑based multi‑indicator framework for optimizing emergency shelter layout in a mountainous city: A case study of Dujiangyan, China",
-      "authors": [
-        "Gang Chen",
-        "Yanxi Chen",
-        "Jiangyue Fu",
-        "Yang Yi",
-        "Xinchuan Liu"
-      ],
-      "journal": "PLoS ONE",
-      "date": "2026-11-19",
-      "doi": "10.1371/journal.pone.0363150",
-      "url": "https://doi.org/10.1371/journal.pone.0363150",
-      "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0363150&type=printable",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Emergency shelters play a vital role in protecting human life in disaster‑prone regions such as China. However, in many high‑risk cities, existing emergency shelter systems are often planned for single hazards and exhibit spatial layouts that are poorly aligned with population distribution, thereby undermining evacuation efficiency and post‑disaster resettlement capacity. To address these limitations, this study proposes a GIS‑based proximity‑driven framework for hazard exposure assessment and spatial optimization of emergency shelters, with Dujiangyan City, China, as a case study. First, a hazard exposure evaluation system was constructed using proximity‑to‑source indicators for major threats, including earthquakes, geological hazards (e.g., landslides and debris flows), floods, and secondary fires. Second, an integrated weighting approach combining the Entropy Weight Method (EWM) and Random Forest (RF) was developed to quantitatively assess the suitability of both existing and candidate shelter sites across the four hazard types. Third, a multi‑objective spatial optimization model was designed to simultaneously balance shelter site quality and the structural performance of the shelter network, enabling the selection of an optimized shelter configuration. Compared with the existing configuration of 135 shelters, the optimized scheme maintains the same shelter count, enabling a direct comparison that isolates the effect of spatial reconfiguration. Population coverage improves from 55.9% to 66.1%, expanding the covered population from 393,927-465,732 people. Per‑shelter service efficiency moderately increases from 2,918-3,450 people per shelter. The overlap rate substantially decreases from 87.6% to 56.8%, reflecting reduced service redundancy. The average safety score shows a modest decline from 0.4577 to 0.4409, an acceptable trade-off given the substantial gains in coverage and efficiency. This study provides a data‑driven decision‑support tool for enhancing urban disaster preparedness and resilience in Dujiangyan City and offers a transferable methodological framework for emergency shelter planning in other cities facing complex hazard risks.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-21"
-    },
-    {
-      "id": "doi:10.1038/s44407-026-00116-y",
-      "title": "Variability and controls of wildfire smoke infiltration in school buildings",
-      "authors": [
-        "Yuhang Guo",
-        "Minghao Qiu",
-        "Aynul Bari",
-        "Lu Li",
-        "Xiaoliang Wang",
-        "Jie Zhang"
-      ],
-      "journal": "npj Clean Air",
-      "date": "2026-11-19",
-      "doi": "10.1038/s44407-026-00116-y",
-      "url": "https://doi.org/10.1038/s44407-026-00116-y",
-      "oa_url": "https://www.nature.com/articles/s44407-026-00116-y.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Wildfire smoke causes extreme fine particulate matter (PM2.5) pollution in North America. Although people are advised to remain indoors, the protection provided by schools remains poorly constrained. We analyzed hourly paired indoor and outdoor PM2.5 measurements from calibrated sensors at five K-12 schools in New York's Capital Region from September 2024 to December 2025. Satellite smoke observations and network PM2.5 measurements were used to classify pollution regimes, and an emission-screening and mass-balance framework was applied to isolate outdoor-derived particles and estimate infiltration factors (F inf ). On wildfire days, mean indoor PM2.5 reached 10.09 μg m-3, compared with 3.71 μg m-3 on non-wildfire days, representing a 2.72-fold increase, primarily driven by elevated outdoor PM2.5, while F inf remained high (0.69-0.95 across schools) and was modestly higher than under clean background conditions (0.65-0.92). F inf varied with pollution regime, occupancy-related operation, and temperature. During non-wildfire periods, mean F inf increased with outdoor temperature before reaching a plateau around 20-25 °C, remaining at 0.77-0.78 at higher temperatures. F inf was also higher on school days and during instructional hours, highlighting the influence of building operation on indoor-outdoor particle coupling. Mass-balance simulations showed that increasing indoor particle removal could substantially reduce indoor PM2.5 and weaken indoor-outdoor coupling, although improvement varied across buildings. These findings demonstrate that wildfire PM2.5 can penetrate school buildings and that protection varies with temperature, occupancy-related operation, and building-specific conditions, supporting building-specific strategies to reduce indoor smoke exposure.",
-      "categories": [
-        "smoke",
-        "remote"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-21"
-    },
-    {
-      "id": "doi:10.58088/x8hp-k605",
-      "title": "The Political Ecology of Artisanal and Small-Scale Mining in Eastern DRC: Roads, Flesh, and Minerals",
-      "authors": [
-        "Romain Richaud"
-      ],
-      "journal": "Library, Museums and Press - UDSpace (University of Delaware)",
-      "date": "2026-11-19",
-      "doi": "10.58088/x8hp-k605",
-      "url": "https://doi.org/10.58088/x8hp-k605",
-      "oa_url": "https://udspace.udel.edu/bitstreams/9585f70c-6b64-42ad-b62e-aa80364d9428/download",
-      "is_oa": true,
-      "citations": 0,
-      "type": "dissertation",
-      "abstract": "This dissertation examines the political ecology of artisanal and small-scale mining in eastern Democratic Republic of Congo through the interrelated categories of roads, flesh, and minerals. Focusing on North and South Kivu, and especially on the Shabunda road and its surrounding extractive spaces, it asks how mining continues under conditions often described as crisis, fragility, or infrastructural collapse. Rather than treating these conditions as external obstacles to extraction, the dissertation shows how they become part of the arrangements through which extraction is sustained. The central argument is that enclavement is not only a lack of infrastructure or a failure of integration. It is a regime of fragmented circulation through which roads, bodies, minerals, capital, and interventions are selectively made mobile, governable, and capturable. Drawing on archival research, field observations, interviews, cartography, and ethnographic drawing, the dissertation traces the colonial and postcolonial production of this regime. It develops the concepts of Artisanal State Governance and Artisanal International Governance to analyze how fragmented state authority, customary power, development interventions, traceability schemes, and global supply-chain demands become entangled in the everyday organization of extraction. The dissertation first reconstructs the colonial infrastructuring of eastern Congo, showing how roads were designed to move minerals, labor, food, and value toward extractive circuits. It then analyzes the contemporary Shabunda road as a threshold regime, where degradation sorts circulation, multiplies relays, and produces opportunities for capture. Mineral extraction is examined through the logistical distinction between tonnage-based minerals such as cassiterite and coltan, and more portable minerals such as gold. The dissertation further shows how intervention capital becomes anchored in logistically tenable nodes, often reconfiguring rather than resolving enclavement. The second part turns to flesh as infrastructure. It shows how the missing carrying capacity of roads is displaced onto porters, sukumeurs, women, patients, households, and miners, whose bodies absorb the costs of circulation through hunger, fatigue, injury, debt, care, and delayed treatment. The final chapters use drawing as a method of counter-abstraction and examine mineral traceability as a hierarchy of visibility: minerals become tagged, documented, and exportable, while the bodily labor that makes their circulation possible remains weakly recorded and uncompensated. By following the material passage from broken roads to bodily relays and traceable minerals, this dissertation argues that extraction in eastern DRC is sustained through a double movement of resilience and predation. The same practices that allow communities to survive also make mineral circulation possible and open new sites for capture. In this sense, dysfunction is not merely a failure of governance. It is one of the conditions",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-22"
-    },
-    {
-      "id": "doi:10.21203/rs.3.rs-11001916/v1",
-      "title": "Patterns of HIV Care and Livelihood Experiences among People Living with HIV following Flood Events in Rural KwaZulu-Natal, South Africa",
-      "authors": [
-        "Nonkululeko Melody Zondo",
-        "Kingsley Stephen Orievulu",
-        "Sibusiso Blessing. Ntshiza",
-        "Nondumiso Mpanza",
-        "Yvonne Mdakane",
-        "Nongcebo Msomi",
-        "Samukelisiwe Nxumalo",
-        "Nqobile Nkosi"
-      ],
-      "journal": "Research Square",
-      "date": "2026-11-18",
-      "doi": "10.21203/rs.3.rs-11001916/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11001916/v1",
-      "oa_url": "https://www.researchsquare.com/article/rs-11001916/latest.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "Background KwaZulu-Natal (KZN) has experienced recurrent floods, with the April 2022 floods regarded as among the most devastating in South Africa’s recorded history. We examined how flood-related extreme weather events shaped healthcare utilisation, HIV treatment continuity and livelihood experiences among people living with HIV (PLHIV) in rural KwaZulu-Natal. Methods We conducted an exploratory qualitative descriptive study in Hlabisa, uMkhanyakude District, KwaZulu-Natal. We conducted individual in-depth interviews with 26 PLHIV and four key informants. Six of the interviewed PLHIV also took part in a focus group discussion, and eight community health workers took part in a second focus group discussion. We analysed the data thematically using NVivo 15. Results Participants described how flooding disrupted healthcare access, livelihoods and well-being. Damaged roads, flooded rivers, and transport disruptions hindered access to HIV services, while livelihood losses contributed to food insecurity and emotional distress. Adaptive HIV service strategies, such as multi-month antiretroviral therapy dispensing and community-based delivery, provided some protection against prolonged treatment interruption, although their effectiveness depended on accessible routes, functioning facilities and available outreach capacity. Conclusions Our findings suggest that maintaining HIV services alone may not address the wider consequences of flooding. Climate-resilient HIV programming, including flexible treatment delivery, should be embedded within multisectoral measures that support livelihoods, equitable disaster assistance and community recovery for everyone in flood-affected areas.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-19"
     },
     {
       "id": "doi:10.1016/j.trip.2026.101861",
