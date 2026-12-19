@@ -1,33 +1,51 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T16:51:18Z",
+    "generated_at": "2026-12-19T15:57:47Z",
     "mode": "openalex_sync",
     "source": "OpenAlex",
     "query_count": 12,
     "failed_queries": 0,
     "new_ids": [
-      "doi:10.71143/c5vbdy67",
-      "doi:10.1007/s13753-026-00789-9",
-      "doi:10.1007/s10971-026-07271-4",
-      "doi:10.1057/s41599-026-09872-4",
-      "doi:10.3390/ijgi15120572",
-      "doi:10.3389/frsen.2026.1986933",
-      "doi:10.1038/s44172-026-00835-w",
-      "doi:10.1017/s1062798726100854",
-      "doi:10.1016/j.ijdrr.2026.106623",
-      "doi:10.3389/frwa.2026.1761746",
-      "doi:10.3389/fenvs.2026.1995337",
-      "doi:10.47772/ijriss.2026.101200169",
-      "doi:10.31178/ubr.16.2.8",
-      "doi:10.52631/jemds.v5i4.418",
-      "doi:10.19062/1842-9238.2026.24.3.3",
-      "doi:10.5194/egusphere-2026-7992",
-      "doi:10.3390/buildings16245031",
-      "https://openalex.org/W7252769464",
-      "doi:10.5194/egusphere-2026-6651"
+      "doi:10.1016/j.array.2026.101552",
+      "doi:10.1016/j.jtrangeo.2026.104937",
+      "doi:10.1038/s42949-026-00491-1",
+      "doi:10.1016/j.ijdrr.2026.106632",
+      "doi:10.1111/risa.70425",
+      "doi:10.3389/phrs.2026.1610588",
+      "doi:10.3390/systems14121640",
+      "doi:10.1016/j.resourpol.2026.106123",
+      "https://openalex.org/W7252954441",
+      "doi:10.1016/j.ijdrr.2026.106627",
+      "doi:10.65955/febe-12-2026-01484",
+      "https://openalex.org/W7252522491"
     ]
   },
   "papers": [
+    {
+      "id": "doi:10.3389/phrs.2026.1610588",
+      "title": "Healthy cities, healthy lives: the role of urban planning in public health",
+      "authors": [
+        "Sophia E. Spence",
+        "Kimberley Kinder",
+        "Roshanak Mehdipanah"
+      ],
+      "journal": "Public health reviews",
+      "date": "2026-12-18",
+      "doi": "10.3389/phrs.2026.1610588",
+      "url": "https://doi.org/10.3389/phrs.2026.1610588",
+      "oa_url": "https://doi.org/10.3389/phrs.2026.1610588",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Sixty-five percent of the world's population will live in urban areas by 2050 (1). Research in public health has increasingly shown how urban infrastructure, design, and policymaking affect health (2)(3)(4). Concurrently, urban planning researchers are investigating their field's contribution to urban health (5,6). Despite these parallel efforts, there is an urgent need for greater dialogue and collaboration between these fields, especially as cities face housing insecurity, population displacement, climate change, and growing demands on urban infrastructure and services. These challenges are not distributed equally across urban populations, making equity an important consideration for both public health and urban planning. In this commentary, we-a public health scholar, a geographer, and an urban planning researcher-argue that cross-disciplinary collaboration between public health and urban planning is essential to developing equitable, healthy cities. Although innovative in its current form, cross-disciplinary efforts have existed in history in an attempt to address health concerns dating back at least as far as the 19th-century sanitary reform movement, when both fields collaborated to build sanitation infrastructure, enact housing reforms, establish municipal ordinances, and build public parks to curb infections, reduce flood and fire risks, and improve mental health (1)(2)(3)(4)(5). Despite these shared origins, the fields gradually grew apart over the following century, with public health attending to genetics and health education while planning emphasized economic development and urban technology. Although both approaches can contribute to healthy cities, over the decades, their siloed application has limited their potential. For instance, the benefits of health education are blunted when urban environments do not support alternative decision-making, and economic growth can undermine public health when the benefits and risks of growth are distributed unevenly. Moreover, presentday cities face new challenges including climate-related risks, unequal access to green spaces, housing insecurity, and urban sprawl that neither field can address alone. These 21st-century urban challenges underscore the need for a renewed, joint focus on environmental interventions as a mechanism to address public health. The built environment provides a crucial foundation for public health through facilitating access to affordable, adequate, and stable housing (7), land use regulations encouraging active transportation (8), and urban green spaces supporting mental health and wellness (4). Conversely, urban sprawl, air pollution, and excessive noise are just a few of the ways urban environments contribute to poor physical and mental health (2). Although both fields recognize these concerns, they often address them separately, missing opportunities for mutual benefits. Public health practitioners can inform planning interventions to promote cardiovascular health through green infrastructure and walkable neighborhoods. In addition, public health practitioners",
+      "categories": [
+        "smoke",
+        "mobility",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-19"
+    },
     {
       "id": "doi:10.1007/s13753-026-00790-2",
       "title": "Integrated Simulation Framework for Evaluating Freight Corridor Resilience Under Wildfire Disruption",
@@ -3119,6 +3137,32 @@
       "first_seen": "2026-11-20"
     },
     {
+      "id": "doi:10.1016/j.jtrangeo.2026.104937",
+      "title": "Linking brightness to moderate-to-vigorous physical activity during active transport: A study using GPS trajectories, travel diaries, activity sensors, and portable light sensors",
+      "authors": [
+        "Hanlin Zhou",
+        "Jue Wang",
+        "Kathi Wilson",
+        "Devin Yongzhao Wu",
+        "Haoxuan Ge"
+      ],
+      "journal": "Journal of Transport Geography",
+      "date": "2026-12-17",
+      "doi": "10.1016/j.jtrangeo.2026.104937",
+      "url": "https://doi.org/10.1016/j.jtrangeo.2026.104937",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0966692326003911/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Active transport (AT) refers to physical activity (PA) in travel. AT not only helps reduce the risk of chronic diseases, but also helps reduce greenhouse gas emissions and air pollution. Previous research has documented the importance of the physical environment for AT. Among the physical environment factors, increasing attention is being paid to the relationship between well-lit areas and health-oriented behaviors. However, few studies have examined how the brightness is related to AT. This study investigates this association using data collected from over 100 participants in Mississauga, Canada. Participants aged 18–64 were equipped with portable light sensors, Global Positioning System (GPS) devices, and accelerometers, as well as completed travel diaries to capture brightness conditions and PA data on their movements over one week. This study explores the association between brightness exposures and duration of moderate-to-vigorous physical activity (MVPA) in AT-related routes through negative binomial regression models. Results show a positive association between brightness and MVPA time, indicating that higher participant-level mean brightness during AT is associated with longer MVPA duration. A supplementary multilevel analysis also identifies that both between-participant and within-participant brightness are positively associated with the MVPA duration after accounting for trip duration and controls. Findings encourage urban planning and public health interventions aimed at promoting active lifestyles to consider the role of brightness. This study presents methodological advancements in assessing mobile brightness for the promotion of AT. By integrating diverse sensors, this study also provides a generalizable framework for assessing the brightness-AT relationship.",
+      "categories": [
+        "smoke",
+        "mobility"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "doi:10.1021/acs.est.6c10397",
       "title": "Elemental Tracers of Residential PFAS Contamination Following the 2025 Los Angeles Wildfires",
       "authors": [
@@ -3146,6 +3190,28 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-16"
+    },
+    {
+      "id": "doi:10.65955/febe-12-2026-01484",
+      "title": "Camera coverage and cellular backhaul feasibility for large-scale pedestrian mass-gathering infrastructure: an edge-inference bandwidth model",
+      "authors": [
+        "Hasan Alshikh"
+      ],
+      "journal": "Frontiers in Engineering and Built Environment",
+      "date": "2026-12-15",
+      "doi": "10.65955/febe-12-2026-01484",
+      "url": "https://doi.org/10.65955/febe-12-2026-01484",
+      "oa_url": "https://api.manarah.sa/FEBE/article-pdf/6/4/49/1484/FEBE-12-2026-19.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Purpose – Research on mass-gathering safety concentrates on the analytics tier (crowd counting, density estimation, anomaly detection) while assuming the supporting camera infrastructure is already deployed and operational. The infrastructure layer remains largely unexamined, particularly regarding the camera density required for a pedestrian street network and the reliability of public backhaul networks during peak operational hours. Methodology – Using surveyed geodata from a 69.2 km seasonal pedestrian precinct network, this study evaluated segment geometries, established a four-tier width hierarchy, and identified geometric intersection clusters. A camera deployment plan serving five operational detection requirements (crowd density, vehicle congestion, wrong-way movement, fire/smoke detection, physical altercations) was mapped onto the network. An edge-inference bandwidth model was formulated to evaluate uplink under metadata transmission, and three cellular backhaul topologies were benchmarked against assumed uplink budgets. Findings – Edge inference reduces continuous uplink from 13,743 Mbps (raw video stream) to 39.4 Mbps (structured metadata), a 349-fold reduction, with vehicle-tracking cameras contributing 75.6% of the load. Monthly data volume remains constant at 14.3 TB across topologies, so aggregation changes subscription counts, not data transported. The critical constraint is not sensor count but guaranteed peak uplink capacity. At an assumed peak budget of ~2 Mbps per site on shared public cellular networks, no topology carries its full design load, although the metadata stream fits. Originality – This paper provides a quantitative characterization of the camera-infrastructure layer for large-scale pedestrian precincts, demonstrating that, under the assumed uplink budgets, network feasibility is governed by backhaul connectivity assurance rather than sensing capacity.",
+      "categories": [
+        "smoke",
+        "mobility"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-19"
     },
     {
       "id": "doi:10.5194/acp-26-17861-2026",
@@ -4079,6 +4145,56 @@
       "first_seen": "2026-11-20"
     },
     {
+      "id": "doi:10.1038/s42949-026-00491-1",
+      "title": "Interconnectedness enhances robustness under mode-specific disruptions that diminishes during concurrent failures in multimodal transit systems",
+      "authors": [
+        "Danish Mansoor Tantary",
+        "Raviraj Dave",
+        "Dongqin Zhou",
+        "Auroop Ratan Ganguly"
+      ],
+      "journal": "npj Urban Sustainability",
+      "date": "2026-12-18",
+      "doi": "10.1038/s42949-026-00491-1",
+      "url": "https://doi.org/10.1038/s42949-026-00491-1",
+      "oa_url": "https://doi.org/10.1038/s42949-026-00491-1",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "The likelihood of transit systems being disrupted by urban flooding is increasing, particularly amid climate change and ongoing urbanization. Flood-induced disruptions can propagate across interconnected transit modes, reducing system-wide connectivity and passenger-serving performance. Despite recent advances in transportation resilience, most flood-transit assessments have overlooked compound hazards and their resulting dynamic disruption. Here we examine how interconnectedness shapes robustness and recoverability of a multimodal (subway-bus) transit system under dynamic compound flooding, using the Massachusetts Bay Transportation Authority (MBTA) transit system as a case study. Our results show that multimodal coupling enhances robustness under mode-specific disruptions, whereas this advantage disappears when both modes are disrupted concurrently. Passenger losses are likewise lower in the multimodal system under isolated flood hazards, which, however, rise by 82% under compound flooding. Further, targeted restoration substantially outperforms random restoration during post-perturbation recovery, yielding several-fold higher performance gains by prioritizing key passenger corridors. These findings provide network-level insights that can help identify vulnerable multimodal corridors and inform restoration priorities in transit systems exposed to future urban flood risk.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "doi:10.1016/j.resourpol.2026.106123",
+      "title": "The Risk Signaling Paradox: How safety signals can amplify vulnerability in mining communities",
+      "authors": [
+        "Marco Tulio Zanini",
+        "Carmen Pires Migueles"
+      ],
+      "journal": "Resources Policy",
+      "date": "2026-12-18",
+      "doi": "10.1016/j.resourpol.2026.106123",
+      "url": "https://doi.org/10.1016/j.resourpol.2026.106123",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0301420726002953/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Mining risk governance commonly assumes that warning systems and visible safety interventions reduce vulnerability by increasing awareness and preparedness. We introduce the Risk Signaling Paradox to examine a counterintuitive possibility: protective signals can perform an essential safety function while increasing the social salience of danger and generating additional vulnerabilities. We investigate Macacos, a mining-affected village in Brazil where the B3/B4 tailings-dam emergency siren was activated in February 2019, twenty-two days after the Brumadinho disaster. Although the dams did not collapse, the warning was followed by evacuation, persistent uncertainty, changes in the physical landscape, and disruption to a tourism-dependent economy. Drawing on a longitudinal qualitative case study comprising 241 semi-structured interviews across two temporally separated waves, supplemented by four focus groups, field observation, visual materials, and documentary evidence, we trace how safety signals were interpreted over time. The analysis identifies a process of latent risk, disruptive signaling, and interpretive amplification, followed by two temporally distinct pathways (immediate socioeconomic disruption and the longer-term interpretation of persistent protective infrastructure) and by three coexisting trajectories by 2026: persistence of amplified risk, protective normalization, and external territorial stigma. The Risk Signaling Paradox extends risk-amplification and protective-infrastructure research by identifying an inverse signaling mechanism in which the protective intervention itself becomes a marker of threat, particularly when preparedness, risk intelligibility, and institutional credibility are weak. For policy, the findings show that technical compliance should be complemented by tests of whether warning systems are intelligible, independently credible, and capable of limiting avoidable secondary social and economic harm.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "doi:10.1007/s13753-026-00789-9",
       "title": "Early Warning Information for Migrants: Insights from Internal Migrant Workers’ Typhoon Experiences in Coastal China",
       "authors": [
@@ -4127,6 +4243,55 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1111/risa.70425",
+      "title": "Understanding Coastal Relocation: Linking Survey‐Based Preferences and Place‐Based Conditions",
+      "authors": [
+        "Sophiya Gyanwali",
+        "Anamaria Bukvic",
+        "Junghwan Kim",
+        "Thomas W. Crawford"
+      ],
+      "journal": "Risk Analysis",
+      "date": "2026-12-17",
+      "doi": "10.1111/risa.70425",
+      "url": "https://doi.org/10.1111/risa.70425",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/risa.70425",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Coastal flooding has been increasing in frequency and severity across the US East Coast, adversely affecting the human population. Common flood adaptation and mitigation strategies may prove insufficient under current climate change scenarios and projected sea level rise, prompting some coastal residents to consider relocation. This study examines factors influencing homeowners' willingness to relocate in flood-prone urban areas on the US East Coast, addressing a critical gap in understanding pre-disaster mobility decisions. It uses survey data to identify spatial groupings of respondents who were more willing to relocate, evaluate their attitudes toward relocation, and use those insights to guide spatial analyses of conditions conducive to relocation. Four locations with heightened relocation potential were in Florida, Georgia, New York, and Virginia. The primary concerns influencing respondents' willingness to relocate were the increase in crime, the availability of buyout programs, access to critical services and amenities, and the availability of comparable housing. These primary relocation drivers were used to inform subsequent geospatial and quantitative analyses as indicators of potential factors that contribute to relocation intentions. The results indicate that respondents' concerns about crime were generally supported by recent crime trends across several study locations. However, all four study areas lacked access to buyout programs and affordable housing nearby. Results highlight that the conditions motivating relocation already exist in high-intent communities, underscoring that relocation planning efforts should extend beyond flood risk to address the socioeconomic and structural factors ultimately affecting the feasibility of relocation.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "https://openalex.org/W7252954441",
+      "title": "JAPANESE TEXANS FROM MEIJI TO SHŌWA: MIGRATIONS AND COMMUNITY BUILDING, 1885-1941",
+      "authors": [
+        "Melody Mott"
+      ],
+      "journal": "Scholar Works at UT Tyler (The University of Texas at Tyler)",
+      "date": "2026-12-17",
+      "doi": null,
+      "url": "https://openalex.org/W7252954441",
+      "oa_url": "https://scholarworks.uttyler.edu/context/history_grad/article/1024/viewcontent/Mott_Revised_Thesis.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "\"Japanese Texans from Meiji to Shōwa,\" traces the formation of Japanese communities along the border of Texas and Mexico, as well as Texas' coastal, interior, and northern regions, through the analysis of U.S. and Japanese global agendas, political and social dynamics during the Mexican Revolution, agricultural and regional business pursuits, and unofficial regional diplomacy, to demonstrate distinct patterns of migration with clear causes and effects. Human unpredictability added to the survival and success of Japanese migrants, whose fates depended on local reactions and interventions, personal beliefs, and racial biases. Local and international factors of race and caste, immigration and labor policy, and international war determined the movement, viability, and staying power of Japanese in Texas and along its borders. This project seeks to understand the circumstances in which Japanese communities and identities formed throughout Texas, documenting its acts of resistance and resilience from 1885 to 1941. This project consulted Japanese, Mexican, and American sources such as government documents, letters, diaries and oral histories, physical and digital archives such as the Dolph Briscoe Center, Repositorio Documental Digital, and Texas Archival Resources Online. It includes English language Japanese American newspapers like the Hoji Shinbun Digital Collection and utilized museums and public libraries such as the Rosenberg Library and Museum and Houston Public Library. Japanese archives and libraries include the National Archives of Japan and the National Diet Library (NDL). Secondary materials include master's thesis, dissertations, and scholarly monographs to supplement a disparity of Japanese Texan studies.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-19"
     },
     {
       "id": "doi:10.1016/j.ijdrr.2026.106623",
@@ -6418,6 +6583,31 @@
       "first_seen": "2026-11-16"
     },
     {
+      "id": "doi:10.1021/acsestair.5c00277",
+      "title": "Evaluation of Smoke Exposure Risk from January 2025 Los Angeles Wildfires Using Crowdsourced Data",
+      "authors": [
+        "Yi Ji",
+        "Christopher Devlin",
+        "Cesunica E. Ivey"
+      ],
+      "journal": "ACS ES&T Air",
+      "date": "2026-01-30",
+      "doi": "10.1021/acsestair.5c00277",
+      "url": "https://doi.org/10.1021/acsestair.5c00277",
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12910550/",
+      "is_oa": true,
+      "citations": null,
+      "type": "article",
+      "abstract": "Analyzes indoor and outdoor PM2.5 from PurpleAir sensors during the January 2025 Los Angeles fires, examining exposure differences across communities.",
+      "categories": [
+        "smoke",
+        "justice",
+        "remote"
+      ],
+      "source": "curated",
+      "first_seen": "2026-11-13"
+    },
+    {
       "id": "doi:10.1088/2752-5309/aea2b9",
       "title": "Reducing risks to health systems from complex climate change events",
       "authors": [
@@ -6442,31 +6632,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-20"
-    },
-    {
-      "id": "doi:10.1021/acsestair.5c00277",
-      "title": "Evaluation of Smoke Exposure Risk from January 2025 Los Angeles Wildfires Using Crowdsourced Data",
-      "authors": [
-        "Yi Ji",
-        "Christopher Devlin",
-        "Cesunica E. Ivey"
-      ],
-      "journal": "ACS ES&T Air",
-      "date": "2026-01-30",
-      "doi": "10.1021/acsestair.5c00277",
-      "url": "https://doi.org/10.1021/acsestair.5c00277",
-      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12910550/",
-      "is_oa": true,
-      "citations": null,
-      "type": "article",
-      "abstract": "Analyzes indoor and outdoor PM2.5 from PurpleAir sensors during the January 2025 Los Angeles fires, examining exposure differences across communities.",
-      "categories": [
-        "smoke",
-        "justice",
-        "remote"
-      ],
-      "source": "curated",
-      "first_seen": "2026-11-13"
     },
     {
       "id": "doi:10.1080/15481603.2026.2753383",
@@ -6649,6 +6814,31 @@
       "first_seen": "2026-11-13"
     },
     {
+      "id": "doi:10.3390/systems14121640",
+      "title": "The Dual Health Benefits of Environmental Information Disclosure: Theoretical Mechanisms and Empirical Evidence",
+      "authors": [
+        "Jing Wu",
+        "Gulibadan Tuohan",
+        "Qingzhou Jia",
+        "Qing Li"
+      ],
+      "journal": "Systems",
+      "date": "2026-12-17",
+      "doi": "10.3390/systems14121640",
+      "url": "https://doi.org/10.3390/systems14121640",
+      "oa_url": "https://www.mdpi.com/2079-8954/14/12/1640/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "(1) Background: Promoting sustainable public health is essential to the Healthy China initiative. Environmental information disclosure (EID) is a key element of ecological governance, yet its health effects remain underexplored. (2) Methods: We incorporated EID into the Grossman health production function and exploited the staged implementation of new air quality standards as a quasi-natural experiment. Using data from the China Family Panel Studies (2010–2020) and provincial statistics, we applied a difference-in-differences approach, complemented by mechanism and heterogeneity analyses. (3) Results: EID significantly improves public health, reflected in better self-rated health, lower incidence of chronic disease and physiological disorders, and improved mental well-being. At the macro level, EID promotes industrial restructuring and raises public environmental awareness; at the micro level, it encourages exercise and adoption of clean household energy. The health benefits are stronger among older adults, women, urban residents, and low-consumption populations. Moreover, EID mitigates income-related pro-rich health inequality, enhancing health equity. (4) Conclusion: EID delivers dual health benefits by improving population health and reducing inequality. Strengthening information-based environmental governance can therefore advance both health outcomes and social equity under the Healthy China strategy.",
+      "categories": [
+        "smoke",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "doi:10.1117/12.3134343",
       "title": "Beyond detection: cooperative multiagent reasoning for rapid onboard EO crisis response",
       "authors": [
@@ -6721,6 +6911,28 @@
       "first_seen": "2026-12-16"
     },
     {
+      "id": "https://openalex.org/W7252522491",
+      "title": "Understanding Post-Transplant Outcomes Through Clinical, Environmental, and Health System Perspectives",
+      "authors": [
+        "Anne Fu"
+      ],
+      "journal": "TSpace (University of Toronto)",
+      "date": "2026-12-14",
+      "doi": null,
+      "url": "https://openalex.org/W7252522491",
+      "oa_url": "https://utoronto.scholaris.ca/bitstreams/a5e55a97-1ae8-4713-9ded-ba5954a185f5/download",
+      "is_oa": true,
+      "citations": 0,
+      "type": "dissertation",
+      "abstract": "Solid organ transplantation has greatly evolved over the past decades with surgical and therapeutic breakthroughs in allograft preservation and immunosuppression. Despite the improvements in patient longevity and quality of life, organ transplant is not a cure, with all recipients eventually developing rejection. Solid organ transplantation is a highly complex, multifaceted procedure with post-transplant outcomes depending on the interplay of many variables. Our objective was to investigate the various factors that can influence outcomes, including donor-recipient characteristics, peri-operative and post-transplant variables, environmental exposures such as pollution and respiratory infections, and health resource utilization to examine outcomes at both patient and healthcare system levels. We compared patient demographics between different transplant groups and evaluated the relationships between possible predictors and post-transplant outcomes. Our results demonstrated oscillometry as a useful technique after lung transplant, distinguishing different phenotypes and earlier identification of chronic lung allograft dysfunction at initial decline in lung function. We also found exposure to higher levels of ambient air pollution was associated with increased rate of respiratory infections and odds of baseline lung allograft dysfunction. Lastly, organ transplant recipients with infections, such as nontuberculous mycobacteria, have greater health resource utilization and mortality. Overall, our findings demonstrate how integrating multiple facets of post-transplant care can provide a more comprehensive understanding of outcomes after organ transplantation. We identified oscillometry as a promising tool for the monitoring and earlier detection of chronic lung allograft dysfunction, highlighted ambient air pollution as a potentially modifiable risk factor associated with declines in lung function, and underscored the ongoing need for improved prevention, therapeutic, and management strategies for respiratory infections in solid organ transplant recipients. Collectively, this work contributes to a more holistic understanding of the factors influencing transplant outcomes and provides evidence that may inform future research, patient management, and strategies to optimize long-term care after transplantation.",
+      "categories": [
+        "smoke",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "doi:10.1038/s41598-026-83843-2",
       "title": "Bridging perception and landscape structure: mapping urban streetscape aesthetics as nature’s contributions to people",
       "authors": [
@@ -6744,6 +6956,34 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-14"
+    },
+    {
+      "id": "doi:10.1016/j.array.2026.101552",
+      "title": "Urban AI initiatives: Challenges, applications, and future directions",
+      "authors": [
+        "Huma Zia",
+        "Bara’ Fteiha",
+        "Nour Ibrahim Alrifaee",
+        "Jawad Yousaf",
+        "Mohammed Ghazal",
+        "Nick Harris"
+      ],
+      "journal": "Array",
+      "date": "2026-12-12",
+      "doi": "10.1016/j.array.2026.101552",
+      "url": "https://doi.org/10.1016/j.array.2026.101552",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2590005626008751/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "In the current century, a significant shift from rural to urban areas is evolving, reflecting the global trend of urbanization. This movement is largely motivated by economic prospects and the aspiration to enhance services and quality of life. Just like all new technologies, urbanization presents opportunities and challenges. Urbanization can create improved living conditions, but also presents traffic, noise, pollution, etc. Intelligent solutions are essential in achieving sustainable urban development to solve these. Smart cities, using the Internet of Things (IoT) and automation, have traditionally been a source of promising interventions in the areas of traffic, fire, waste, energy, agriculture, disaster, and manufacturing. Recent advancements in Artificial Intelligence (AI) and Machine Learning (ML) indicate a paradigm shift from the smart city concept to what new literature calls Urban AI. This paper proposes a structured narrative review that investigates the role of AI and ML in the design of urban systems, including applications like satellite imaging, crash prediction models, early warning systems, and concepts in the field of Urban AI. By leveraging AI, cities can enhance productivity and responsiveness while fostering environmental sustainability and improving citizens’ quality of life. The paper also reflects on the AI-based urban projects in the United Arab Emirates (UAE), and challenges and future directions are critically discussed in the context of the emerging post-smart urban governance landscape.",
+      "categories": [
+        "mobility",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-19"
     },
     {
       "id": "doi:10.22379/anc.2180",
@@ -6824,35 +7064,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-15"
-    },
-    {
-      "id": "doi:10.1088/2752-5309/aecd13",
-      "title": "Aligning the concerns of community members, environmental data, and policy for local climate action",
-      "authors": [
-        "Opal Moore",
-        "Darryl B. Hood",
-        "Michael F. Rayo",
-        "Deborah Asabere",
-        "Elizabeth Chou",
-        "Akhil Modali",
-        "Christian Tyler Stephens",
-        "Daniel B. Gingerich"
-      ],
-      "journal": "Environmental Research Health",
-      "date": "2026-12-10",
-      "doi": "10.1088/2752-5309/aecd13",
-      "url": "https://doi.org/10.1088/2752-5309/aecd13",
-      "oa_url": "https://iopscience.iop.org/article/10.1088/2752-5309/aecd13/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Communities across the United States (and globally) are contemplating large-scale transitions to address pollution that negatively impacts human health (e.g., particulate matter) or contributes to climate change (e.g., carbon dioxide). These transitions are also opportunities for local municipalities to design systems that simultaneously protect public health and address public concerns about their environments – if such concerns can make it onto policymakers’ agendas. Literature indicates that not all residents’ voices, especially those in low-income and (historically) disadvantaged communities (LIDACs), are heard and considered in environmental planning conversations. To address these challenges facing local governments and their residents, we used a Bullseye diagram, a novel participatory research tool for community-based research. We used the Bullseye diagram to collect public sentiment in the context of local government efforts to reduce climate pollution and associated health consequences of co-pollutant exposure. We performed this analysis in the ten-county Columbus Metropolitan Statistical Area, with special attention paid to five LIDACs, in the context of agenda setting for the Central Ohio Climate Action Plan (COCAP). To better understand the alignment – or misalignment – of the final 17 strategies contained in this agenda-setting document with LIDAC resident priorities, we adapted Kingdon’s Multiple Streams Framework (MSF) to evaluate the level of support for the strategies from each of three streams: (1) LIDAC support, (2) environmental data, and (3) policy support. Of the 17 strategies, two have direct and explicit alignment across all three: support zero-emission vehicle adoption and improve farming practices. Six of the 17 have support from two streams. Our adapted MSF also contextualizes these misaligned strategies – and where policy entrepreneurs can create opportunities to advance their preferred solutions. These data indicate that our Bullseye diagram and modified MSF can be a useful tool for data-driven, inclusive, community-based participatory research, especially with vulnerable communities.",
-      "categories": [
-        "smoke",
-        "justice"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-13"
     },
     {
       "id": "doi:10.1002/esp4.70145",
@@ -7351,6 +7562,35 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-16"
+    },
+    {
+      "id": "doi:10.1088/2752-5309/aecd13",
+      "title": "Aligning the concerns of community members, environmental data, and policy for local climate action",
+      "authors": [
+        "Opal Moore",
+        "Darryl B. Hood",
+        "Michael F. Rayo",
+        "Deborah Asabere",
+        "Elizabeth Chou",
+        "Akhil Modali",
+        "Christian Tyler Stephens",
+        "Daniel B. Gingerich"
+      ],
+      "journal": "Environmental Research Health",
+      "date": "2026-12-10",
+      "doi": "10.1088/2752-5309/aecd13",
+      "url": "https://doi.org/10.1088/2752-5309/aecd13",
+      "oa_url": "https://iopscience.iop.org/article/10.1088/2752-5309/aecd13/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Communities across the United States (and globally) are contemplating large-scale transitions to address pollution that negatively impacts human health (e.g., particulate matter) or contributes to climate change (e.g., carbon dioxide). These transitions are also opportunities for local municipalities to design systems that simultaneously protect public health and address public concerns about their environments – if such concerns can make it onto policymakers’ agendas. Literature indicates that not all residents’ voices, especially those in low-income and (historically) disadvantaged communities (LIDACs), are heard and considered in environmental planning conversations. To address these challenges facing local governments and their residents, we used a Bullseye diagram, a novel participatory research tool for community-based research. We used the Bullseye diagram to collect public sentiment in the context of local government efforts to reduce climate pollution and associated health consequences of co-pollutant exposure. We performed this analysis in the ten-county Columbus Metropolitan Statistical Area, with special attention paid to five LIDACs, in the context of agenda setting for the Central Ohio Climate Action Plan (COCAP). To better understand the alignment – or misalignment – of the final 17 strategies contained in this agenda-setting document with LIDAC resident priorities, we adapted Kingdon’s Multiple Streams Framework (MSF) to evaluate the level of support for the strategies from each of three streams: (1) LIDAC support, (2) environmental data, and (3) policy support. Of the 17 strategies, two have direct and explicit alignment across all three: support zero-emission vehicle adoption and improve farming practices. Six of the 17 have support from two streams. Our adapted MSF also contextualizes these misaligned strategies – and where policy entrepreneurs can create opportunities to advance their preferred solutions. These data indicate that our Bullseye diagram and modified MSF can be a useful tool for data-driven, inclusive, community-based participatory research, especially with vulnerable communities.",
+      "categories": [
+        "smoke",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-13"
     },
     {
       "id": "doi:10.1186/s12889-026-30523-5",
@@ -11349,7 +11589,7 @@
       "url": "https://doi.org/10.17051/jsies/03.01.05",
       "oa_url": "https://aasrresearch.com/index.php/JSIES/article/download/447/468",
       "is_oa": true,
-      "citations": 0,
+      "citations": 1,
       "type": "article",
       "abstract": "The issue of urban sustainability is becoming a global agenda as cities are confronted with increased challenges of climate change, high rates of urbanisation, environmental degradation and scarcity of resources. Smart technologies (Internet of Things (IoT), artificial intelligence (AI), big data analytics, digital twins and intelligent infrastructure) are increasingly being placed as practical game changers to create resilient, low-carbon and human-centric city systems. The emerging literature, however, seems to be disjointed and does not suggest the comprehensive perception of the world development, thematic focus and perspectives into the future. The paper carries out a thorough Bibliometrix/ scientometric survey to chart out the intellectual framework, development and research fissures moving forward in Urban Sustainability via Smart Technologies. The paper uses a dataset collected in the web of science and processed in VOSviewer and Cited space to analyse the trends of publications in 20102024, top impact authors, world scientists network, co-citation clumps, keyword co-occurrence themes, and bursts of research. The scientometric findings indicate that there are five mainstream thematic groups, namely, smart energy and low-carbon systems, sustainable mobility, climate-resilient infrastructure, digital governance and citizen participation, and data-driven urban planning. The timeline visualisation and burst detection imply that there is an evident move toward technology-focused smart city studies to the resilient, circular, and socially inclusive models. A comparative analysis across regions shows that the Global North and Global South have some differences regarding the importance of technology adoption and sustainability. The research notes that there are key gaps, such as the poor inclusion of social sustainability, a lack of assessment frameworks, absence of representation of the Global South, and the necessity of ethical digital governance. Last but not least, the paper offers a research roadmap in the future that entails the use of AI-supported sustainability modelling, digital twin-climate interlacing, anthropocentric smart governance, and multidomestic innovation. The review makes a contribution to the comprehensive, evidence-based vision of the productive implementation of smart technologies in speeding up the process of achieving sustainable urban futures.",
       "categories": [
@@ -11438,6 +11678,31 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1016/j.ijdrr.2026.106632",
+      "title": "Design of a Georeferenced Survey and Socio-Economic Indicators for Flood Impact Assessment",
+      "authors": [
+        "Valeria Noemí Pirchi",
+        "Raquel Langarita",
+        "Jorge Bielsa",
+        "Alfredo Ollero Ojeda"
+      ],
+      "journal": "International Journal of Disaster Risk Reduction",
+      "date": "2026-12-17",
+      "doi": "10.1016/j.ijdrr.2026.106632",
+      "url": "https://doi.org/10.1016/j.ijdrr.2026.106632",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2212420926006448/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Flood risk assessments delineate flood-prone areas and quantify some of the material losses, but they tend to provide less detail on disruptions to activities and services, changes in mobility, post-flood expenditure and recovery times. We present a methodology for designing a georeferenced survey and converting its responses into measurable socio-economic indicators that can complement a subsequent cost–benefit analysis or any other economic estimations or social analyses. The pilot was designed for a six-municipality reach of the Middle Ebro River in northeastern Spain. Within the reach, responses identifying a flood event came from Boquiñeni and Pradilla de Ebro. The questionnaire covers the main floods of 2003, 2007, 2015, 2018 and 2021. Each record links a person, an event and the location of the main affected area. The questionnaire comprises one spatial module and six thematic sections, with series of questions tailored to the individual’s profile and the affected area. Responses describe self-reported economic losses, functional and social disruption, post-flood recovery and assessments of flood-risk management. For each indicator, the source questions, observed variable, applicable records, calculation rule and unit are specified. Resulting data could be integrated into a geographic information system (GIS) and cross-referenced with flood-hazard maps, land-use data and official sources. The first 47 questionnaires allowed us to check the routes used in the pilot: 44 records (93.6%) were suitable for spatial analysis at the accepted level of precision. Given the non-probabilistic sample, the main contribution of this paper is to assess the viability of the methodology.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-19"
     },
     {
       "id": "doi:10.5194/nhess-26-6539-2026",
@@ -11770,6 +12035,35 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-17"
+    },
+    {
+      "id": "doi:10.1016/j.ijdrr.2026.106627",
+      "title": "Exploring Heterogeneity in Urban Flood Evacuation Decisions Under Dynamic Risk: Trade-Offs Among Travel Time, Road Disruption, and Shelter Capacity Shortage",
+      "authors": [
+        "Yuke Feng",
+        "Shiyan Zhai",
+        "Changchang Dong",
+        "Gangjun Liu",
+        "Lunan Wang",
+        "Cong Zhao",
+        "Bingbing Ye",
+        "Jie Yin"
+      ],
+      "journal": "International Journal of Disaster Risk Reduction",
+      "date": "2026-12-15",
+      "doi": "10.1016/j.ijdrr.2026.106627",
+      "url": "https://doi.org/10.1016/j.ijdrr.2026.106627",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2212420926006394/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Flood disasters cause severe losses in densely populated cities, making it critical to understand evacuation behavior. This study investigates how participants make initial shelter choices by evaluating travel time, road disruption risk, and shelter capacity shortage. We developed a desktop virtual reality (VR) experiment in Zhengzhou, China, with eight scenes across four scenario types. The main experiment involved 140 participants and 1,120 initial choices, analyzed using a mixed multinomial logit model. A separate equal-time experiment with 63 participants examined risk-related choices at 30%, 50%, and 80% risk levels. Three main findings emerged. First, all three attributes negatively affected initial shelter choice. After design-standardization, travel time had the largest utility effect (2.75), followed by road disruption risk (2.16) and shelter capacity shortage risk (1.99). Second, among participants without prior flood experience, the marginal disutilities of the two risk attributes did not differ significantly (Wald test: p = 0.970). Equal travel-time comparisons showed that selection of the distant but risk-free shelter increased with rising risk levels, while the difference between S1 and S2 was significant only at the 30% risk level. Third, prior flood experience heightened sensitivity to road disruption risk (interaction coefficient = −0.033, p < 0.05). In addition, the VR logs from the main experiment recorded 374 valid first re-choices following the first risk event during the initial evacuation attempt, with S2 being the most frequently selected destination after both road-disruption and shelter-capacity-shortage events. These findings provide behavioral evidence for evacuation planning, shelter information systems, and differentiated risk communication.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-19"
     },
     {
       "id": "doi:10.1088/1748-9326/aece1f",
@@ -13680,307 +13974,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-03"
-    },
-    {
-      "id": "doi:10.1007/s11869-026-02163-6",
-      "title": "Deployment and use of low-cost PM2.5 sensors in Peru: a state-of-the-art review on air quality monitoring and democratization",
-      "authors": [
-        "Lenin Rueda-Torres",
-        "Dulce E. Alarcón‐Yaquetto",
-        "Laura Horsfall",
-        "Sergio Artemio Pacsi-Valdivia",
-        "Kaisen Lin"
-      ],
-      "journal": "Air Quality Atmosphere & Health",
-      "date": "2026-11-28",
-      "doi": "10.1007/s11869-026-02163-6",
-      "url": "https://doi.org/10.1007/s11869-026-02163-6",
-      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11869-026-02163-6.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Background: Air pollution remains a major public health and environmental concern in Peru, while the current air quality monitoring (AQM) framework provides limited support for effective control and policy action. Objectives: The objective of this paper is to present a state-of-the-art (SotA) review examining the emerging role of low-cost sensors (LCS) as tools to strengthen air quality monitoring and expand access to data. Sources: The review was conducted through a comprehensive analysis of scientific and grey literature, complemented by examining international commercial and community-based LCS platforms to map sensor deployments across the country. Additionally, official data from key Peruvian institutions responsible for AQM were analyzed. Results: Twenty-three studies were identified, primarily focused on monitoring applications and research-driven development initiatives. The Municipality of Lima stands out as the only public entity actively promoting and integrating LCS into environmental management programs. In contrast, 296 reference-grade monitoring stations were identified across public institutions; however, only 55 (18.6%) provide real-time, publicly accessible data, reflecting limited operational continuity and transparency. There is a growing adoption of LCS for particulate matter (PM2.5) monitoring, with 169 devices currently operating nationwide, mostly PurpleAir sensors. Conclusions: This review highlights critical gaps in Peru’s air quality governance while identifying opportunities to leverage LCS to enhance evidence-based policymaking, expand research capacity, and foster community engagement. Integrating these technologies into the national AQM system could strengthen institutional accountability and support more equitable access to air quality information.",
-      "categories": [
-        "smoke",
-        "remote"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-29"
-    },
-    {
-      "id": "doi:10.31223/x5vj8q",
-      "title": "Machine learning-SHAP attribution of PM2.5 variability and population exposure burden in Dhaka city",
-      "authors": [
-        "Marir Rahman",
-        "Md. Shamim Reza Saimun",
-        "A. Z. M. Manzoor Rashid"
-      ],
-      "journal": "EarthArXiv (California Digital Library)",
-      "date": "2026-11-28",
-      "doi": "10.31223/x5vj8q",
-      "url": "https://doi.org/10.31223/x5vj8q",
-      "oa_url": "https://eartharxiv.org/repository/object/16369/download/28279/",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "Fine particulate matter (PM2.5) concentration in Dhaka ranks among the highest recorded for any megacity, yet whether concentrations are improving or which populations are most affected remain unanswered. We propose an integrated framework that combines meteorological normalization with tree ensembles and SHapley Additive exPlanations (SHAP) to differentiate emission-driven change from weather-driven variability, paired with a test of whether current gridded products can resolve intra-urban exposure contrasts. We apply this to nine years of PM2.5 observations (2016–2024) from three reference monitors, ground meteorology, Sentinel-5P TROPOMI NO2 and CO, MODIS MAIAC aerosol optical depth (AOD), Landsat NDVI and land-surface temperature, and a 0.01° gridded PM2.5 surface. We estimate a significant emission-driven increase (+1.92 µg m-3 yr-1; p = 0.017) after meteorological normalization, whereas the observed annual series showed no significant trend (+3.30 µg m-3 yr-1; p = 0.076), with approximately 22% of interannual variability attributable to weather. Tree-ensemble models trained under nested LOYO (leave-one-year-out) cross-validation (R2 = 0.868) attributed month-to-month variability to meteorology, with mean air temperature three times the attribution of other predictors, and column AOD ranking 9th of 12 (eighth under quality screening). We find that exposure burden reproduced population distribution to within 0.43%, as no intra-urban concentration gradient was resolvable across 41 administrative units and an apparent urban greenness-PM2.5 association (r = -0.674) did not survive seasonal control. Our findings support city-wide emission control instead of spatial targeting as the intervention scale and suggest monitoring density as a prerequisite for differential exposure assessment in data-sparse regions like Dhaka.",
-      "categories": [
-        "smoke",
-        "remote"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-29"
-    },
-    {
-      "id": "doi:10.51584/ijrias.2026.11110075",
-      "title": "Environmental Impacts and Sustainable Remediation of Informal E-Waste Recycling: An Integrated Review of Metals, Microplastics and Emerging Contaminants",
-      "authors": [
-        "Okorie Maria Ezinne",
-        "Peter Chidiebere Okorie",
-        "Joy Uchechi Nwankwo",
-        "David Chinonso Anih",
-        "Nnyeneime Chikwado Nwodo"
-      ],
-      "journal": "International Journal of Research and Innovation in Applied Science",
-      "date": "2026-11-27",
-      "doi": "10.51584/ijrias.2026.11110075",
-      "url": "https://doi.org/10.51584/ijrias.2026.11110075",
-      "oa_url": "https://rsisinternational.org/journals/ijrias/uploads/vol11-iss11-pg974-1008-202611_pdf.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Informal recycling of waste electrical and electronic equipment (e-waste) supports material recovery and livelihoods, but dismantling, cable stripping, open burning, thermal treatment, acid leaching and disposal can release metals and metalloids, e-waste-derived plastic particles, hazardous additives and combustion-related contaminants. This narrative review synthesises evidence published from 2021 to 2026 on the environmental impacts, behaviour and remediation of these contaminants, particularly in African informal recycling settings. A targeted literature search was conducted using PubMed and publisher-hosted platforms, including ScienceDirect and MDPI. Reference lists and DOI records were examined. Eligible sources included peer-reviewed field investigations, laboratory studies, reviews and authoritative technical reports addressing e-waste composition, contaminant occurrence, transport, biological effects, analytical methods or remediation. Evidence was appraised qualitatively according to directness, study design, sampling coverage, analytical suitability and residue assessment; findings from different settings and matrices were not pooled. Field studies from Nigeria and Ghana demonstrate process-related contamination of soil, dust and groundwater by selected metals and organic pollutants, with profiles varying according to recycling activities, equipment fractions and site conditions. Research on organophosphate esters and alternative additives indicates that contamination extends beyond legacy flame retardants and metals. Controlled experiments show that ageing and fragmentation of electronic plastics can release embedded metals, while industrial wastewater evidence indicates that microplastic capture may transfer particles and associated additives into sludge. Nevertheless, field studies rarely quantify metals, e-waste-derived microplastics and organic additives together in informal-site samples. The evidence therefore does not establish their routine co-occurrence or interactions at all recycling locations. The review considers soil washing, immobilisation, phytoremediation, microbial bioleaching, adsorption, coagulation, filtration and membrane treatment as options for specific contaminant fractions, rather than as a universally validated treatment system. Their suitability depends on site conditions, target pollutants, treatment scale and safe management of sludge, ash, contaminated fines, spent media and transformation products. Sustainable management should prioritise source prevention, safer recovery practices, site-specific assessment and treatment validation. Key research needs include paired multi-contaminant monitoring, seasonal and subsurface sampling, standardised particle analysis, contaminant and residue mass balances, and controlled representative field trials that are technically feasible and socially acceptable in African recycling communities.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-28"
-    },
-    {
-      "id": "doi:10.1007/s11069-026-08519-6",
-      "title": "Avoiding wildfire disasters: a four-step methodology for building a conceptual framework",
-      "authors": [
-        "Ana I. Prados",
-        "Ilan Kelman",
-        "Gareth Byatt"
-      ],
-      "journal": "Natural Hazards",
-      "date": "2026-11-27",
-      "doi": "10.1007/s11069-026-08519-6",
-      "url": "https://doi.org/10.1007/s11069-026-08519-6",
-      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11069-026-08519-6.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "People and organizations routinely take actions to avoid wildfire disasters, but gaps remain in easily accessible, documented examples and the tools to incorporate them into actionable frameworks rooted in the mindset that people, and not wildfires, lead to wildfire disasters. This paper follows a four-step methodology for building a preliminary conceptual framework for avoiding wildfire disasters: (1) developing a preliminary conceptual framework based on current knowledge and published literature, while identifying key factors or enablers for avoiding wildfire disasters, (2) for a given region, political or policy environment, or other context, identifying case studies where wildfire disasters were mitigated or avoided, (3) validating the preliminary conceptual framework by evaluating the suitability and prevalence of the key factors across the identified case studies and (4) broader testing, by refining and updating the framework through additional case studies. This preliminary conceptual framework identifies six factors: the right mindset, the right investment, good governance, good data, meaningful inclusion, and meaningful targets. When validating the framework, for which Spanish-speaking countries are used to emphasize underrepresented locations, all factors were well-represented across case studies in Bolivia, Chile and Spain. We conclude that the framework’s straightforwardness, the interconnectedness among its factors, and the ability to adapt the framework to different contexts, makes it relevant for policy makers, wildfire managers, and communities. Integrating community leaders and local actors across the four-step methodology improves its relevance, useability, and effectiveness by enabling the incorporation of local knowledges and case studies.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-28"
-    },
-    {
-      "id": "doi:10.1080/19463138.2026.2770391",
-      "title": "Early childhood urbanism: an assemblage-based neighbourhood analysis of infant–toddler environments in a Sri Lankan secondary city",
-      "authors": [
-        "Dilesha Liyanage",
-        "Eshi Eranga Wijegunarathna",
-        "Chethika Abenayake",
-        "Nayomi Kankanamge"
-      ],
-      "journal": "International Journal of Urban Sustainable Development",
-      "date": "2026-11-27",
-      "doi": "10.1080/19463138.2026.2770391",
-      "url": "https://doi.org/10.1080/19463138.2026.2770391",
-      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/19463138.2026.2770391?needAccess=true",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Although child-friendly city initiatives have shaped urban planning, they have largely focused on school-aged children, with limited attention to the everyday spatial needs of children aged 0–3. This study examines how neighbourhood socio-material configurations shape urban environments for infants and toddlers in Moratuwa, Sri Lanka. The research uses the Speculative Pluriversal Imaginary Research Assemblage Loop (SPIRAL) to analyse early childhood environments across five nodes: Stories, Materiality, Policies, Politics and Narratives. Data collection included caregiver surveys (n = 50), in-depth interviews, facility audits, spatial analysis and policy reviews. Findings highlight how uneven services, inadequate toddler-friendly play spaces and environmental hazards restrict caregiver–child mobility. Iterative synthesis reveals how infrastructure, caregiver experiences and shared narratives may reinforce reduced toddler presence in public spaces and limit planning attention to early childhood needs. The study positions infant–toddler friendliness as a relational urban condition and highlights its importance for regenerative and intergenerational urban planning. .",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-29"
-    },
-    {
-      "id": "doi:10.1071/wf25191",
-      "title": "NIMBY? YIMBY? Proximity to public land and acceptability of fuels treatments on the Kenai Peninsula, Alaska",
-      "authors": [
-        "Kelly Wallace",
-        "G A Webster",
-        "Hannah Brenkert–Smith",
-        "James R. Meldrum",
-        "Cody Evers",
-        "Brenda Ahlberg",
-        "Colleen M Donovan",
-        "Carolyn Wagner"
-      ],
-      "journal": "International Journal of Wildland Fire",
-      "date": "2026-11-26",
-      "doi": "10.1071/wf25191",
-      "url": "https://doi.org/10.1071/wf25191",
-      "oa_url": "https://connectsci.au/wf/article-pdf/doi/10.1071/WF25191/1977232/wf25191.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Background Public acceptance is part of successful fuels treatment implementation, especially in wildland–urban interface (WUI) areas near public lands. Aims This study investigates whether proximity to public land is related to fuels treatment acceptance. Methods This study uses survey data from two WUI communities on Alaska’s Kenai Peninsula and generalized additive models (GAMs) to examine whether proximity to public lands and perceptions of wildfire risk relate to acceptance of three fuels treatments: thinning, fuel breaks and pile burning. Key results Overall, homeowners were highly supportive of all investigated treatments, with thinning being the most favored. Acceptance varied by community, highlighting the role of local context. We found no evidence of NIMBY (Not In My Back Yard) attitudes for any treatment. However, we did find YIMBY (Yes In My Back Yard) attitudes for thinning for homeowners within ~100 m of public lands. For all three treatments, acceptance was strongly and consistently positively associated with perceptions of wildfire risk from nearby vegetation. Conclusions Study results suggest that NIMBY–YIMBY dynamics alone may be too simplistic to explain WUI homeowners’ acceptance of fuels treatments. Rather, acceptability varies across treatments and communities and is associated with homeowners’ perceptions of wildfire hazard. Implications Study results underscore the importance of considering community-specific perceptions, and how they vary within communities, in fuels management planning.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-27"
-    },
-    {
-      "id": "doi:10.5539/jms.v16n2p67",
-      "title": "Innovative Technical Solutions in the Smart Cities Concept to Urban Management Problems in the City of Riyadh",
-      "authors": [
-        "Abdulaziz Nasser Aldusari"
-      ],
-      "journal": "Journal of Management and Sustainability",
-      "date": "2026-11-26",
-      "doi": "10.5539/jms.v16n2p67",
-      "url": "https://doi.org/10.5539/jms.v16n2p67",
-      "oa_url": "https://ccsenet.org/journal/index.php/jms/article/download/0/0/54046/59090",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "The present study attempts to offer innovative technical solutions in the smart cities concept to urban management problems in the City of Riyadh Urban management has become a popular concept and the developing countries of the world have been emphasizing their focus on this specific area of development. Given the already adopted strategies and developmental works, numerous challenges to adopting an optimized and sustainable urban management model as the process has been facing challenges in different domains. The study adopted a review methodology and encapsulated the technical innovative solutions in the domain of major urban problems, encountered by Riyadh such as traffic congestion, urban dispersion, disaster management, and smart governance. According to the findings, the formation of smart districts, streets; increasing walkability; adopting Internet of Things (IoT), and Big data, practicing e-governance; addressing the challenges of healthcare and reinventing education, are the major contours of the smart city of Riyadh. The study concludes that the authorities have to adopt a top-down approach with the division of power at the divisional and institutional levels. In addition to it, it is inevitable to make common people the part of building smart cities to expedite this process.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-28"
-    },
-    {
-      "id": "doi:10.3389/fpubh.2026.1983745",
-      "title": "Factors affecting wastewater pathogen surveillance: a scoping review with implications for hot-arid settings",
-      "authors": [
-        "Shimaa S. El-Malah",
-        "Abdallah Alhaj Sulaiman",
-        "Khadeeja A. Jabbar",
-        "Khaled A. Mahmoud"
-      ],
-      "journal": "Frontiers in Public Health",
-      "date": "2026-11-26",
-      "doi": "10.3389/fpubh.2026.1983745",
-      "url": "https://doi.org/10.3389/fpubh.2026.1983745",
-      "oa_url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1983745/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Introduction Wastewater-based surveillance can complement clinical surveillance, but environmental and operational factors may alter pathogen signals, particularly in hot and arid settings. This scoping review evaluated how heat, sewer conditions, treatment, wastewater matrix, particulate-related factors, and analytical methods influence pathogen detection and concordance with clinical indicators. Methods PubMed, Scopus, Web of Science, and Arab World Research Source were searched on 15 January 2026 for English-language primary studies of human wastewater that assessed at least one environmental, operational, matrix-related, or analytical modifier of pathogen detection or wastewater–clinical concordance. Results Fifty-three studies from 23 countries were included. Higher temperatures were generally associated with faster loss of detectable pathogen signals under the conditions examined. Wastewater treatment reduced detectable signals, while matrix effects were pathogen-specific, with no consistently superior liquid or solid fraction. Wastewater–clinical associations varied across studies, with direct, lagged, and model-derived results interpreted separately. Retrieved studies reported positive advance-warning intervals, but heterogeneous endpoints and incomplete reporting limited conclusions about typical lead time and predictive reliability. Discussion Wastewater-based surveillance is feasible in hot-arid environments, but its performance depends on temperature, treatment, matrix selection, analytical recovery, and clinical-data alignment. Standardized, context-specific protocols and direct investigation of dust-related effects are needed.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-28"
-    },
-    {
-      "id": "doi:10.1007/s12237-026-01844-w",
-      "title": "Effects of Heavy Metals and Micro- and Nanoplastics on Baltic Dune Vegetation: Toxicity Mechanisms, Adaptations, and Ecosystem Consequences",
-      "authors": [
-        "Lidia Banaszczyk",
-        "Małgorzata Kapusta",
-        "Magdalena Lazarus",
-        "Gederts Ievinsh",
-        "Małgorzata Kozieradzka-Kiszkurno"
-      ],
-      "journal": "Estuaries and Coasts",
-      "date": "2026-11-26",
-      "doi": "10.1007/s12237-026-01844-w",
-      "url": "https://doi.org/10.1007/s12237-026-01844-w",
-      "oa_url": "https://link.springer.com/content/pdf/10.1007/s12237-026-01844-w.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Coastal dune ecosystems along the Baltic Sea are threatened Natura 2000 habitats, yet the combined effects of heavy metal and micro- and nanoplastic on their vegetation remain poorly understood. This review integrates pollutant sources, aeolian and marine transport pathways, and ecotoxicological mechanisms with Baltic dune ecogeomorphology and vegetation dynamics, focusing on pioneer and stabilizing species. Field sampling along the southern Baltic coast recorded microplastic concentrations of 25–53 particles per kg of dry beach sediment. In controlled soil-culture experiments with metal-enriched substrates, Armeria maritima subsp. elongata reached maximum reported leaf concentrations of approximately 500 mg Cd and 15,000 mg Zn per kg dry mass under the respective metal treatments. Five converging toxicity pathways are identified physical modification of sandy soil structure, disruption of ion homeostasis and photosynthesis, oxidative stress and lipid peroxidation, nanoplastic-specific cytotoxicity and genotoxicity, and microplastic-mediated metal transport. At the ecosystem level, pollutant-driven reductions in root biomass, rhizome density, and seed germination have the potential to impair the plant-morphodynamic feedback supporting foredune construction and white dune stability, delay post-storm recovery, and alter characteristic Natura 2000 habitat succession. Key knowledge gaps include limited field data on nanoplastics, insufficient long-term monitoring of combined exposure in dune soils, and the lack of models integrating plant physiological stress with coastal morphodynamics. Priorities include reducing pollutant emissions, monitoring contamination across dune zones, and investigating tolerance mechanisms in psammophilous species to support dune conservation and restoration.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-28"
-    },
-    {
-      "id": "doi:10.1111/risa.70420",
-      "title": "When Critical Roads Fail: Nonlinear Impacts of Flooding on Network Connectivity and Community Resilience",
-      "authors": [
-        "Shun An Cao",
-        "Hiroki Sayama",
-        "Changqing Cheng"
-      ],
-      "journal": "Risk Analysis",
-      "date": "2026-11-26",
-      "doi": "10.1111/risa.70420",
-      "url": "https://doi.org/10.1111/risa.70420",
-      "oa_url": null,
-      "is_oa": false,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Flooding is among the most disruptive hazards to community access, severing mobility lifelines and isolating residential areas from essential services. This study addresses that gap by integrating an inundation model with percolation analysis to evaluate how floods reshape network connectivity, efficiency, and service accessibility. With the illustrative example of Broome County, NY, we simulated progressive road inundation based on elevation and traced cascading effects on network connectivity, efficiency, and service access. Results revealed that while fewer than 20% of roads are directly inundated, the modeled network exhibits an abrupt transition within an approximate elevation band near 263-264 m under the present modeling assumptions. At this threshold, the failure of a few cross-valley connectors fragments the network, reduces efficiency by about 60%, disconnects more than 80% of the predefined analyzed origin-destination pairs, and cuts off access to emergency services. Accessibility loss follows a service-specific sequence, with police access deteriorating first, followed by fire stations and hospitals. A qualitative comparison with historical impact data provides contextual support for the broad spatial patterns produced by the model. Because the framework requires only digital elevation models and open-source road data, it is computationally efficient and globally transferable. By reframing flood impacts as nonlinear percolation processes, it provides network-level insights and practical guidance for protecting strategic bottlenecks and sustaining community access under extreme events.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-28"
-    },
-    {
-      "id": "doi:10.3389/frai.2026.1887442",
-      "title": "Leveraging small language models for real-time decision support in climate-induced urban mobility disruptions",
-      "authors": [
-        "Venkatesan Murugan",
-        "A. Harsha Kumar",
-        "K. Senthur Kumaran",
-        "G. Saranya",
-        "S. Naveen Bharath",
-        "Priyanka Kaliraj"
-      ],
-      "journal": "Frontiers in Artificial Intelligence",
-      "date": "2026-11-25",
-      "doi": "10.3389/frai.2026.1887442",
-      "url": "https://doi.org/10.3389/frai.2026.1887442",
-      "oa_url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1887442/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Extreme weather events expose the semantic limitations of numerical traffic forecasting models across urban transportation networks. Although Large Language Models (LLMs) provide contextual reasoning, their memory and compute demands prevent real-time, offline deployment on edge hardware. This study presents an end-to-end framework for a domain-specific Small Language Model (SLM) designed for local edge execution. First, a spatially coupled simulation pipeline over a 50-node sensor network, parameterized by 75,593 historical 2023 NOAA Storm Events records across 51 event types and 67 jurisdictions, synthesizes the Climate-Mobility Narrative Corpus (CMNC). The corpus contains 1,000,000 base and 1,048,576 stratified archive entries, exhibiting a conditional narrative Shannon entropy of 87.59 bits over 172.93 mean tokens (0.5065 bits/token) and a theoretical GPT-2 BPE Bayes perplexity (PPL) floor of 1.42. Second, the ClimateMobility-SLM (CM-SLM), an 18-layer, 270,920,192-parameter decoder-only transformer incorporating Multi-Query Attention (MQA), Sliding Window Attention (SWA, w = 128), Rotary Position Embeddings (RoPE), and Query-Key Root Mean Square Normalization (RMSNorm), is pretrained on CMNC. Third, three downstream algorithms govern dynamic anomaly triggering, two-stage scoped JSON severity parsing, and rule-based link-impedance rerouting. Across 10 independent runs on held-out CMNC splits (N test = 100,000) and the Real-World-Grounded Climate-Mobility Benchmark (RW-CMB), pairing 2,043 complete 2023 NOAA records (filtered from 3,000 stratified records) with noisy dispatcher prompts, the 8-bit integer (INT8) quantized CM-SLM achieves 1.69 ± 0.03 narrative PPL, 0.68 ± 0.01 4-gram BLEU, and 90.4%±0.92% Recommended Action Correctness (RAC). On a Raspberry Pi 5 (8 GB RAM, 256-token cap), the INT8 model decodes at 45.7 ± 2.7ms/token within a 326.0 ± 1.0MB runtime footprint, completing four-stage alert synthesis (trigger evaluation, 116-token prefill, 173-token mean decode, and JSON parsing) in 8.39 ± 0.47s (8,388.7 ± 468.0 ms). CM-SLM outperforms larger 360.0M–490.0M neural baselines in accuracy and efficiency while avoiding the degradation of 135.0M neural (53.6% RAC) and rule-based (42.3% RAC) baselines.",
-      "categories": [
-        "mobility",
-        "remote"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-26"
-    },
-    {
-      "id": "doi:10.1017/ppr.2026.10103",
-      "title": "Climate Variability and Regional Trajectories in Anatolia: A Resilience Perspective on the Late 6th and Early 5th Millennia BC",
-      "authors": [
-        "Rana Özbal",
-        "Suay Şeyma Erkuşöz"
-      ],
-      "journal": "Proceedings of the Prehistoric Society",
-      "date": "2026-11-25",
-      "doi": "10.1017/ppr.2026.10103",
-      "url": "https://doi.org/10.1017/ppr.2026.10103",
-      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4103A63E700B5F1A6E2ABCB2981DB3BB/S0079497X26101030a.pdf/div-class-title-climate-variability-and-regional-trajectories-in-anatolia-a-resilience-perspective-on-the-late-6th-and-early-5th-millennia-bc-div.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "This paper applies resilience theory as a heuristic framework to examine regional differences in the Anatolian peninsula during the millennium after 5500 BC when we find a general contraction in permanent open-air settlements. Without attributing the changes to a single climatic event, we compare patterns of fragmentation, mobility, and renewed settlement across three different environmental zones within the Anatolian peninsula. While some subregions between the mid-6th and mid-5th millennium BC showed a notable decline in sites with permanent architectural remains, others yielded evidence for adaptive strategies enabling continued habitation. The emergence of a large number of cave sites and rock shelters at this time in some regions may suggest a shift toward more flexible and season-driven pattern of occupation that would have been better suited for the increasingly variable environmental conditions. However, palaeoenvironmental records from Anatolia and neighbouring regions indicate spatially uneven and sometimes even contradictory moisture conditions, making their interpretation far from unambiguous. Anatolia’s topographic diversity, which likely influenced subregional humidity and precipitation patterns, may have been a major actor in the resulting differential ecological zones and ultimately in the differences that various subregions showed with regards to settlement densities and social development. The archaeological evidence which combines radiocarbon dates, settlement distributions, site function, architecture, storage practices, and limited faunal and botanical evidence allows us to identify the types of factors, including the adaptive strategies, that were important for choices in settlement locations and architectural permanence in late 6th and early 5th millennium BC Anatolia.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-26"
     },
     {
       "id": "doi:10.1016/j.trip.2026.101861",
