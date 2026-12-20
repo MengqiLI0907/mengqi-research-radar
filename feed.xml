@@ -5,7 +5,7 @@
     <description>New papers on wildfire smoke, mobility, environmental justice and GeoAI, curated from OpenAlex.</description>
     <link>https://openalex.org/</link>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 15:57:47 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 16:15:03 GMT</lastBuildDate>
     <item>
       <title>Time- and matrix-dependent redox–physicochemical responses of antibiotics in bulk-particle-depleted ambient PM 2. 5 extracts</title>
       <link>https://doi.org/10.1039/d6em00746e</link>
@@ -84,6 +84,13 @@
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Municipal service delivery failures, well-being, and trust in rural South Africa</title>
+      <link>https://doi.org/10.70132/p8785769662</link>
+      <guid>doi:10.70132/p8785769662</guid>
+      <description>Insights into Regional Development — Municipalities in South Africa are constitutionally mandated to provide basic services that promote social and economic development. However, inadequate service delivery remains a persistent challenge, particularly in rural communities. This study explores residents’ perceptions of the socioeconomic consequences of inadequate municipal service delivery in the Mnquma Local Municipality, Eastern Cape, South Africa. A qualitative case study approach, guided by the interpretivist paradigm, was adopted. Data were collected through semi-structured interviews with 16 purposively selected residents fr</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Strengthening Indonesia’s Maritime Defence: Smuggling Vulnerabilities in the Dynamics of Lobster Seed Governance</title>
       <link>https://doi.org/10.31629/jmps.v3i3.8819</link>
       <guid>doi:10.31629/jmps.v3i3.8819</guid>
@@ -119,6 +126,20 @@
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Extreme rainfalls increase economic and environmental costs of highway freight</title>
+      <link>https://doi.org/10.1038/s43247-026-04276-3</link>
+      <guid>doi:10.1038/s43247-026-04276-3</guid>
+      <description>Communications Earth &amp; Environment — Climate change increases extreme rainfall, threatening highway freight, but national-scale impact assessments remain limited. Using 261 million minute-level global positioning system records from trucks in China, we develop a rainfall–transport–economy–environment framework, reporting monetary estimates in renminbi (RMB). During a single extreme rainfall event (26–29 August 2023), 79.97% of intercity freight connections experienced reduced flows. Within rainfall-exposed grids, trajectory-segment length increased by 13.4% and travel speed declined by 27.2%. The estimated road-freight gross outp</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Secure deep learning driven traffic prediction and congestion management in smart transportation systems</title>
+      <link>https://doi.org/10.1038/s41598-026-83725-7</link>
+      <guid>doi:10.1038/s41598-026-83725-7</guid>
+      <description>Scientific Reports — Traffic prediction is a fundamental component of Intelligent Transportation Systems (ITS), enabling early congestion detection and proactive traffic management. Deep Learning (DL) has proven highly effective at achieving high predictive accuracy, but most existing DL approaches assume trustworthy data and a benign operating environment, which can fail in the presence of malicious data manipulation and adversarial attacks. This study proposes a novel secure, DL-enabled framework for traffic prediction and congestion management that integrates AI-layer security mechanisms across data ingestion, </description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Healthy cities, healthy lives: the role of urban planning in public health</title>
       <link>https://doi.org/10.3389/phrs.2026.1610588</link>
       <guid>doi:10.3389/phrs.2026.1610588</guid>
@@ -137,6 +158,48 @@
       <link>https://doi.org/10.1016/j.resourpol.2026.106123</link>
       <guid>doi:10.1016/j.resourpol.2026.106123</guid>
       <description>Resources Policy — Mining risk governance commonly assumes that warning systems and visible safety interventions reduce vulnerability by increasing awareness and preparedness. We introduce the Risk Signaling Paradox to examine a counterintuitive possibility: protective signals can perform an essential safety function while increasing the social salience of danger and generating additional vulnerabilities. We investigate Macacos, a mining-affected village in Brazil where the B3/B4 tailings-dam emergency siren was activated in February 2019, twenty-two days after the Brumadinho disaster. Although the dams did not </description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Emergency Access, Cellular Proximity, and Fatal Outcomes of Agricultural Injuries: Association and Prediction Across Midwestern States</title>
+      <link>https://doi.org/10.64898/2026.12.17.26370779</link>
+      <guid>doi:10.64898/2026.12.17.26370779</guid>
+      <description>medRxiv — Rural emergency access is often assumed to affect survival after agricultural injury, but multi state evidence is limited. We tested whether modeled travel time to the nearest emergency medical services (EMS) station or hospital, distance to a registered tower, and nearest agricultural land cover were associated with death and improved fatality prediction beyond demographic and incident characteristics. We analyzed 2,096 injury records (2012 to 2023) from media-based surveillance in seven U.S. Midwestern states, with multiple imputation of missing age and gender. Logistic regression with count</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Integrating explainable AI analytics with operational tools for smart gender-responsive public transport safety solutions</title>
+      <link>https://doi.org/10.1016/j.tra.2026.105423</link>
+      <guid>doi:10.1016/j.tra.2026.105423</guid>
+      <description>Transportation Research Part A: Policy and Practice — This study develops a gender-responsive framework for Public Transport (PT) safety by coupling an eXtreme Gradient Boosting (XGBoost) architecture with SHAP (SHapley Additive exPlanations) interpretability metrics. Moving beyond traditional linear methodologies, this non-linear approach decodes how space, time, physical design, and social interactions govern the female experience in using PT. The proposed methodology is validated through an empirical case study, and specifically a sample of female students of a university campus located in the southern Italy, evaluated across seven distinct sp</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tourism in Europe's Circular Economy (ETC CE Report 17/2026)</title>
+      <link>https://doi.org/10.5281/zenodo.25025138</link>
+      <guid>doi:10.5281/zenodo.25025138</guid>
+      <description>Zenodo (CERN European Organization for Nuclear Research) — Tourism provides important economic and societal benefits across Europe, but also generate substantial environmental and climate pressures. At the same time, tourism is increasingly exposed to climate change, biodiversity loss and resource scarcity, threatening the very conditions on which it depends. This report explores how circular economy approaches can contribute to a more sustainable, competitive and resilient European tourism ecosystem. Combining consumption-based environmental footprint modelling with a review of scientific literature and policy developments, it examines tourism trends</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Advanced lignin-based materials for water and wastewater treatment: A review</title>
+      <link>https://doi.org/10.17344/acsi.2026.9709</link>
+      <guid>doi:10.17344/acsi.2026.9709</guid>
+      <description>Acta chimica slovenica — Technical lignin is increasingly being valorized as a renewable platform for water and wastewater treatment. This critical narrative review retains broad coverage of feedstocks, fractionation and chemical modification, while relating lignin structure to adsorption, flocculation, membrane separation and catalytic transformation through a structure–function–validation framework. Reported capacities, sludge indices, membrane flux/selectivity and peroxide-generation metrics are discussed with their operating context rather than pooled into a universal ranking. Particular attention is given to the </description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Compact attention capsule network for UAV assisted shipboard fire and smoke detection</title>
+      <link>https://doi.org/10.1038/s41598-026-80556-4</link>
+      <guid>doi:10.1038/s41598-026-80556-4</guid>
+      <description>Scientific Reports — Shipboard fires escalate rapidly under glare, fog, sea spray, and cluttered, moving backgrounds conditions that hinder conventional sensors and generic vision pipelines. We present a compact, maritime-focused fire/smoke detector tailored for deployment on resource-limited aerial platforms. The method integrates a lightweight feature extractor with direction-aware attention to highlight faint, elongated smoke traces and a structured reasoning head that preserves part whole relationships for stable localization across scale and viewpoint changes. Trained on a curated dataset of shipboard fire/sm</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Toward robust fire detection : a benchmark study of data fusion approaches</title>
+      <link>https://doi.org/10.14288/1.0459100</link>
+      <guid>doi:10.14288/1.0459100</guid>
+      <description>Open Collections — Fire detectors trained on red, green, and blue (RGB) imagery alone can degrade sharply in smoke and low-light conditions, where reliable detection matters most. Although infrared (IR) imaging provides complementary information, the relative effectiveness of different fusion strategies across fire detection scenarios remains insufficiently understood. This thesis introduces FireBench, a dataset combining newly collected fire data with two public datasets. Using FireBench, this study conducts a systematic benchmark of single-modality detectors and multi-modality detection models across early, in</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -431,69 +494,6 @@
       <link>https://doi.org/10.15123/qh1s-k221</link>
       <guid>doi:10.15123/qh1s-k221</guid>
       <description>UEL Research Repository (University of East London) — Stealthy DNS flood attacks are a new type of Distributed Denial of Service (DDoS) attack characterised by low-rate, temporally distributed queries designed to evade threshold-based detection. Unlike traditional DNS floods that produce visible traffic spikes, stealth floods mimic legitimate user behaviour, making them difficult to detect. This research examined time-series artificial intelligence (AI) models to identify these evasive patterns in simulated DNS traffic. A synthetic DNS dataset of 50,000 records was developed over one month to support reproducibility. The temporally structured rec</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Cascading hazards, contested futures: media analysis of the 2025 Blatten disaster in the Swiss Alps</title>
-      <link>https://doi.org/10.1186/s40677-026-00426-z</link>
-      <guid>doi:10.1186/s40677-026-00426-z</guid>
-      <description>Geoenvironmental Disasters — Background The 2025 ice-rock avalanche that destroyed the Swiss Alpine village of Blatten in May 2025 represents an important example of high-altitude cascading event. It also received wide media attention. This study analyses how the Blatten disaster was represented in Swiss news media, examining descriptions of the hazard cascade, disaster response strategies, dominant themes, and broader media frames. Using a large corpus of news articles, the study combines structured large language model extraction with human validation, topic modelling, and framing synthesis to analyse multilingual media</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>The heat is on: Co-designing a climate adaptation strategy for home care workers’ health</title>
-      <link>https://doi.org/10.1016/j.cliser.2026.100771</link>
-      <guid>doi:10.1016/j.cliser.2026.100771</guid>
-      <description>Climate Services — Climate change is increasing the frequency, duration, and intensity of heatwaves, creating challenges for occupational health and societal resilience. Home care professionals are particularly exposed due to mobility, demanding tasks, and limited control over thermal conditions. However, adaptation responses in the home care sector remain underdeveloped, due to the difficulty of accounting for heterogeneous climatic, organizational, and operational contexts. This study developed a stakeholder-driven heat adaptation strategy for home care professionals through a participatory Design Thinking app</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Implication of Covid-19 on Pastoral Livelihoods in the Eastern Pamirs</title>
-      <link>https://doi.org/10.61841/gvbzvn94</link>
-      <guid>doi:10.61841/gvbzvn94</guid>
-      <description>Central Asia and the Caucasus — Pastoral communities and their everyday livelihoods acrossthe drylands of Asia and Africa have been significantly affected by the Covid-19 public health crisis. These impactshave also been strongly felt among the population in theEastern Pamirs (Murghab District) in Tajikistan wheretranshumance remain essential means of existence. Throughout the pandemic (2020–2021), with the team of international scholars, I stayed in contact with selected members of pastoral communities using digital ethnography orremote data collection. This enables us to stay informedabout the evolving dynamics of the pand</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>FROM CRISES TO A PREPAREDNESS UNION: THE SECURITISATION OF EUROPEAN INTEGRATION</title>
-      <link>https://doi.org/10.68973/maruaad.2021593</link>
-      <guid>doi:10.68973/maruaad.2021593</guid>
-      <description>Marmara Avrupa araştırmaları dergisi/Marmara Üniversitesi Avrupa Araştırmaları Enstitüsü Avrupa araştırmaları dergisi — This study examines the European Union’s transition from a reactive, sectoral approach to crisis management to a Preparedness Union model based on anticipation, prevention, preparedness, and resilience. Its scope is limited to the effects of the euro area sovereign debt crisis, irregular migration movements, the COVID-19 pandemic, and Russia’s war against Ukraine on EU crisis governance, as well as the institutional and political consequences of the 2024 Niinistö Report and the 2025 European Preparedness Union Strategy. The study aims to determine whether the Preparedness Union is merely a tec</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Construction of Key Index System for Operational Safety Performance of Rail Transit Stations Based on Hybrid Weighted Techniques and K-means Approach</title>
-      <link>https://doi.org/10.1007/s40864-026-00287-7</link>
-      <guid>doi:10.1007/s40864-026-00287-7</guid>
-      <description>Urban Rail Transit — As key transportation hubs, rail transit stations are in urgent need of a scientific and targeted safety operation evaluation system to address emerging risks. This study aims to construct an evaluation index system for operational safety performance (EIS‑OSP) for rail transit stations, encompassing five core dimensions. A mixed-methods research framework is adopted, combining literature analysis, expert questionnaires, analytic hierarchy process (AHP), technique for order preference by similarity to ideal solution (TOPSIS), principal component analysis, and K-means clustering. The evaluation </description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>When Heat Meets Air Pollution on the Same Day: Joint Heat and PM2.5 Days and Mortality Across 81 Provinces of Türkiye, 2013-2023</title>
-      <link>https://doi.org/10.1088/2515-7620/aecf26</link>
-      <guid>doi:10.1088/2515-7620/aecf26</guid>
-      <description>Environmental Research Communications — Heat and fine particulate matter (PM2.5) can occur on the same day,but whether the monthly frequency of such joint-exposure days is associated with mortality is unclear. We analyzed 4,455 province-months across the 81 provinces of Türkiye in the warm seasons (May to September) of 2013 to 2023.A joint day was a day on which population-weighted daily maximum temperature exceeded the province- and calendar-day-specific 95th percentile for 1991 to 2020 and 24-hour mean PM2.5 exceeded the World Health Organization guideline of 15 μg/m³.Poisson pseudo-maximum-likelihood models included monthly heat-</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Staying, leaving, belonging</title>
-      <link>https://doi.org/10.25365/thesis.82606</link>
-      <guid>doi:10.25365/thesis.82606</guid>
-      <description>University of Vienna — Die DANA-Überschwemmungen vom Oktober 2024 in der Region Valencia in Spanien, verursachten schwere Schäden und beeinträchtigten das Leben zahlreicher Bewohner. Diese Arbeit untersucht, wie gemeinschaftliche Beziehungen, Ortsverbundenheit und lokale Diskurse die Entscheidungen beeinflussten, nach der Katastrophe zu bleiben, zurückzukehren oder umzusiedeln. Während bestehende Forschungsarbeiten zur Mobilität nach Katastrophen häufig wirtschaftliche und ökologische Faktoren betonen, hebt diese Studie die Bedeutung sozialer und emotionaler Dimensionen für die Mobilitätsentscheidungen der Betroffen</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Urban Shrinkage and Agricultural Economic Resilience in China: Empirical Evidence from Double Machine Learning</title>
-      <link>https://doi.org/10.3390/agriculture16242764</link>
-      <guid>doi:10.3390/agriculture16242764</guid>
-      <description>Agriculture — Changes in population mobility and regional development patterns have drawn growing attention to the agricultural implications of urban shrinkage. Using balanced panel data for 290 prefecture-level cities in China from 2012 to 2023, this paper applies double machine learning (DML) to examine the relationship between urban shrinkage and agricultural economic resilience. Urban shrinkage is measured by the average annual proportional decline in nighttime light intensity relative to the base year, while agricultural economic resilience is measured using a dimensionless entropy-weighted composite i</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>EVENT FREQUENCY AND AFFECTED-PERSON LOAD: A ONE-YEAR DESCRIPTIVE ANALYSIS OF SAKOM-NOTIFIED EMERGENCY INCIDENTS IN A TURKISH PROVINCE</title>
-      <link>https://doi.org/10.53446/actamednicomedia.2006469</link>
-      <guid>doi:10.53446/actamednicomedia.2006469</guid>
-      <description>Acta Medica Nicomedia — Objective: The frequency of emergency incidents does not always correspond to the number of people affected. This study aimed to describe the type, spatio-temporal distribution, affected-person load, and initial health care access pathways of emergency incidents notified to a Provincial Health Disaster Coordination Centre (SAKOM) during 2025. Methods: This retrospective descriptive study included routine incident records from Kocaeli Provincial SAKOM between 1 January and 31 December 2025. Incident types, temporal and spatial distributions, affected-person counts, and recorded health care acce</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>

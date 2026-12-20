@@ -1,23 +1,20 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T15:57:47Z",
+    "generated_at": "2026-12-20T16:15:03Z",
     "mode": "openalex_sync",
     "source": "OpenAlex",
     "query_count": 12,
     "failed_queries": 0,
     "new_ids": [
-      "doi:10.1016/j.array.2026.101552",
-      "doi:10.1016/j.jtrangeo.2026.104937",
-      "doi:10.1038/s42949-026-00491-1",
-      "doi:10.1016/j.ijdrr.2026.106632",
-      "doi:10.1111/risa.70425",
-      "doi:10.3389/phrs.2026.1610588",
-      "doi:10.3390/systems14121640",
-      "doi:10.1016/j.resourpol.2026.106123",
-      "https://openalex.org/W7252954441",
-      "doi:10.1016/j.ijdrr.2026.106627",
-      "doi:10.65955/febe-12-2026-01484",
-      "https://openalex.org/W7252522491"
+      "doi:10.5281/zenodo.25025138",
+      "doi:10.1038/s43247-026-04276-3",
+      "doi:10.17344/acsi.2026.9709",
+      "doi:10.64898/2026.12.17.26370779",
+      "doi:10.1038/s41598-026-83725-7",
+      "doi:10.1016/j.tra.2026.105423",
+      "doi:10.1038/s41598-026-80556-4",
+      "doi:10.14288/1.0459100",
+      "doi:10.70132/p8785769662"
     ]
   },
   "papers": [
@@ -1705,6 +1702,27 @@
       "first_seen": "2026-12-15"
     },
     {
+      "id": "doi:10.1016/j.ijdrr.2026.106282",
+      "title": "Wildfire impact potential along routes shapes mobility patterns during the evacuation period",
+      "authors": [],
+      "journal": "International Journal of Disaster Risk Reduction",
+      "date": "2026-09-01",
+      "doi": "10.1016/j.ijdrr.2026.106282",
+      "url": "https://doi.org/10.1016/j.ijdrr.2026.106282",
+      "oa_url": "https://doi.org/10.1016/j.ijdrr.2026.106282",
+      "is_oa": true,
+      "citations": null,
+      "type": "article",
+      "abstract": "Studies how wildfire impact potential along evacuation routes relates to observed mobility patterns, comparing route-level and destination-level measures.",
+      "categories": [
+        "mobility",
+        "resilience",
+        "smoke"
+      ],
+      "source": "curated",
+      "first_seen": "2026-11-13"
+    },
+    {
       "id": "doi:10.64643/ijirt211654",
       "title": "AI-Enabled Internet Of Things For Smart Cities: Applications, Challenges, And Future Research Directions - A Review",
       "authors": [
@@ -1727,59 +1745,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-27"
-    },
-    {
-      "id": "doi:10.1201/9781003773511-11",
-      "title": "Geospatial Data Analysis Using Machine Learning for Managing Disaster",
-      "authors": [
-        "Abayomi Gaius Osotuyi",
-        "Chikezie Chimere Onyekwena",
-        "Chuku Okoro Una",
-        "David Olabanjo Sanni",
-        "John Somiah",
-        "Kasali Oladepo Lawal",
-        "Zemin Wu",
-        "and Olabanji Odunayo Aladejana"
-      ],
-      "journal": "Chapman & Hall/CRC eBooks",
-      "date": "2026-11-20",
-      "doi": "10.1201/9781003773511-11",
-      "url": "https://doi.org/10.1201/9781003773511-11",
-      "oa_url": null,
-      "is_oa": false,
-      "citations": 0,
-      "type": "book-chapter",
-      "abstract": "Geospatial data analysis has become an essential component of modern disaster management, providing spatially explicit information for hazard detection, risk assessment, early warning, emergency response, and post-disaster recovery. This chapter examines how geospatial data, machine learning, and artificial intelligence can be integrated to improve disaster preparedness and decision-making across multiple hazard contexts. It first presents the role of geospatial intelligence in disaster risk management, with emphasis on Earth observation, aerial imagery, in-situ sensor data, geophysical observations, geological information, socio-economic datasets, historical disaster records, and crowd-sourced reports. This chapter then discusses key data sources, including optical and radar satellite imagery, Interferometry Synthetic Aperture Radar, Light Detection and Ranging, unmanned aerial vehicle data, global positioning system/global navigation satellite system measurements, seismic datasets and catalogues, distributed acoustic sensing, hydrological records, meteorological datasets, and social media information. Particular attention is given to data pre-processing and feature engineering, including georeferencing, coordinate transformation, data cleaning, resampling, image correction, and the extraction of terrain, spectral, hydrological, seismic, and contextual variables. This chapter further reviews classical machine-learning methods such as decision trees, random forests, support vector machines, logistic regression, k-nearest neighbours, gradient boosting, XGBoost, and artificial neural networks for spatial hazard mapping and prediction. It also highlights the growing role of deep learning, Geospatial Artificial Intelligence (GeoAI), foundation models, and large language models in rapid damage assessment, evacuation planning, seismic microzonation, infrastructure vulnerability analysis, humanitarian logistics, and operational decision support. Finally, this chapter addresses technical limitations, ethical concerns, governance challenges, spatial bias, uncertainty, and future research directions required for transparent, equitable, and context-sensitive GeoAI systems for disaster resilience.",
-      "categories": [
-        "mobility",
-        "justice",
-        "geoai",
-        "resilience",
-        "remote"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-22"
-    },
-    {
-      "id": "doi:10.1016/j.ijdrr.2026.106282",
-      "title": "Wildfire impact potential along routes shapes mobility patterns during the evacuation period",
-      "authors": [],
-      "journal": "International Journal of Disaster Risk Reduction",
-      "date": "2026-09-01",
-      "doi": "10.1016/j.ijdrr.2026.106282",
-      "url": "https://doi.org/10.1016/j.ijdrr.2026.106282",
-      "oa_url": "https://doi.org/10.1016/j.ijdrr.2026.106282",
-      "is_oa": true,
-      "citations": null,
-      "type": "article",
-      "abstract": "Studies how wildfire impact potential along evacuation routes relates to observed mobility patterns, comparing route-level and destination-level measures.",
-      "categories": [
-        "mobility",
-        "resilience",
-        "smoke"
-      ],
-      "source": "curated",
-      "first_seen": "2026-11-13"
     },
     {
       "id": "doi:10.59746/905fyq87",
@@ -1857,6 +1822,38 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-24"
+    },
+    {
+      "id": "doi:10.1201/9781003773511-11",
+      "title": "Geospatial Data Analysis Using Machine Learning for Managing Disaster",
+      "authors": [
+        "Abayomi Gaius Osotuyi",
+        "Chikezie Chimere Onyekwena",
+        "Chuku Okoro Una",
+        "David Olabanjo Sanni",
+        "John Somiah",
+        "Kasali Oladepo Lawal",
+        "Zemin Wu",
+        "and Olabanji Odunayo Aladejana"
+      ],
+      "journal": "Chapman & Hall/CRC eBooks",
+      "date": "2026-11-20",
+      "doi": "10.1201/9781003773511-11",
+      "url": "https://doi.org/10.1201/9781003773511-11",
+      "oa_url": null,
+      "is_oa": false,
+      "citations": 0,
+      "type": "book-chapter",
+      "abstract": "Geospatial data analysis has become an essential component of modern disaster management, providing spatially explicit information for hazard detection, risk assessment, early warning, emergency response, and post-disaster recovery. This chapter examines how geospatial data, machine learning, and artificial intelligence can be integrated to improve disaster preparedness and decision-making across multiple hazard contexts. It first presents the role of geospatial intelligence in disaster risk management, with emphasis on Earth observation, aerial imagery, in-situ sensor data, geophysical observations, geological information, socio-economic datasets, historical disaster records, and crowd-sourced reports. This chapter then discusses key data sources, including optical and radar satellite imagery, Interferometry Synthetic Aperture Radar, Light Detection and Ranging, unmanned aerial vehicle data, global positioning system/global navigation satellite system measurements, seismic datasets and catalogues, distributed acoustic sensing, hydrological records, meteorological datasets, and social media information. Particular attention is given to data pre-processing and feature engineering, including georeferencing, coordinate transformation, data cleaning, resampling, image correction, and the extraction of terrain, spectral, hydrological, seismic, and contextual variables. This chapter further reviews classical machine-learning methods such as decision trees, random forests, support vector machines, logistic regression, k-nearest neighbours, gradient boosting, XGBoost, and artificial neural networks for spatial hazard mapping and prediction. It also highlights the growing role of deep learning, Geospatial Artificial Intelligence (GeoAI), foundation models, and large language models in rapid damage assessment, evacuation planning, seismic microzonation, infrastructure vulnerability analysis, humanitarian logistics, and operational decision support. Finally, this chapter addresses technical limitations, ethical concerns, governance challenges, spatial bias, uncertainty, and future research directions required for transparent, equitable, and context-sensitive GeoAI systems for disaster resilience.",
+      "categories": [
+        "mobility",
+        "justice",
+        "geoai",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-11-22"
     },
     {
       "id": "doi:10.21203/rs.3.rs-11345910/v1",
@@ -2072,32 +2069,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-08"
-    },
-    {
-      "id": "doi:10.5772/intechopen.1018655",
-      "title": "Perspective Chapter: GeoAI in Practice – Integrating Machine Learning, Real-Time Sensor Networks and Predictive Spatial Modelling for Evidence-Based Geographic Decision Support",
-      "authors": [
-        "Nirmalya Kumar Nath",
-        "Leena Rani Mishra",
-        "Pritam Das"
-      ],
-      "journal": "IntechOpen eBooks",
-      "date": "2026-11-25",
-      "doi": "10.5772/intechopen.1018655",
-      "url": "https://doi.org/10.5772/intechopen.1018655",
-      "oa_url": "https://www.intechopen.com/citation-pdf-url/1261758",
-      "is_oa": true,
-      "citations": 0,
-      "type": "book-chapter",
-      "abstract": "Geographic Information Systems (GIS) have moved well beyond cartographic visualization to become primary platforms for spatial intelligence, real-time environmental monitoring, and predictive analytics. This chapter examines the convergence of machine learning (ML), Internet of Things (IoT)-enabled sensor networks, remote sensing, and dynamic modelling within GIS workflows, with particular attention to developments from 2020 onwards that have re-shaped what is possible in operational geospatial practice. Beginning with classical spatial analysis tools, the discussion advances to deep learning architectures including convolutional neural networks (CNNs), graph neural networks (GNNs), and spatiotemporal transformers. The integration of real-time IoT data streams with predictive spatial models is examined as an enabler of adaptive decision support systems capable of responding to changing environmental and socioeconomic conditions. Dynamic modelling frameworks encompassing agent-based models (ABMs), cellular automata (CA), and digital twins are discussed as instruments for simulating land-use change, urban growth, disaster propagation, and climate-driven ecosystem shifts. Case studies from urban planning, precision agriculture, disaster risk reduction, and public health surveillance illustrate how these methods are applied in practice. Synthesis of the reviewed evidence indicates that spatiotemporal deep learning architectures consistently outperform classical ensemble methods for forecasting tasks, that Bayesian multi-source fusion meaningfully improves spatial prediction accuracy over single-source approaches, and that model interpretability and data sovereignty currently represent the most practically constraining barriers to operational deployment of geospatial artificial intelligence (GeoAI) systems. This chapter concludes by addressing these challenges and offering a forward-looking perspective on the role of geospatial intelligence in policy and applied research.",
-      "categories": [
-        "justice",
-        "geoai",
-        "resilience",
-        "remote"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-04"
     },
     {
       "id": "doi:10.47495/okufbed.1788121",
@@ -2683,6 +2654,32 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-27"
+    },
+    {
+      "id": "doi:10.5772/intechopen.1018655",
+      "title": "Perspective Chapter: GeoAI in Practice – Integrating Machine Learning, Real-Time Sensor Networks and Predictive Spatial Modelling for Evidence-Based Geographic Decision Support",
+      "authors": [
+        "Nirmalya Kumar Nath",
+        "Leena Rani Mishra",
+        "Pritam Das"
+      ],
+      "journal": "IntechOpen eBooks",
+      "date": "2026-11-25",
+      "doi": "10.5772/intechopen.1018655",
+      "url": "https://doi.org/10.5772/intechopen.1018655",
+      "oa_url": "https://www.intechopen.com/citation-pdf-url/1261758",
+      "is_oa": true,
+      "citations": 0,
+      "type": "book-chapter",
+      "abstract": "Geographic Information Systems (GIS) have moved well beyond cartographic visualization to become primary platforms for spatial intelligence, real-time environmental monitoring, and predictive analytics. This chapter examines the convergence of machine learning (ML), Internet of Things (IoT)-enabled sensor networks, remote sensing, and dynamic modelling within GIS workflows, with particular attention to developments from 2020 onwards that have re-shaped what is possible in operational geospatial practice. Beginning with classical spatial analysis tools, the discussion advances to deep learning architectures including convolutional neural networks (CNNs), graph neural networks (GNNs), and spatiotemporal transformers. The integration of real-time IoT data streams with predictive spatial models is examined as an enabler of adaptive decision support systems capable of responding to changing environmental and socioeconomic conditions. Dynamic modelling frameworks encompassing agent-based models (ABMs), cellular automata (CA), and digital twins are discussed as instruments for simulating land-use change, urban growth, disaster propagation, and climate-driven ecosystem shifts. Case studies from urban planning, precision agriculture, disaster risk reduction, and public health surveillance illustrate how these methods are applied in practice. Synthesis of the reviewed evidence indicates that spatiotemporal deep learning architectures consistently outperform classical ensemble methods for forecasting tasks, that Bayesian multi-source fusion meaningfully improves spatial prediction accuracy over single-source approaches, and that model interpretability and data sovereignty currently represent the most practically constraining barriers to operational deployment of geospatial artificial intelligence (GeoAI) systems. This chapter concludes by addressing these challenges and offering a forward-looking perspective on the role of geospatial intelligence in policy and applied research.",
+      "categories": [
+        "justice",
+        "geoai",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-04"
     },
     {
       "id": "doi:10.5281/zenodo.24741482",
@@ -4145,6 +4142,58 @@
       "first_seen": "2026-11-20"
     },
     {
+      "id": "doi:10.70132/p8785769662",
+      "title": "Municipal service delivery failures, well-being, and trust in rural South Africa",
+      "authors": [
+        "Chulumanco Nodipha",
+        "Takalani Ramukumba"
+      ],
+      "journal": "Insights into Regional Development",
+      "date": "2026-12-30",
+      "doi": "10.70132/p8785769662",
+      "url": "https://doi.org/10.70132/p8785769662",
+      "oa_url": "https://jssidoi.org/ird/article/download/289",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Municipalities in South Africa are constitutionally mandated to provide basic services that promote social and economic development. However, inadequate service delivery remains a persistent challenge, particularly in rural communities. This study explores residents’ perceptions of the socioeconomic consequences of inadequate municipal service delivery in the Mnquma Local Municipality, Eastern Cape, South Africa. A qualitative case study approach, guided by the interpretivist paradigm, was adopted. Data were collected through semi-structured interviews with 16 purposively selected residents from rural communities within the municipality and analysed using thematic analysis. The findings reveal that inadequate service delivery has profound socioeconomic and well-being implications. Residents reported limited access to clean, safe water, compelling households to rely on distant, often contaminated river sources and resulting in adverse health, safety, and time-use consequences. Persistent lack of electricity has intensified energy poverty, forcing households to depend on firewood, candles, and paraffin, thereby compromising safety, health, communication, and economic opportunities. Poor road infrastructure and inadequate transport services restrict access to healthcare, education, markets, and emergency services, particularly during rainy seasons, resulting in delayed emergency responses and heightened vulnerability. The study further found that persistent service delivery failures have eroded public trust in the municipality, with many residents perceiving municipal responsiveness as politically motivated and concentrated around election periods. Public participation processes were largely viewed as symbolic, with residents expressing frustration that their complaints and concerns rarely translate into meaningful action. The study concludes that inadequate municipal service delivery reinforces rural disadvantage, undermines community wellbeing, and weakens citizen trust in local governance. Strengthening infrastructure provision, improving municipal responsiveness, and promoting meaningful community engagement are critical for enhancing rural livelihoods and rebuilding trust in local government.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-20"
+    },
+    {
+      "id": "doi:10.1038/s43247-026-04276-3",
+      "title": "Extreme rainfalls increase economic and environmental costs of highway freight",
+      "authors": [
+        "Pengjun Zhao",
+        "Zexin Yu",
+        "Huaixiao Ye",
+        "Changcheng Kan",
+        "Yitong Zhou",
+        "Shize Yang"
+      ],
+      "journal": "Communications Earth & Environment",
+      "date": "2026-12-19",
+      "doi": "10.1038/s43247-026-04276-3",
+      "url": "https://doi.org/10.1038/s43247-026-04276-3",
+      "oa_url": "https://www.nature.com/articles/s43247-026-04276-3_reference.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Climate change increases extreme rainfall, threatening highway freight, but national-scale impact assessments remain limited. Using 261 million minute-level global positioning system records from trucks in China, we develop a rainfall–transport–economy–environment framework, reporting monetary estimates in renminbi (RMB). During a single extreme rainfall event (26–29 August 2023), 79.97% of intercity freight connections experienced reduced flows. Within rainfall-exposed grids, trajectory-segment length increased by 13.4% and travel speed declined by 27.2%. The estimated road-freight gross output disturbance for this event was RMB 0.832 million, with disproportionately high relative impacts in small and lower-income cities. At the scale of an entire summer, projections under Shared Socioeconomic Pathway 3–7.0 indicate output disturbances and environmental externality losses reaching RMB 54.4 million and RMB 64.7 million in 2100, respectively, 2.35 and 2.52 times their corresponding 2023 summer baselines. These findings support weather-responsive freight management and targeted investment in transport resilience.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-20"
+    },
+    {
       "id": "doi:10.1038/s42949-026-00491-1",
       "title": "Interconnectedness enhances robustness under mode-specific disruptions that diminishes during concurrent failures in multimodal transit systems",
       "authors": [
@@ -4157,7 +4206,7 @@
       "date": "2026-12-18",
       "doi": "10.1038/s42949-026-00491-1",
       "url": "https://doi.org/10.1038/s42949-026-00491-1",
-      "oa_url": "https://doi.org/10.1038/s42949-026-00491-1",
+      "oa_url": "https://www.nature.com/articles/s42949-026-00491-1_reference.pdf",
       "is_oa": true,
       "citations": 0,
       "type": "article",
@@ -6986,30 +7035,6 @@
       "first_seen": "2026-12-19"
     },
     {
-      "id": "doi:10.22379/anc.2180",
-      "title": "Stroke in a warming world: why climate change and air pollution must become priorities for the stroke community",
-      "authors": [
-        "José Erivelton de Souza Maciel Ferreira",
-        "Tahissa Frota Cavalcante",
-        "Rafaella Pessoa Moreira"
-      ],
-      "journal": "Acta neurológica colombiana",
-      "date": "2026-12-11",
-      "doi": "10.22379/anc.2180",
-      "url": "https://doi.org/10.22379/anc.2180",
-      "oa_url": "https://actaneurologica.com/index.php/anc/article/download/2180/1944",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Introduction: Stroke prevention has traditionally focused on individual risk factors such as hypertension, diabetes, smoking, dyslipidemia, obesity, physical inactivity, and atrial fibrillation. Although essential, this approach does not fully explain cerebrovascular risk in a context increasingly influenced by climate change and environmental exposures. Contents: Emerging evidence indicates that extreme temperatures, heatwaves, air pollution, fine particulate matter, and wildfire smoke are associated with stroke incidence, mortality, and outcomes. These exposures are unequally distributed and disproportionately affect socially and environmentally vulnerable populations, reinforcing territorial and health inequities. Conclusions: Climate change and air pollution should be incorporated into the clinical, scientific, and policy agenda of the stroke community as environmental, territorial, and modifiable determinants of cerebrovascular disease.",
-      "categories": [
-        "smoke",
-        "justice"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-14"
-    },
-    {
       "id": "doi:10.3389/feart.2026.1976365",
       "title": "Monitoring post-fire regeneration in Mediterranean pine forests by combining Sentinel-1 InSAR coherence and Sentinel-2 spectral indices",
       "authors": [
@@ -7035,35 +7060,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-14"
-    },
-    {
-      "id": "doi:10.3389/fpubh.2026.2035586",
-      "title": "Long-term residential ozone exposure and proteinuria in minimal change disease and focal segmental glomerulosclerosis: a cross-sectional study from Yunnan, China",
-      "authors": [
-        "Xinyu Wang",
-        "Gang Wang",
-        "Menglan Long",
-        "Qin Lv",
-        "Qian Wu",
-        "Chunli Liu",
-        "Yankai Huang",
-        "Ying Nie"
-      ],
-      "journal": "Frontiers in Public Health",
-      "date": "2026-12-11",
-      "doi": "10.3389/fpubh.2026.2035586",
-      "url": "https://doi.org/10.3389/fpubh.2026.2035586",
-      "oa_url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2035586/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Background Evidence concerning ozone exposure and proteinuria in minimal change disease (MCD) and focal segmental glomerulosclerosis (FSGS) is limited. We examined their association in a hospital-based population in Yunnan, China. Methods We analyzed 121 patients with biopsy-confirmed MCD (n = 87) or FSGS (n = 34). Residential ozone exposure was averaged over the five complete calendar years preceding the assigned biopsy year. Linear regression of natural-log-transformed pre-biopsy 24-h urinary protein excretion (UPE) estimated geometric mean ratios (GMRs), with standard errors clustered by residential coordinates. Models sequentially adjusted for demographics, altitude, temperature, PM 2.5, clinical history, medication use, year and subtype. One- and three-year exposure windows and disease-specific models were also examined. Results The crude GMR per 10 μg/m 3 higher five-year ozone was 1.470 (95% CI, 0.878–2.461). In the main adjusted model (Model 5), the GMR was 2.197 (95% CI, 1.276–3.783; P = 0.0045). The corresponding estimates were 2.252 (1.255–4.040) in MCD and 2.521 (0.686–9.265) in FSGS; the ozone-by-subtype interaction was not significant (P = 0.975). There was no evidence of nonlinearity in the combined cohort. Cluster bootstrap and influence analyses supported a positive estimate. Conclusions Higher residential ozone was associated with greater pre-biopsy proteinuria after adjustment in the combined cohort and in MCD, while the FSGS estimate remained imprecise. The dependence on geographic adjustment and the cross-sectional design warrant longitudinal confirmation.",
-      "categories": [
-        "smoke",
-        "justice"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-15"
     },
     {
       "id": "doi:10.1002/esp4.70145",
@@ -7562,6 +7558,59 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-16"
+    },
+    {
+      "id": "doi:10.22379/anc.2180",
+      "title": "Stroke in a warming world: why climate change and air pollution must become priorities for the stroke community",
+      "authors": [
+        "José Erivelton de Souza Maciel Ferreira",
+        "Tahissa Frota Cavalcante",
+        "Rafaella Pessoa Moreira"
+      ],
+      "journal": "Acta neurológica colombiana",
+      "date": "2026-12-11",
+      "doi": "10.22379/anc.2180",
+      "url": "https://doi.org/10.22379/anc.2180",
+      "oa_url": "https://actaneurologica.com/index.php/anc/article/download/2180/1944",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Introduction: Stroke prevention has traditionally focused on individual risk factors such as hypertension, diabetes, smoking, dyslipidemia, obesity, physical inactivity, and atrial fibrillation. Although essential, this approach does not fully explain cerebrovascular risk in a context increasingly influenced by climate change and environmental exposures. Contents: Emerging evidence indicates that extreme temperatures, heatwaves, air pollution, fine particulate matter, and wildfire smoke are associated with stroke incidence, mortality, and outcomes. These exposures are unequally distributed and disproportionately affect socially and environmentally vulnerable populations, reinforcing territorial and health inequities. Conclusions: Climate change and air pollution should be incorporated into the clinical, scientific, and policy agenda of the stroke community as environmental, territorial, and modifiable determinants of cerebrovascular disease.",
+      "categories": [
+        "smoke",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "doi:10.3389/fpubh.2026.2035586",
+      "title": "Long-term residential ozone exposure and proteinuria in minimal change disease and focal segmental glomerulosclerosis: a cross-sectional study from Yunnan, China",
+      "authors": [
+        "Xinyu Wang",
+        "Gang Wang",
+        "Menglan Long",
+        "Qin Lv",
+        "Qian Wu",
+        "Chunli Liu",
+        "Yankai Huang",
+        "Ying Nie"
+      ],
+      "journal": "Frontiers in Public Health",
+      "date": "2026-12-11",
+      "doi": "10.3389/fpubh.2026.2035586",
+      "url": "https://doi.org/10.3389/fpubh.2026.2035586",
+      "oa_url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2035586/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Background Evidence concerning ozone exposure and proteinuria in minimal change disease (MCD) and focal segmental glomerulosclerosis (FSGS) is limited. We examined their association in a hospital-based population in Yunnan, China. Methods We analyzed 121 patients with biopsy-confirmed MCD (n = 87) or FSGS (n = 34). Residential ozone exposure was averaged over the five complete calendar years preceding the assigned biopsy year. Linear regression of natural-log-transformed pre-biopsy 24-h urinary protein excretion (UPE) estimated geometric mean ratios (GMRs), with standard errors clustered by residential coordinates. Models sequentially adjusted for demographics, altitude, temperature, PM 2.5, clinical history, medication use, year and subtype. One- and three-year exposure windows and disease-specific models were also examined. Results The crude GMR per 10 μg/m 3 higher five-year ozone was 1.470 (95% CI, 0.878–2.461). In the main adjusted model (Model 5), the GMR was 2.197 (95% CI, 1.276–3.783; P = 0.0045). The corresponding estimates were 2.252 (1.255–4.040) in MCD and 2.521 (0.686–9.265) in FSGS; the ozone-by-subtype interaction was not significant (P = 0.975). There was no evidence of nonlinearity in the combined cohort. Cluster bootstrap and influence analyses supported a positive estimate. Conclusions Higher residential ozone was associated with greater pre-biopsy proteinuria after adjustment in the combined cohort and in MCD, while the FSGS estimate remained imprecise. The dependence on geographic adjustment and the cross-sectional design warrant longitudinal confirmation.",
+      "categories": [
+        "smoke",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-15"
     },
     {
       "id": "doi:10.1088/2752-5309/aecd13",
@@ -9560,6 +9609,82 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-17"
+    },
+    {
+      "id": "doi:10.1038/s41598-026-83725-7",
+      "title": "Secure deep learning driven traffic prediction and congestion management in smart transportation systems",
+      "authors": [
+        "Halimjon Khujamatov",
+        "Utkir Xudoynazarov",
+        "Jasur Usmonovich Sevinov",
+        "Alpamis Kutlimuratov",
+        "Rashid Nasimov",
+        "Abdusalomov Akmalbek",
+        "Khairol Amali Bin Ahmad"
+      ],
+      "journal": "Scientific Reports",
+      "date": "2026-12-19",
+      "doi": "10.1038/s41598-026-83725-7",
+      "url": "https://doi.org/10.1038/s41598-026-83725-7",
+      "oa_url": "https://www.nature.com/articles/s41598-026-83725-7_reference.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Traffic prediction is a fundamental component of Intelligent Transportation Systems (ITS), enabling early congestion detection and proactive traffic management. Deep Learning (DL) has proven highly effective at achieving high predictive accuracy, but most existing DL approaches assume trustworthy data and a benign operating environment, which can fail in the presence of malicious data manipulation and adversarial attacks. This study proposes a novel secure, DL-enabled framework for traffic prediction and congestion management that integrates AI-layer security mechanisms across data ingestion, model learning, and decision-making. To guarantee reliable operation under both normal and adversarial conditions, the proposed framework includes spatio-temporal DL, anomaly detection, robustness-aware training, confidence-aware prediction, and decision validation. Experiments show that the proposed framework achieves prediction accuracy similar to state-of-the-art non-secure models under normal operating conditions while significantly improving robustness against adversarial attacks. Compared with the non-secure GNN-LSTM baseline, the proposed framework reduces attack-induced prediction degradation by around 70%, resulting in 9.7% Root Mean Square Error (RMSE) degradation under false congestion injection and 8.4% under data poisoning. In addition, it reduces false congestion alarms by more than 50% and decreases unsafe congestion-management actions by over 80% under adversarial conditions while preserving real-time operational feasibility. These findings demonstrate that effective ITS should optimize not only prediction accuracy but also robustness, reliability, and the safety of AI-driven traffic management decisions.",
+      "categories": [
+        "mobility",
+        "geoai"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-20"
+    },
+    {
+      "id": "doi:10.64898/2026.12.17.26370779",
+      "title": "Emergency Access, Cellular Proximity, and Fatal Outcomes of Agricultural Injuries: Association and Prediction Across Midwestern States",
+      "authors": [
+        "Ömer Mermer",
+        "Alp Zengin",
+        "Ibrahim Demir"
+      ],
+      "journal": "medRxiv",
+      "date": "2026-12-18",
+      "doi": "10.64898/2026.12.17.26370779",
+      "url": "https://doi.org/10.64898/2026.12.17.26370779",
+      "oa_url": "https://www.medrxiv.org/content/medrxiv/early/2026/12/18/2026.12.17.26370779.full.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "preprint",
+      "abstract": "Rural emergency access is often assumed to affect survival after agricultural injury, but multi state evidence is limited. We tested whether modeled travel time to the nearest emergency medical services (EMS) station or hospital, distance to a registered tower, and nearest agricultural land cover were associated with death and improved fatality prediction beyond demographic and incident characteristics. We analyzed 2,096 injury records (2012 to 2023) from media-based surveillance in seven U.S. Midwestern states, with multiple imputation of missing age and gender. Logistic regression with county-clustered standard errors estimated adjusted odds ratios (aORs); eight prediction models were compared using nested county-grouped cross-validation and temporal and leave-one-state-out validation. Overall, 49.5% of records were fatal. Death was associated with older age (aOR 1.17 per 10 years; 95% CI 1.11-1.22), weekend occurrence (aOR 1.32; 95% CI 1.05-1.65), and injury agent. Travel time (aOR 1.05 per 10 minutes; 95% CI 0.94-1.18), tower distance, and land cover showed no statistically significant adjusted associations with death and did not improve discrimination. A logistic model using only age and injury agent had the highest cross-validated area under the receiver operating characteristic curve (AUC, 0.697). All models underestimated the proportion of fatal records in 2020-2023. Age was missing four times as often in non-fatal as in fatal records, and complete-case analysis yielded different estimates for injury agent and state. Evaluating emergency access will require incident-level location and response-time data.",
+      "categories": [
+        "mobility",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-20"
+    },
+    {
+      "id": "doi:10.1016/j.tra.2026.105423",
+      "title": "Integrating explainable AI analytics with operational tools for smart gender-responsive public transport safety solutions",
+      "authors": [
+        "Gabriella Mazzulla",
+        "Thérèse Bajada",
+        "Laura Eboli"
+      ],
+      "journal": "Transportation Research Part A: Policy and Practice",
+      "date": "2026-12-18",
+      "doi": "10.1016/j.tra.2026.105423",
+      "url": "https://doi.org/10.1016/j.tra.2026.105423",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0965856426005628/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "This study develops a gender-responsive framework for Public Transport (PT) safety by coupling an eXtreme Gradient Boosting (XGBoost) architecture with SHAP (SHapley Additive exPlanations) interpretability metrics. Moving beyond traditional linear methodologies, this non-linear approach decodes how space, time, physical design, and social interactions govern the female experience in using PT. The proposed methodology is validated through an empirical case study, and specifically a sample of female students of a university campus located in the southern Italy, evaluated across seven distinct spatial–temporal and operational scenarios. Among the several interesting findings, visual and physical urban degradation attributes showed a negligible impact on safety perception compared to functional infrastructure deficits and social threats. Spatial isolation emerges as a dominant predictor of insecurity, peaking during the pedestrian approach and the static waiting phase at transit stops, which represent the weakest links in the travel chain. These diagnostic insights provide transport operators with the exact logic rules needed to transition from uniform interventions toward dynamic, real-time protective strategies. By translating the SHAP thresholds into smart-city environments, operational AI systems, such as computer vision for anomaly detection, LiDAR for crowding control, and audio sensors, can automatically trigger proactive countermeasures (e.g. real-time security alerts) to actively mitigate female passenger vulnerability.",
+      "categories": [
+        "mobility",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-20"
     },
     {
       "id": "doi:10.1017/s1062798726100854",
@@ -11598,6 +11723,108 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-15"
+    },
+    {
+      "id": "doi:10.5281/zenodo.25025138",
+      "title": "Tourism in Europe's Circular Economy (ETC CE Report 17/2026)",
+      "authors": [
+        "Saskia Manshoven",
+        "Pieter Fonteyn",
+        "Luca Coscieme",
+        "Viivi Toivio",
+        "Eric Barberà Mas",
+        "Alessandro Galli",
+        "Lise Smed Olsen",
+        "Amalie Engelbrecht Hansen"
+      ],
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2026-12-18",
+      "doi": "10.5281/zenodo.25025138",
+      "url": "https://doi.org/10.5281/zenodo.25025138",
+      "oa_url": "https://zenodo.org/records/25025139/files/ETC%20CE%20Report%202026_Tourism.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "report",
+      "abstract": "Tourism provides important economic and societal benefits across Europe, but also generate substantial environmental and climate pressures. At the same time, tourism is increasingly exposed to climate change, biodiversity loss and resource scarcity, threatening the very conditions on which it depends. This report explores how circular economy approaches can contribute to a more sustainable, competitive and resilient European tourism ecosystem. Combining consumption-based environmental footprint modelling with a review of scientific literature and policy developments, it examines tourism trends and their environmental, climate, social and economic implications. The analysis reveals that, despite increasing economic value creation, tourism’s greenhouse gas emissions, material use and water footprints remained broadly stable between 2012 and 2023, with a substantial share of these pressures occurring outside the EU. The report looks beyond individual tourism activities to examine the interconnected systems of mobility, accommodation, food, infrastructure and recreation that shape tourism supply and demand. It highlights how infrastructure, business models, policy incentives, digital platforms and social norms reinforce established tourism patterns. Four interconnected leverage points for change are identified: transforming provisioning systems, enabling circular and regenerative business models, strengthening policy and governance, and reshaping tourism norms and aspirations. Drawing on examples from across Europe, the report illustrates opportunities for change while recognising the limitations of circular approaches. It provides insights to inform European tourism policy, destination management and business practices. Ultimately, it calls for a reorientation of tourism development that places the long-term wellbeing and resilience of destinations, communities and ecosystems at its centre.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-20"
+    },
+    {
+      "id": "doi:10.17344/acsi.2026.9709",
+      "title": "Advanced lignin-based materials for water and wastewater treatment: A review",
+      "authors": [
+        "Thi Thao Minh",
+        "Dinh Nhi Bui"
+      ],
+      "journal": "Acta chimica slovenica",
+      "date": "2026-12-18",
+      "doi": "10.17344/acsi.2026.9709",
+      "url": "https://doi.org/10.17344/acsi.2026.9709",
+      "oa_url": "https://acsi-journal.eu/index.php/ACSi/article/download/9709/10509",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Technical lignin is increasingly being valorized as a renewable platform for water and wastewater treatment. This critical narrative review retains broad coverage of feedstocks, fractionation and chemical modification, while relating lignin structure to adsorption, flocculation, membrane separation and catalytic transformation through a structure–function–validation framework. Reported capacities, sludge indices, membrane flux/selectivity and peroxide-generation metrics are discussed with their operating context rather than pooled into a universal ranking. Particular attention is given to the competing effects of charge, hydration, porosity and immobilization on affinity, fouling, transport and recovery. Lignin-derived carbons are distinguished from broader carbon-electrocatalysis benchmarks for two-electron oxygen reduction and in situ hydrogen peroxide generation. Comparative tables and original conceptual schematics connect the literature with unresolved requirements for regeneration, long-term stability, cumulative release, repeated membrane cleaning, real-wastewater validation and treatment-based techno-economic and life cycle assessment. Renewable origin alone does not establish environmental safety, lower cost or readiness for deployment.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-20"
+    },
+    {
+      "id": "doi:10.1038/s41598-026-80556-4",
+      "title": "Compact attention capsule network for UAV assisted shipboard fire and smoke detection",
+      "authors": [
+        "Axel Sikora",
+        "Doston Khasanov",
+        "Sarvarbek Sodikovich Yusupov",
+        "Oybek Mallayev",
+        "Shakhnoza Muksimova",
+        "Khujamatova Shakhlo",
+        "Ergashevich Halimjon Khujamatov"
+      ],
+      "journal": "Scientific Reports",
+      "date": "2026-12-18",
+      "doi": "10.1038/s41598-026-80556-4",
+      "url": "https://doi.org/10.1038/s41598-026-80556-4",
+      "oa_url": "https://www.nature.com/articles/s41598-026-80556-4.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Shipboard fires escalate rapidly under glare, fog, sea spray, and cluttered, moving backgrounds conditions that hinder conventional sensors and generic vision pipelines. We present a compact, maritime-focused fire/smoke detector tailored for deployment on resource-limited aerial platforms. The method integrates a lightweight feature extractor with direction-aware attention to highlight faint, elongated smoke traces and a structured reasoning head that preserves part whole relationships for stable localization across scale and viewpoint changes. Trained on a curated dataset of shipboard fire/smoke imagery, the approach outperforms strong baselines, reaching 90.17% mAP@0.5 with 92.2% precision and 88.5% recall, while maintaining a favorable balance between detection accuracy and computational efficiency for resource aware maritime monitoring. These results show that combining directional attention with part whole reasoning yields robust detection of small, partially occluded targets in challenging maritime scenes, advancing practical, UAV-assisted fire monitoring at sea.",
+      "categories": [
+        "smoke",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-20"
+    },
+    {
+      "id": "doi:10.14288/1.0459100",
+      "title": "Toward robust fire detection : a benchmark study of data fusion approaches",
+      "authors": [
+        "Shuo-Yen Tu"
+      ],
+      "journal": "Open Collections",
+      "date": "2026-12-18",
+      "doi": "10.14288/1.0459100",
+      "url": "https://doi.org/10.14288/1.0459100",
+      "oa_url": "https://open.library.ubc.ca/media/download/pdf/24/1.0459100/3",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Fire detectors trained on red, green, and blue (RGB) imagery alone can degrade sharply in smoke and low-light conditions, where reliable detection matters most. Although infrared (IR) imaging provides complementary information, the relative effectiveness of different fusion strategies across fire detection scenarios remains insufficiently understood. This thesis introduces FireBench, a dataset combining newly collected fire data with two public datasets. Using FireBench, this study conducts a systematic benchmark of single-modality detectors and multi-modality detection models across early, intermediate, and late fusion strategies. The results suggest that RGB-based detection is suitable for daytime monitoring, while thermal-based detection offers advantages under low-light conditions. Multi-modality fusion performs particularly well in aerial scenarios while maintaining strong and consistent performance across the evaluated conditions. Advanced intermediate fusion architectures achieved strong and consistent performance across several evaluated scenarios, while the controlled baselines indicate that fusion location alone does not determine detection performance. These findings highlight the importance of both fusion design and scenario-specific evaluation for robust multi-modality fire detection.",
+      "categories": [
+        "smoke",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-20"
     },
     {
       "id": "doi:10.1007/s10971-026-07271-4",
@@ -13750,230 +13977,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-02"
-    },
-    {
-      "id": "doi:10.1016/j.habitatint.2026.104038",
-      "title": "A Global Benchmark for Megacity Sustainability: The Megacity Sustainability Index",
-      "authors": [
-        "Brian R. Mackay",
-        "Richard Ross Shaker",
-        "Eric Vaz"
-      ],
-      "journal": "Habitat International",
-      "date": "2026-11-30",
-      "doi": "10.1016/j.habitatint.2026.104038",
-      "url": "https://doi.org/10.1016/j.habitatint.2026.104038",
-      "oa_url": "https://doi.org/10.1016/j.habitatint.2026.104038",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Megacities are central to sustainability, yet no globally comparable framework existed to benchmark their development status. This study introduces the Megacity Sustainability Index (MSI), a composite indicator for assessing environmental, social, and economic performance across 42 megacities (32 established, 10 emerging). The MSI integrates 11 sub-indicators derived from the Global Human Settlement Layer Urban Centre Database, including a corrective measure for premature mortality attributable to fine particulate matter (PM 2 . 5 ). Indicators were standardized on a 0–10 ordinal scale relative to observed sample ranges, equally weighted, and aggregated additively to generate a 0–100 MSI score. Robustness of MSI's equal-weight baseline was supported by Monte Carlo sensitivity analysis (10,000 Dirichlet-weighted iterations; mean Spearman ρ = 0.87); the additive framework closely reproduced the ranking structure of geometric aggregation (ρ = 0.94). Spatial statistics and conditional autoregressive models examined clustering and associations with key global change metrics, respectively. MSI scores ranged from 24 to 79, with no megacity achieving “good” status under the sample-relative classification bands. High-performing megacities clustered in Europe and the Americas, whereas a large low-performing cluster spanned South, Southeast, and East Asia. Higher MSI scores were associated with lower land consumption, lower PM 2 . 5 -related mortality, greater hospital density, longer schooling, and higher income. Population density and population growth were negatively associated with MSI. The MSI establishes an exploratory, sample-relative global baseline for megacity sustainability by integrating resilience-relevant pressures and capacities within a transparent, spatially explicit benchmarking framework. It highlights where environmental, social, and economic investments are needed, while offering a prototype for indicator-based governance of megacity sustainable urbanization.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-02"
-    },
-    {
-      "id": "doi:10.1007/s44163-026-02855-z",
-      "title": "A systematic literature review of AI enabled self-healing and computational task offloading in secure UAV networks",
-      "authors": [
-        "Amir Asghari",
-        "Mani Zarei"
-      ],
-      "journal": "Discover Artificial Intelligence",
-      "date": "2026-11-30",
-      "doi": "10.1007/s44163-026-02855-z",
-      "url": "https://doi.org/10.1007/s44163-026-02855-z",
-      "oa_url": "https://link.springer.com/content/pdf/10.1007/s44163-026-02855-z.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "review",
-      "abstract": "This paper presents a systematic literature review on the emerging convergence of self-healing (SH) and computational task offloading (CTO) techniques for unmanned aerial vehicle (UAV) networks, and provides a comprehensive analysis of recent advances, technical challenges, and emerging research directions. SH enables UAVs to establish a reliable intelligent system and promote autonomous fault detection, failure prediction, autonomous recovery, and secure interoperability. CTO technique facilitates intelligent workload migration, adaptive resource allocation, and edge-assisted computation in UAV networks. The joint SH–CTO technique enhances the resilience, reliability, computational efficiency, and operational continuity of UAV-assisted edge computing systems. SH–CTO supports mission-critical applications, including disaster response, surveillance, reconnaissance, and intelligent transportation, while maintaining service continuity under dynamic and uncertain operating conditions. This review systematically analyzes SH–CTO studies published between 2021 and 2026, and the paper is organized around three complementary perspectives. First, it systematically investigates the methodological foundations of SH–CTO along with artificial intelligence (AI) techniques, optimization models, and security frameworks. Second, it examines the principal implementation challenges in SH–CTO associated with resilient UAV networks, including fault management, resource constraints, communication reliability, cybersecurity, and dynamic operational environments. Third, it identifies emerging research directions and technological opportunities, highlighting the roles of Federated Learning, Explainable Artificial Intelligence, Digital Twins, 6G-enabled edge intelligence, and secure collaborative UAV architectures in next-generation UAV networks.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-02"
-    },
-    {
-      "id": "doi:10.1093/jrsssa/qnag126",
-      "title": "A causal inference framework for spatial confounding",
-      "authors": [
-        "Brian Gilbert",
-        "Abhirup Datta",
-        "Joan A. Casey",
-        "Elizabeth L. Ogburn"
-      ],
-      "journal": "Journal of the Royal Statistical Society Series A (Statistics in Society)",
-      "date": "2026-11-30",
-      "doi": "10.1093/jrsssa/qnag126",
-      "url": "https://doi.org/10.1093/jrsssa/qnag126",
-      "oa_url": "https://arxiv.org/pdf/2112.14946",
-      "is_oa": true,
-      "citations": 67,
-      "type": "article",
-      "abstract": "‘Spatial confounding’ has become a major topic in spatial statistics. However, definitions conflict, and many solutions are tied to specific analysis models and do not address confounding as understood in causal inference. We offer an analysis-model-agnostic definition of spatial confounding as the existence of an unmeasured causal confounder with spatial structure. We present a framework for nonparametric identification of the causal effect of a continuous exposure under spatial confounding. We identify 2 assumptions that allow spatial coordinates to substitute for the unmeasured confounder—measurability of the confounder as a function of space, required for conditional ignorability, and the presence of a nonspatial component in the exposure, required for positivity. We discuss a 'shift intervention' estimand requiring less stringent identifying assumptions than traditional estimands. For estimation, we study ‘double machine learning’, in which flexible models regress both exposure and outcome on confounders, yielding an estimator with favourable robustness and convergence properties. This avoids restrictive assumptions, such as linearity and effect homogeneity, typically made in spatial models, which can cause bias when violated. We demonstrate the advantages of this approach analytically and via simulation. We apply our methods to estimate the effect of prenatal fine particulate matter exposure on birthweight in California.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-02"
-    },
-    {
-      "id": "doi:10.5194/egusphere-2026-5412",
-      "title": "Uncovering Parameter Spatial Heterogeneity of the Eco-Evolutionary Optimality Scheme for Land Surface Modeling of Grasslands via Parameter Optimization in Yellow River Basin",
-      "authors": [
-        "Yonghe Liu",
-        "Long Liu",
-        "Pinghua Huang"
-      ],
-      "journal": "Preprint / source unavailable",
-      "date": "2026-11-30",
-      "doi": "10.5194/egusphere-2026-5412",
-      "url": "https://doi.org/10.5194/egusphere-2026-5412",
-      "oa_url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-5412/egusphere-2026-5412.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "The eco-evolutionary optimality (EEO) theory provides a promising scheme for simulating photosynthesis in land surface models. However, the regional applicability of two key assumptions, a globally uniform electron transport cost factor (c*) and a fixed 15‑day physiological acclimation, remains untested across heterogeneous regions. Here, we address this problem by performing parameter optimization (PO) over the grasslands of the Yellow River Basin (YRB). Using the NMH‑CS model (a member of the Noah‑MP family) coupled with the EEO scheme and the SCE‑UA algorithm, we conducted PO experiments combining two acclimation timescales (15‑day vs. long‑term climatological acclimation) with two c* settings (default 0.41 vs. optimized values). The simulations were driven by the China Meteorological Forcing Dataset and evaluated against remote sensing‑derived 8‑day LAI and GPP products at 49 selected grid cells. The results demonstrate that shifting to long‑term acclimation substantially improves correlation with observations for sites on the Loess Plateau, while optimizing c* further reduces the bias. The optimized c* exhibits a spatial pattern of decreasing with increasing altitudes, with significant correlations to both elevation (r = -0.67) and temperature (r=0.62). This trend implies that at high‑altitude environments, plants allocate proportionally more resources to electron transport than to carboxylation, compensating for the enhanced photorespiration. The findings imply that elevation-dependent photosynthetic parameters should be considered in regional climate models to reduce uncertainties in simulating carbon-water-energy fluxes at the land-atmosphere interface.",
-      "categories": [
-        "mobility",
-        "remote"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-02"
-    },
-    {
-      "id": "doi:10.21660/2026.147.5617",
-      "title": "WALKABILITY-BASED FIELD ASSESSMENT OF SIDEWALK INFRASTRUCTURE FOR PEDESTRIAN TSUNAMI EVACUATION IN PADANG CITY, INDONESIA",
-      "authors": [
-        "Fitra Rifwan"
-      ],
-      "journal": "International Journal of Geomate",
-      "date": "2026-11-30",
-      "doi": "10.21660/2026.147.5617",
-      "url": "https://doi.org/10.21660/2026.147.5617",
-      "oa_url": "https://geomatejournal.com/geomate/article/download/5617/4012",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Tsunami-prone cities require an effective evacuation system to minimize potential loss of life. In emergencies, walking evacuation is often the most realistic strategy given the risk of severe traffic congestion and the limited evacuation time lost due to such conditions. However, the extent to which pedestrian infrastructure is physically prepared to support an evacuation process has rarely been evaluated in depth. This study has addressed this problem through its objectives, namely: assessing the feasibility of pedestrian evacuation infrastructure in tsunami-prone areas through a walkability index-based assessment approach (the level of walkability), with Padang City as the research location that can represent other regions in Indonesia with similar characteristics. The reliability of 103 sidewalk segments spread across six sectors in the research location was tested using Cronbach's Alpha, ANOVA, and Intraclass Correlation Coefficient (ICC) statistical methods with the walkability index as the reference standard. Cronbach's Alpha is used to test the internal consistency of the assessment indicators, while ANOVA and ICC are used to measure inter-rater agreement. An evaluation of 103 sidewalk segments showed that although about 30% of segments were adequate, on average, to represent the entire sector, segments in very poor condition (70%) dominated and lowered the sectoral average score, with their walkability score below the requirement of 50. Based on this, it can be concluded that the quality of pedestrian infrastructure in the research location is still far from walkable. These findings confirm that improving pedestrian infrastructure is a crucial aspect that must be integrated into disaster risk reduction strategies.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-02"
-    },
-    {
-      "id": "doi:10.48550/arxiv.2612.00313",
-      "title": "Detecting Prescribed Fire with AlphaEarth Foundations Embeddings",
-      "authors": [
-        "Zachary Crennen",
-        "Patrick Nicholas Hadinata",
-        "Adam Atchley",
-        "Michael Gallagher",
-        "Rodman Linn"
-      ],
-      "journal": "arXiv",
-      "date": "2026-11-30",
-      "doi": "10.48550/arxiv.2612.00313",
-      "url": "https://doi.org/10.48550/arxiv.2612.00313",
-      "oa_url": "https://arxiv.org/pdf/2612.00313",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "Although wildfire activity is extensively mapped, prescribed fire is generally less comprehensively documented despite its importance for land management. We use AlphaEarth Foundations (AEF) embeddings, compact learned representations that integrate multiple remote-sensing signals, to distinguish prescribed fire from broader patterns of landscape change. Simple comparisons of AEF embeddings, such as measuring the magnitude of change between time points, can reveal that a landscape has changed but not necessarily what kind of change occurred. We evaluate whether models trained on labeled examples of prescribed fire can isolate fire-related signals from the broader space of landscape change captured by AEF embeddings. Random Forest, TabPFN, Temporal Convolutional Network (TCN), and Transformer models were trained on annual 10 m AEF embeddings from 2017-2024 across seven sites and compared with a cosine-similarity change-magnitude baseline. Supervised models outperformed the baseline at every site, with the strongest models achieving balanced accuracies of up to 0.94, although performance varied across sites and architectures. Feature-importance analysis further showed that the embedding dimensions driving predictions differed across sites, suggesting that the models learned partly site-specific fire signatures rather than a single transferable fire signal. These results demonstrate that labeled examples can help models recover fire-specific signals from AEF representations. With further validation across sites and processes, this framework could support other change-attribution tasks, including disturbance monitoring, recovery mapping, and land-cover conversion.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "doi:10.5281/zenodo.24698366",
-      "title": "Tsunami & Typhoon Double V Wall — Every Shore, One Geometry",
-      "authors": [
-        "Ilir Mehmetaj"
-      ],
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2026-11-30",
-      "doi": "10.5281/zenodo.24698366",
-      "url": "https://doi.org/10.5281/zenodo.24698366",
-      "oa_url": "https://zenodo.org/records/24698367/files/Tsunami%20&%20Typhoon%20Double%20V%20Wall%20%E2%80%94%20Every%20Shore,%20One%20Geometry.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "NC-TWV-2 extends the aligned twin V-nose defence geometry of NC-TWV-1 into a family of protective arrangements for coastal process plants, ports, private harbours, beach houses, river bends, dam valleys, mountain slopes, open desert plants, wildfire-exposed buildings, snow-exposed roads and seawater intakes. The core arrangement places two V-nosed walls on one axis, facing the dominant hazard direction: a lower outer wall designed to be overtopped, which divides, trips and aerates the arriving front; a sacrificial working yard that spends the overtopping flow; and a taller inner wall that receives the remaining flow as a glancing load and holds the design height R at the protected asset. Scaling and siting. The starting proportions are an outer crest of about 0.67 R, an inner crest of about 1.33 R, a yard depth of at least 3.3 R and a termination splitter of 0.33 to 0.67 R, with one nose per perimeter, flank breakwaters for the deflected flow, a raked nose and a recurved crown on the inner wall only. Hazard classes run from 1 to 40 metres; above 40 metres the defence becomes three stages: a submerged V-reef offshore as an artificial shelf, the twin V around the most critical buildings, and terrain and high shelters as the last line, a sequence suited to explosion-generated waves, which break and dissipate largely on the continental shelf. Wedge angle, nose length and standoff are outputs of the hydraulic model for each site; the Froude number and the debris content of the flow adjust the geometry, and the bearing follows the site's probabilistic hazard analysis for direction and height. The outer line can be sized for the frequent Level 1 tsunami and the inner line for the rare Level 2 event. Because air entrainment scales differently in small models, the building class (1 to 3 m) and the coastal class (5 to 40 m) each receive their own reference test. Below, at and above the waterline. Submerged outer V-reefs ahead of existing breakwaters; perforated pile-supported twin V-curtains with a curtain depth of about L/4, which spans about 96 % of the wave energy flux (L = 1.56 T²), and a Jarlan chamber width of 0.18 to 0.25 L, with a berth target of 0.3 m; floating V arrangements of breakwater modules for significant wave heights of about 1 m and periods up to 4 s. The wall itself. The inner wall, dry and keyed into bedrock, carries the capital budget; the outer wall, cast in unreinforced mass concrete behind a rock scour apron, and the apron",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "doi:10.1111/exsy.70500",
-      "title": "Jev Meets World Models: Towards Grounded Decision Making for Embodied Intelligence",
-      "authors": [
-        "Yuhuan Lu",
-        "Lijian Zhuang",
-        "Wei Ke",
-        "Yapeng Wang",
-        "Jiangbin Zheng",
-        "Zeling Xu",
-        "Yuntao Zou",
-        "Jinfeng Xu"
-      ],
-      "journal": "Expert Systems",
-      "date": "2026-11-29",
-      "doi": "10.1111/exsy.70500",
-      "url": "https://doi.org/10.1111/exsy.70500",
-      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/exsy.70500",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Embodied intelligence requires a close connection between semantic understanding and physical prediction. World models anticipate the consequences of an action, while task execution also depends on interpreting instructions, resolving ambiguous references and judging whether an outcome satisfies a user's preferences. TypeSafe's Jev introduces a typed interface to these semantic decisions through bounded questions and probability distributions. This perspective develops an architecture that couples Jev with spatial belief modelling and action‐conditioned world models. At its centre is an evidence contract that carries action identity, observation freshness, provenance and uncertainty from predicted trajectories to semantic judgements. An execution governor combines these judgements with numerical planning and feedback control across overlapping timescales. We examine how latent, generative, tactile and world–action models contribute to this architecture, and how Jev's decision primitives support object reference, outcome assessment and recovery selection. The analysis identifies three central challenges: preserving decision‐relevant information through textual abstraction, composing uncertainty across interacting models and maintaining alignment between imagined and executed actions. We develop a corresponding agenda for data alignment, calibration, comparative evaluation and deployment, with applications in household manipulation, human‐aware mobility and contact‐rich recovery. Connecting typed semantic decisions to predictive dynamics offers a practical research direction towards robots that interpret goals in the context of their physical consequences.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-01"
-    },
-    {
-      "id": "doi:10.48550/arxiv.2611.39922",
-      "title": "Vernier: Learning to Resolve Subkilometer Surface Weather from Observations",
-      "authors": [
-        "Ando Shah",
-        "Yawen Zhang",
-        "Favyen Bastani",
-        "Hadrien Sablon",
-        "Piper Wolters",
-        "Joseph Redmon",
-        "Philipp Hess",
-        "Troy Arcomano"
-      ],
-      "journal": "arXiv",
-      "date": "2026-11-29",
-      "doi": "10.48550/arxiv.2611.39922",
-      "url": "https://doi.org/10.48550/arxiv.2611.39922",
-      "oa_url": "https://arxiv.org/pdf/2611.39922",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "Wildfire response, agriculture, and urban heat planning need surface weather forecasts at finer scales than operational models provide, yet at these scales observations exist only at sparse weather stations. We present Vernier, which bias-corrects and downscales 3 km HRRR forecasts of 2 m temperature, 2 m dew point and 10 m wind to a 100 m grid, supervised only by these stations. Vernier learns a residual correction to a physics-based prior that adjusts HRRR for local terrain. A multi-stream encoder combines the forecast, prior and terrain with Earth-observation embeddings, and a surface-anchored decoder adds fine-scale detail. After deterministic training, we finetune Vernier with latent noise and dropout to generate ensembles. At inference, Searchlight uses neighborhood attention to coordinate each member's stochastic variations beyond the training tile, producing seamless fields in one pass per member without retraining. At unseen stations in the held-out year 2026, Vernier's ensembles achieve lower continuous ranked probability score (CRPS) than all compared probabilistic baselines, and their members better reproduce observed differences between nearby stations. Unlike the compared 100 m ensemble baselines, whose members are noisy or speckled, Vernier's members stay coherent. Its ensemble mean reduces HRRR's mean absolute error (MAE) by 59% for wind speed, 26% for temperature and 38% for dew point. Coarsening Vernier's forecasts to the HRRR grid barely changes MAE at stations, but erases much of the wind and temperature structure that lets high-resolution downscaling recover observed local contrasts. Trained on all eligible historical stations, Vernier outperforms all compared operational models in wind-speed and temperature error (MAE and CRPS), while WeatherNext 3 retains a small advantage for dew point. Vernier improves on station-specific calibration in probabilistic forecasts.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-03"
     },
     {
       "id": "doi:10.1016/j.trip.2026.101861",
