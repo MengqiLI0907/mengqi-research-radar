@@ -5,7 +5,7 @@
     <description>New papers on wildfire smoke, mobility, environmental justice and GeoAI, curated from OpenAlex.</description>
     <link>https://openalex.org/</link>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 16:15:03 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:20:39 GMT</lastBuildDate>
     <item>
       <title>Time- and matrix-dependent redox–physicochemical responses of antibiotics in bulk-particle-depleted ambient PM 2. 5 extracts</title>
       <link>https://doi.org/10.1039/d6em00746e</link>
@@ -18,6 +18,13 @@
       <link>https://doi.org/10.5829/ije.2027.40.01a.08</link>
       <guid>doi:10.5829/ije.2027.40.01a.08</guid>
       <description>International Journal of Engineering — This study proposes a multi-objective framework for optimizing urban shortest paths by simultaneously considering traffic congestion and air quality. The objective is to minimize a weighted combination of travel time and pollutant exposure, with binary decision variables representing route selection. Real-world air quality data (SO₂, NO₂, CO) were collected from IoT sensors on 500 vehicles and 50 fixed stations across Tehran, integrated with traffic data via spatio-temporal synchronization using inverse distance weighting and 500m grid mapping. The transportation network was extracted from Ope</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Greater focus needed on life cycle air pollution from road transportation in highly congested and understudied cities</title>
+      <link>https://doi.org/10.1039/d6va00347h</link>
+      <guid>doi:10.1039/d6va00347h</guid>
+      <description>Environmental Science: Advances — Traffic-related air pollution is exacerbated by road congestion and ageing vehicle fleets, intensifying human health and climate impacts. Such impacts are not well captured in life cycle assessment when data inventories are developed using simplistic models and broad assumptions, especially in understudied and highly congested cities like Lima, Peru. To resolve this issue, we complete a first-of-a-kind analysis that integrates a congestion model, based on primary data and machine learning methods, and tailored emission factors. We perform an emissions inventory of air pollutants from road tran</description>
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -108,7 +115,7 @@
       <title>A Vascular Topology-Aware Multi-Scale Attention Network for Non-Invasive Cardiovascular Risk Assessment from Retinal Fundus Images</title>
       <link>https://doi.org/10.58346/jowua.2026.i4.071</link>
       <guid>doi:10.58346/jowua.2026.i4.071</guid>
-      <description>Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications — Cardiovascular disease (CVD) risk assessment is primarily based on demographic, physiological and laboratory measurements. While retinal fundus photographs contain information on cardiovascular risk, most deep-learning techniques utilize image-level features, manually designed vascular metrics or a trivial combination of retinal and clinical parameters, and external validation studies are rarely performed. The present paper proposed a VascuRisk-MAAN is a Vascular Topology-Aware Multi-Scale Attention Network that incorporates global retinal appearance, artery–vein-resolved vessel morphology (CR</description>
+      <description>Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications — Cardiovascular disease (CVD) risk assessment is primarily based on demographic, physiological and laboratory measurements. While retinal fundus photographs contain information on cardiovascular risk, most deep-learning techniques utilize image-level features, manually designed vascular metrics or a trivial combination of retinal and clinical parameters, and external validation studies are rarely performed. The present paper proposed a VascuRisk-MAAN is a Vascular Topology-Aware Multi-Scale Attention Network that incorporates global retinal appearance, artery–vein-resolved vessel morphology (CR</description>
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -126,6 +133,20 @@
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>DISPLACEMENT AND ECOCIDE IN OMAR EL AKKAD'S AMERICAN WAR AND WHAT STRANGE PARADISE: A POSTCOLONIAL ECO-CRITICAL STUDY</title>
+      <link>https://doi.org/10.5281/zenodo.25440962</link>
+      <guid>doi:10.5281/zenodo.25440962</guid>
+      <description>Applied Linguistics Research Review — This research study adopts a Postcolonial Ecocritical approach to the representation of environmental degradation and displacement in Omar El Akkad’s American War (2017) and What Strange Paradise (2021). The study draws on Rob Nixon’s concept of slow violence, ecological marginality, and displacement as an ecological consequence to explore the effects of environmental crisis on human vulnerability and mobility in the chosen novels. Using qualitative textual analysis, the paper examines the interplay among ecological disaster, social marginalization, and involuntary migration. The research show</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The H Heuristics Framework for the 21st Century: Humanity's Demographic, Economic, Environmental and Technological Trajectory Through 2100</title>
+      <link>https://doi.org/10.5281/zenodo.25431187</link>
+      <guid>doi:10.5281/zenodo.25431187</guid>
+      <description>Zenodo (CERN European Organization for Nuclear Research) — Conventional global forecasting analyzes the major 21st-century trends in silos: demographers model population pyramids, macroeconomists project GDP catch-up, technologists debate AI productivity, climate scientists map thermal thresholds, and financiers price sovereign debt. Humanity experiences these forces together. This monograph argues that the 21st century will be defined by a redistribution of humanity, economic capacity, technological advancement and environmental vulnerability, and integrates five interacting transformations into a single analytical framework through 2100. The five tr</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Extreme rainfalls increase economic and environmental costs of highway freight</title>
       <link>https://doi.org/10.1038/s43247-026-04276-3</link>
       <guid>doi:10.1038/s43247-026-04276-3</guid>
@@ -133,10 +154,38 @@
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>KoridorLab v1: An Open-Data Reproducibility Audit and CPU-Deployable Dual-Engine System for 12-Hour Wildfire Spread and Thermal Anomaly Triage in Türkiye (2016–2025)</title>
+      <link>https://doi.org/10.5281/zenodo.25419747</link>
+      <guid>doi:10.5281/zenodo.25419747</guid>
+      <description>Zenodo (CERN European Organization for Nuclear Research) — KoridorLab v1 is an open-data reproducibility audit and CPU-deployable dual-engine system for 12-hour wildfire spread forecasting and thermal anomaly triage in Türkiye (2016–2025). Built strictly from open archives (NASA S-NPP VIIRS 375 m, Copernicus ERA5-Land, Copernicus DEM GLO-30, ESA WorldCover 10 m, and Copernicus EFFIS), this release archives the full technical preprint, frozen model weights, industrial exclusion mask, 2025 blind-test audit logs, and live inference script. Key 2025 Blind-Test Highlights (Train: 2016–2022 | Val/Calib: 2023–2024 | Blind Test: 2025):- Data Audit (605,609 ra</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Secure deep learning driven traffic prediction and congestion management in smart transportation systems</title>
       <link>https://doi.org/10.1038/s41598-026-83725-7</link>
       <guid>doi:10.1038/s41598-026-83725-7</guid>
       <description>Scientific Reports — Traffic prediction is a fundamental component of Intelligent Transportation Systems (ITS), enabling early congestion detection and proactive traffic management. Deep Learning (DL) has proven highly effective at achieving high predictive accuracy, but most existing DL approaches assume trustworthy data and a benign operating environment, which can fail in the presence of malicious data manipulation and adversarial attacks. This study proposes a novel secure, DL-enabled framework for traffic prediction and congestion management that integrates AI-layer security mechanisms across data ingestion, </description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Mapping mobility responses to disruptions: a symmetric index and comparative analysis</title>
+      <link>https://doi.org/10.1038/s41598-026-84549-1</link>
+      <guid>doi:10.1038/s41598-026-84549-1</guid>
+      <description>Scientific Reports — Human movement follows regular patterns under normal conditions but is substantially interrupted during disruptive events such as natural hazards and pandemics. Quantifying movement responses is essential for identifying affected areas and evaluating urban resilience. Several indices are commonly used to quantify changes in movement patterns during disruptions; however, they often lack symmetry, assigning different magnitudes to equivalent proportional increases and decreases. This paper evaluates the effects of index asymmetry and uses the Symmetric Movement Variation (SMV) Index as a symmetr</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Soil responses to temperature variability and their thermo hydraulic mechanical and ecological implications</title>
+      <link>https://doi.org/10.1007/s44378-026-00420-9</link>
+      <guid>doi:10.1007/s44378-026-00420-9</guid>
+      <description>Discover Soil — Soil temperature variability influences heat transfer, water movement, mechanical behaviour, and biological processes, with important implications for geotechnical engineering, subsurface energy systems, and climate-resilient infrastructure. This review critically examines the effects of temperature variations on the thermo-hydraulic, thermo-mechanical, and ecological properties of soils, emphasizing the interactions among soil characteristics, moisture conditions, thermal regimes, and environmental boundary conditions. The reviewed studies demonstrate that soil thermal behaviour is governed b</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Seasonal ammonia and benzene dispersion modelling for off-site emergency planning in the Eloor–Udyogamandal Industrial Cluster, Kerala, India</title>
+      <link>https://doi.org/10.64866/j.ijdscr.2026.10046</link>
+      <guid>doi:10.64866/j.ijdscr.2026.10046</guid>
+      <description>International Journal of Disaster Studies and Climate Resilience — Rapid industrialisation has increased the number of offsite accidents caused by inadequate management of hazardous materials, which highlights the need for offsite emergency planning. This study quantifies the seasonal changes in the chemical hazard from accidental releases of ammonia and benzene from storage tanks in the Eloor–Udyogamandal industrial cluster, Ernakulam, Kerala, India. The two chemicals, ammonia (5,000 metric tonnes [MT]) and benzene (1,140 MT), which have the largest inventories and the most toxic release scenarios in the Ernakulam District Offsite Emergency Plan, were modell</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -445,55 +494,6 @@
       <link>https://doi.org/10.1016/j.healthplace.2026.103768</link>
       <guid>doi:10.1016/j.healthplace.2026.103768</guid>
       <description>Health &amp; Place — Fruit and vegetable (FV) consumption is low in the Philippines, despite their importance for a healthy diet and prevention of chronic diseases. Food environments, the contexts in which people acquire and consume foods, influence consumption practices, and are experienced differently based on individuals' economic and social circumstances. We used geographic information systems (GIS) to track daily movements and record data on FV availability and consumption, conducted in-depth interviews, and used photovoice to engage people in self-directed photo documentation and discussion of their food env</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Dilemmas Imposed by Climate Change on Amazon's Transport Security</title>
-      <link>https://doi.org/10.21203/rs.3.rs-11773381/v1</link>
-      <guid>doi:10.21203/rs.3.rs-11773381/v1</guid>
-      <description>Research Square — The Amazon region, characterized by its vast territory, dense river network, and rich biodiversity, also plays a strategic role in Brazil's natural resource-based economy, particularly through exports to and from the region, despite its underdeveloped infrastructure. Climate change and associated extreme hydrometeorological events—primarily heavy rainfall, floods, droughts, and erosion—have become significant disruptors of transportation in the region, particularly affecting the integration and efficiency of road and river networks. This study examines how these factors affect transportation s</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Drought and violence shape aspirations to migrate across Latin America</title>
-      <link>https://doi.org/10.21203/rs.3.rs-11959861/v1</link>
-      <guid>doi:10.21203/rs.3.rs-11959861/v1</guid>
-      <description>Research Square — Climate change can have important implications for human mobility, particularly in Latin America, where high levels of migration intersect with widespread exposure to climatic hazards. While research has mainly focused on direct environmental and economic impacts, climate change may also influence mobility through its effects on violence and insecurity. We analyse these relationships using longitudinal data from Latinobarómetro surveys comprehensively covering 18 Latin American countries (2002–2024, n = 345,314), linking respondents’ migration aspirations and experiences of crime to subnationa</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Environmental Security Risk Management on NATO’s Eastern Flank: Challenges, Vulnerabilities and Resilience Directions</title>
-      <link>https://doi.org/10.53477/2284-9378-26-44</link>
-      <guid>doi:10.53477/2284-9378-26-44</guid>
-      <description>BULLETIN OF CAROL I NATIONAL DEFENCE UNIVERSITY — This article examines the ways in which environmental degradation and the effects of climate change can exacerbate existing security vulnerabilities and risks on NATO’s eastern flank. The research adopts the concept of environmental security and assumes that environmental phenomena become security-relevant when they interact with strategic, infrastructural, energy, and institutional vulnerabilities. The methodology is based on document analysis and a case study focused on Romania and the Danube–Port of Constanța corridor during the 2022–2024 period. The analysis explores the relationship betwe</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Desplazamiento y movilidad climática, género y negociación territorial: escenarios de justicia socioecológica en La Guajira colombiana</title>
-      <link>https://doi.org/10.18800/debatesensociologia.202602.001</link>
-      <guid>doi:10.18800/debatesensociologia.202602.001</guid>
-      <description>Debates en Sociología — This study examines how displacements and mobilities linked to the climate crisis generate spaces of conflict, negotiation and agency for women in Colombian Guajira, and the conditions that may steer territorial trajectories toward socio-ecological justice. From feminist political ecology and an intersectional perspective, it analyses the interaction between climate crisis, gender, displacement, extractivism and energy transition, identifying conditions for permanence, adaptive mobility or Wayúu reterritorialization through qualitative and prospective analysis, multiscalar actor mapping and fi</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>“I become tired and sick”: Traffic congestion and healthcare access for older adults and wheelchair users in Dhaka, Bangladesh</title>
-      <link>https://doi.org/10.1016/j.jth.2026.102515</link>
-      <guid>doi:10.1016/j.jth.2026.102515</guid>
-      <description>Journal of Transport &amp; Health — Introduction Urban traffic congestion impedes access to public and other transportation modes and also access to workplaces, health care, and social interactions. Based on 60 semi-structured in-depth interviews, the study aims to explore the perceptions of older adults and wheelchair users on the impacts of traffic congestion on their health and healthcare access in Dhaka, Bangladesh. Methods The study employed qualitative research methods such as visual surveys and in-depth interviews to explore the intricate relationships between urban traffic congestion and health and healthcare access of o</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>OLESHKY DURING THE HOLODOMOR OF 1932–1933: FROM GENOCIDE TO GENOCIDE</title>
-      <link>https://doi.org/10.32999/ksu2786-5118/2026-56-5</link>
-      <guid>doi:10.32999/ksu2786-5118/2026-56-5</guid>
-      <description>South Archive (Historical Sciences) — Objective. This paper aims to reconstruct the local experience of the Holodomor of 1932–1933 and the contemporary Russian occupation of Oleshky (formerly Tsiurupynsk). Within the conceptual framework of “from genocide to genocide,” it examines the historical continuity of imperial practices of violence against the Ukrainian population, aimed at destroying the foundations of its social, economic, and cultural life. Particular attention is paid to the mechanisms used to orchestrate the artificial famine, forms of peasant resistance, civilian survival strategies, and manifestations of contemporar</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Time-Series AI Models for Detecting Stealthy DNS Flood Attacks</title>
-      <link>https://doi.org/10.15123/qh1s-k221</link>
-      <guid>doi:10.15123/qh1s-k221</guid>
-      <description>UEL Research Repository (University of East London) — Stealthy DNS flood attacks are a new type of Distributed Denial of Service (DDoS) attack characterised by low-rate, temporally distributed queries designed to evade threshold-based detection. Unlike traditional DNS floods that produce visible traffic spikes, stealth floods mimic legitimate user behaviour, making them difficult to detect. This research examined time-series artificial intelligence (AI) models to identify these evasive patterns in simulated DNS traffic. A synthetic DNS dataset of 50,000 records was developed over one month to support reproducibility. The temporally structured rec</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>

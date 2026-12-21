@@ -1,20 +1,18 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T16:15:03Z",
+    "generated_at": "2026-12-21T20:20:39Z",
     "mode": "openalex_sync",
     "source": "OpenAlex",
     "query_count": 12,
     "failed_queries": 0,
     "new_ids": [
-      "doi:10.5281/zenodo.25025138",
-      "doi:10.1038/s43247-026-04276-3",
-      "doi:10.17344/acsi.2026.9709",
-      "doi:10.64898/2026.12.17.26370779",
-      "doi:10.1038/s41598-026-83725-7",
-      "doi:10.1016/j.tra.2026.105423",
-      "doi:10.1038/s41598-026-80556-4",
-      "doi:10.14288/1.0459100",
-      "doi:10.70132/p8785769662"
+      "doi:10.1038/s41598-026-84549-1",
+      "doi:10.1039/d6va00347h",
+      "doi:10.5281/zenodo.25431187",
+      "doi:10.1007/s44378-026-00420-9",
+      "doi:10.5281/zenodo.25419747",
+      "doi:10.5281/zenodo.25440962",
+      "doi:10.64866/j.ijdscr.2026.10046"
     ]
   },
   "papers": [
@@ -2045,30 +2043,27 @@
       "first_seen": "2026-12-03"
     },
     {
-      "id": "doi:10.1016/j.cities.2026.107780",
-      "title": "From cooling potential to marginal benefits: A smart-city framework for equitable green infrastructure planning under extreme heat",
+      "id": "doi:10.5281/zenodo.25431187",
+      "title": "The H Heuristics Framework for the 21st Century: Humanity's Demographic, Economic, Environmental and Technological Trajectory Through 2100",
       "authors": [
-        "Newaz Ibrahim Khan",
-        "Alessio Russo",
-        "Umberto Baresi"
+        "Hunter Hughes"
       ],
-      "journal": "Cities",
-      "date": "2026-11-26",
-      "doi": "10.1016/j.cities.2026.107780",
-      "url": "https://doi.org/10.1016/j.cities.2026.107780",
-      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0264275126010139/pdf",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2026-12-19",
+      "doi": "10.5281/zenodo.25431187",
+      "url": "https://doi.org/10.5281/zenodo.25431187",
+      "oa_url": "https://zenodo.org/records/25431188/files/H_Heuristics_Framework_for_the_21st_Century.pdf",
       "is_oa": true,
       "citations": 0,
-      "type": "article",
-      "abstract": "Extreme heat is among the most consequential climate-related hazards in cities. In this Viewpoint, we propose the Marginal Health Benefit (MBₗ) framework as a conceptual basis for the future empirical application and testing of urban greening strategies in climate-resilient smart cities. The framework integrates GeoAI, fine-scale thermal modelling and socio-demographic vulnerability data to shift planning attention from aggregate canopy cover and cooling performance towards the distribution of health benefits among vulnerable populations. It evaluates green infrastructure according to its expected capacity to reduce the probability of heat-related illness or mortality for specific populations in specific locations. We argue that recent advances in GeoAI, open satellite data, building-footprint datasets, and fine-scale urban modelling make this approach increasingly feasible at neighbourhood scale, including in data-sparse cities. Rather than maximising canopy provision or cooling performance in isolation, urban heat resilience should prioritise interventions where vulnerability is greatest and additional greening is expected to achieve the greatest reduction in heat-related harm. This reframing could help spatial planners and public administrators direct limited greening investment towards locations expected to provide the greatest marginal health benefit.",
+      "type": "report",
+      "abstract": "Conventional global forecasting analyzes the major 21st-century trends in silos: demographers model population pyramids, macroeconomists project GDP catch-up, technologists debate AI productivity, climate scientists map thermal thresholds, and financiers price sovereign debt. Humanity experiences these forces together. This monograph argues that the 21st century will be defined by a redistribution of humanity, economic capacity, technological advancement and environmental vulnerability, and integrates five interacting transformations into a single analytical framework through 2100. The five transformations are: (1) demographic redistribution, with world population peaking near 10.3 billion in the mid-2080s and Africa rising from 1.58 billion (19.1 percent) in 2026 to about 3.81 billion (37.5 percent) by 2100 (UN DESA WPP 2024), alongside remittances of about $685 billion to low- and middle-income countries in 2024; (2) emerging-economy convergence on cheaper clean energy, with more than 90 percent of utility-scale renewable plants commissioned in 2025 undercutting the cheapest new fossil alternative (solar PV at $44/MWh; IRENA, July 2026); (3) uneven diffusion of AI and digital infrastructure, with about 2.0 billion people still offline in 2026 (ITU) and wide gaps in the IMF AI Preparedness Index; (4) compounding environmental exposure, including 6.7 million deaths from air pollution in 2023 (WHO), 25 countries under extremely high water stress, and 1 to 3 billion people at risk of leaving the historical human climate niche (Xu et al., 2020); and (5) resilience finance and institutional adaptation, including a modeled $310 billion a year adaptation need by 2035 (UNEP). The 24-page report covers the integrated architecture, Africa's demographic century, diaspora corridors and remittances, environmental exposure, green convergence and cost-curve mechanics, AI and digital diffusion, polycrisis pathways, resilience and risk-finance architecture, institutional adaptation, and a 2030-2100 milestone and governance matrix. It rests on 36 external references with no self-citations.",
       "categories": [
+        "smoke",
         "justice",
-        "geoai",
-        "resilience",
-        "remote"
+        "resilience"
       ],
       "source": "openalex",
-      "first_seen": "2026-12-08"
+      "first_seen": "2026-12-21"
     },
     {
       "id": "doi:10.47495/okufbed.1788121",
@@ -2628,6 +2623,32 @@
       "first_seen": "2026-11-16"
     },
     {
+      "id": "doi:10.1016/j.cities.2026.107780",
+      "title": "From cooling potential to marginal benefits: A smart-city framework for equitable green infrastructure planning under extreme heat",
+      "authors": [
+        "Newaz Ibrahim Khan",
+        "Alessio Russo",
+        "Umberto Baresi"
+      ],
+      "journal": "Cities",
+      "date": "2026-11-26",
+      "doi": "10.1016/j.cities.2026.107780",
+      "url": "https://doi.org/10.1016/j.cities.2026.107780",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0264275126010139/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Extreme heat is among the most consequential climate-related hazards in cities. In this Viewpoint, we propose the Marginal Health Benefit (MBₗ) framework as a conceptual basis for the future empirical application and testing of urban greening strategies in climate-resilient smart cities. The framework integrates GeoAI, fine-scale thermal modelling and socio-demographic vulnerability data to shift planning attention from aggregate canopy cover and cooling performance towards the distribution of health benefits among vulnerable populations. It evaluates green infrastructure according to its expected capacity to reduce the probability of heat-related illness or mortality for specific populations in specific locations. We argue that recent advances in GeoAI, open satellite data, building-footprint datasets, and fine-scale urban modelling make this approach increasingly feasible at neighbourhood scale, including in data-sparse cities. Rather than maximising canopy provision or cooling performance in isolation, urban heat resilience should prioritise interventions where vulnerability is greatest and additional greening is expected to achieve the greatest reduction in heat-related harm. This reframing could help spatial planners and public administrators direct limited greening investment towards locations expected to provide the greatest marginal health benefit.",
+      "categories": [
+        "justice",
+        "geoai",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-08"
+    },
+    {
       "id": "doi:10.1080/16549716.2026.2758953",
       "title": "Long-term PM 10 exposure and the risk of cerebrovascular and cancer mortality: a prospective cohort study in Taiwan",
       "authors": [
@@ -3107,6 +3128,30 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-20"
+    },
+    {
+      "id": "doi:10.1039/d6va00347h",
+      "title": "Greater focus needed on life cycle air pollution from road transportation in highly congested and understudied cities",
+      "authors": [
+        "Nicolas Paris",
+        "Yovitza Romero",
+        "Sarah Marie Jordaan"
+      ],
+      "journal": "Environmental Science: Advances",
+      "date": "2027-01-01",
+      "doi": "10.1039/d6va00347h",
+      "url": "https://doi.org/10.1039/d6va00347h",
+      "oa_url": "https://doi.org/10.1039/d6va00347h",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Traffic-related air pollution is exacerbated by road congestion and ageing vehicle fleets, intensifying human health and climate impacts. Such impacts are not well captured in life cycle assessment when data inventories are developed using simplistic models and broad assumptions, especially in understudied and highly congested cities like Lima, Peru. To resolve this issue, we complete a first-of-a-kind analysis that integrates a congestion model, based on primary data and machine learning methods, and tailored emission factors. We perform an emissions inventory of air pollutants from road transportation in Lima and compare our results to commonly used mileage-based approaches. We find that common LCA methods underestimate greenhouse gas (6% lower) and coarse (7% lower) and fine (6% lower) particulate matter emissions, and that reducing traffic congestion could curtail air pollutant emissions by up to 35%. Combined with the lower fuel efficiency of the fleet's ageing vehicles, life cycle greenhouse gas emissions tailored to Lima exceed internationally recognized values for passenger cars (1.89-2.42 times higher), buses (1.26-1.43 times higher), and trucks (1.41-1.44 times higher). Our results demonstrate that life cycle assessment can substantially underestimate air pollution from road transportation when primary data is scarce or missing, limiting our understanding of human health and climate impacts and undervaluing the effectiveness of emission reduction efforts. Coordinated international efforts to develop comprehensive vehicle traffic datasets are a critical step to improve the representativeness of road transportation LCAs and inform optimal pollution-mitigation strategies, especially in understudied and highly congested regions that have a legacy of data scarcity.",
+      "categories": [
+        "smoke",
+        "mobility"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-21"
     },
     {
       "id": "doi:10.35429/jea.2026.13.34.3.1.11",
@@ -4164,6 +4209,30 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-20"
+    },
+    {
+      "id": "doi:10.5281/zenodo.25440962",
+      "title": "DISPLACEMENT AND ECOCIDE IN OMAR EL AKKAD'S AMERICAN WAR AND WHAT STRANGE PARADISE: A POSTCOLONIAL ECO-CRITICAL STUDY",
+      "authors": [
+        "Iqra Arif",
+        "Atta-e-Elahi"
+      ],
+      "journal": "Applied Linguistics Research Review",
+      "date": "2026-12-20",
+      "doi": "10.5281/zenodo.25440962",
+      "url": "https://doi.org/10.5281/zenodo.25440962",
+      "oa_url": "http://arlreview.com/index.php/03/article/view/400",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "This research study adopts a Postcolonial Ecocritical approach to the representation of environmental degradation and displacement in Omar El Akkad’s American War (2017) and What Strange Paradise (2021). The study draws on Rob Nixon’s concept of slow violence, ecological marginality, and displacement as an ecological consequence to explore the effects of environmental crisis on human vulnerability and mobility in the chosen novels. Using qualitative textual analysis, the paper examines the interplay among ecological disaster, social marginalization, and involuntary migration. The research shows that environmental degradation is not merely a background element of the narrative but a salient factor in political instability, marginalization, and displacement. In both novels, empathy for the subtle and pervasive nature of environmental violence is evident as it slowly erodes communities, prompting some to migrate and deepening the pain of others. Moreover, victims of ecological destruction are often marginalized populations who suffer as a result of environmental crisis. By highlighting the links between ecocide and displacement, the study offers insights for current postcolonial ecocritical research and enriches postcolonial readings of climate change, environmental humanities, and refugee narratives.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-21"
     },
     {
       "id": "doi:10.1038/s43247-026-04276-3",
@@ -6861,6 +6930,29 @@
       ],
       "source": "curated",
       "first_seen": "2026-11-13"
+    },
+    {
+      "id": "doi:10.5281/zenodo.25419747",
+      "title": "KoridorLab v1: An Open-Data Reproducibility Audit and CPU-Deployable Dual-Engine System for 12-Hour Wildfire Spread and Thermal Anomaly Triage in Türkiye (2016–2025)",
+      "authors": [
+        "Fehmi Atican"
+      ],
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2026-12-19",
+      "doi": "10.5281/zenodo.25419747",
+      "url": "https://doi.org/10.5281/zenodo.25419747",
+      "oa_url": "https://zenodo.org/records/25419748/files/koridorlab_v1_paper.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "preprint",
+      "abstract": "KoridorLab v1 is an open-data reproducibility audit and CPU-deployable dual-engine system for 12-hour wildfire spread forecasting and thermal anomaly triage in Türkiye (2016–2025). Built strictly from open archives (NASA S-NPP VIIRS 375 m, Copernicus ERA5-Land, Copernicus DEM GLO-30, ESA WorldCover 10 m, and Copernicus EFFIS), this release archives the full technical preprint, frozen model weights, industrial exclusion mask, 2025 blind-test audit logs, and live inference script. Key 2025 Blind-Test Highlights (Train: 2016–2022 | Val/Calib: 2023–2024 | Blind Test: 2025):- Data Audit (605,609 raw S-NPP detections): Isolates 583 persistent industrial heat sources (30.0%) and 22,080 recurring seasonal agricultural cells (36.5%); documents EFFIS GML (lat, lon) axis-order hazard, EFFIS median area drift (230 ha in 2016 to 12 ha in 2025), and 3.34x single-satellite VIIRS burned-area underestimation (IQR: 1.61x–8.82x).- Engine 1 (LightGBM First-Pass Triage, N=10,672 unseen 2025 events): 50+ ha escape ROC-AUC 0.9183 (PR-AUC 0.5335 vs. 0.3691 baseline, +44.5%); nocturnal survival ROC-AUC 0.9261 (PR-AUC 0.3540 vs. 0.2838).- Engine 2 (17-Channel Attention U-Net 12h Spread, N=2,164 blind 2025 patches): New-Pixel PR-AUC 0.0432 vs. 0.0129 isotropic baseline (3.35x gain) and 0.0118 wind-fuel advection (3.66x gain); nocturnal window gain 4.11x (0.0575 vs. 0.0140); overall ROC-AUC 0.9901, Brier 0.00037.- Zero-Cost CPU Operations: Single-file 8.09 MB ONNX model (max deviation 2.86e-6) running every 3 hours on GitHub Actions (~37 s) with VIIRS_NOAA20_NRT + Open-Meteo following NASA's retirement of S-NPP VIIRS NRT on 2 November 2026. Live Platform: https://koridorlab.comSource Code & Automated Feed: https://github.com/dhrrgzz/koridorlab-feedDisclaimer: Experimental scientific research layer only. Official directives from OGM, AFAD, and 112 remain sole emergency authorities.",
+      "categories": [
+        "smoke",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-21"
     },
     {
       "id": "doi:10.3390/systems14121640",
@@ -11686,7 +11778,7 @@
         "Pothula Nani Babu",
         "B. Sujatha"
       ],
-      "journal": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "journal": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "date": "2026-12-30",
       "doi": "10.58346/jowua.2026.i4.071",
       "url": "https://doi.org/10.58346/jowua.2026.i4.071",
@@ -11723,6 +11815,84 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-15"
+    },
+    {
+      "id": "doi:10.1038/s41598-026-84549-1",
+      "title": "Mapping mobility responses to disruptions: a symmetric index and comparative analysis",
+      "authors": [
+        "Danial Alizadeh",
+        "Somayeh Dodge"
+      ],
+      "journal": "Scientific Reports",
+      "date": "2026-12-19",
+      "doi": "10.1038/s41598-026-84549-1",
+      "url": "https://doi.org/10.1038/s41598-026-84549-1",
+      "oa_url": "https://www.nature.com/articles/s41598-026-84549-1_reference.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Human movement follows regular patterns under normal conditions but is substantially interrupted during disruptive events such as natural hazards and pandemics. Quantifying movement responses is essential for identifying affected areas and evaluating urban resilience. Several indices are commonly used to quantify changes in movement patterns during disruptions; however, they often lack symmetry, assigning different magnitudes to equivalent proportional increases and decreases. This paper evaluates the effects of index asymmetry and uses the Symmetric Movement Variation (SMV) Index as a symmetric alternative. A network-based approach is also adopted to map movement changes within and between regions. Using 166,365,562 recorded trips across Florida, we compare SMV with three commonly used indices to examine movement responses to Hurricane Ian (September 2022). Results show that asymmetric indices can favor increases over equivalent decreases. Therefore, substantial reductions in movement may be overlooked, obscuring important behavioral responses to disruptions. In contrast, SMV treats equivalent proportional increases and decreases equally, providing a symmetric measure of proportional movement changes. These findings highlight how index selection can influence the measurement and interpretation of mobility responses, with implications for disaster response planning and emergency resource allocation.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "doi:10.1007/s44378-026-00420-9",
+      "title": "Soil responses to temperature variability and their thermo hydraulic mechanical and ecological implications",
+      "authors": [
+        "Zamiul Ahmed",
+        "Shoma Hore",
+        "Raisa Tabassum",
+        "Monir Hossain",
+        "Rubayet Bin Mostafiz",
+        "Md Saiful Arif Khan",
+        "Ripon Hore"
+      ],
+      "journal": "Discover Soil",
+      "date": "2026-12-19",
+      "doi": "10.1007/s44378-026-00420-9",
+      "url": "https://doi.org/10.1007/s44378-026-00420-9",
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s44378-026-00420-9.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Soil temperature variability influences heat transfer, water movement, mechanical behaviour, and biological processes, with important implications for geotechnical engineering, subsurface energy systems, and climate-resilient infrastructure. This review critically examines the effects of temperature variations on the thermo-hydraulic, thermo-mechanical, and ecological properties of soils, emphasizing the interactions among soil characteristics, moisture conditions, thermal regimes, and environmental boundary conditions. The reviewed studies demonstrate that soil thermal behaviour is governed by interacting factors, including texture, mineral composition, bulk density, porosity, moisture content, and organic matter. Experimental observations of surface temperature indicate that sandy soils exhibited higher temperatures than peat, red soil, and clay under the specific conditions investigated; however, this ranking is dependent on surface conditions and cannot be generalized across soil types. Thermal conductivity generally increases with bulk density and moisture content under comparable conditions, whereas organic matter amendments can reduce conductivity, with values as low as 0.17 W m−1 K−1 reported for a particular material containing 30% organic matter. Temperature-induced mechanical responses vary considerably with soil mineralogy, stress history, drainage, and loading conditions, making it inappropriate to establish universal thresholds for reversible and irreversible deformation. Similarly, temperature effects on microbial activity, organic matter decomposition, infiltration, and hydraulic conductivity depend on soil moisture, substrate availability, temperature exposure, and the specific biological or hydraulic processes considered. The review further identifies important differences between short-term surface heating, seasonal temperature fluctuations, freeze–thaw cycles, and elevated-temperature conditions associated with subsurface energy applications. These findings have practical relevance for geothermal energy systems, energy geostructures, foundation engineering, soil thermal remediation, and the assessment of infrastructure performance under changing climatic conditions. Nevertheless, inconsistencies among experimental results, limited field-scale monitoring, and insufficient integration of thermal, hydraulic, mechanical, and ecological processes constrain the development of reliable predictive approaches. Future research should prioritize standardized experimental investigations, field-based monitoring, validation of coupled thermo-hydro-mechanical models, and carefully evaluated data-driven approaches to improve predictions of soil behaviour under variable thermal conditions. Not applicable.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "doi:10.64866/j.ijdscr.2026.10046",
+      "title": "Seasonal ammonia and benzene dispersion modelling for off-site emergency planning in the Eloor–Udyogamandal Industrial Cluster, Kerala, India",
+      "authors": [
+        "Sreelakshmi Santhosh",
+        "M. Amalraj",
+        "S. Sumith Satheendran",
+        "Shibu K. Mani",
+        "Anu Sasidharan Nair",
+        "D. Jayalakshmi"
+      ],
+      "journal": "International Journal of Disaster Studies and Climate Resilience",
+      "date": "2026-12-19",
+      "doi": "10.64866/j.ijdscr.2026.10046",
+      "url": "https://doi.org/10.64866/j.ijdscr.2026.10046",
+      "oa_url": "https://resiliencepress.org/index.php/disaster/article/download/79/78",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Rapid industrialisation has increased the number of offsite accidents caused by inadequate management of hazardous materials, which highlights the need for offsite emergency planning. This study quantifies the seasonal changes in the chemical hazard from accidental releases of ammonia and benzene from storage tanks in the Eloor–Udyogamandal industrial cluster, Ernakulam, Kerala, India. The two chemicals, ammonia (5,000 metric tonnes [MT]) and benzene (1,140 MT), which have the largest inventories and the most toxic release scenarios in the Ernakulam District Offsite Emergency Plan, were modelled in the study. A worst-case release through a 2-inch hole at the bottom of a full tank for 1 hour, releasing about 61.6 MT of ammonia and 57.2 MT of benzene, was considered as a scenario. The simulations use the CAMEO software suite (ALOHA and MARPLOT) with meteorological conditions and chemical property data for the pre-monsoon, monsoon, and post-monsoon seasons (wind speed: 1.3–1.7 m/s; stability classes F, D, and E, respectively). Threat zones are delineated by the 60-minute Acute Exposure Guideline Levels (AEGL-1, AEGL-2, and AEGL-3). In the pre-monsoon season, the ammonia AEGL-1 zone extended 8.8 km downwind, compared with 6.4 km in the monsoon season and 7.1 km in the post-monsoon season. Similarly, the length at which AEGL-3 occurs was 1.5 km, 0.91 km and 1.2 km. With regard to benzene, the AEGL-1 zone reached 1.4 km, 0.89 km and 1.1 km, and the AEGL-3 zone was 136 m, 73 m and 103 m, respectively. It was confirmed that the pre-monsoon period had the worst conditions. The pre-monsoon season produced the longest modelled threat distances, with the AEGL-1 distance being 38% longer for ammonia (8.8 km) and 58% longer for benzene (1.4 km) than in the monsoon season (6.4 km and 887 m, respectively). In the case of ammonia, the AEGL-1 zone covers six local self-government bodies (LSGs) in the pre-monsoon season, compared with four LSGs in the monsoon season. These season-specific distances and affected areas help government agencies plan evacuation, sheltering and response measures, and identify the areas that most need preparedness before the pre-monsoon season.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-21"
     },
     {
       "id": "doi:10.5281/zenodo.25025138",
@@ -13799,184 +13969,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-08"
-    },
-    {
-      "id": "doi:10.1007/s00024-026-04177-8",
-      "title": "Evaluation of the Immediate Impact of the 2025 Korean Wildfires on the Air Quality Over South Korea Based on Satellite and Reanalysis Data Analyses",
-      "authors": [
-        "Donghee Lee",
-        "Juhee Lee",
-        "S. J. Kim",
-        "Junsu Kim",
-        "Min Ju Yeo",
-        "Jeong-Ah Yu",
-        "Hyunkwang Lim",
-        "Hwan‐Jin Song"
-      ],
-      "journal": "Pure and Applied Geophysics",
-      "date": "2026-12-01",
-      "doi": "10.1007/s00024-026-04177-8",
-      "url": "https://doi.org/10.1007/s00024-026-04177-8",
-      "oa_url": "https://www.researchsquare.com/article/rs-8958347/latest.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Based on the combination of multiple satellite and reanalysis data, we conducted the evaluation of unprecedented large wildfires in South Korea during March 2025. This wildfire event was quite enormous for changing the climatology of Korean wildfire properties in recent 20 years. In spite of moderate performance, the Moderate Resolution Imaging Spectroradiometer (MODIS), the sensor of low-earth orbit satellite, did not perfectly capture the smoke plume from this event. When we utilized the Geostationary Environment Monitoring Spectrometer (GEMS), however, we clearly detected the plume generation having high aerosol density, revealing that the geostationary satellite sensor enables to play a role of the biomass burning monitoring better. Additionally, we could see the enhancement of carbon monoxide even around ~ 10 km altitude over the wildfire area using the measurement of limb-viewing satellite (Microwave Limb Sounder, MLS), implying the potential impact of burning event to the upper tropospheric chemistry. We also found that multiple reanalysis data can detect the region that smoke plume affects during this wildfire event of March 2025, but also confirmed the necessity to improve reanalysis data quality especially for the spatial resolution. This study can be a useful reference for showing how to use the existed satellite and reanalysis dataset when the urgent diagnosis of atmospheric change is needed related to the occurrence of wildfire events.",
-      "categories": [
-        "smoke",
-        "remote"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "doi:10.5281/zenodo.24715430",
-      "title": "LARGE-SCALE PHOTOVOLTAICS AND CLIMATE CHANGE FOR NORTHEAST NIGERIA'S SMART CITIES: A REVIEW",
-      "authors": [
-        "M. E. Ameh",
-        "J. F. Wansah"
-      ],
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2026-12-01",
-      "doi": "10.5281/zenodo.24715430",
-      "url": "https://doi.org/10.5281/zenodo.24715430",
-      "oa_url": "https://zenodo.org/records/24715431/files/Study_of_Large-Scale_Photovoltaics_and_Climate_Change_for_Smart_Cities_of_Northeast_Nigeria_A_.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "The increasing demand for reliable, affordable, and environmentally sustainable electricity, coupled with persistent power supply challenges and dependence on fossil fuel generation, has intensified the need for renewable energy solutions in Nigeria. Northeast Nigeria, comprising Adamawa, Bauchi, Borno, Gombe, Taraba, and Yobe States, possesses considerable solar energy resources that provide opportunities for large-scale PV deployment. Studies indicate that northern Nigeria receives solar radiation ranging from approximately 5.62 to 7.01 kWh/m²/day, compared with 3.54 to 5.43 kWh/m²/day in southern Nigeria, while the mean annual sunshine duration is approximately 3,525 h in the north and 2,075 h in the south. These favorable solar-resource conditions highlight Northeast Nigeria's potential for utility-scale solar electricity generation. This review examines the opportunities, environmental and socio-economic impacts, deployment challenges, and prospects of large-scale photovoltaics under changing climatic conditions in Northeast Nigeria. This study synthesizes the existing literature on solar energy resources, PV performance, climate–PV interactions, environmental sustainability, and smart-city energy integration. The influence of temperature, dust and soiling, cloud cover, rainfall, humidity, wind and extreme weather on PV performance and long-term energy yield. The review establishes that large-scale PV deployment could improve electricity supply, reduce dependence on fossil fuels and greenhouse-gas emissions, enhance energy security, stimulate employment, and support critical smart-city infrastructure. The integration of PV systems with battery energy storage systems, smart grids, intelligent buildings, water infrastructure, electric transportation, and digital technologies could further improve the reliability of electricity and urban resilience. However, high initial investment costs, foreign-exchange risks, dust accumulation, elevated operating temperatures, land-use conflicts, inadequate transmission infrastructure, limited technical capacity, and policy uncertainty remain significant barriers. The review recommends climate-informed PV performance modeling, GIS-based site suitability assessment, innovative financing mechanisms, transmission network expansion, battery energy storage, solar forecasting, effective soiling management practices, local technical capacity development, and stable regulatory frameworks. The study further recommends an integrated energy–water–transport–building–digital approach to large-scale PV deployment, supported by state-specific solar-resource assessments and climate-resilient planning. The review concludes that Northeast Nigeria's favorable solar radiation and sunshine conditions provide a strong foundation for large-scale PV development, but realizing its full potential requires coordinated investment, appropriate technologies, and climate-responsive smart-city policies to achieve sustainable urban development and long-term climate change mitigation.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "doi:10.70995/conf2026.30",
-      "title": "FROM TRANSPORT MODE CHOICE TO NETWORK RESILIENCE",
-      "authors": [
-        "Tea Vizinger",
-        "Tomaž Kramberger"
-      ],
-      "journal": "Security and Crisis Management - Theory and Practice (SeCMan)",
-      "date": "2026-12-01",
-      "doi": "10.70995/conf2026.30",
-      "url": "https://doi.org/10.70995/conf2026.30",
-      "oa_url": "https://doi.org/10.70995/conf2026.30",
-      "is_oa": true,
-      "citations": 0,
-      "type": "conference-paper",
-      "abstract": "Transportation networks are increasingly exposed to disruptions caused by climate change, infrastructure failures, and extreme events. This study demonstrates how a Multi-Objective optimization framework can be used to integrate transport mode choice analysis with transport network resilience assessment. The framework evaluates travel decisions based on cost, travel time, and CO₂ emissions while enabling the simulation of network disruptions and infrastructure investments. A case study on a European multimodal transport network illustrates how the approach can identify critical infrastructure and assess the impacts of new transport links on accessibility, sustainability, and network performance. Results show that disruptions increase costs, travel times, and emissions, whereas strategic rail investments enhance accessibility, support sustainable modal shifts, and improve network resilience. The framework provides a practical decision-support tool for transport planning, resilience assessment, and infrastructure evaluation.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "doi:10.21203/rs.3.rs-11915326/v1",
-      "title": "A Monte Carlo simulation framework for intermodal freight analytics in time-sensitive supply chains with evidence from Formula 1 logistics",
-      "authors": [
-        "Marialuisa Menanno",
-        "Letizia Tebaldi"
-      ],
-      "journal": "Research Square",
-      "date": "2026-12-01",
-      "doi": "10.21203/rs.3.rs-11915326/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11915326/v1",
-      "oa_url": "https://www.researchsquare.com/article/rs-11915326/latest.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "In this study a data-driven simulation framework is developed to evaluate sustainability and resilience of intermodal freight transport in a time-sensitive logistics context: the European Formula 1 Grand Prix. The research extends a previous deterministic assessment by introducing uncertainty through a Monte Carlo simulation that compares two scenarios: a road-only AS-IS and a road-rail intermodal TO-BE. From an analytics perspective, the proposed framework combines stochastic simulation and sensitivity analysis to assess the variability impact on three Key Performance Indicators (KPIs): costs, transport times and tonnes of CO 2 equivalent (\\(\\:{tCO}_{2}e\\)) emissions. Randomized input parameters include road traffic conditions, rail service variability, terminal dwell times, disruptions and cost fluctuations, allowing a probabilistic estimation of indicators. The main contribution is the integration of sustainability and resilience assessment within a simulation-based decision support framework adapted to the main phases of freight transportation, including first- and last-mile road transportation, rail transfer and terminal handling. The model provides a scenario-based decision support tool, enabling the comparison of resulting KPIs, variability ranges and risk exposure under uncertain operating conditions. The analysis focuses on event logistics, characterized by time constraints and high complexity, where reliability and environmental performance are critical. Results show that intermodal transport allows for an emissions reduction by 57%, while regarding costs an increase of 14% was recorded, including extended transit times due to synchronization and terminal constraints. A sensitivity analysis further highlights the influence of terminal arrival timing relative to scheduled rail departures and traffic variability on operational robustness. Overall, the study demonstrates how simulation-based analytics can support resilience and sustainability-oriented freight transport decisions in complex systems.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "doi:10.1016/j.ijdrr.2026.106598",
-      "title": "Morphogenesis of Wildfire Risk in the Wildland–Urban Interface: Urban Expansion, Spatial Configuration, and Post-Disaster Reconstruction in Viña Del Mar, Chile",
-      "authors": [
-        "Jorge León",
-        "Magdalena Vicuña",
-        "Laura Flores",
-        "Randy Román"
-      ],
-      "journal": "International Journal of Disaster Risk Reduction",
-      "date": "2026-12-01",
-      "doi": "10.1016/j.ijdrr.2026.106598",
-      "url": "https://doi.org/10.1016/j.ijdrr.2026.106598",
-      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2212420926006102/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "doi:10.3390/civileng7040087",
-      "title": "Enhancing Infrastructure Resilience to Climate-Induced and Geophysical Hazards Through Advanced Concrete Technologies",
-      "authors": [
-        "Delbaz Samadian",
-        "Nithin Krisshna Gunasekaran",
-        "Imrose B. Muhit",
-        "K.I. Syed Ahmed Kabeer",
-        "Sanjeev Kumar"
-      ],
-      "journal": "CivilEng",
-      "date": "2026-12-01",
-      "doi": "10.3390/civileng7040087",
-      "url": "https://doi.org/10.3390/civileng7040087",
-      "oa_url": "https://www.mdpi.com/2673-4109/7/4/87/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Infrastructure systems are increasingly exposed to a range of extreme hazards, including climate-induced events such as hurricanes, cyclones, floods, wildfires, extreme heat, and sea-level rise, as well as geophysical hazards such as earthquakes. Although earthquakes are not climate-induced, their inclusion is important within a broader multi-hazard resilience perspective because infrastructure may experience different hazard types throughout its service life. This study reviews recent advancements in concrete technologies aimed at enhancing structural performance, durability, and resilience under diverse climate-induced, environmental, and geophysical hazards. Emerging materials such as engineered cementitious composites (ECCs), ultra-high-performance concrete (UHPC), geopolymer concrete, and self-healing systems are examined in terms of their mechanical behaviour, damage tolerance, and long-term durability. In parallel, low-carbon concrete solutions, including supplementary cementitious materials and carbon reduction strategies, are discussed in the context of industrial decarbonisation and net-zero targets. The paper further highlights the role of policy frameworks, updated design codes, and climate financing mechanisms in facilitating the adoption of innovative and sustainable construction practices. Overall, the reviewed literature indicates that advancements in concrete technology, combined with supportive regulatory and economic measures, can improve infrastructure resilience through enhanced durability, crack control, and resistance to environmental degradation, thereby supporting long-term adaptation and recovery in the face of escalating climate challenges.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-05"
-    },
-    {
-      "id": "doi:10.5194/egusphere-2026-7420",
-      "title": "RADO-Cluj ACTRIS-RI National Facility: a multi-component aerosol and cloud observational platform for research and services in Central and Eastern Europe",
-      "authors": [
-        "Nicolae Ajtai",
-        "Alexandru Mereuță",
-        "Horatiu Ioan Stefanie",
-        "Andrei Radovici",
-        "Lucia Timea Deaconu",
-        "Camelia Botezan",
-        "Camelia Ginsca",
-        "Raluca Miron"
-      ],
-      "journal": "Preprint / source unavailable",
-      "date": "2026-11-30",
-      "doi": "10.5194/egusphere-2026-7420",
-      "url": "https://doi.org/10.5194/egusphere-2026-7420",
-      "oa_url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-7420/egusphere-2026-7420.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "This paper presents the ACTRIS-UBB facilities at the RADO-Cluj observatory in Cluj-Napoca, Romania and describes its aerosol and cloud remote sensing capabilities, its developing aerosol in situ component, and the scientific applications enabled by combining these observations. The facility brings together a long-term AERONET sun-photometer record, a multi-wavelength Raman depolarization lidar, a cloud radar, a microwave radiometer, a ceilometer, a Doppler lidar, and in situ aerosol measurements. The observations address the need for quality-assured, vertically resolved measurements in Central and Eastern Europe, where multi-component atmospheric observatories remain sparse. Selected case studies illustrate how the co-located instruments can be used to investigate aerosol and cloud processes in the region. A dust event demonstrates how lidar measurements resolve the vertical structure and optical characteristics of an elevated aerosol layer, while photometer observations provide complementary information on its column properties. Cloud radar, lidar and radiometer observations are used to examine melting layers, cold-air pools, fog, turbulent mixing and ice formation in liquid-topped clouds. Together, these examples show how combining active and passive measurements can link aerosol layers, cloud properties and boundary-layer dynamics, and support the evaluation of model fields. The results demonstrate the potential of RADO-Cluj as a platform for research on aerosol transport, cloud processes and urban boundary-layer dynamics. Continued operation, completion of ACTRIS-compliant processing and expansion of the in situ measurements will strengthen the observatory’s contribution to satellite validation and regional atmospheric research.",
-      "categories": [
-        "mobility",
-        "remote"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-02"
     },
     {
       "id": "doi:10.1016/j.trip.2026.101861",
