@@ -1,19 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T20:20:39Z",
+    "generated_at": "2026-12-21T21:18:16Z",
     "mode": "openalex_sync",
     "source": "OpenAlex",
     "query_count": 12,
     "failed_queries": 0,
-    "new_ids": [
-      "doi:10.1038/s41598-026-84549-1",
-      "doi:10.1039/d6va00347h",
-      "doi:10.5281/zenodo.25431187",
-      "doi:10.1007/s44378-026-00420-9",
-      "doi:10.5281/zenodo.25419747",
-      "doi:10.5281/zenodo.25440962",
-      "doi:10.64866/j.ijdscr.2026.10046"
-    ]
+    "new_ids": []
   },
   "papers": [
     {
