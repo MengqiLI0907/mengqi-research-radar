@@ -5,7 +5,7 @@
     <description>New papers on wildfire smoke, mobility, environmental justice and GeoAI, curated from OpenAlex.</description>
     <link>https://openalex.org/</link>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:18:16 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:04:21 GMT</lastBuildDate>
     <item>
       <title>Time- and matrix-dependent redox–physicochemical responses of antibiotics in bulk-particle-depleted ambient PM 2. 5 extracts</title>
       <link>https://doi.org/10.1039/d6em00746e</link>
@@ -46,6 +46,13 @@
       <link>https://doi.org/10.32604/cmc.2026.088973</link>
       <guid>doi:10.32604/cmc.2026.088973</guid>
       <description>Computers, Materials &amp; Continua — Fire threatens human life, property, and ecosystems, and recent years have seen frequent fire incidents worldwide. Video surveillance combined with deep learning has become a common strategy for fire and smoke detection. However, existing detectors often lose accuracy and robustness when targets are small, amorphous, or blurred against complex outdoor backgrounds. Here, it proposes lightweight backbone with attention mechanisms-context aware feature fusion (LBAM-CAFF), a robust outdoor fire and smoke detection network that integrates FasterNet, channel-prior convolutional attention, and contex</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Lived Experiences of the Department of Tourism Frontline Employees in Risk Management</title>
+      <link>https://doi.org/10.69569/jip.2026.418x</link>
+      <guid>doi:10.69569/jip.2026.418x</guid>
+      <description>Journal of Interdisciplinary Perspectives — Risk perception is a critical yet often underexplored dimension of public administration, particularly among frontline government employees who regularly operate in uncertain and complex environments. This study explored the lived experiences of Department of Tourism Region XII (DOT XII) frontline employees in practicing risk management. The study employed a qualitative transcendental phenomenology and used phenomenological data analysis anchored on Moustakas (1994). The findings revealed five lived experience themes: community-rooted and socially-oriented public service; accountability-driven</description>
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -126,10 +133,66 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Urban Trees: Surviving and Thriving in a Complex, Human-Made Environment</title>
+      <link>https://doi.org/10.1007/978-3-032-43351-0_2</link>
+      <guid>doi:10.1007/978-3-032-43351-0_2</guid>
+      <description>Springer eBooks — Urban trees grow in environments that differ fundamentally from natural forests, where human activities shape nearly every aspect of their development, functioning, and survival. This chapter examines how trees function within these highly modified environments and how they continue to provide essential ecosystem services despite multiple environmental constraints. Beginning with the question of what constitutes an urban tree, the chapter explores the biological foundations of tree performance, including radial growth, wood formation, vascular architecture, hydraulic transport, water relations</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Association between hazards and the health and well-being of adults aged 45 years and older: evidence from the longitudinal ageing study in India</title>
+      <link>https://doi.org/10.1186/s12889-026-30971-z</link>
+      <guid>doi:10.1186/s12889-026-30971-z</guid>
+      <description>BMC Public Health — Background Natural or human-made hazards, pose significant threats to the health of the population. Methods This study aimed to examine the association between natural and human-made hazards and the health-outcomes of the adults aged 45 years and older. Samples of 2,487 individuals exposed by any type of hazard were extracted from the Longitudinal Ageing Study in India, Wave-1. Descriptive statistics, bivariate analyses, chi-square test, and binary logistic regression were performed for the analyses. Results The findings revealed that drought (42%) was the most prevalent hazard faced by Indian</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>MOSQUES AS SOCIAL INFRASTRUCTURE FOR CLIMATE RESILIENCE: DEVELOPING THE MASJID-RESILIENT FRAMEWORK FOR ISLAMIC COMMUNITY EMPOWERMENT</title>
+      <link>https://doi.org/10.32332/akademika.v31i2.14898</link>
+      <guid>doi:10.32332/akademika.v31i2.14898</guid>
+      <description>AKADEMIKA: Jurnal Pemikiran Islam — Climate-related hazards increasingly intersect with the social and spatial inequalities of cities, exposing urban Muslim communities to overlapping risks involving housing, health, livelihoods, mobility, water, and access to public services. Mosques are potentially important local institutions because they combine everyday proximity, religious legitimacy, recurring social interaction, volunteer networks, and philanthropic resources. Yet research on urban mosques, Islamic environmentalism, faith-based disaster governance, social infrastructure, and community resilience remains conceptually frag</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Preconception care utilization and geographic disparities in conflict-affected Tigray, Ethiopia: a community-based cross-sectional study</title>
+      <link>https://doi.org/10.1186/s13031-026-00882-2</link>
+      <guid>doi:10.1186/s13031-026-00882-2</guid>
+      <description>Conflict and Health — Preconception care (PCC) can reduce preventable maternal and child health risks, but little is known about its delivery in contexts where health systems have been disrupted and populations displaced. We assessed PCC utilization, awareness, geographic distribution, and correlates among host-community and displaced women in accessible areas of Tigray, Ethiopia, following the 2020–2022 armed conflict. A community-based cross-sectional survey was conducted from 9 April to 7 June 2025 in six accessible zones (Western Zone excluded for security reasons). Women who were pregnant or had a child younge</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>One country, multiple portraits: Representativeness in GPS-based mobility data is source-specific and spatially dependent</title>
+      <link>https://doi.org/10.1093/pnasnexus/pgag449</link>
+      <guid>doi:10.1093/pnasnexus/pgag449</guid>
+      <description>PNAS Nexus — Anonymised GPS-based mobile phone data are increasingly used to estimate population distribution and human mobility, supporting applications across disaster response, public health, urban planning and migration research. Yet whether these data fairly represent the populations they describe, particularly outside high-income countries, remains poorly understood. We quantify coverage bias for 2,469 municipalities in Mexico by comparing population estimates from Facebook and a multi-app aggregator (Veraset) against the 2020 Mexican Population Census. We find that the magnitude and spatial distribu</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Flood risk to school buildings and accessibility: spatial methodology and distributional implications for Kenya</title>
+      <link>https://doi.org/10.21203/rs.3.rs-11971079/v1</link>
+      <guid>doi:10.21203/rs.3.rs-11971079/v1</guid>
+      <description>Research Square — Flooding increasingly disrupts children’s education by damaging school infrastructure and limiting physical access to schools, yet these risks are rarely assessed together at scale. This study develops a high-resolution, reproducible spatial analysis for quantifying flood risk to education systems, by integrating direct damage to school buildings with flood-induced disruption to children’s travel to/from school. Applied to Kenya, the framework reveals substantial and spatially uneven flood risk to schools and school-age children, even though only 1% of Kenya’s schools are exposed to flooding. </description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>A multidimensional regional equity assessment of distributional impacts in the electricity system: the case of Switzerland</title>
+      <link>https://doi.org/10.1088/2753-3751/aecb79</link>
+      <guid>doi:10.1088/2753-3751/aecb79</guid>
+      <description>Environmental Research: Energy — Transitions toward decentralized, renewable electricity generation will shift costs and benefits across space, requiring regional equity assessment to anticipate and mitigate socially sensitive trade-offs. We first review 111 publications to synthesize the state of the art in regional equity assessment and create a framework to guide researchers in their research design. We then demonstrate this framework using the case of the Swiss electricity system in 2035. We use an electricity sector model with municipality-level resolution to quantify eight scenarios with various renewable energy targets</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Urban Sustainability through Smart Technologies: A Review of Global Practices and Research Progress</title>
       <link>https://doi.org/10.17051/jsies/03.01.05</link>
       <guid>doi:10.17051/jsies/03.01.05</guid>
       <description>Journal of Smart Infrastructure and Environmental Sustainability — The issue of urban sustainability is becoming a global agenda as cities are confronted with increased challenges of climate change, high rates of urbanisation, environmental degradation and scarcity of resources. Smart technologies (Internet of Things (IoT), artificial intelligence (AI), big data analytics, digital twins and intelligent infrastructure) are increasingly being placed as practical game changers to create resilient, low-carbon and human-centric city systems. The emerging literature, however, seems to be disjointed and does not suggest the comprehensive perception of the world deve</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Natural, Climate-Related, and Hydrogeological Hazards in Road and Railway Tunnels: A Review of Infrastructure Safety, Resilience, and Sustainable Adaptation Strategies</title>
+      <link>https://doi.org/10.3390/su182413072</link>
+      <guid>doi:10.3390/su182413072</guid>
+      <description>Sustainability — Transport tunnels are exposed to a range of natural and climate-related phenomena and require novel approaches to assess and modify them to maintain safe functionality. Extensive rainfall, water ingress, earth movement, and ground movement demonstrate the inadequacy of current deterministic methods for evaluating tunnels over extended timeframes. This paper presents a critical review of 62 publications selected through a structured bibliographic search covering the period 2016–2026. The review distinguishes direct evidence concerning road and railway tunnels from transferable findings obtained</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -151,13 +214,6 @@
       <link>https://doi.org/10.1038/s43247-026-04276-3</link>
       <guid>doi:10.1038/s43247-026-04276-3</guid>
       <description>Communications Earth &amp; Environment — Climate change increases extreme rainfall, threatening highway freight, but national-scale impact assessments remain limited. Using 261 million minute-level global positioning system records from trucks in China, we develop a rainfall–transport–economy–environment framework, reporting monetary estimates in renminbi (RMB). During a single extreme rainfall event (26–29 August 2023), 79.97% of intercity freight connections experienced reduced flows. Within rainfall-exposed grids, trajectory-segment length increased by 13.4% and travel speed declined by 27.2%. The estimated road-freight gross outp</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>KoridorLab v1: An Open-Data Reproducibility Audit and CPU-Deployable Dual-Engine System for 12-Hour Wildfire Spread and Thermal Anomaly Triage in Türkiye (2016–2025)</title>
-      <link>https://doi.org/10.5281/zenodo.25419747</link>
-      <guid>doi:10.5281/zenodo.25419747</guid>
-      <description>Zenodo (CERN European Organization for Nuclear Research) — KoridorLab v1 is an open-data reproducibility audit and CPU-deployable dual-engine system for 12-hour wildfire spread forecasting and thermal anomaly triage in Türkiye (2016–2025). Built strictly from open archives (NASA S-NPP VIIRS 375 m, Copernicus ERA5-Land, Copernicus DEM GLO-30, ESA WorldCover 10 m, and Copernicus EFFIS), this release archives the full technical preprint, frozen model weights, industrial exclusion mask, 2025 blind-test audit logs, and live inference script. Key 2025 Blind-Test Highlights (Train: 2016–2022 | Val/Calib: 2023–2024 | Blind Test: 2025):- Data Audit (605,609 ra</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -249,6 +305,13 @@
       <link>https://doi.org/10.14288/1.0459100</link>
       <guid>doi:10.14288/1.0459100</guid>
       <description>Open Collections — Fire detectors trained on red, green, and blue (RGB) imagery alone can degrade sharply in smoke and low-light conditions, where reliable detection matters most. Although infrared (IR) imaging provides complementary information, the relative effectiveness of different fusion strategies across fire detection scenarios remains insufficiently understood. This thesis introduces FireBench, a dataset combining newly collected fire data with two public datasets. Using FireBench, this study conducts a systematic benchmark of single-modality detectors and multi-modality detection models across early, in</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Repeated Warnings, Divergent Responses: Protective Behavior, Trust, and Risk Perception in a Tornado Emergency Response</title>
+      <link>https://openalex.org/W7253927817</link>
+      <guid>https://openalex.org/W7253927817</guid>
+      <description>arXiv — Emergency warning systems often deliver repeated warnings during natural hazard events, raising the concern that people habituate and respond less over time. However, protective behavior and subjective responses may change differently across repeated warnings. To investigate these changes, we conducted a VR-based tornado-warning study with 24 participants, each receiving 66 warning trials across three counterbalanced modality blocks. We analyzed 1,337 non-tornado trials using human movement data and questionnaires. Our results show that participants entered shelter earlier and spent more time </description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -432,69 +495,6 @@
       <guid>doi:10.5194/egusphere-2026-7992</guid>
       <description>Preprint / source unavailable — Flash floods remain among the most impactful natural hazards affecting human life, critical infrastructure, and regional economies. Flash flood impact forecasting systems have been developed to predict not only hazard magnitude but also anticipated consequences. Evaluating these systems remains a major challenge because of the lack of standardized ground-truth data. Although online news and social media offer rich evidence of disaster consequences, systematically extracting impact information from such unstructured text remains difficult. To address this challenge, this study presents FloodEch</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Data-Driven Hybrid Evacuation Analysis of University Buildings Incorporating Emergency States and Personal Characteristics</title>
-      <link>https://doi.org/10.3390/buildings16245031</link>
-      <guid>doi:10.3390/buildings16245031</guid>
-      <description>Buildings — This study investigated the evacuation efficiency of university buildings incorporating emergency states and personal characteristics. Surveys and experiments were conducted under regular passage and emergency evacuation conditions. Machine learning was employed to analyze evacuation exit selections and predict evacuation times, and a prediction program based on the machine learning analysis was proposed. Survey results indicate that 47.63% of students prefer the most convenient exit (Exit II); 63.14% of students demonstrate knowledge of evacuation procedures, and 63.44% have experience with e</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Air Quality Prediction for Location without Air-Quality Measuring Equipment: Using Physics-Informed Machine Learning with Geospatial Data amongst other Datasets</title>
-      <link>https://doi.org/10.18745/uhra.herts.ac.uk.00027682</link>
-      <guid>doi:10.18745/uhra.herts.ac.uk.00027682</guid>
-      <description>University of Hertfordshire Research Archive (University of Hertfordshire) — Accurate air quality monitoring is essential for public health management, yet high operational costs create a systemic "measurement blind spot," leaving many of UK postcodes without high-resolution data. This thesis addresses this spatial gap by developing a "theory-guided" air quality prediction framework designed for locations entirely devoid of monitoring equipment. Adopting an objectivist quantitative paradigm, the study leverages multi-modal datasets—including meteorological, road traffic, and geospatial information—to train a Physics-Informed Neural Network (PiNN). Unlike conventional "</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>IoT and Deep Learning Integrated Framework for Real-Time Environmental Monitoring and Decision Support</title>
-      <link>https://doi.org/10.71143/c5vbdy67</link>
-      <guid>doi:10.71143/c5vbdy67</guid>
-      <description>International Journal of Research and Review in Applied Science Humanities and Technology — Environmental monitoring is moving from periodic, station-based measurement toward heterogeneous networks that combine low-cost Internet of Things (IoT) sensors, reference instruments, satellite observations, mobile platforms, and computational models. Deep learning can extract temporal, spatial, and multimodal structure from these streams, while IoT connectivity can shorten the interval between observation and response. Yet an integrated monitoring system is only as credible as its weakest link: sensor calibration, data provenance, model validity under distribution shift, communication reliab</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Occupational Health Risks Under Climate Change</title>
-      <link>https://doi.org/10.47495/okufbed.1788121</link>
-      <guid>doi:10.47495/okufbed.1788121</guid>
-      <description>Osmaniye Korkut Ata Üniversitesi Fen Bilimleri Enstitüsü Dergisi — This study aims to comprehensively examine the direct and indirect effects of climate change on worker health through an interdisciplinary lens. Conducted as a narrative review, the study synthesizes scientific literature published between 1990 and 2024 in both Turkish and English. The findings reveal that climate change poses multifaceted occupational health risks. Outdoor workers are increasingly vulnerable to heat stress, dehydration, kidney disorders, and cardiovascular strain. Air pollution, particularly exposure to particulate matter, ozone, and polycyclic aromatic hydrocarbons (PAHs), e</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Welfare and behavioural effects of the energy transition in homes:Impact assessment using individual linked data</title>
-      <link>https://openalex.org/W7252769464</link>
-      <guid>https://openalex.org/W7252769464</guid>
-      <description>TU/e Research Portal — Many countries stimulate energy-efficient home renovations to accelerate the energy transition, reduce emissions, and save energy. In the EU, 35 million homes are to be renovated by 2030. While energy and CO2 savings were initially the primary goals of these policies, social impacts like poverty and health improvements have recently gained political importance. However, little is known about the size of these welfare effects, how they vary across population groups, or how they are influenced by residents’ behaviour. Addressing these gaps is crucial for selecting energy-efficiency technologies </description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Elemental Tracers of Residential PFAS Contamination Following the 2025 Los Angeles Wildfires</title>
-      <link>https://doi.org/10.1021/acs.est.6c10397</link>
-      <guid>doi:10.1021/acs.est.6c10397</guid>
-      <description>Environmental Science &amp; Technology — Per- and polyfluoroalkyl substances (PFAS) are widespread in urban environments, but effects of wildland-urban interface (WUI) fires on their distribution and mobility are poorly understood. Following the 2025 Los Angeles, USA wildfires, we detected up to 46 out of 57 targeted PFAS in residential areas. Some locations exceeded residential soil screening levels for a few legacy PFAS, but guidelines are not available for most analytes. PFAS enrichment in ash relative to soil from the same households was greater in the burned zones compared to unburned regions, suggesting accelerated precursor tr</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Camera coverage and cellular backhaul feasibility for large-scale pedestrian mass-gathering infrastructure: an edge-inference bandwidth model</title>
-      <link>https://doi.org/10.65955/febe-12-2026-01484</link>
-      <guid>doi:10.65955/febe-12-2026-01484</guid>
-      <description>Frontiers in Engineering and Built Environment — Purpose – Research on mass-gathering safety concentrates on the analytics tier (crowd counting, density estimation, anomaly detection) while assuming the supporting camera infrastructure is already deployed and operational. The infrastructure layer remains largely unexamined, particularly regarding the camera density required for a pedestrian street network and the reliability of public backhaul networks during peak operational hours. Methodology – Using surveyed geodata from a 69.2 km seasonal pedestrian precinct network, this study evaluated segment geometries, established a four-tier width </description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Giving Birth Up a Tree: When Extreme Weather Events Lead to Extreme Measures</title>
-      <link>https://doi.org/10.21203/rs.3.rs-11890811/v1</link>
-      <guid>doi:10.21203/rs.3.rs-11890811/v1</guid>
-      <description>Research Square — Extreme weather events such as cyclones and floods, increasingly intensified by climate change, can force pregnant women to give birth in highly unusual and precarious locations. In Mozambique, recurrent displacement linked to environmental disasters and armed conflict has affected families and communities, particularly in areas with limited access to essential services. In such circumstances, survival often depends on difficult decisions about whether, when and where to evacuate, whether voluntarily through family or community decisions or following directives from state or humanitarian autho</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>How lived experiences within the food environment shapes fruit and vegetable access and choices in Nueva Ecija, the Philippines</title>
-      <link>https://doi.org/10.1016/j.healthplace.2026.103768</link>
-      <guid>doi:10.1016/j.healthplace.2026.103768</guid>
-      <description>Health &amp; Place — Fruit and vegetable (FV) consumption is low in the Philippines, despite their importance for a healthy diet and prevention of chronic diseases. Food environments, the contexts in which people acquire and consume foods, influence consumption practices, and are experienced differently based on individuals' economic and social circumstances. We used geographic information systems (GIS) to track daily movements and record data on FV availability and consumption, conducted in-depth interviews, and used photovoice to engage people in self-directed photo documentation and discussion of their food env</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
