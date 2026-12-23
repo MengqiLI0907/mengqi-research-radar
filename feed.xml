@@ -5,7 +5,7 @@
     <description>New papers on wildfire smoke, mobility, environmental justice and GeoAI, curated from OpenAlex.</description>
     <link>https://openalex.org/</link>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 18:04:21 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:04:18 GMT</lastBuildDate>
     <item>
       <title>Time- and matrix-dependent redox–physicochemical responses of antibiotics in bulk-particle-depleted ambient PM 2. 5 extracts</title>
       <link>https://doi.org/10.1039/d6em00746e</link>
@@ -140,6 +140,27 @@
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>A GeoAI Framework Integrating Wireless Antenna Sensing and Artificial Intelligence for Urban Environmental Modeling in 6G Smart Cities</title>
+      <link>https://doi.org/10.14445/23488379/ijeee-v13i12p107</link>
+      <guid>doi:10.14445/23488379/ijeee-v13i12p107</guid>
+      <description>International Journal of Electrical and Electronics Engineering — Future 6G smart cities will need sophisticated, scalable, and economical systems for ongoing environmental monitoring and urban management. Dense arrays of specialised environmental sensors, which provide limited spatial coverage and are costly to install, are the foundation of conventional monitoring systems. Monitoring the urban environment is now crucial to building resilient and sustainable smart cities. In this study, we combine wireless antenna sensing, geospatial artificial intelligence, and deep learning methods for spatial environmental forecasting to present a GeoAI-driven antenna-ce</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Drought risk to pastoral livelihoods in West Africa: a multidimensional assessment integrating expert-based analytic hierarchy process and spatial analysis</title>
+      <link>https://doi.org/10.1038/s41598-026-85289-y</link>
+      <guid>doi:10.1038/s41598-026-85289-y</guid>
+      <description>Scientific Reports — Drought poses recurring challenges to pastoral livelihoods in West Africa, requiring a comprehensive understanding of its risk factors. This study employs a multidimensional approach, integrating hazard, exposure, and vulnerability components to assess drought risk using the Analytic Hierarchy Process (AHP), a multicriteria decision-making technique and cluster analyses. By combining satellite and georeferenced data, statistical analysis, and expert opinions, the research identifies key variables and assigns weights to 8 factors influencing drought vulnerability. The study examines access to w</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Matching uncertainty representations to decisions in automated seismology</title>
+      <link>https://openalex.org/W7254015583</link>
+      <guid>https://openalex.org/W7254015583</guid>
+      <description>arXiv — A weak arrival can complete a travel-time pattern across a seismic network. Discarding it at the station removes that possibility. We use conditional rectified flow to sample measurement curves from waveforms and trace which features survive automated quality control. For 300 manual picks, retaining a second peak added 30--42 matches per run. After association, an ordering of candidate earthquakes sufficed for review at a fixed budget. Ranking by summed timing precision reduced unmatched California candidates by 92.15% as catalogue recall fell from 81.95% to 80.45%. Summed picker confidence re</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Association between hazards and the health and well-being of adults aged 45 years and older: evidence from the longitudinal ageing study in India</title>
       <link>https://doi.org/10.1186/s12889-026-30971-z</link>
       <guid>doi:10.1186/s12889-026-30971-z</guid>
@@ -175,10 +196,24 @@
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Experiences of heat exposure among pregnant women with mobility disabilities in the Gambia: a qualitative study</title>
+      <link>https://doi.org/10.31223/x5z54b</link>
+      <guid>doi:10.31223/x5z54b</guid>
+      <description>EarthArXiv (California Digital Library) — Climate change is making the world hotter. The burden and experience of extreme heat is not shared equally as certain populations face greater exposure and vulnerability. Groups that have been identified as at increased risk include pregnant women, people living in low-and middle-income countries, and people with disabilities. However, there has been little research investigating the experience at the nexus of these identities. This study aimed to explore and characterize challenges faced by women with disabilities in the Gambia regarding heat exposure during pregnancy. This included their per</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>A multidimensional regional equity assessment of distributional impacts in the electricity system: the case of Switzerland</title>
       <link>https://doi.org/10.1088/2753-3751/aecb79</link>
       <guid>doi:10.1088/2753-3751/aecb79</guid>
       <description>Environmental Research: Energy — Transitions toward decentralized, renewable electricity generation will shift costs and benefits across space, requiring regional equity assessment to anticipate and mitigate socially sensitive trade-offs. We first review 111 publications to synthesize the state of the art in regional equity assessment and create a framework to guide researchers in their research design. We then demonstrate this framework using the case of the Swiss electricity system in 2035. We use an electricity sector model with municipality-level resolution to quantify eight scenarios with various renewable energy targets</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ambient air pollution and temperature and the risk of perinatal depression and anxiety: a systematic review and meta-analysis</title>
+      <link>https://doi.org/10.1088/2515-7620/aed1c2</link>
+      <guid>doi:10.1088/2515-7620/aed1c2</guid>
+      <description>Environmental Research Communications — Purpose: To synthesise maternal exposure to ambient air pollution and air temperature during pregnancy through one year postpartum, and the risks of perinatal depression and anxiety. Methods: We conducted a systematic review and meta-analysis of studies published up to November 21, 2026, identified through PubMed, Embase, PsycINFO, Web of Science, CINAHL, and Scopus. Risk of bias was assessed, and evidence syntheses, including random-effects meta-analyses, were performed for standardised exposure increments of 10 μg/m3 increments for PM2.5, PM10, SO2, NO2, and O3, and 1 mg/m3 for CO. The effec</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -193,6 +228,20 @@
       <link>https://doi.org/10.3390/su182413072</link>
       <guid>doi:10.3390/su182413072</guid>
       <description>Sustainability — Transport tunnels are exposed to a range of natural and climate-related phenomena and require novel approaches to assess and modify them to maintain safe functionality. Extensive rainfall, water ingress, earth movement, and ground movement demonstrate the inadequacy of current deterministic methods for evaluating tunnels over extended timeframes. This paper presents a critical review of 62 publications selected through a structured bibliographic search covering the period 2016–2026. The review distinguishes direct evidence concerning road and railway tunnels from transferable findings obtained</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Carbon naturally darkens as it browns</title>
+      <link>https://doi.org/10.48550/arxiv.2612.35289</link>
+      <guid>doi:10.48550/arxiv.2612.35289</guid>
+      <description>arXiv — Light-absorbing carbon materials (LAC) are major components of fires, soils, atmospheric haze, lakes, and oceans. Their light absorption can heat the atmosphere, melt snow, and be exploited in remote sensing to map the carbon burden of atmospheres, oceans, and even interstellar dust. This light absorption is commonly observed to be broadband at visible/near-infrared wavelengths, with a wavelength dependence, $w$, that results in brown or black colours. Empirical correlations have consistently shown that browner LAC (with higher $w$) are less light absorbing than black LAC (with low $w$). Here,</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Structured implementation of psychosocial support in disaster management: a case study of a faith-based organisation in India</title>
+      <link>https://doi.org/10.1080/17477891.2026.2777197</link>
+      <guid>doi:10.1080/17477891.2026.2777197</guid>
+      <description>Environmental Hazards — Decades later, the 2004 Indian Ocean tsunami remains a critical case for understanding large-scale, complex disaster management. A major challenge in an emergency setting is coordinating actors across various sectors, particularly organising mental health and psychosocial support. Existing research focuses on specific interventions rather than integrated support systems and lacks practical examples of implementing overarching guidelines in local contexts. This study bridges this gap by presenting an in-depth case analysis of a faith-based organisation (FBO) that provided a multi-sectoral disas</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -311,6 +360,13 @@
       <title>Repeated Warnings, Divergent Responses: Protective Behavior, Trust, and Risk Perception in a Tornado Emergency Response</title>
       <link>https://openalex.org/W7253927817</link>
       <guid>https://openalex.org/W7253927817</guid>
+      <description>arXiv — Emergency warning systems often deliver repeated warnings during natural hazard events, raising the concern that people habituate and respond less over time. However, protective behavior and subjective responses may change differently across repeated warnings. To investigate these changes, we conducted a VR-based tornado-warning study with 24 participants, each receiving 66 warning trials across three counterbalanced modality blocks. We analyzed 1,337 non-tornado trials using human movement data and questionnaires. Our results show that participants entered shelter earlier and spent more time </description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Repeated Warnings, Divergent Responses: Protective Behavior, Trust, and Risk Perception in a Tornado Emergency Response</title>
+      <link>https://doi.org/10.48550/arxiv.2612.31538</link>
+      <guid>doi:10.48550/arxiv.2612.31538</guid>
       <description>arXiv — Emergency warning systems often deliver repeated warnings during natural hazard events, raising the concern that people habituate and respond less over time. However, protective behavior and subjective responses may change differently across repeated warnings. To investigate these changes, we conducted a VR-based tornado-warning study with 24 participants, each receiving 66 warning trials across three counterbalanced modality blocks. We analyzed 1,337 non-tornado trials using human movement data and questionnaires. Our results show that participants entered shelter earlier and spent more time </description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -438,62 +494,6 @@
       <link>https://doi.org/10.1117/12.3134343</link>
       <guid>doi:10.1117/12.3134343</guid>
       <description>Small Satellites Systems and Services Symposium (4S) — Rapid identification of hazardous events is essential for next-generation Earth Observation (EO) missions supporting disaster response. However, current monitoring pipelines remain largely ground-centric, introducing latency due to downlink limitations, multi-source data fusion constraints, and the computational cost of exhaustive scene analysis. This work proposes a hierarchical multiagent architecture for onboard EO processing under strict resource and bandwidth constraints. The system enables the exploitation of complementary multimodal observations by coordinating specialized AI agents wit</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Transforming Climate Risk Assessment and Disaster Management in Bangladesh through Artificial Intelligence, Geospatial Technologies, and Environmental Sustainability</title>
-      <link>https://doi.org/10.51244/ijrsi.2026.1311000310</link>
-      <guid>doi:10.51244/ijrsi.2026.1311000310</guid>
-      <description>International journal of research and scientific innovation — The study has explored the potential of using Artificial Intelligence (AI), Geographic Information Systems (GIS), and Remote Sensing to revolutionize the process of climate-risk assessment and disaster management in Bangladesh, while also advancing environmental sustainability. The study is an interdisciplinary, qualitative dominant research design and focuses on applications, success and institutional issues related to new geospatial technologies. It aimed to assess the feasibility of using AI-based predictive modelling and geographical analysis from satellites for enhancing environmental mon</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Beyond accuracy: trustworthiness and assurance for multimodal foundation models in Earth observation</title>
-      <link>https://doi.org/10.3389/frsen.2026.1986933</link>
-      <guid>doi:10.3389/frsen.2026.1986933</guid>
-      <description>Frontiers in Remote Sensing — Earth observation (EO) is shifting from task-specific models toward foundation models that integrate spectral channels, distinct sensing modalities, temporal and multiresolution observations, geospatial context, and language. Despite strong performance on selected benchmarks, the reliability of these models under geographic, temporal, sensor, resolution, corruption, and missing-modality shifts remains insufficiently understood. Generative and vision-language capabilities introduce additional risks, including hallucinated objects and changes, unsupported physical interpretations, incorrectly gr</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>GeoAI for Ten-Minute Three-Directional Bridge Displacement Forecasting with a VMD-Anchored TCN–BiLSTM–MHA Model</title>
-      <link>https://doi.org/10.3390/ijgi15120572</link>
-      <guid>doi:10.3390/ijgi15120572</guid>
-      <description>ISPRS International Journal of Geo-Information — Long-term deformation of long-span bridges is non-stationary, multi-scale, and anisotropic, which makes short-term, 10 min resolution three-directional displacement forecasting difficult. This study evaluates a target-history-dominated, VMD-anchored hybrid framework that couples adaptive variational mode decomposition (VMD) with a temporal convolutional network (TCN), a bidirectional long short-term memory (BiLSTM) network, and multi-head attention (MHA) for 10–50 min ahead prediction of longitudinal (X), lateral (Y), and vertical (Z) displacement at a single mid-span section of the Forth Road</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>A comparative assessment of machine and deep learning applications in river modeling</title>
-      <link>https://doi.org/10.3389/frwa.2026.1761746</link>
-      <guid>doi:10.3389/frwa.2026.1761746</guid>
-      <description>Frontiers in Water — River-system modeling is essential for understanding hydrological processes, managing water resources, and mitigating risks associated with floods, sediment transport, and water-quality degradation. Traditional physically based and statistical models may face limitations in representing the complex, nonlinear, and dynamic behavior of river systems, particularly under changing climatic and anthropogenic conditions. Machine learning (ML) and deep learning (DL) have therefore emerged as increasingly important data-driven approaches for modeling and predicting river processes. This review provides</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Deep learning-based wildfire susceptibility assessment enhanced by swarm-based metaheuristic optimization</title>
-      <link>https://doi.org/10.3389/fenvs.2026.1995337</link>
-      <guid>doi:10.3389/fenvs.2026.1995337</guid>
-      <description>Frontiers in Environmental Science — Wildfires have emerged as a rising environmental and socio-economic threat to several parts of the world, particularly the Kurdistan Region of Iraq. This study compares two metaheuristic approaches (Cuckoo Search Algorithm (CSA) and Elephant Herding Optimization (EHO)) for tuning a Convolutional Neural Network (CNN) for wildfire susceptibility assessment. Models were developed and tested in the Duhok district, a wildfire-prone area in the Kurdistan Region of Iraq. They were based upon the application of a full suite of geospatial indicators, including land properties, meteorological, and topog</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Compound drivers and spatial connectivity led to the devastating debris flood in the village of La Bérarde, June 2024, French Alps</title>
-      <link>https://doi.org/10.5194/nhess-26-6539-2026</link>
-      <guid>doi:10.5194/nhess-26-6539-2026</guid>
-      <description>Natural hazards and earth system sciences — On the evening of 21 June 2024, a debris flood inundated the village of La Bérarde, located at the heart of the Écrins mountain range in the French Alps. More than 200 000 m 3 of materials were deposited in place of the village. People were evacuated on time but many buildings were destroyed and buried. The event was understood to be driven by a 10-year return period rain combined with a 20-year snowmelt and the drainage of a supra-glacial lake, with potentially more internal water storage in the Bonne Pierre glacier. While we do not have direct observation of the supraglacial lake drainage, w</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Disability-inclusive disaster preparedness in Philippine barangays: a mixed-methods study of strengths, gaps, and implications for STEAM-based community learning</title>
-      <link>https://doi.org/10.3389/feduc.2026.1996902</link>
-      <guid>doi:10.3389/feduc.2026.1996902</guid>
-      <description>Frontiers in Education — Disability-inclusive disaster preparedness requires accessible facilities, responsive assistance, accessible communication, meaningful participation, and coordinated community action. However, local disaster-preparedness initiatives may provide general preparedness mechanisms without consistently addressing the specific accessibility, communication, and assistance requirements of persons with disabilities. This study assessed disability-inclusive disaster preparedness initiatives in Barangay Poblacion, Ubay, Bohol; Barangay Poblacion Ward III, Minglanilla, Cebu; and Barangay San Isidro, Palomp</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>FloodEcho: LLM Extraction of Multi-Dimensional Flood Impacts from Media Reports</title>
-      <link>https://doi.org/10.5194/egusphere-2026-7992</link>
-      <guid>doi:10.5194/egusphere-2026-7992</guid>
-      <description>Preprint / source unavailable — Flash floods remain among the most impactful natural hazards affecting human life, critical infrastructure, and regional economies. Flash flood impact forecasting systems have been developed to predict not only hazard magnitude but also anticipated consequences. Evaluating these systems remains a major challenge because of the lack of standardized ground-truth data. Although online news and social media offer rich evidence of disaster consequences, systematically extracting impact information from such unstructured text remains difficult. To address this challenge, this study presents FloodEch</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>

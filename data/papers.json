@@ -1,20 +1,19 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T18:04:21Z",
+    "generated_at": "2026-12-23T18:04:18Z",
     "mode": "openalex_sync",
     "source": "OpenAlex",
     "query_count": 12,
-    "failed_queries": 0,
+    "failed_queries": 1,
     "new_ids": [
-      "doi:10.1186/s12889-026-30971-z",
-      "doi:10.32332/akademika.v31i2.14898",
-      "doi:10.3390/su182413072",
-      "doi:10.1007/978-3-032-43351-0_2",
-      "doi:10.1186/s13031-026-00882-2",
-      "doi:10.69569/jip.2026.418x",
-      "doi:10.1093/pnasnexus/pgag449",
-      "doi:10.21203/rs.3.rs-11971079/v1",
-      "https://openalex.org/W7253927817"
+      "doi:10.48550/arxiv.2612.35289",
+      "doi:10.1088/2515-7620/aed1c2",
+      "doi:10.14445/23488379/ijeee-v13i12p107",
+      "doi:10.31223/x5z54b",
+      "https://openalex.org/W7254015583",
+      "doi:10.1038/s41598-026-85289-y",
+      "doi:10.1080/17477891.2026.2777197",
+      "doi:10.48550/arxiv.2612.31538"
     ]
   },
   "papers": [
@@ -4243,6 +4242,34 @@
       "first_seen": "2026-12-20"
     },
     {
+      "id": "doi:10.14445/23488379/ijeee-v13i12p107",
+      "title": "A GeoAI Framework Integrating Wireless Antenna Sensing and Artificial Intelligence for Urban Environmental Modeling in 6G Smart Cities",
+      "authors": [
+        "Priyadarshini K Desai",
+        "Keerti Kulkarni",
+        "Vyasaraj T",
+        "Bindu S",
+        "Sameera P",
+        "- -"
+      ],
+      "journal": "International Journal of Electrical and Electronics Engineering",
+      "date": "2026-12-22",
+      "doi": "10.14445/23488379/ijeee-v13i12p107",
+      "url": "https://doi.org/10.14445/23488379/ijeee-v13i12p107",
+      "oa_url": "https://www.internationaljournalssrg.org/IJEEE/2026/Volume13-Issue12/IJEEE-V13I12P107.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Future 6G smart cities will need sophisticated, scalable, and economical systems for ongoing environmental monitoring and urban management. Dense arrays of specialised environmental sensors, which provide limited spatial coverage and are costly to install, are the foundation of conventional monitoring systems. Monitoring the urban environment is now crucial to building resilient and sustainable smart cities. In this study, we combine wireless antenna sensing, geospatial artificial intelligence, and deep learning methods for spatial environmental forecasting to present a GeoAI-driven antenna-centric framework for urban environmental modelling. To create datasets for wireless propagation and environmental research, a synthetic smart city with 25 buildings, three 28 GHz massive MIMO base stations, and 100 IoT sensing nodes was built using MATLAB. In addition to environmental factors including temperature, humidity, and traffic density, wireless sensing data such as Received Signal Strength Indicator (RSSI), route loss, and Channel State Information (CSI) were used to train the Artificial Neural Network (ANN). The suggested framework produced an overall prediction accuracy of 82.00%, an RMSE of 9.234, an MAE of 7.455, an MSE of 85.272, and a R² value of 0.6889. The simulated wireless network showed an average RSSI of −5.17 dBm, an average route loss of 55.17 dB, an average CSI norm of 32.04, and a 100% coverage probability throughout the research area. According to the results, antenna-enhanced GeoAI technology can efficiently transform wireless sensing data into trustworthy insights for urban environmental health, allowing for real-time monitoring and promoting the development of sustainable smart cities.",
+      "categories": [
+        "mobility",
+        "geoai",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-23"
+    },
+    {
       "id": "doi:10.1186/s12889-026-30971-z",
       "title": "Association between hazards and the health and well-being of adults aged 45 years and older: evidence from the longitudinal ageing study in India",
       "authors": [
@@ -4377,6 +4404,34 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-22"
+    },
+    {
+      "id": "doi:10.31223/x5z54b",
+      "title": "Experiences of heat exposure among pregnant women with mobility disabilities in the Gambia: a qualitative study",
+      "authors": [
+        "Dorothy Joyce Watters",
+        "Tida Samateh",
+        "Jainaba Badjie",
+        "Jane Wilbur",
+        "Chérie Part",
+        "Ana Bonell"
+      ],
+      "journal": "EarthArXiv (California Digital Library)",
+      "date": "2026-12-21",
+      "doi": "10.31223/x5z54b",
+      "url": "https://doi.org/10.31223/x5z54b",
+      "oa_url": "https://eartharxiv.org/repository/object/16889/download/29113/",
+      "is_oa": true,
+      "citations": 0,
+      "type": "preprint",
+      "abstract": "Climate change is making the world hotter. The burden and experience of extreme heat is not shared equally as certain populations face greater exposure and vulnerability. Groups that have been identified as at increased risk include pregnant women, people living in low-and middle-income countries, and people with disabilities. However, there has been little research investigating the experience at the nexus of these identities. This study aimed to explore and characterize challenges faced by women with disabilities in the Gambia regarding heat exposure during pregnancy. This included their perspectives on heat, the social and cultural contexts shaping their experiences, and the perceived relationship between heat, wellbeing, and sleep. Narrative interviews were conducted with women with disabilities across Brikama and Basse, Gambia, identified through local disability organizations. Disability status was assessed using the Washington Group Short Set questions. Interviews were held in participants' preferred settings, conducted in local languages with live translations to English. Participants were invited to recount a specific moment of extreme heat during pregnancy, with follow-up questions covering cooling strategies and the effects of heat on mood, social interactions, and sleep. Thirteen women were interviewed between January and February 2026-seven in Brikama and six in Basse. All identified a mobility disability, with most women reporting multiple disabilities. Identified themes across narratives include pregnancy often exacerbated heat exposure which affected physical and mental health; available cooling methods were limited due to physical and economic inaccessibility; and social networks were essential for cooling, but assistance was conditional due to local beliefs regarding the safety of bathing and drinking cold water while pregnant. Using an intersectional framework, we explored how multidimensional barriers limit access and agency during heat exposure. Intersecting identities and associated social systems compounded these barriers to create the unique experience of heat exposure for this group. There is a need for community engagement about the safety of cooling methods during pregnancy. Future policies and interventions must address the intersectional barriers experienced by women with disabilities in accessing cooling methods that are accommodated to their needs. As the focus on heat as a health hazard increases, future research must consider the needs of diverse populations in order to create feasible and equitable mitigation strategies.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-23"
     },
     {
       "id": "doi:10.5281/zenodo.25440962",
@@ -6763,6 +6818,31 @@
       "first_seen": "2026-11-16"
     },
     {
+      "id": "doi:10.1021/acsestair.5c00277",
+      "title": "Evaluation of Smoke Exposure Risk from January 2025 Los Angeles Wildfires Using Crowdsourced Data",
+      "authors": [
+        "Yi Ji",
+        "Christopher Devlin",
+        "Cesunica E. Ivey"
+      ],
+      "journal": "ACS ES&T Air",
+      "date": "2026-01-30",
+      "doi": "10.1021/acsestair.5c00277",
+      "url": "https://doi.org/10.1021/acsestair.5c00277",
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12910550/",
+      "is_oa": true,
+      "citations": null,
+      "type": "article",
+      "abstract": "Analyzes indoor and outdoor PM2.5 from PurpleAir sensors during the January 2025 Los Angeles fires, examining exposure differences across communities.",
+      "categories": [
+        "smoke",
+        "justice",
+        "remote"
+      ],
+      "source": "curated",
+      "first_seen": "2026-11-13"
+    },
+    {
       "id": "doi:10.21203/rs.3.rs-11436369/v1",
       "title": "An OMOP-Compatible Exposure Infrastructure for GeoAI-Enabled Environmental Health Research: The OHDSI GIS Toolchain",
       "authors": [
@@ -6841,31 +6921,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-16"
-    },
-    {
-      "id": "doi:10.1021/acsestair.5c00277",
-      "title": "Evaluation of Smoke Exposure Risk from January 2025 Los Angeles Wildfires Using Crowdsourced Data",
-      "authors": [
-        "Yi Ji",
-        "Christopher Devlin",
-        "Cesunica E. Ivey"
-      ],
-      "journal": "ACS ES&T Air",
-      "date": "2026-01-30",
-      "doi": "10.1021/acsestair.5c00277",
-      "url": "https://doi.org/10.1021/acsestair.5c00277",
-      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12910550/",
-      "is_oa": true,
-      "citations": null,
-      "type": "article",
-      "abstract": "Analyzes indoor and outdoor PM2.5 from PurpleAir sensors during the January 2025 Los Angeles fires, examining exposure differences across communities.",
-      "categories": [
-        "smoke",
-        "justice",
-        "remote"
-      ],
-      "source": "curated",
-      "first_seen": "2026-11-13"
     },
     {
       "id": "doi:10.1007/s43762-026-00306-0",
@@ -7124,6 +7179,35 @@
       "first_seen": "2026-12-11"
     },
     {
+      "id": "doi:10.1088/2515-7620/aed1c2",
+      "title": "Ambient air pollution and temperature and the risk of perinatal depression and anxiety: a systematic review and meta-analysis",
+      "authors": [
+        "Sylvester Dodzi Nyadanu",
+        "Biruk Beletew Abate",
+        "Getinet Ayano",
+        "Lucas Hertzog",
+        "Habitu Birhan Eshetu",
+        "Toby Adio",
+        "Abay Woday Tadesse",
+        "Gizachew Assefa Tessema"
+      ],
+      "journal": "Environmental Research Communications",
+      "date": "2026-12-21",
+      "doi": "10.1088/2515-7620/aed1c2",
+      "url": "https://doi.org/10.1088/2515-7620/aed1c2",
+      "oa_url": "https://iopscience.iop.org/article/10.1088/2515-7620/aed1c2/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "review",
+      "abstract": "Purpose: To synthesise maternal exposure to ambient air pollution and air temperature during pregnancy through one year postpartum, and the risks of perinatal depression and anxiety. Methods: We conducted a systematic review and meta-analysis of studies published up to November 21, 2026, identified through PubMed, Embase, PsycINFO, Web of Science, CINAHL, and Scopus. Risk of bias was assessed, and evidence syntheses, including random-effects meta-analyses, were performed for standardised exposure increments of 10 μg/m3 increments for PM2.5, PM10, SO2, NO2, and O3, and 1 mg/m3 for CO. The effects of ambient temperature were synthesised narratively. Results: Twenty-two studies (17 on air pollution and 5 on air temperature), mostly from the United States and China, comprising 3,110,816 participants, were included and were judged to have low to moderate risk of bias. Air pollution exposure, particularly across the entire pregnancy, was associated with higher odds of perinatal depression and anxiety. Specifically, the pooled estimates across the entire pregnancy period indicated increased odds of pregnancy depression for PM2.5 (OR 1.31, 95% CI 1.15–1.48), PM10 (OR 1.27, 95% CI 1.09–1.48), and NO2 (OR 1.10, 95% CI 1.05–1.14). Postpartum depression was associated with O3 (OR 1.04, 95% CI 1.02–1.06), and anxiety with PM2.5 (OR 1.11, 95% CI 1.02–1.20). Extreme temperatures were also associated with increased risks, but limited studies and heterogeneity precluded meta-analysis. Plausible evidence of combined effects and sociodemographic disparities were observed. Conclusion: Despite limited studies from geographically narrow settings, findings suggest environmental exposures such as air pollution and extreme temperatures may contribute to perinatal mental health risk, highlighting the need for further research and targeted interventions. Protocol registration: PROSPERO (CRD42023487555).",
+      "categories": [
+        "smoke",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-23"
+    },
+    {
       "id": "doi:10.3390/systems14121640",
       "title": "The Dual Health Benefits of Environmental Information Disclosure: Theoretical Mechanisms and Empirical Evidence",
       "authors": [
@@ -7175,28 +7259,6 @@
       "first_seen": "2026-12-17"
     },
     {
-      "id": "https://openalex.org/W7250304921",
-      "title": "Outdoor Air and Health: An Integrated Assessment of Air Pollution, Population Health and Environmental Risk Perception within the PNC ATLANTE Project. The Palermo Case Study",
-      "authors": [
-        "Ilaria Stanisci"
-      ],
-      "journal": "IRIS UniPA (University of Palermo)",
-      "date": "2026-12-14",
-      "doi": null,
-      "url": "https://openalex.org/W7250304921",
-      "oa_url": null,
-      "is_oa": false,
-      "citations": 0,
-      "type": "dissertation",
-      "abstract": "Background The PhD thesis aimed to investigate the relationship between outdoor air pollution and populationhealth in the urban context of Palermo, within the PNC ATLANTE project. The study sought to movebeyond the assessment of pollutant concentrations alone by considering how environmental exposureinteracts with health outcomes, territorial vulnerability, and environmental risk perception. Theoverall purpose was to provide an integrated understanding of the environment–health relationshipand generate locally relevant evidence for environmental health research and prevention. Methods The study adopted an integrated observational design combining four complementary levels ofanalysis. Modelled concentrations of PM10, PM2.5, NO2, and O3 were analysed in relation to causespecificmortality in Palermo during 2010–2019 using Poisson regression, two-way fixed-effectsmodels, and Quantile g-Computation. Health Impact Assessment was used to estimate attributablemortality and explore hypothetical pollution-reduction scenarios. Spatial analyses integratedenvironmental and socioeconomic indicators to characterize territorial vulnerability. Aggregatedperinatal data were used to describe maternal and child health patterns. Finally, individual-level datafrom 487 residents were analysed to investigate environmental risk perception, residential exposure,perception profiles, comorbidity, and exploratory causal-inference relationships. Findings The analyses identified spatial and temporal heterogeneity in air pollution exposure and territorialvulnerability across Palermo. Mortality analyses showed pollutant- and outcome-specificassociations, while results from longitudinal fixed-effects and mixture models highlighted theimportance of accounting for temporal structure and simultaneous exposure to multiple pollutants. Health Impact Assessment indicated a substantial potentially avoidable mortality burden under lowerpollutioncounterfactual scenarios. Perinatal analyses provided a complementary description ofpopulation health. At the individual level, environmental perception only partially corresponded tomodelled residential exposure, indicating heterogeneity in how environmental risks were perceived. Exploratory causal-inference and comorbidity analyses provided additional information onindividual-level health and perceptual dimensions. OriginalityThe originality of the thesis lies in integrating environmental, epidemiological, spatial,socioeconomic, clinical, and perceptual information within a common analytical framework. Ratherthan considering air pollution exclusively in terms of pollutant concentrations or individual healthoutcomes, the study combines complementary population-, territorial-, and individual-levelperspectives in a single urban case study. Research limitations/implicationsThe ecological components are subject to the limitations of aggregated data and residual confounding,while perinatal data were available only in aggregate form. The perception survey used nonprobabilitysampling, limiting population representativeness, and the cross-sectional individual-levelanalyses do not support definitive causal conclusions. These limitations support further research usinglongitudinal individual-level data and refined exposure and health information. Practical implicationsThe integrated framework may support environmental health surveillance by identifying spatialpatterns of exposure, vulnerability, and potential health burden and by providing locally relevantevidence for public health and urban planning. Social implicationsCombining objective environmental indicators with territorial vulnerability and residents’ perceptionscan improve understanding of environmental inequalities and support more responsive riskcommunication, prevention, and environmental health",
-      "categories": [
-        "smoke",
-        "justice"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-12"
-    },
-    {
       "id": "doi:10.22541/essoar.15013956/v1",
       "title": "Smoke Plume Days by Racial and Ethnic Group and Monitored PM2.5 on Plume Days in the United States During the 2026 Wildfire Season",
       "authors": [
@@ -7219,28 +7281,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-16"
-    },
-    {
-      "id": "https://openalex.org/W7252522491",
-      "title": "Understanding Post-Transplant Outcomes Through Clinical, Environmental, and Health System Perspectives",
-      "authors": [
-        "Anne Fu"
-      ],
-      "journal": "TSpace (University of Toronto)",
-      "date": "2026-12-14",
-      "doi": null,
-      "url": "https://openalex.org/W7252522491",
-      "oa_url": "https://utoronto.scholaris.ca/bitstreams/a5e55a97-1ae8-4713-9ded-ba5954a185f5/download",
-      "is_oa": true,
-      "citations": 0,
-      "type": "dissertation",
-      "abstract": "Solid organ transplantation has greatly evolved over the past decades with surgical and therapeutic breakthroughs in allograft preservation and immunosuppression. Despite the improvements in patient longevity and quality of life, organ transplant is not a cure, with all recipients eventually developing rejection. Solid organ transplantation is a highly complex, multifaceted procedure with post-transplant outcomes depending on the interplay of many variables. Our objective was to investigate the various factors that can influence outcomes, including donor-recipient characteristics, peri-operative and post-transplant variables, environmental exposures such as pollution and respiratory infections, and health resource utilization to examine outcomes at both patient and healthcare system levels. We compared patient demographics between different transplant groups and evaluated the relationships between possible predictors and post-transplant outcomes. Our results demonstrated oscillometry as a useful technique after lung transplant, distinguishing different phenotypes and earlier identification of chronic lung allograft dysfunction at initial decline in lung function. We also found exposure to higher levels of ambient air pollution was associated with increased rate of respiratory infections and odds of baseline lung allograft dysfunction. Lastly, organ transplant recipients with infections, such as nontuberculous mycobacteria, have greater health resource utilization and mortality. Overall, our findings demonstrate how integrating multiple facets of post-transplant care can provide a more comprehensive understanding of outcomes after organ transplantation. We identified oscillometry as a promising tool for the monitoring and earlier detection of chronic lung allograft dysfunction, highlighted ambient air pollution as a potentially modifiable risk factor associated with declines in lung function, and underscored the ongoing need for improved prevention, therapeutic, and management strategies for respiratory infections in solid organ transplant recipients. Collectively, this work contributes to a more holistic understanding of the factors influencing transplant outcomes and provides evidence that may inform future research, patient management, and strategies to optimize long-term care after transplantation.",
-      "categories": [
-        "smoke",
-        "justice"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-19"
     },
     {
       "id": "doi:10.1038/s41598-026-83843-2",
@@ -7767,28 +7807,48 @@
       "first_seen": "2026-11-16"
     },
     {
-      "id": "doi:10.3389/frai.2026.1942761",
-      "title": "Sustainable Federated Continual Learning for environmental monitoring: a systematic review",
+      "id": "https://openalex.org/W7250304921",
+      "title": "Outdoor Air and Health: An Integrated Assessment of Air Pollution, Population Health and Environmental Risk Perception within the PNC ATLANTE Project. The Palermo Case Study",
       "authors": [
-        "G. Suruthi",
-        "Rabindra Kumar Singh"
+        "Ilaria Stanisci"
       ],
-      "journal": "Frontiers in Artificial Intelligence",
-      "date": "2026-11-02",
-      "doi": "10.3389/frai.2026.1942761",
-      "url": "https://doi.org/10.3389/frai.2026.1942761",
-      "oa_url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1942761/pdf",
-      "is_oa": true,
+      "journal": "IRIS UniPA (University of Palermo)",
+      "date": "2026-12-14",
+      "doi": null,
+      "url": "https://openalex.org/W7250304921",
+      "oa_url": null,
+      "is_oa": false,
       "citations": 0,
-      "type": "review",
-      "abstract": "Introduction: The use of distributed sensing infrastructures is increasingly becoming a key approach to environmental monitoring that is required to be mobile, flexible and adaptable to non-stationary conditions, preserve data privacy and consume as few resources as possible. The decentralized training paradigm provided by Federated Learning together with the ability of adapting sequentially over time without forgetting from Continual Learning has resulted in a concept of Federated Continual Learning (FCL) which offers a promising approach for privacy preserving environmental sensing systems that are capable of learning over time without forgetting. This systematic review provides an in-depth synthesis of the latest research, progress, environmental applications, sustainability, trustworthiness and future directions of Federated Continual Learning (FCL) for environmental monitoring. Methods: A total of 90 peer-reviewed publications were identified by conducting a systematic literature search using pre-defined inclusion/exclusion criteria, quality assessment, bibliometric analysis and qualitative evidence synthesis with the framework of PRISMA 2020. Results: The synthesized evidence suggests that Federated Learning has come of age in terms of optimization, communication complexity, robustness, and personalization, but Federated Continual Learning is still in its infancy with few applications in the real world. Typically, sustainability, trustworthiness, privacy, fairness, personalization and explainability are explored separately and not in parallel. Although most applications have been single-shot Federated Learning systems, without genuine continual adaptation, isolated examples include some applications from air quality to water quality, agriculture to disaster monitoring and remote sensing. Seven cross-cutting research gaps are identified: disjointed integration of research directions, few deployments in the real world, absence of standardized evaluation, unsolved multi-objective optimization, poor scaling in the long term, weak sustainability-trustworthiness coupling, and poor cross-domain generalization. Discussion: It is not just about the evolution of single algorithmic breakthroughs anymore, but actual realization of Federated Continual Learning systems that can effectively assist in continual adaptation while ensuring communication efficiency, sustainability, trustworthiness, scalability and long-term deployment under real environmental conditions.",
+      "type": "dissertation",
+      "abstract": "Background The PhD thesis aimed to investigate the relationship between outdoor air pollution and populationhealth in the urban context of Palermo, within the PNC ATLANTE project. The study sought to movebeyond the assessment of pollutant concentrations alone by considering how environmental exposureinteracts with health outcomes, territorial vulnerability, and environmental risk perception. Theoverall purpose was to provide an integrated understanding of the environment–health relationshipand generate locally relevant evidence for environmental health research and prevention. Methods The study adopted an integrated observational design combining four complementary levels ofanalysis. Modelled concentrations of PM10, PM2.5, NO2, and O3 were analysed in relation to causespecificmortality in Palermo during 2010–2019 using Poisson regression, two-way fixed-effectsmodels, and Quantile g-Computation. Health Impact Assessment was used to estimate attributablemortality and explore hypothetical pollution-reduction scenarios. Spatial analyses integratedenvironmental and socioeconomic indicators to characterize territorial vulnerability. Aggregatedperinatal data were used to describe maternal and child health patterns. Finally, individual-level datafrom 487 residents were analysed to investigate environmental risk perception, residential exposure,perception profiles, comorbidity, and exploratory causal-inference relationships. Findings The analyses identified spatial and temporal heterogeneity in air pollution exposure and territorialvulnerability across Palermo. Mortality analyses showed pollutant- and outcome-specificassociations, while results from longitudinal fixed-effects and mixture models highlighted theimportance of accounting for temporal structure and simultaneous exposure to multiple pollutants. Health Impact Assessment indicated a substantial potentially avoidable mortality burden under lowerpollutioncounterfactual scenarios. Perinatal analyses provided a complementary description ofpopulation health. At the individual level, environmental perception only partially corresponded tomodelled residential exposure, indicating heterogeneity in how environmental risks were perceived. Exploratory causal-inference and comorbidity analyses provided additional information onindividual-level health and perceptual dimensions. OriginalityThe originality of the thesis lies in integrating environmental, epidemiological, spatial,socioeconomic, clinical, and perceptual information within a common analytical framework. Ratherthan considering air pollution exclusively in terms of pollutant concentrations or individual healthoutcomes, the study combines complementary population-, territorial-, and individual-levelperspectives in a single urban case study. Research limitations/implicationsThe ecological components are subject to the limitations of aggregated data and residual confounding,while perinatal data were available only in aggregate form. The perception survey used nonprobabilitysampling, limiting population representativeness, and the cross-sectional individual-levelanalyses do not support definitive causal conclusions. These limitations support further research usinglongitudinal individual-level data and refined exposure and health information. Practical implicationsThe integrated framework may support environmental health surveillance by identifying spatialpatterns of exposure, vulnerability, and potential health burden and by providing locally relevantevidence for public health and urban planning. Social implicationsCombining objective environmental indicators with territorial vulnerability and residents’ perceptionscan improve understanding of environmental inequalities and support more responsive riskcommunication, prevention, and environmental health",
       "categories": [
         "smoke",
-        "resilience",
-        "remote"
+        "justice"
       ],
       "source": "openalex",
-      "first_seen": "2026-11-16"
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "https://openalex.org/W7252522491",
+      "title": "Understanding Post-Transplant Outcomes Through Clinical, Environmental, and Health System Perspectives",
+      "authors": [
+        "Anne Fu"
+      ],
+      "journal": "TSpace (University of Toronto)",
+      "date": "2026-12-14",
+      "doi": null,
+      "url": "https://openalex.org/W7252522491",
+      "oa_url": "https://utoronto.scholaris.ca/bitstreams/a5e55a97-1ae8-4713-9ded-ba5954a185f5/download",
+      "is_oa": true,
+      "citations": 0,
+      "type": "dissertation",
+      "abstract": "Solid organ transplantation has greatly evolved over the past decades with surgical and therapeutic breakthroughs in allograft preservation and immunosuppression. Despite the improvements in patient longevity and quality of life, organ transplant is not a cure, with all recipients eventually developing rejection. Solid organ transplantation is a highly complex, multifaceted procedure with post-transplant outcomes depending on the interplay of many variables. Our objective was to investigate the various factors that can influence outcomes, including donor-recipient characteristics, peri-operative and post-transplant variables, environmental exposures such as pollution and respiratory infections, and health resource utilization to examine outcomes at both patient and healthcare system levels. We compared patient demographics between different transplant groups and evaluated the relationships between possible predictors and post-transplant outcomes. Our results demonstrated oscillometry as a useful technique after lung transplant, distinguishing different phenotypes and earlier identification of chronic lung allograft dysfunction at initial decline in lung function. We also found exposure to higher levels of ambient air pollution was associated with increased rate of respiratory infections and odds of baseline lung allograft dysfunction. Lastly, organ transplant recipients with infections, such as nontuberculous mycobacteria, have greater health resource utilization and mortality. Overall, our findings demonstrate how integrating multiple facets of post-transplant care can provide a more comprehensive understanding of outcomes after organ transplantation. We identified oscillometry as a promising tool for the monitoring and earlier detection of chronic lung allograft dysfunction, highlighted ambient air pollution as a potentially modifiable risk factor associated with declines in lung function, and underscored the ongoing need for improved prevention, therapeutic, and management strategies for respiratory infections in solid organ transplant recipients. Collectively, this work contributes to a more holistic understanding of the factors influencing transplant outcomes and provides evidence that may inform future research, patient management, and strategies to optimize long-term care after transplantation.",
+      "categories": [
+        "smoke",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-19"
     },
     {
       "id": "doi:10.22379/anc.2180",
@@ -8696,6 +8756,30 @@
       "first_seen": "2026-11-27"
     },
     {
+      "id": "doi:10.3389/frai.2026.1942761",
+      "title": "Sustainable Federated Continual Learning for environmental monitoring: a systematic review",
+      "authors": [
+        "G. Suruthi",
+        "Rabindra Kumar Singh"
+      ],
+      "journal": "Frontiers in Artificial Intelligence",
+      "date": "2026-11-02",
+      "doi": "10.3389/frai.2026.1942761",
+      "url": "https://doi.org/10.3389/frai.2026.1942761",
+      "oa_url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1942761/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "review",
+      "abstract": "Introduction: The use of distributed sensing infrastructures is increasingly becoming a key approach to environmental monitoring that is required to be mobile, flexible and adaptable to non-stationary conditions, preserve data privacy and consume as few resources as possible. The decentralized training paradigm provided by Federated Learning together with the ability of adapting sequentially over time without forgetting from Continual Learning has resulted in a concept of Federated Continual Learning (FCL) which offers a promising approach for privacy preserving environmental sensing systems that are capable of learning over time without forgetting. This systematic review provides an in-depth synthesis of the latest research, progress, environmental applications, sustainability, trustworthiness and future directions of Federated Continual Learning (FCL) for environmental monitoring. Methods: A total of 90 peer-reviewed publications were identified by conducting a systematic literature search using pre-defined inclusion/exclusion criteria, quality assessment, bibliometric analysis and qualitative evidence synthesis with the framework of PRISMA 2020. Results: The synthesized evidence suggests that Federated Learning has come of age in terms of optimization, communication complexity, robustness, and personalization, but Federated Continual Learning is still in its infancy with few applications in the real world. Typically, sustainability, trustworthiness, privacy, fairness, personalization and explainability are explored separately and not in parallel. Although most applications have been single-shot Federated Learning systems, without genuine continual adaptation, isolated examples include some applications from air quality to water quality, agriculture to disaster monitoring and remote sensing. Seven cross-cutting research gaps are identified: disjointed integration of research directions, few deployments in the real world, absence of standardized evaluation, unsolved multi-objective optimization, poor scaling in the long term, weak sustainability-trustworthiness coupling, and poor cross-domain generalization. Discussion: It is not just about the evolution of single algorithmic breakthroughs anymore, but actual realization of Federated Continual Learning systems that can effectively assist in continual adaptation while ensuring communication efficiency, sustainability, trustworthiness, scalability and long-term deployment under real environmental conditions.",
+      "categories": [
+        "smoke",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-11-16"
+    },
+    {
       "id": "doi:10.1029/2025gh001734",
       "title": "Wildfire Drivers, Impacts, and Predictive Modeling: Opportunities in Sensing and Machine Learning",
       "authors": [
@@ -9026,6 +9110,32 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-15"
+    },
+    {
+      "id": "doi:10.1038/s41598-026-85289-y",
+      "title": "Drought risk to pastoral livelihoods in West Africa: a multidimensional assessment integrating expert-based analytic hierarchy process and spatial analysis",
+      "authors": [
+        "Eva Iglesias",
+        "Enrique Estefania-Salazar",
+        "Margarita Brugarolas",
+        "Zein Kallas"
+      ],
+      "journal": "Scientific Reports",
+      "date": "2026-12-22",
+      "doi": "10.1038/s41598-026-85289-y",
+      "url": "https://doi.org/10.1038/s41598-026-85289-y",
+      "oa_url": "https://www.nature.com/articles/s41598-026-85289-y_reference.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Drought poses recurring challenges to pastoral livelihoods in West Africa, requiring a comprehensive understanding of its risk factors. This study employs a multidimensional approach, integrating hazard, exposure, and vulnerability components to assess drought risk using the Analytic Hierarchy Process (AHP), a multicriteria decision-making technique and cluster analyses. By combining satellite and georeferenced data, statistical analysis, and expert opinions, the research identifies key variables and assigns weights to 8 factors influencing drought vulnerability. The study examines access to water and feed resources, access to markets and veterinary services, as well as environmental, and socio-economic factors. AHP facilitates the systematic comparison of these criteria which combined with cluster analyses enable vulnerability analyses, drought risk mapping and hotspots identification. By incorporating expert knowledge, this approach complements data-driven risk assessments and offers relevant insights for policymakers. The findings can help prioritize targeted interventions to strengthen resilience and adaptive capacity in pastoral communities facing increasing drought risks under climate change.",
+      "categories": [
+        "justice",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-23"
     },
     {
       "id": "doi:10.51244/ijrsi.2026.1311000310",
@@ -11962,6 +12072,30 @@
       "first_seen": "2026-12-10"
     },
     {
+      "id": "https://openalex.org/W7254015583",
+      "title": "Matching uncertainty representations to decisions in automated seismology",
+      "authors": [
+        "Ziye Yu",
+        "Xin Liu",
+        "Yuqi Cai"
+      ],
+      "journal": "arXiv",
+      "date": "2026-12-22",
+      "doi": null,
+      "url": "https://openalex.org/W7254015583",
+      "oa_url": "https://arxiv.org/pdf/2612.36171",
+      "is_oa": true,
+      "citations": 0,
+      "type": "preprint",
+      "abstract": "A weak arrival can complete a travel-time pattern across a seismic network. Discarding it at the station removes that possibility. We use conditional rectified flow to sample measurement curves from waveforms and trace which features survive automated quality control. For 300 manual picks, retaining a second peak added 30--42 matches per run. After association, an ordering of candidate earthquakes sufficed for review at a fixed budget. Ranking by summed timing precision reduced unmatched California candidates by 92.15% as catalogue recall fell from 81.95% to 80.45%. Summed picker confidence recovered the same number of matches. Tomography required uncertainty in physical units. At 40 s, continuous weighting preserved all 585 supported nodes in North China, where a fixed cutoff left four. Six stations near Ferndale timed the same later earthquake precisely, exposing the separate problem of assigning a pulse to its source.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-23"
+    },
+    {
       "id": "doi:10.17051/jsies/03.01.05",
       "title": "Urban Sustainability through Smart Technologies: A Review of Global Practices and Research Progress",
       "authors": [
@@ -12007,6 +12141,56 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-22"
+    },
+    {
+      "id": "doi:10.48550/arxiv.2612.35289",
+      "title": "Carbon naturally darkens as it browns",
+      "authors": [
+        "Timothy A. Sipkens",
+        "Rym Mehri",
+        "Joel Christopher Corbin"
+      ],
+      "journal": "arXiv",
+      "date": "2026-12-21",
+      "doi": "10.48550/arxiv.2612.35289",
+      "url": "https://doi.org/10.48550/arxiv.2612.35289",
+      "oa_url": "https://arxiv.org/pdf/2612.35289",
+      "is_oa": true,
+      "citations": 0,
+      "type": "preprint",
+      "abstract": "Light-absorbing carbon materials (LAC) are major components of fires, soils, atmospheric haze, lakes, and oceans. Their light absorption can heat the atmosphere, melt snow, and be exploited in remote sensing to map the carbon burden of atmospheres, oceans, and even interstellar dust. This light absorption is commonly observed to be broadband at visible/near-infrared wavelengths, with a wavelength dependence, $w$, that results in brown or black colours. Empirical correlations have consistently shown that browner LAC (with higher $w$) are less light absorbing than black LAC (with low $w$). Here, we propose a physically based theory based on the Tauc model that explains this correlation. We modify Tauc theory from a two-parameter model to a single-parameter model (optical bandgap, $λ_g$) by anchoring the second Tauc parameter to a reference LAC material, chosen here as mature soot. The resulting model shows excellent agreement with a compilation of literature data spanning flame soot, biomass-burning and wildfire smoke, secondary organic aerosols, and soluble carbon in soils and rivers (humic and fulvic acids). The proposed theory provides a physics-based, fully differentiable formulation of LAC optical properties that can be directly implemented into Earth system models, field-data interpretation, and remote sensing retrieval algorithms.",
+      "categories": [
+        "smoke",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-23"
+    },
+    {
+      "id": "doi:10.1080/17477891.2026.2777197",
+      "title": "Structured implementation of psychosocial support in disaster management: a case study of a faith-based organisation in India",
+      "authors": [
+        "Bhavani Rao R",
+        "Bettina E. Ryf",
+        "L.M. Frey",
+        "M. L. McLain",
+        "Maneesha Vinodini Ramesh"
+      ],
+      "journal": "Environmental Hazards",
+      "date": "2026-12-21",
+      "doi": "10.1080/17477891.2026.2777197",
+      "url": "https://doi.org/10.1080/17477891.2026.2777197",
+      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/17477891.2026.2777197?needAccess=true",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Decades later, the 2004 Indian Ocean tsunami remains a critical case for understanding large-scale, complex disaster management. A major challenge in an emergency setting is coordinating actors across various sectors, particularly organising mental health and psychosocial support. Existing research focuses on specific interventions rather than integrated support systems and lacks practical examples of implementing overarching guidelines in local contexts. This study bridges this gap by presenting an in-depth case analysis of a faith-based organisation (FBO) that provided a multi-sectoral disaster relief program in a tsunami-affected region of southern India. Primary data were collected through semi-structured interviews with tsunami survivors and FBO relief responders (N = 44), and secondary data through a review of grey literature. Qualitative analysis revealed that physical and psychological needs were simultaneously addressed in a subtle, detailed, and culturally responsive manner. The findings were synthesised into a structured overview, leading to a systems approach to disaster management by integrating two established frameworks: the five capitals of the sustainable livelihood approach and Hobfoll’s five elements for mass trauma intervention. On this basis, we introduce the Sustainable Psychosocial Development Approach, which provides an initial framework for catastrophe-induced evacuation and livelihood rebuilding in low-income populations, where community engagement is essential. Policy highlightsThe SPDA framework illustrates how policymakers and disaster relief agencies can build strategic alliances with community leaders and local NGOs to establish coordinated mental health and psychosocial support (MHPSS) responses in disaster-prone areas, based on rapid, continuous needs assessments. The findings show that MHPSS interventions can extend beyond enhancing human and social capital and integrate across multiple sectors, drawing on the synthesis of two validated frameworks.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-23"
     },
     {
       "id": "doi:10.1038/s41598-026-84549-1",
@@ -12215,6 +12399,34 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-22"
+    },
+    {
+      "id": "doi:10.48550/arxiv.2612.31538",
+      "title": "Repeated Warnings, Divergent Responses: Protective Behavior, Trust, and Risk Perception in a Tornado Emergency Response",
+      "authors": [
+        "Jiuyi Xu",
+        "Tolulope O. Sanni",
+        "Jinjia Guo",
+        "Jiyoung Lee",
+        "Wei Song",
+        "Eric Jing Du",
+        "Yangming Shi"
+      ],
+      "journal": "arXiv",
+      "date": "2026-12-18",
+      "doi": "10.48550/arxiv.2612.31538",
+      "url": "https://doi.org/10.48550/arxiv.2612.31538",
+      "oa_url": "https://arxiv.org/pdf/2612.31538",
+      "is_oa": true,
+      "citations": 0,
+      "type": "preprint",
+      "abstract": "Emergency warning systems often deliver repeated warnings during natural hazard events, raising the concern that people habituate and respond less over time. However, protective behavior and subjective responses may change differently across repeated warnings. To investigate these changes, we conducted a VR-based tornado-warning study with 24 participants, each receiving 66 warning trials across three counterbalanced modality blocks. We analyzed 1,337 non-tornado trials using human movement data and questionnaires. Our results show that participants entered shelter earlier and spent more time in shelter in later blocks, although the probability of shelter entry did not increase reliably. In contrast, trust declined during the first block, and fear and anxiety were lower after later blocks. In addition, the subjective ratings given after one warning were related to sheltering on the following warning. These findings show that behavioral and subjective responses can diverge in direction and timing, motivating their separate evaluation in repeated-warning systems.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-23"
     },
     {
       "id": "doi:10.1007/s10971-026-07271-4",
@@ -12538,7 +12750,7 @@
         "Han Lu",
         "Wei-bin Chen",
         "Xiangsheng Chen",
-        "Linshuang Zhao",
+        "Lin‐Shuang Zhao",
         "K. K. Pabodha M. Kannangara",
         "Xianwen Huang"
       ],
@@ -13804,198 +14016,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-08"
-    },
-    {
-      "id": "doi:10.17613/69rpd-95148",
-      "title": "Urban Memory in Relational Spacetime: Global Empirical Evidence on Event-Based Archives and Plural Preservation Governance",
-      "authors": [
-        "Wanhong HUANG"
-      ],
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2026-12-05",
-      "doi": "10.17613/69rpd-95148",
-      "url": "https://doi.org/10.17613/69rpd-95148",
-      "oa_url": "https://zenodo.org/records/24859906/files/Urban%20Memory%20in%20Relational%20Spacetime%20-%20Global%20Empirical%20Evidence%20on%20Event-Based%20Archives%20and%20Plural%20Preservation%20Governance.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "report",
-      "abstract": "Cities preserve historical memory across fragmented documentary systems: multimedia repositories safeguard static bitstreams without spatial geometry or social relations, municipal geographic information systems project dynamic vertical neighborhoods onto flat two-dimensional parcels, and urban policy dashboards condense irreducibly plural cultural vitality into reductive composite rankings. This global empirical monograph presents a comprehensive philosophical, algorithmic, and multi-scale empirical investigation of event-based, plurimetric geographic generative-relational historical material databases designed to unify multimodal heritage custody, three-dimensional spatial-relational dynamics, topological silence accountability, anti-scalar plural preservation governance, and four operational policy-science frontiers. Grounded in the three-register ontology of Generative-Relational Theory (open ontological ground O, persisting relational structures R, and manifestational holdings M), the study synthesizes twenty-four deterministic validation suites spanning five nested global archival regimes (Melbourne's Hoddle Grid heritage district, Lower Manhattan's vertically stratified Financial District landmarks, Freetown's seventy-four flood-exposed coastal wards, eighty-five zero-imputation European cities across thirty-seven years of observation, and two hundred forty-four profiled international territories classified under official United Nations regional conventions) together with multi-decade global panels spanning thirty-three financial economies, two hundred forty climate territories, eighty-nine disaster displacement territories, twenty-nine European ecological-housing metabolism economies, one hundred forty-two human-development territories, and seventy-seven United Nations General Assembly sessions. All empirical analyses strictly enforce zero personally identifiable individual data, zero synthetic missing-data imputation, permanent Pacific disaggregation separating Australia and New Zealand from Oceania excluding Australia and New Zealand, and zero scalar cross-unit rankings. Ten core empirical results anchor the monograph. First, non-destructive archival auditing achieves 100% recall across eight adversarial corruption classes while token-convention complementarity proves why preserving files without interpretive conventions collapses semantic identifiability to zero percent whereas convention pairing restores complete identifiability. Second, vertical elevation (zzz) and metric selection reshape urban neighborhoods substantially, rewiring up to 38.2% of spatial nearest neighbors in Lower Manhattan and fabricating up to 28.7% spurious planar causal links. Third, cellular worldline 2-complex homology converts institutional gatekeeping into exact topological voids, opening +76, +27, and +15 homological archival silences when provisional and contested community assertions are filtered out. Fourth, discrete Helmholtz–Hodge decomposition and U(1) phase holonomy separate reciprocal cultural circulation (97.34% in Melbourne) from hazard-driven directional displacement (11.55% in Freetown), rejecting 199 randomized null surrogates at exact p=0.0050p = 0.0050p=0.0050. Fifth, Wick-rotated complexified spacetime τ=t+iβ\\tau = t + i\\betaτ=t+iβ quantifies spectral memory attenuation and non-commutative historical path-dependence strictly inside an inferential Ontological Firewall. Sixth, seven-axis plural evaluation establishes 93.05% pairwise Pareto incomparability across European cities, 85.7% across global regions, and 88.91% across planetary human development triples, alongside spatially clustered planetary archival silence (Moran's I=+0.2981I = +0.2981I=+0.2981) and a sharp",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "doi:10.1016/j.trd.2026.105761",
-      "title": "Exploring attitudinal cluster behaviour for EV-enabled actions during emergencies",
-      "authors": [
-        "Mohamad Ali Khalil",
-        "Mohammad Hossein Babaei",
-        "Stephen D. Wong"
-      ],
-      "journal": "Transportation Research Part D: Transport and Environment",
-      "date": "2026-12-04",
-      "doi": "10.1016/j.trd.2026.105761",
-      "url": "https://doi.org/10.1016/j.trd.2026.105761",
-      "oa_url": "https://www.sciencedirect.com/science/article/pii/S1361920926005535/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "The increasing frequency of major disasters presents a critical challenge for energy resilience. While electric vehicles (EVs) offer potential resilience strategies, their usage during emergencies remains underexplored. This study examines the behavioural aspects of EV use during power outages in emergencies, including for back-up power and mobility (i.e., travel). Using a stated-behavioural intention survey of 1,366 residents in Canada, we employed exploratory factor analysis (EFA) and k -means clustering to segment the population by attitudinal drivers. We identified four personas: (1) Proactive and Engaged Individuals, who exhibit a high willingness to conduct EV-enabled actions and mobility; (2) Bystander Individuals, characterized by neutral attitudes toward EV usage and assistance to others; (3) Community-Oriented Individuals, who express pro-social behaviour, yet will not conduct EV-enabled actions and mobility; and (4) Mobility-First Individuals, who prioritize EV-enabled mobility. This study provides policymakers with a framework for tailoring resilience strategies to the diverse motivations of the public.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-05"
-    },
-    {
-      "id": "doi:10.64403/y2hah430",
-      "title": "When Civilians Bear the Cost: Resilience, Local Coping Systems, and Community Protection in the 2025 Thailand-Cambodia Border Conflict",
-      "authors": [
-        "Ladawan Khaikham"
-      ],
-      "journal": "National Security Journal of National Defence University-Kenya",
-      "date": "2026-12-04",
-      "doi": "10.64403/y2hah430",
-      "url": "https://doi.org/10.64403/y2hah430",
-      "oa_url": "https://journal.ndu.ac.ke/index.php/nsj/article/download/152/167",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "The 2025 Thailand-Cambodia border conflict displaced over half a million civilians on both sides of the 800-kilometre land border, exposing profound weaknesses in state-based civilian protection while simultaneously revealing the remarkable capacity of communities to organize their own survival. This study pursues three objectives: first, to analyze civilian coping patterns across five dimensions (institutional, relational, expressive, adaptive, and livelihood-oriented) on both sides of the border; second, to compare resilience outcomes across the Cambodian and Thai cases; and third, to derive policy implications for ASEAN-level civilian protection. This study employs a qualitative comparative case study design and draws on secondary sources, including humanitarian situation reports, news documentation, human rights records, and academic literature published from July 2025 to May 2026. The study finds that communities on both sides activated all five coping dimensions, although with distinct patterns. On the Cambodian side, Buddhist pagodas served as primary protection infrastructure, 54 percent of displaced persons relied on kinship networks rather than formal camps, and youth activism countered digital misinformation. On the Thai side, state-community coordination produced faster evacuation, but community-level bunker solidarity, educational disruption coping, and cross-border solidarity among youth were also documented. Comparative analysis identifies four common patterns across both cases: the centrality of religious institutions as protection spaces, positive youth mobilization toward de-escalation and cross-border solidarity, the disproportionate burden borne by women and children, and the dual role of digital technology as both coping resource and source of harm. The study concludes that ASEAN civilian protection frameworks must move beyond state-centric models to explicitly recognize and resource community-level resilience capacities, particularly faith-based institutions, kinship networks, and civil society, and must develop protection architecture for the digital information environment as a distinct domain of civilian harm in tech-enabled warfare.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-05"
-    },
-    {
-      "id": "doi:10.3389/fmtec.2026.1966861",
-      "title": "An AI-driven digital twin framework for adaptive and inclusive building evacuation planning for persons with disabilities",
-      "authors": [
-        "V. Balaji",
-        "P. Karthikeyan",
-        "Huay Ling Tay"
-      ],
-      "journal": "Frontiers in Manufacturing Technology",
-      "date": "2026-12-04",
-      "doi": "10.3389/fmtec.2026.1966861",
-      "url": "https://doi.org/10.3389/fmtec.2026.1966861",
-      "oa_url": "https://www.frontiersin.org/journals/manufacturing-technology/articles/10.3389/fmtec.2026.1966861/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Introduction Emergency evacuation planning is a critical aspect of disaster risk reduction and resilient infrastructure design. However, conventional evacuation models largely assume uniform mobility and sensory capabilities, rendering them ineffective for persons with disabilities (PwDs). This study presents an AI-based evacuation planning framework that accounts for differences in disability profiles, accessibility constraints, and emergency situations. Methods The framework combines machine learning, reinforcement learning (Proximal Policy Optimization), agent-based modeling, and digital twin simulation to generate adaptive evacuation strategies for individuals in real time. Disability-specific mobility, sensory, cognitive, and assistance attributes are built into the agent state, the action space, and the reward function. The framework was evaluated in a digital twin simulation environment constructed on the Aria Digital Twin benchmark dataset, covering fire, power outage, and blocked-exit scenarios with 500 occupants and 30 held-out runs per scenario. Results Compared with shortest-path and static rule-based planning, the framework reduced average evacuation time by 29.7%-32.8%, PwD evacuation time by 30.9%-33.3%, and the safety violation rate by 66.7%. Against the strongest optimization baseline, the reduction in overall evacuation time narrowed to about 8.9%, while PwD evacuation time improved by 16.8% and accessibility compliance by 23.9%. Discussion The framework provides a planning and design tool for inclusive emergency management in smart buildings and urban environments. All results were obtained in simulation; they are not measurements from real evacuations, and no real evacuation record was used for training or validation.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-05"
-    },
-    {
-      "id": "doi:10.3390/technologies14120826",
-      "title": "Domain-Adaptive Relation Extraction Model for the Identification of Railway Safety Risk",
-      "authors": [
-        "Di Wu",
-        "Guowei Wang",
-        "Wei She",
-        "Tian Qi Zhao"
-      ],
-      "journal": "Technologies",
-      "date": "2026-12-04",
-      "doi": "10.3390/technologies14120826",
-      "url": "https://doi.org/10.3390/technologies14120826",
-      "oa_url": "https://www.mdpi.com/2227-7080/14/12/826/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Identification of railway safety risk (IRSR) aims to discover safety hazards in advance to ensure the safe operation of railway transportation systems. However, most existing models fail to fully explore the interconnection of safety risk factors, usually taking them as independent factors. In addition, the severe lack of domain semantics makes it hard for these models to represent domain data, which directly impairs the final performance. To solve these challenging problems, we introduce the triple knowledge of knowledge graph to model the railway safety risk and recast the IRSR as a relation extraction task. Afterwards, we propose a novel and effective Domain-Adaptive Relation Extraction (DARE) model to extract the triple knowledge from railway text data. Specifically, a domain-adaptive two-stream self-attention mechanism is designed to bridge the serious gap between universal semantics and domain semantics, and thus enhance the representations of railway text data. We further integrate piecewise convolutional networks to capture fine-grained features contained in the structure of triple knowledge. With the above mechanisms, our DARE can automatically adapt to the Chinese railway corpus and guarantee satisfactory results. Finally, experimental results on two real-world railway safety datasets demonstrate the effectiveness of the proposed DARE model.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "doi:10.3390/ndt4040036",
-      "title": "Non-Destructive Carbon Verification in Biochar-Amended Constructed Wetlands: A Review and Integrated Multi-Scale Framework",
-      "authors": [
-        "Samiah Qamar",
-        "Atiyeh Ardakanian",
-        "Kourosh Behzadian",
-        "Saeed Parnow",
-        "Tesfaye Temtime Tessema",
-        "Fabio Tosti"
-      ],
-      "journal": "NDT",
-      "date": "2026-12-03",
-      "doi": "10.3390/ndt4040036",
-      "url": "https://doi.org/10.3390/ndt4040036",
-      "oa_url": "https://www.mdpi.com/2813-477X/4/4/36/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Constructed wetlands (CWs) are increasingly recognised as low-energy, nature-based systems for wastewater treatment. However, their climate benefits remain uncertain because emissions of methane and nitrous oxide can partly offset carbon sequestration. Biochar amendment may enhance contaminant retention, support microbial processes, and introduce a potentially persistent carbon pool within CWs. Biochar-amended constructed wetlands (BACWs) could therefore combine wastewater treatment with carbon sequestration and climate mitigation. However, carbon storage and long-term persistence remain difficult to quantify under saturated and fluctuating redox conditions. Carbon losses through greenhouse gas (GHG) emissions and hydrological transport further complicate reliable verification. This review critically examines GHG dynamics in BACWs and evaluates non-destructive testing (NDT) technologies for carbon verification. Ground-penetrating radar (GPR), electrical resistivity tomography (ERT), spectral induced polarisation (SIP), moisture-sensing networks, and remote sensing are assessed for their applicability and current limitations. Current evidence shows that no single technique can adequately resolve carbon quantity, spatial variability, and persistence across relevant spatial and temporal scales. A multi-tiered verification framework is therefore proposed that combines targeted direct measurements with continuous sensing and geophysical observations. This integrated approach strengthens carbon verification and provides a pathway for establishing BACWs as credible low-carbon wastewater treatment systems within future carbon accounting frameworks.",
-      "categories": [
-        "mobility",
-        "remote"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-04"
-    },
-    {
-      "id": "https://openalex.org/W7220000224",
-      "title": "THE ROLE OF DISASTER MITIGATION FACILITIES IN INCREASING COMMUNITY PREPAREDNESS IN KANANGA VILLAGE, BIMA REGENCY",
-      "authors": [
-        "Nurnaningsih Ratna",
-        "Mas’ad"
-      ],
-      "journal": "GEMOVE: Journal of Gender, Movement, and Empowerment",
-      "date": "2026-12-03",
-      "doi": null,
-      "url": "https://openalex.org/W7220000224",
-      "oa_url": "https://ejournal.akbil.ac.id/index.php/gemove/article/download/50/57",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "This study aims to analyze the role of disaster mitigation facilities in improving community preparedness in Kananga Village, Bolo District, Bima Regency. A qualitative approach was employed by collecting data through in-depth interviews, field observations, and documentation involving village officials, community members, disaster volunteers, and related institutions. Data were analyzed using a SWOT framework to identify strengths, weaknesses, opportunities, and threats affecting the effectiveness of disaster mitigation. The results indicate that disaster mitigation facilities, both structural (such as embankments, drainage systems, evacuation routes, and assembly points) and non-structural (such as early warning systems, disaster education, and community-based volunteers), play a significant role in enhancing community preparedness. However, several challenges remain, including limited infrastructure capacity, lack of human resources and technical equipment, insufficient spatial mapping, and environmental issues caused by human behavior. Opportunities such as government support, technological advancement, and increasing public awareness can be utilized to strengthen disaster mitigation efforts. The study recommends strategies including infrastructure improvement, capacity building through training and education, development of GIS-based spatial mapping, and strengthening collaboration among stakeholders. These strategies are expected to create a more resilient community and reduce disaster risks sustainably.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-04"
-    },
-    {
-      "id": "https://openalex.org/W7242546259",
-      "title": "Membranes for Climate Mitigation and Assessing the State of the Art Carbon Capture Technologies",
-      "authors": [
-        "Tahir Shah",
-        "Hatijah Basri",
-        "A.H. Bhat",
-        "Salah Habtoor"
-      ],
-      "journal": "International Journal of Sustainable Construction Engineering and Technology (Universiti Tun Hussein Onn Malaysia)",
-      "date": "2026-12-03",
-      "doi": null,
-      "url": "https://openalex.org/W7242546259",
-      "oa_url": "https://journal.uthm.edu.my/index.php/jsmpm/article/download/25577/8477",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Novel solutions are needed to reduce greenhouse gas emissions, in this case carbon dioxide (CO₂), because of the continually escalating climate crisis. In this context, Carbon Capture technology has become a key solution for capturing, transporting, and underground injection of CO₂ to reduce the environmental footprint. This review paper addresses the state-of-the-art membrane separation technology as a powerful technology for CO₂ capture and outlines the advantages of membrane technology when compared with the traditional methods. The simplicity of operation translates to scalability and reduced environmental footprint for membrane systems. Opposed to the chemical absorption and cryogenic distillation processes that demand high temperatures and energy consumption to recover solvent in the first case, and require cold conditions of operation in the latter, membrane processes need only moderate operating conditions and produce comparatively high purity (high-quality) stream of CO₂, with high recovery rate and energy-efficient operation. In addition, the potential for per-combustion applications to separate CO₂ prior to combustion processes is discussed, and membrane technology is suggested as a cleaner alternative in industrial applications, such as the cement or steel industry. The development of membrane materials, such as facilitated-transport membranes and mixed-matrix membranes has improved the selectivity and permeability of membranes, however, it requires tackling the economic and technical challenges with robust government support, carbon pricing and collaborative investments in research for successful deployment. Countries are aiming to achieve net zero status, and when combined with current industrial infrastructure, membrane separation technology is a possibility for significant emissions reductions in industries, without compromising the economy. The paper also highlights the importance of continued research and development efforts, and international collaboration to maximize the use of Carbon Capture technology and move towards a truly stable low carbon future.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-05"
     },
     {
       "id": "doi:10.1016/j.trip.2026.101861",
