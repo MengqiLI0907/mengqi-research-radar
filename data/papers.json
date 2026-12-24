@@ -1,19 +1,23 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T18:04:18Z",
+    "generated_at": "2026-12-24T17:50:33Z",
     "mode": "openalex_sync",
     "source": "OpenAlex",
     "query_count": 12,
-    "failed_queries": 1,
+    "failed_queries": 0,
     "new_ids": [
-      "doi:10.48550/arxiv.2612.35289",
-      "doi:10.1088/2515-7620/aed1c2",
-      "doi:10.14445/23488379/ijeee-v13i12p107",
-      "doi:10.31223/x5z54b",
-      "https://openalex.org/W7254015583",
-      "doi:10.1038/s41598-026-85289-y",
-      "doi:10.1080/17477891.2026.2777197",
-      "doi:10.48550/arxiv.2612.31538"
+      "doi:10.1016/j.ijheh.2026.114966",
+      "doi:10.62710/e8ghwk59",
+      "doi:10.7454/jnklg.v7i2.1068",
+      "doi:10.1016/j.envres.2026.126483",
+      "doi:10.3389/fmars.2026.2064521",
+      "doi:10.1016/j.cities.2026.107995",
+      "doi:10.1002/sd.72032",
+      "doi:10.1016/j.agrformet.2026.111678",
+      "doi:10.1016/j.tbs.2026.101472",
+      "doi:10.1017/rep.2026.10120",
+      "doi:10.21660/2026.148.5799",
+      "doi:10.5614/j.eng.technol.sci.2027.1029"
     ]
   },
   "papers": [
@@ -228,30 +232,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-10"
-    },
-    {
-      "id": "doi:10.22541/essoar.15013020/v1",
-      "title": "Environmental Co-benefits of Targeted Fare-free Public Transport for Low-income Residents in Rotterdam: A Scenario-based Assessment of Air Quality, Climate and Health Impacts",
-      "authors": [
-        "Shrinivash Dhamodhara Kannan",
-        "Shrinivash Dhamodhara Kannan"
-      ],
-      "journal": "ESS Open Archive",
-      "date": "2026-11-30",
-      "doi": "10.22541/essoar.15013020/v1",
-      "url": "https://doi.org/10.22541/essoar.15013020/v1",
-      "oa_url": "https://doi.org/10.22541/essoar.15013020/v1",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "Air quality in Rotterdam consistently exceeds European Union limit values for nitrogen dioxide (NO2) in low-income southern districts, creating a triple burden where the same residents face income deprivation, constrained mobility, and elevated pollution exposure. This paper provides the first systematic quantification of air quality and climate co-benefits from a targeted farefree public transport scheme for Rotterdam's 99,585 income-eligible residents, addressing whether the environmental case for such a scheme can be precisely stated, spatially located, and monetised. In the central scenario, fare-induced modal shift would annually avoid 0.82 tonnes of NOx, 103 kg of PM2.5, and 822 tonnes of CO2; across all three scenarios, annual reductions span 0.52-1.05 tonnes NOx, 65-131 kg PM2.5, and 523-1,046 tonnes CO2. Displacement fractions (7-14 percent of the eligible population) are derived empirically from a two-step chain: PT ridership increases observed in European fare-free experiments (14-28 percent; Cats et al., 2017; EU Urban Mobility Observatory, 2019) multiplied by the carreplacement fraction documented in post-implementation user surveys (50 percent; EU Urban Mobility Observatory, 2019), and are bounded by CBS-established car mode share of 21 percent among the eligible population. Co-benefits are proportionally concentrated in Feijenoord, Charlois and Delfshaven - the three districts carrying the highest documented triple burden - confirming an environmental justice dual dividend that is structurally embedded in the scheme design rather than incidentally produced. Monetised co-benefits (EUR 243,000-486,000 per year) represent 5-16 percent of estimated incremental scheme costs, confirming that environmental arguments enhance but do not replace the equity rationale. The analysis applies the European Commission (2019) external cost methodology and Dutch SCBA practice, generating a replicable appraisal template for comparable assessments in other Dutch municipalities.",
-      "categories": [
-        "smoke",
-        "mobility",
-        "justice"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-02"
     },
     {
       "id": "doi:10.1111/risa.70435",
@@ -491,6 +471,30 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-16"
+    },
+    {
+      "id": "doi:10.22541/essoar.15013020/v1",
+      "title": "Environmental Co-benefits of Targeted Fare-free Public Transport for Low-income Residents in Rotterdam: A Scenario-based Assessment of Air Quality, Climate and Health Impacts",
+      "authors": [
+        "Shrinivash Dhamodhara Kannan",
+        "Shrinivash Dhamodhara Kannan"
+      ],
+      "journal": "ESS Open Archive",
+      "date": "2026-11-30",
+      "doi": "10.22541/essoar.15013020/v1",
+      "url": "https://doi.org/10.22541/essoar.15013020/v1",
+      "oa_url": "https://doi.org/10.22541/essoar.15013020/v1",
+      "is_oa": true,
+      "citations": 0,
+      "type": "preprint",
+      "abstract": "Air quality in Rotterdam consistently exceeds European Union limit values for nitrogen dioxide (NO2) in low-income southern districts, creating a triple burden where the same residents face income deprivation, constrained mobility, and elevated pollution exposure. This paper provides the first systematic quantification of air quality and climate co-benefits from a targeted farefree public transport scheme for Rotterdam's 99,585 income-eligible residents, addressing whether the environmental case for such a scheme can be precisely stated, spatially located, and monetised. In the central scenario, fare-induced modal shift would annually avoid 0.82 tonnes of NOx, 103 kg of PM2.5, and 822 tonnes of CO2; across all three scenarios, annual reductions span 0.52-1.05 tonnes NOx, 65-131 kg PM2.5, and 523-1,046 tonnes CO2. Displacement fractions (7-14 percent of the eligible population) are derived empirically from a two-step chain: PT ridership increases observed in European fare-free experiments (14-28 percent; Cats et al., 2017; EU Urban Mobility Observatory, 2019) multiplied by the carreplacement fraction documented in post-implementation user surveys (50 percent; EU Urban Mobility Observatory, 2019), and are bounded by CBS-established car mode share of 21 percent among the eligible population. Co-benefits are proportionally concentrated in Feijenoord, Charlois and Delfshaven - the three districts carrying the highest documented triple burden - confirming an environmental justice dual dividend that is structurally embedded in the scheme design rather than incidentally produced. Monetised co-benefits (EUR 243,000-486,000 per year) represent 5-16 percent of estimated incremental scheme costs, confirming that environmental arguments enhance but do not replace the equity rationale. The analysis applies the European Commission (2019) external cost methodology and Dutch SCBA practice, generating a replicable appraisal template for comparable assessments in other Dutch municipalities.",
+      "categories": [
+        "smoke",
+        "mobility",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-02"
     },
     {
       "id": "doi:10.58088/hf04-6b31",
@@ -3210,6 +3214,83 @@
       "first_seen": "2026-11-20"
     },
     {
+      "id": "doi:10.7454/jnklg.v7i2.1068",
+      "title": "Association Between PM2.5 Concentrations and Asthma Incidence among Residents of Central Jakarta in 2023: An Ecological Study",
+      "authors": [
+        "Alia Fahriyah Salsabila",
+        "Arwin Agus",
+        "Maura Imania Mumtaz",
+        "Rena Fatimah Deviyanti"
+      ],
+      "journal": "Jurnal Nasional Kesehatan Lingkungan Global",
+      "date": "2026-12-25",
+      "doi": "10.7454/jnklg.v7i2.1068",
+      "url": "https://doi.org/10.7454/jnklg.v7i2.1068",
+      "oa_url": "https://scholarhub.ui.ac.id/cgi/viewcontent.cgi?article=1068&context=jurnalkeslingglobal",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "PM2.5, particulate matter with an aerodynamic diameter of less than 2.5 micrometers, can penetrate the respiratory tract and cause respiratory disorders, including asthma. High PM2.5 exposure has been reported to increase asthma risk by up to 21% for every 10 µg/m³ increase. Indonesia is one of the most polluted countries in Southeast Asia, with an annual average PM2.5 concentration of 37.1 µg/m³. Jakarta, one of the most densely populated cities in Indonesia, has an annual average of approximately 41.7 µg/m³, eight times the World Health Organization guideline of 5 µg/m³. Central Jakarta was selected because of its highest population density and heavy traffic. This study aimed to analyze the relationship between PM2.5 concentration and asthma incidence in Central Jakarta in 2023. This ecological study used a time-trend design with monthly secondary data from January to December 2023, analyzed using the Shapiro-Wilk normality test and Pearson correlation test. The mean PM2.5 concentration was 33.36 µg/m³ and the mean asthma incidence was 269.42 cases per month. A very strong, positive, significant correlation was found between PM2.5 concentration and asthma incidence (r = 0.752; p = 0.005). Higher PM2.5 concentrations were associated with increased asthma incidence, highlighting the need for air quality control.",
+      "categories": [
+        "smoke",
+        "mobility"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "doi:10.1016/j.envres.2026.126483",
+      "title": "Comparison of spatial linkage approaches for environmental exposure assessment",
+      "authors": [
+        "Marco Dallavalle",
+        "Fiona Niedermayer",
+        "Agnes Zwick",
+        "Fabian Bamberg",
+        "Gabriele Bolte",
+        "Susanne Breitner",
+        "Karin Halina Greiser",
+        "Timo Haselhoff"
+      ],
+      "journal": "Environmental Research",
+      "date": "2026-12-23",
+      "doi": "10.1016/j.envres.2026.126483",
+      "url": "https://doi.org/10.1016/j.envres.2026.126483",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0013935126028227/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Linking geospatial environmental with cohort participants' data is a critical initial step in epidemiological analyses that may influence subsequent environmental health analyses. However, evidence is limited on whether different linkage approaches at varying spatial granularities preserve exposure variability and extreme values, or how these choices contribute to uncertainty in exposure assessments. Within the German National Cohort (NAKO, N=204,674), we compared four approaches for assigning environmental long-term exposure variables to geocoded participant residential addresses: point value extraction, buffering, bilinear interpolation, and focal operations. The resulting individual-level exposure estimates for particulate matter ≤2.5 μm (PM2.5), Normalised Difference Vegetation Index (NDVI), road traffic noise (Lden), and mean air temperature (Tair) were compared using descriptive and spatial statistics. Associations with BMI and self-reported diabetes mellitus were examined using adjusted models, accounting for individual, neighborhood, and lifestyle covariates. Small buffers and short-distance interpolation (50-500 m) largely preserved exposure variability, while large buffers and low-resolution focal operations (1000-2000 m) reduced exposure extremes. Overall, exposure-response estimates for BMI and diabetes were robust across different linking strategies. We observed smaller effect estimates for PM2.5 and Lden with metabolic outcomes when larger buffers were used (e.g., PM2.5 50 m buffer - BMI: ß = 0.10 kg/m2 (95% CI: 0.07; 0.13) vs. PM2.5 2000 m buffer - BMI: ß = 0.02 kg/m2 (95% CI: -0.02; 0.07)), as well as altered NDVI exposure-response curves when larger kernels were selected. Our work addresses the importance of informed algorithm selection when linking environmental data to cohort participants' data.",
+      "categories": [
+        "smoke",
+        "mobility"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "doi:10.1016/j.cities.2026.107995",
+      "title": "Co-benefits of smart parking: Reducing air pollution and carbon emissions in China",
+      "authors": [
+        "Xiaolei Zhao",
+        "Xuemei Li"
+      ],
+      "journal": "Cities",
+      "date": "2026-12-22",
+      "doi": "10.1016/j.cities.2026.107995",
+      "url": "https://doi.org/10.1016/j.cities.2026.107995",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S026427512601228X/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "As urbanization and motorization increase, cities face growing challenges related to traffic congestion, air pollution, and carbon emissions. This study evaluates the environmental effects of China's electronic toll collection smart parking pilot using panel data for 277 cities from 2016 to 2022. We combine difference-in-differences estimation with a coupling coordination index to examine carbon emissions, air quality, and their joint outcome. The baseline estimates indicate approximately 20.6% lower total carbon emissions and a 5.462-point reduction in the air quality index. Carbon-emission estimates remain negative across robustness checks, while the air-quality results are more sensitive to the specification. Mechanism estimates are consistent with reduced vehicle energy consumption and congestion as potential channels. The findings highlight the role of parking management in urban transport decarbonization and the importance of assessing its air-quality effects separately.",
+      "categories": [
+        "smoke",
+        "mobility"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-24"
+    },
+    {
       "id": "doi:10.1016/j.jtrangeo.2026.104937",
       "title": "Linking brightness to moderate-to-vigorous physical activity during active transport: A study using GPS trajectories, travel diaries, activity sensors, and portable light sensors",
       "authors": [
@@ -4240,6 +4321,31 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-20"
+    },
+    {
+      "id": "doi:10.1002/sd.72032",
+      "title": "Climate Risks and Human Well‐Being in Sub‐Saharan Africa: Can Institutional Capacity Buffer Vulnerability?",
+      "authors": [
+        "Komlan Amen Dogbe",
+        "Alioune Badara Seck",
+        "Simplice Anutechia Asongu"
+      ],
+      "journal": "Sustainable Development",
+      "date": "2026-12-23",
+      "doi": "10.1002/sd.72032",
+      "url": "https://doi.org/10.1002/sd.72032",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/sd.72032",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "This article examines the effects of climate exposure and climate sensitivity on food vulnerability, health vulnerability, and migration dynamics in Sub‐Saharan Africa. Using panel data for 37 countries from 1996 to 2023, the analysis combines several econometric approaches, alternative estimators, and dynamic panel models based on the generalized method of moments. The results show that both climate exposure and climate sensitivity significantly increase food and health vulnerability, with a persistent effect across time, highlighting the strong dependence of many Sub‐Saharan African economies on climate‐sensitive sectors such as agriculture. Furthermore, greater exposure to climate hazards tends to increase migration pressures, whereas higher structural vulnerability associated with climate sensitivity appears to constrain mobility, suggesting the presence of resource‐constrained populations unable to migrate. The analyses also reveal significant regional heterogeneity and highlight the role of institutional capacity. Stronger governance, captured by government readiness and government effectiveness, helps mitigate the adverse welfare effects of climate risks. These findings underscore the importance of policies aimed at strengthening climate resilience, institutional capacity, and adaptive mechanisms across the region.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-24"
     },
     {
       "id": "doi:10.14445/23488379/ijeee-v13i12p107",
@@ -6792,6 +6898,31 @@
       "first_seen": "2026-11-16"
     },
     {
+      "id": "doi:10.1021/acsestair.5c00277",
+      "title": "Evaluation of Smoke Exposure Risk from January 2025 Los Angeles Wildfires Using Crowdsourced Data",
+      "authors": [
+        "Yi Ji",
+        "Christopher Devlin",
+        "Cesunica E. Ivey"
+      ],
+      "journal": "ACS ES&T Air",
+      "date": "2026-01-30",
+      "doi": "10.1021/acsestair.5c00277",
+      "url": "https://doi.org/10.1021/acsestair.5c00277",
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12910550/",
+      "is_oa": true,
+      "citations": null,
+      "type": "article",
+      "abstract": "Analyzes indoor and outdoor PM2.5 from PurpleAir sensors during the January 2025 Los Angeles fires, examining exposure differences across communities.",
+      "categories": [
+        "smoke",
+        "justice",
+        "remote"
+      ],
+      "source": "curated",
+      "first_seen": "2026-11-13"
+    },
+    {
       "id": "doi:10.21203/rs.3.rs-11008768/v1",
       "title": "Beyond ‘Stay or Go’: How coastal communities respond to sea-level rise",
       "authors": [
@@ -6816,31 +6947,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-16"
-    },
-    {
-      "id": "doi:10.1021/acsestair.5c00277",
-      "title": "Evaluation of Smoke Exposure Risk from January 2025 Los Angeles Wildfires Using Crowdsourced Data",
-      "authors": [
-        "Yi Ji",
-        "Christopher Devlin",
-        "Cesunica E. Ivey"
-      ],
-      "journal": "ACS ES&T Air",
-      "date": "2026-01-30",
-      "doi": "10.1021/acsestair.5c00277",
-      "url": "https://doi.org/10.1021/acsestair.5c00277",
-      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12910550/",
-      "is_oa": true,
-      "citations": null,
-      "type": "article",
-      "abstract": "Analyzes indoor and outdoor PM2.5 from PurpleAir sensors during the January 2025 Los Angeles fires, examining exposure differences across communities.",
-      "categories": [
-        "smoke",
-        "justice",
-        "remote"
-      ],
-      "source": "curated",
-      "first_seen": "2026-11-13"
     },
     {
       "id": "doi:10.21203/rs.3.rs-11436369/v1",
@@ -7153,6 +7259,58 @@
       ],
       "source": "curated",
       "first_seen": "2026-11-13"
+    },
+    {
+      "id": "doi:10.1016/j.ijheh.2026.114966",
+      "title": "Particulate matter and respiratory hospital admissions in a highly aged population: short-term effects on asthma and COPD",
+      "authors": [
+        "Isabel Martínez-Pérez",
+        "Massimo Stafoggia",
+        "Isabel García-Cuesta",
+        "Sami Petricola",
+        "Antònia Valentín",
+        "Mònica Guxens",
+        "Rocío Fernández‐Iglesias",
+        "Ana Fernández‐Somoano"
+      ],
+      "journal": "International Journal of Hygiene and Environmental Health",
+      "date": "2026-12-22",
+      "doi": "10.1016/j.ijheh.2026.114966",
+      "url": "https://doi.org/10.1016/j.ijheh.2026.114966",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S1438463926002269/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Short-term exposure to particulate matter (PM) is associated with respiratory morbidity but evidence from highly aged Southern European populations remains limited. We assessed associations between short-term exposure to PM10 and PM2.5 and unscheduled hospital admissions for asthma and chronic obstructive pulmonary disease (COPD) in Asturias, Northern Spain. A time-stratified case-crossover study was conducted including hospital admissions from 2016 to 2023. Daily PM concentrations were estimated at census tract level using spatiotemporal models. County-specific conditional logistic regression models, adjusted for temperature using distributed lag non-linear terms and for public holidays, were fitted for single-day lags (0-5) and moving-average exposure windows (0-1, 2-5 and 0-5 days), and then pooled using random-effects meta-analysis. Effect modification by sex and by age group was also evaluated. PM exposure was associated with increased hospital admissions for both outcomes, with distinct temporal patterns. Asthma showed a more immediate response, with the strongest associations at lag 0, while COPD showed a more delayed response, with the largest estimates for the 0-5 day moving average. Across both diseases, PM2.5 yielded stronger associations than PM10. The clearest and most consistent effects were observed among individuals aged 65 years or older, while associations in younger groups were weaker and often non-significant. Short-term PM exposure, particularly PM2.5, was associated with an increased risk of respiratory hospital admissions. Findings highlight the need to account for population age structure when evaluating the public health burden of air pollution and designing prevention strategies for vulnerable groups.",
+      "categories": [
+        "smoke",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "doi:10.21660/2026.148.5799",
+      "title": "DYNAMIC TSUNAMI EVACUATION ASSESSMENT THROUGH LOOSE COUPLING OF HYDRODYNAMIC AND AGENT-BASED MODELS",
+      "authors": [
+        "Reno Sudibyo"
+      ],
+      "journal": "International Journal of Geomate",
+      "date": "2026-12-22",
+      "doi": "10.21660/2026.148.5799",
+      "url": "https://doi.org/10.21660/2026.148.5799",
+      "oa_url": "https://geomatejournal.com/geomate/article/download/5799/4055",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Rapid tsunami evacuation requires simulation frameworks capable of representing both the temporal evolution of inundation and the dynamic response of evacuees. However, many existing studies rely on static inundation maps that do not fully capture this dynamic interaction. This study proposes a one-way loose-coupled framework integrating sequential COMCOT tsunami inundation rasters with an agent-based evacuation model implemented in the GAMA platform, enabling dynamic interaction between evolving tsunami hazards and evacuation processes under progressively expanding Early Warning Coverage (EWC) scenarios. Four EWC scenarios (Maximum Inundation Boundary [HMAX], 250 m, 500 m, and 750 m) were evaluated under Tobler Hiking Function OFF and ON conditions. Evacuation performance was assessed using Safe rate, inundation exposure, Trapped population, travel time, and peak network loading, followed by non-parametric statistical analyses. The results demonstrate that progressively expanding EWC substantially reduced inundation exposure and generally improved evacuation performance, although improvements in Safe rates were not strictly monotonic because broader warning coverage simultaneously increased the number of trapped evacuees. Under Tobler ON, the Trapped proportion increased from 14.04% under HMAX to 39.21% under 750 m coverage. Sensitivity and marginal effectiveness analyses showed that the largest improvements in inundation exposure and travel time occurred during the initial warning expansion, while subsequent Safe-rate changes remained comparatively small and non-monotonic. These findings demonstrate the value of the proposed loose-coupled COMCOT-GAMA platform framework for supporting evidence-based evaluation of warning strategies, evacuation efficiency, and transportation-network performance under dynamically evolving tsunami conditions.",
+      "categories": [
+        "mobility",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-24"
     },
     {
       "id": "doi:10.1088/2753-3751/aecb79",
@@ -8349,7 +8507,7 @@
       "is_oa": true,
       "citations": 0,
       "type": "article",
-      "abstract": "Background Extreme heat and wildfire smoke events are increasing in frequency, severity, and geographic reach, placing compounding strain on healthcare systems and workers. Despite growing recognition of these events as public health threats, critical gaps persist in our understanding of how frontline healthcare providers perceive facility preparedness and operational impacts, their access to resources, and their experiences of these events. Objective To explore frontline healthcare provider knowledge of emergency preparedness plans and resource availability for extreme heat and wildfire smoke events, and to characterize their perceptions of how these events affect patients, staff, and clinical operations at healthcare facilities in the San Francisco Bay Area. Methods Semi-structured interviews with 29 healthcare providers were conducted between June 2023 and December 2024. Interviews were conducted remotely over Zoom, recorded, and transcribed verbatim. Analysis followed a hybrid inductive-deductive approach using Dedoose qualitative research software, with each transcript double coded by two investigators. Results Four themes emerged. First, infrastructural inadequacies, including insufficient cooling and ventilation, equipment failures, and unreliable backup power, create cascading impacts on patient safety, staff comfort, and operational efficiency that disproportionately affect emergency departments, urgent care settings, and community clinics. Second, healthcare workers, especially outdoor and safety-net clinic workers, experience significant physical, psychological, logistical, and caregiving burdens during these events. Third, health systems, many of which are already operating at or near capacity, experience substantial operational strain, driven by increased emergency department volumes and acuity, delayed discharges, and heightened cognitive demands on staff. Fourth, knowledge of facility emergency plans was limited and siloed among most respondents, with resource management frequently described as improvised and unsupported by clear institutional guidance. Conclusions Extreme heat and wildfire smoke events create compounding, systems-level threats to the functioning of Bay Area healthcare facilities that are inadequately addressed by current preparedness frameworks. Findings point to the need for climate-ready infrastructure, anticipatory staffing models, structured communication between leadership and frontline staff, and institutional recognition of the importance of preparing for these events.",
+      "abstract": "Background: Extreme heat and wildfire smoke events are increasing in frequency, severity, and geographic reach, placing compounding strain on healthcare systems and workers. Despite growing recognition of these events as public health threats, critical gaps persist in our understanding of how frontline healthcare providers perceive facility preparedness and operational impacts, their access to resources, and their experiences of these events. Objective: To explore frontline healthcare provider knowledge of emergency preparedness plans and resource availability for extreme heat and wildfire smoke events, and to characterize their perceptions of how these events affect patients, staff, and clinical operations at healthcare facilities in the San Francisco Bay Area. Methods: Semi-structured interviews with 29 healthcare providers were conducted between June 2023 and December 2024. Interviews were conducted remotely over Zoom, recorded, and transcribed verbatim. Analysis followed a hybrid inductive-deductive approach using Dedoose qualitative research software, with each transcript double coded by two investigators. Results: Four themes emerged. First, infrastructural inadequacies, including insufficient cooling and ventilation, equipment failures, and unreliable backup power, create cascading impacts on patient safety, staff comfort, and operational efficiency that disproportionately affect emergency departments, urgent care settings, and community clinics. Second, healthcare workers, especially outdoor and safety-net clinic workers, experience significant physical, psychological, logistical, and caregiving burdens during these events. Third, health systems, many of which are already operating at or near capacity, experience substantial operational strain, driven by increased emergency department volumes and acuity, delayed discharges, and heightened cognitive demands on staff. Fourth, knowledge of facility emergency plans was limited and siloed among most respondents, with resource management frequently described as improvised and unsupported by clear institutional guidance. Conclusions: Extreme heat and wildfire smoke events create compounding, systems-level threats to the functioning of Bay Area healthcare facilities that are inadequately addressed by current preparedness frameworks. Findings point to the need for climate-ready infrastructure, anticipatory staffing models, structured communication between leadership and frontline staff, and institutional recognition of the importance of preparing for these events.",
       "categories": [
         "smoke",
         "justice"
@@ -9100,7 +9258,7 @@
       "url": "https://doi.org/10.17051/jsies/03.01.06",
       "oa_url": "https://aasrresearch.com/index.php/JSIES/article/download/448/469",
       "is_oa": true,
-      "citations": 4,
+      "citations": 5,
       "type": "article",
       "abstract": "Urban flooding is becoming increasingly severe due to rapid urbanization, inadequate drainage systems, and climate-induced extreme rainfall events. Conventional hydrological models often struggle to provide accurate real-time flood predictions because they rely on limited environmental data sources and static parameter assumptions. To address these challenges, this study proposes a Digital Twin–driven urban flood prediction and mitigation framework that integrates multi-modal environmental data, including IoT-based hydrological sensors, meteorological observations, LiDAR-derived elevation models, remote sensing imagery, and detailed urban drainage network information. The developed Digital Twin architecture comprises three interconnected layers: a real-time physical system layer for continuous data acquisition, a data fusion and analytics layer for hydrological and spatial feature processing, and a simulation–prediction layer for dynamic flood forecasting and mitigation planning.A hybrid deep learning model combining Long Short-Term Memory (LSTM) networks for temporal prediction and Convolutional Neural Networks (CNNs) for spatial feature extraction was deployed within the Digital Twin environment. The system was evaluated using historical rainfall and inundation records from a highly flood-prone metropolitan region. Experimental results demonstrate that the proposed framework achieves 93.7% prediction accuracy, reduces emergency-response latency by 41%, and improves flood-risk classification precision by 32% compared to baseline hydrological approaches. Furthermore, the Digital Twin enabled adaptive mitigation strategies, including optimized pump scheduling, drainage rerouting, and early-warning alert generation. Overall, the findings confirm that integrating multi-modal data within a Digital Twin architecture significantly enhances the accuracy, responsiveness, and operational capability of urban flood management systems, supporting climate-resilient and intelligent city planning.",
       "categories": [
@@ -9956,6 +10114,79 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-17"
+    },
+    {
+      "id": "doi:10.1016/j.agrformet.2026.111678",
+      "title": "Subseasonal forecasting of fire weather using recurrent neural networks",
+      "authors": [
+        "J. Zerb",
+        "Karlee Zammit",
+        "Mike D. Flannigan",
+        "Piyush Jain"
+      ],
+      "journal": "Agricultural and Forest Meteorology",
+      "date": "2026-12-23",
+      "doi": "10.1016/j.agrformet.2026.111678",
+      "url": "https://doi.org/10.1016/j.agrformet.2026.111678",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0168192326006611/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Wildfire risk prediction beyond two weeks remains a persistent gap in operational forecasting. We present a long short-term memory (LSTM) network framework for forecasting the Build-Up Index (BUI), at one- to five-week lead times across 15 hexagonal regions (“hexels”) spanning Canada’s fire-prone landscapes. Models were trained on BUI anomalies, with climate teleconnection indices included as optional predictors, and skill was assessed on a held-out test period restricted to fire-season weeks. Forecast skill was benchmarked against persistence, climatology, and the extended-range forecast from the European Centre for Medium-Range Weather Forecasts (ECMWF). The model significantly outperformed persistence from two weeks onward; for climatology the model outperformed the majority of hexels at two week lead time, narrowing to a third of hexels in weeks four and five. Relative to ECMWF, which held a clear edge at one- and two-week leads, the model became competitive or superior by weeks four and five, indicating its utility at longer subseasonal horizons. The model also predicted elevated fire-weather periods well at short lead times, particularly in western and central regions. Teleconnections, most notably sea ice extent, provided modest additional skill in some regions. These results show that deep learning approaches can extend meaningful fire weather predictability beyond the short-term persistence regime, with particular potential to complement operational numerical weather prediction at longer subseasonal leads relevant to fire management.",
+      "categories": [
+        "smoke",
+        "geoai"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "doi:10.1017/rep.2026.10120",
+      "title": "Architectures of Invisibility: Syrian Dom Refugees in North Lebanon and the Uneven Pathways of Post-Assad Return",
+      "authors": [
+        "Jasmin Lilian Diab",
+        "Aslı Saban"
+      ],
+      "journal": "The Journal of Race Ethnicity and Politics",
+      "date": "2026-12-23",
+      "doi": "10.1017/rep.2026.10120",
+      "url": "https://doi.org/10.1017/rep.2026.10120",
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2FBC640606A082641C36F21F6D93A612/S2056608526101202a.pdf/div-class-title-architectures-of-invisibility-syrian-dom-refugees-in-north-lebanon-and-the-uneven-pathways-of-post-assad-return-div.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Syrian Dom refugees represent one of the most invisibilized and structurally marginalized communities within Lebanon’s refugee landscape. Positioned at the intersection of ethnic discrimination, statelessness, gendered exploitation, and extreme socioeconomic precarity, their experiences challenge dominant narratives that frame Syrian displacement and return as uniform processes. This study examines how Syrian Dom refugees in North Lebanon experience displacement and assess the prospect of return following the fall of the Assad regime in December 2024. Drawing on mixed-methods fieldwork, including five focus group discussions with 51 participants conducted in Akkar between November and December 2025, the research analyzes how structural invisibility, legal exclusion, and entrenched discrimination shape everyday survival and future aspirations. The findings demonstrate that Dom refugees remain largely excluded from humanitarian systems, legal protection frameworks, and formal labor markets due to overlapping barriers including lack of civil documentation, illiteracy, and persistent ethnic stigma. Livelihoods are characterized by extreme precarity, while unsafe housing conditions and legal insecurity normalize chronic vulnerability. Gender further intensifies these dynamics, as Dom women shoulder disproportionate burdens of income generation and unpaid care work under conditions of constrained mobility and heightened exploitation risks. In this context, return to Syria is widely perceived not as restoration but as a continuation of structural abandonment. The study argues that return frameworks premised on restored citizenship and institutional belonging inadequately capture the position of communities whose exclusion from those institutions substantially predated displacement.",
+      "categories": [
+        "mobility",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "doi:10.1016/j.tbs.2026.101472",
+      "title": "Ride-hailing adoption, current use, usage frequency, and perceived barriers among older adults",
+      "authors": [
+        "Masoud ArfaeiYazdiPour",
+        "Sina Asgharpour",
+        "Ali Mohammadi",
+        "Abolfazl Mohammadian"
+      ],
+      "journal": "Travel Behaviour and Society",
+      "date": "2026-12-22",
+      "doi": "10.1016/j.tbs.2026.101472",
+      "url": "https://doi.org/10.1016/j.tbs.2026.101472",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2214367X26002413/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "This study examines multiple dimensions of ride-hailing behavior among older adults, including adoption, current participation, current-versus-former use among previous users, usage frequency, and perceived barriers. Weighted survey data from the Chicago Metropolitan Agency for Planning region are analyzed using binary and ordered logistic regression models, with Firth penalized logistic regression used as a sensitivity check for the older-adult subgroup binary models. Compared with adults younger than 65 years, older adults are significantly less likely to have used ride-hailing and to report higher usage frequency. In the older-adult subgroup models, perceived crime risk while walking, poor physical accessibility of transit stations or vehicles, and greater distance to transit stops are positively associated with ride-hailing adoption and current participation. Among respondents with previous ride-hailing experience, higher perceived ride-hailing cost is associated with a lower likelihood of being a current rather than former user (β = −0.598), whereas favorable service-quality perceptions are associated with current-use status. Neighborhood built-environment characteristics are also associated with ride-hailing outcomes beyond individual socio-demographic characteristics. The findings show that adoption, current participation, post-adoption status, usage frequency, and perceived barriers have overlapping but distinct correlates. They further suggest that ride-hailing may serve as an accessibility-supporting option when walking or public transit is difficult to use. By distinguishing multiple stages of ride-hailing engagement, this study provides a more nuanced basis for understanding shared-mobility behavior among aging populations and for developing more accessible mobility services.",
+      "categories": [
+        "mobility",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-24"
     },
     {
       "id": "doi:10.1038/s41598-026-83725-7",
@@ -12072,6 +12303,60 @@
       "first_seen": "2026-12-10"
     },
     {
+      "id": "doi:10.62710/e8ghwk59",
+      "title": "HAZE CRISIS COMMUNICATION BY THE REGIONAL GOVERNMENT OF PALANGKA RAYA CITY: A 2026 CASE STUDY",
+      "authors": [
+        "Lestari Lestari",
+        "Chitra Debora E",
+        "Dewita Kristina",
+        "Gusti Muhamad Agus I",
+        "Adithiya Wiradinatha Saputra",
+        "Rio Pratama"
+      ],
+      "journal": "CARONG: Jurnal Pendidikan, Sosial dan Humaniora",
+      "date": "2026-12-23",
+      "doi": "10.62710/e8ghwk59",
+      "url": "https://doi.org/10.62710/e8ghwk59",
+      "oa_url": "https://teewanjournal.com/index.php/carong/article/download/5762/4512",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Recurrent forest and land fires (karhutla) in Central Kalimantan pose severe environmental and public health threats, with 298 fire incidents burning 261.41 hectares in Palangka Raya City between June and August 2026 alone. This study examines how the Palangka Raya City Government implemented crisis communication to disseminate disaster information and public risk advisories during the 2026 haze crisis. Employing a qualitative case study design with a descriptive approach, primary data were collected through a direct interview with a disaster management officer at the Regional Disaster Management Agency (BPBD), complemented by secondary documentation from official government publications, BPBD Instagram posts, and mass media reports. Data were analyzed through reduction, presentation, and conclusion drawing, utilizing source triangulation to ensure validity. The findings reveal that crisis communication encompassed early dry season warnings, practical public safety and health advisories, including localized guidelines to reduce smoke infiltration in wooden houses, and dissemination across multiple channels via social media, public videotron displays, loudspeakers, and local government networks. Interagency coordination involved the BPBD, BMKG, Diskominfo, and the Health Service. However, communication effectiveness was constrained by extensive geographical coverage, remote fire locations, a lengthy bureaucratic span of control, and predominantly unidirectional digital messaging. Establishing integrated communication protocols down to the kelurahan level, developing interactive digital feedback channels, and strengthening community participation are imperative to improve haze risk mitigation and public preparedness.",
+      "categories": [
+        "smoke",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "doi:10.5614/j.eng.technol.sci.2027.1029",
+      "title": "An Initial Feasibility Assessment of Unmanned Aerial Vehicles for Object Transport in Disaster-prone Volcanic Areas of Indonesia",
+      "authors": [
+        "I Kadek Agus Sara Sawita",
+        "Maria Evita",
+        "Abdul Muid",
+        "Wahyu Srigutomo",
+        "Suprijadi Suprijadi",
+        "Mitra Djamal"
+      ],
+      "journal": "Journal of Engineering and Technological Sciences",
+      "date": "2026-12-23",
+      "doi": "10.5614/j.eng.technol.sci.2027.1029",
+      "url": "https://doi.org/10.5614/j.eng.technol.sci.2027.1029",
+      "oa_url": "https://jets.itb.ac.id/jets/article/download/1029/347",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Indonesia has 127 active volcanoes, and many people live around them. During an eruption, roads may be blocked or damaged, which makes it difficult to deliver logistics such as food, water, and medicine to evacuation sites. This study presents an initial feasibility assessment of a hexacopter UAV (Ferto-15) for transporting payloads of 0, 1.16, 5.51, and 10.34 kg, with one flight per payload at an open sports field (Saraga, ITB) and one no-load flight at the Guntur Volcano post. Altitude, speed, distance, flight time, and battery voltage were recorded and compared with a one-step-ahead analytical motion model. Increasing the payload from 0 to 10.34 kg reduced the flight distance from 2,314.66 to 427.66 m and the flight time from 955 to 265 s. The model had RMSEs of 2.1–4.9 m for altitude, 2.1–4.0 m/s for speed, and 16–28 m per 10 s step for distance, without improving on a constant-velocity baseline; the largest altitude errors occurred in the take-off and landing phases. Because current was not logged, energy was estimated from the battery-voltage drop (428–492 Wh per flight), and the estimated energy per unit mass and distance, Wh/(kg·km), increased by a factor of about 1.9–3.4 with payload, depending on the estimation method. The flight data were also displayed on a Node-RED dashboard for post-flight remote access. The tests were conducted under mild conditions and do not constitute a validation under eruption conditions such as ashfall, strong wind, or rugged terrain. The absence of repeated trials (n ≥ 3) and of direct current measurement are the main limitations and the priorities for future work.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-24"
+    },
+    {
       "id": "https://openalex.org/W7254015583",
       "title": "Matching uncertainty representations to decisions in automated seismology",
       "authors": [
@@ -12094,6 +12379,30 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-23"
+    },
+    {
+      "id": "doi:10.3389/fmars.2026.2064521",
+      "title": "How tropical cyclones change ship CO2 emissions at US ports",
+      "authors": [
+        "Zhaojun Wang",
+        "Zhe Dong",
+        "Jing Wang"
+      ],
+      "journal": "Frontiers in Marine Science",
+      "date": "2026-12-22",
+      "doi": "10.3389/fmars.2026.2064521",
+      "url": "https://doi.org/10.3389/fmars.2026.2064521",
+      "oa_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2064521/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Tropical cyclones interrupt vessel traffic and can create queues as ports reopen, but their net effect on ship emissions over disruption and recovery remains unclear. We combined automatic identification system (AIS) vessel tracks with a bottom-up fuel model to estimate ship CO 2 emissions for 339 port–cyclone events at 46 U.S. Gulf and Atlantic coast ports from 2015 to 2023. Each event was compared with calendar-matched periods without a cyclone. During hurricane storm windows, study-region CO 2 emissions fell by 53% (95% confidence interval (CI) 41-66%), while ship-hours fell by 33%. In the following ten days, anchorage CO 2 emissions increased by 40% (95% CI 30–54%), and waiting hours per port call increased by 42% even as port calls were close to baseline. Over the full hurricane event window, total study-region CO 2 was 1% above baseline, while emissions at anchorages and offshore holding areas were 20% above baseline, compared with 3% on placebo dates. Across all cyclones, the annualized net change was less than 0.1% of mean annual study-region emissions. Five Gulf ports accounted for 73% of the excess waiting-zone CO 2 across ports with an increase after hurricanes. An arrival-management scenario targeting those five ports estimated that slower approaches could avoid about 95,000 tonnes of CO 2 over the nine-year study period. The estimates cover CO 2 only and use ship-type average engine parameters. Resolving emissions by storm phase and operational zone reveals where post-hurricane waiting creates opportunities for intervention that annual totals and port-call counts can obscure.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-24"
     },
     {
       "id": "doi:10.17051/jsies/03.01.05",
@@ -13721,301 +14030,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-11"
-    },
-    {
-      "id": "doi:10.34125/injies.v3i2.184",
-      "title": "Haze-Induced Stress and Anxiety Among Public School Educators: An Islamic Educational Management Perspective",
-      "authors": [
-        "Zulham Ependi Siregar",
-        "Husni Mubarok",
-        "Rahmat Rangkuti"
-      ],
-      "journal": "INJIES: Journal of Islamic Education Studies",
-      "date": "2026-12-08",
-      "doi": "10.34125/injies.v3i2.184",
-      "url": "https://doi.org/10.34125/injies.v3i2.184",
-      "oa_url": "https://injies.unimika.ac.id/index.php/injies/article/download/184/81",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Recurring smoke haze episodes (kabut asap) pose acute physical hazards alongside psychological strain that can disrupt educators’ daily functioning and instructional focus. Grounded in an Islamic educational management perspective, safeguarding educator well-being during environmental disturbances is essential to sustaining pedagogical continuity and holistic mentorship. This exploratory descriptive study measured self-reported haze-related stress and anxiety indicators among school personnel and formulated strategic implications for educator well-being management. Ten participants—comprising nine classroom teachers and one administrative staff member—at a public senior high school (SMA Negeri 1 Barumun) were recruited via convenience sampling and completed an author-developed, 10-item five-point Likert questionnaire assessing perceived haze-related stress and anxiety indicators. Data were analyzed using descriptive statistics and classified against an author-defined, five-tier heuristic index. The findings yielded an aggregate score of 337 out of 500, an overall item-level mean of 3.37 (SD = 0.72), and a respondent-level mean of 33.70 (SD = 7.73), placing the cohort in the Sometimes Stressed category (250–349 range). Item-level analysis showed that worry over haze harming family health (score = 44; item mean = 4.40), disruption of daily activities (score = 42; item mean = 4.20), restlessness during outdoor duties (score = 39; item mean = 3.90), and anxiety as haze thickens (score = 37; item mean = 3.70) were the most prominent indicators, whereas irritability (score = 23; item mean = 2.30) and sleep disturbance (score = 24; item mean = 2.40) were lowest. These results suggest that educational leaders should adopt adaptive crisis governance and spiritual-psychological support anchored in hifz al-nafs (protection of life), sabr (perseverance), and tawakkul (trust in God) to strengthen educator resilience during environmental disruptions.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-12"
-    },
-    {
-      "id": "doi:10.58830/ozgur.pub1668.c7310",
-      "title": "Landscape as Recovery Infrastructure in Post-War Habitat Design by Architecture Students",
-      "authors": [
-        "Abdurrahman Mohamed",
-        "Nermin Merve YALÇINKAYA"
-      ],
-      "journal": "Özgür Yayınları eBooks",
-      "date": "2026-12-07",
-      "doi": "10.58830/ozgur.pub1668.c7310",
-      "url": "https://doi.org/10.58830/ozgur.pub1668.c7310",
-      "oa_url": "https://www.ozguryayinlari.com/site/en/catalog/download/1668/9568/27445",
-      "is_oa": true,
-      "citations": 0,
-      "type": "book-chapter",
-      "abstract": "Post-war reconstruction is commonly organised around shelter, infrastructure, water and sanitation, health services, mobility, and access. Although contemporary recovery frameworks increasingly recognise the interdependence of buildings, settlements, infrastructure, and public space, landscape is still often treated as a secondary component of reconstruction. This article examines an unexpected pattern that emerged in an online architectural design studio conducted with students at the Islamic University of Gaza. The studio project, HOME AFTER HOME: Regenerating the Palestinian Habitat from the Ashes of War in Gaza, focused on emergency housing and neighbourhood regeneration. Landscape architecture was not established as a separate design requirement, yet all thirteen student projects incorporated courtyards, gardens, planted streets, green corridors, productive landscapes, shaded pedestrian routes, public spaces, and culturally meaningful vegetation. The study uses qualitative interpretive and thematic analysis to examine the thirteen projects as a collective design corpus. The analysis identifies four recurring project families—biological, historical-cultural, ecological, and constructional—and examines the projects through five theoretical perspectives: therapeutic landscapes, restorative environments, trauma-informed design, biophilia, and social infrastructure. Across these perspectives, landscape emerges as a medium through which students represented vitality, belonging, identity, memory, environmental comfort, productivity, adaptation, and agency. The article argues that these recurring design strategies support a conceptualisation of landscape as recovery infrastructure: a spatial system capable of connecting environmental, social, cultural, productive, and adaptive functions within a post-war habitat. The study does not evaluate the psychological or social effects of the proposed environments. Instead, it examines what the students represented through their design decisions and how those representations relate to established theories of environment and recovery. The findings suggest that landscape deserves consideration from the earliest stages of reconstruction, not as an ornamental addition to completed housing and infrastructure, but as one component of an integrated habitat system.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "doi:10.1038/s41467-026-80375-1",
-      "title": "Sub-seasonal wet-dry transitions mark global wildfire hotspots",
-      "authors": [
-        "Kunlong He",
-        "Dongmei Zhao",
-        "Kunlong He",
-        "John T. Abatzoglou",
-        "Chunyu Dong",
-        "Amir AghaKouchak",
-        "Chong-Yu Xu",
-        "Qiuhua Liang"
-      ],
-      "journal": "Nature Communications",
-      "date": "2026-12-07",
-      "doi": "10.1038/s41467-026-80375-1",
-      "url": "https://doi.org/10.1038/s41467-026-80375-1",
-      "oa_url": "https://www.nature.com/articles/s41467-026-80375-1_reference.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Climate change is expected to intensify sub-seasonal wet–dry transitions (WDTs), with uncertain wildfire implications. Here, we assess WDT-associated burned area and wildland–urban interface (WUI) exposure using nonlinear association analyses. We find that burned area is associated with WDTs (median strength: 0.86; p < 0.05), while after adjustment for location and season, wildfire occurrence probability is 12% higher under WDT conditions. We find links that extend from Africa and South America for shorter WDTs to North America, Asia, and Oceania for longer WDTs. During 2001–2021, burned area and WDT intensity, duration, and transition time showed spatially coherent, field-significant positive trends. Trend-derived intensity and transition-time changes equaled 35.2% and 34.3% of their respective period means. Burned-area increases are concentrated in southeastern South America, eastern Southern Africa, Central Africa, Southeast Asia, and northern Australia, with burned area being larger in shrublands, savannas, and grasslands than in forests or croplands. WDT intensity contributes most in moderately productive, fuel-limited landscapes. Intermix WUIs show higher exposure and steeper increases than interface WUIs, particularly in Africa and Asia. These findings highlight WDTs as potential hydroclimatic precursors, suggesting that wildfire assessments that account for interacting hazards are essential.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "doi:10.1037/pri0000342",
-      "title": "Hawai‘i’s mental health and well-being framework for disasters and traumatic events: A trauma-informed approach.",
-      "authors": [
-        "Keala Kaopuiki-Santos",
-        "Trina E. Orimoto",
-        "Denise Sulzbach",
-        "Noreen M. Kohl",
-        "Érica Yamauchi",
-        "Nannie Ann Astillero Apalla",
-        "Kevin Thompson",
-        "Diane Logan"
-      ],
-      "journal": "Practice Innovations",
-      "date": "2026-12-07",
-      "doi": "10.1037/pri0000342",
-      "url": "https://doi.org/10.1037/pri0000342",
-      "oa_url": "https://psycnet.apa.org/fulltext/2028-65891-001.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "The 2023 Maui wildfires highlighted a critical need for a statewide disaster mental health and well-being response roadmap, prompting the development of Hawai‘i’s Mental Health and Well-Being Framework for Disasters and Traumatic Events: A Trauma-Informed Approach. This framework emerged from the extant literature, community-driven feedback , and local aggregate data , integrating trauma-informed care principles with the emergency management cycle . There are seven core components: Mental Health and Wellness Services, Workforce and Community Capacity Building, Cultural Responsiveness, Safe Spaces and Resilience Hubs, Data and Outcome Monitoring, Partnership and Communication, and Funding and Policymaking. Each component provides specific strategies across the prevention , preparedness , response, and recovery phases , with particular emphasis on immediate response actions given the urgent needs of communities actively managing disaster impacts. Importantly, the framework prioritizes community-driven approaches, cultural responsiveness , and historical trauma awareness, recognizing that traditional disaster response often fails to address the unique needs of marginalized populations. Innovations include establishing 24-hr virtual support systems, deploying well-being response teams , pairing outside responders with cultural liaisons, and broadening the definition of the workforce. This comprehensive approach envisions a future where disaster response not only addresses immediate needs but promotes community resilience . Clinical Impact Statement This four-phase framework ( prevention , preparedness , response, and recovery ) provides a trauma-informed approach to equip practitioners and policymakers with contextually adapted, community-centered strategies for building mental health system capacity to support survivors and responders across the disaster continuum.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-10"
-    },
-    {
-      "id": "doi:10.1038/s41612-026-01621-3",
-      "title": "Satellite retrievals reveal similar pollution frequencies but distinct source patterns between urban and non-urban China",
-      "authors": [
-        "Xinyu Li",
-        "Xinfeng Wang",
-        "Kui Huang",
-        "Xu Guan",
-        "Yangchun Yu",
-        "Yizhu Jiang",
-        "Jinyue Chen",
-        "Jing Wang"
-      ],
-      "journal": "npj Climate and Atmospheric Science",
-      "date": "2026-12-06",
-      "doi": "10.1038/s41612-026-01621-3",
-      "url": "https://doi.org/10.1038/s41612-026-01621-3",
-      "oa_url": "https://www.nature.com/articles/s41612-026-01621-3_reference.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Air pollution is commonly regarded as an urban issue, yet it is increasingly prominent in non-urban areas. Here we developed a high-resolution machine-learning-based model to estimate daytime hourly near-surface air pollutant concentrations across China on a 1-km grid from 1 September 2024 to 31 August 2025, enabling the identification of high-pollution zones and comparison of urban and non-urban spatiotemporal patterns in pollution frequency, pollution type, and dominant potential source categories. Results show that non-urban high-pollution frequencies approach urban levels, with PM 2.5 and PM 10 reaching 80%–90% of urban frequencies at their January maxima. Dominant pollutant types showed similar daytime and seasonal patterns across urban and non-urban areas. Despite similar pollution occurrence, potential source associations differed regionally: the proportions of agriculture- and dust-related pollution were 18.6% and 24.7% higher in non-urban than urban Northeast and Northwest China, respectively. This snapshot supports differentiated air-quality management and equitable environmental policy.",
-      "categories": [
-        "smoke",
-        "remote"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "doi:10.1038/s41598-026-82857-0",
-      "title": "Multimodal ordinal modeling of CDR-based cognitive and functional severity using structural MRI and clinical data",
-      "authors": [
-        "Boris‐Stephan Rauchmann",
-        "Jonathan Laib",
-        "Buse Ercik",
-        "Robert Perneczky",
-        "Sergio Altares-López"
-      ],
-      "journal": "Scientific Reports",
-      "date": "2026-12-06",
-      "doi": "10.1038/s41598-026-82857-0",
-      "url": "https://doi.org/10.1038/s41598-026-82857-0",
-      "oa_url": "https://www.nature.com/articles/s41598-026-82857-0.pdf",
-      "is_oa": true,
-      "citations": 1,
-      "type": "article",
-      "abstract": "Neurodegenerative diseases such as Alzheimer’s disease (AD) require accurate and scalable tools for assessing disease severity, yet current clinical staging remains time-intensive and prone to variability. We propose an attention-enhanced multimodal machine learning framework with ordinal regression for automated CDR-based cognitive and functional severity staging. The framework integrates T1-weighted MRI with demographic and genetic variables and compares unimodal and multimodal architectures using ordinal and non-ordinal prediction heads. Models were trained and validated using cohort-stratified splits derived from the ADNI, AIBL, and NIFD datasets. Final evaluation used held-out test records, although participant overlap remained in the tabulartraining context. The target was global CDR, reflecting cognitive and functional severity rather than biomarker-defined AD pathology. The ordinal multimodal model achieved the lowest MAE point estimate (0.363) and highest QWK (0.549) among the tabular-only, T1w-only, and ordinal multimodal configurations. Paired participant-level bootstrap analyses supported higher macro-F1 and QWK than the tabular-only model, while differences in accuracy and MAE were uncertain. Compared with the T1w-only model, improvements were supported in accuracy, macro-F1, MAE, RMSE, and QWK. On the common held-out test set of 777 records from 251 participants, the ordinal model achieved lower MAE than the non-ordinal baseline (0.363 vs. 0.475), higher accuracy (0.667 vs. 0.582), and higher macro-F1 (0.591 vs. 0.510). QWK was numerically higher (0.550 vs. 0.474), but its paired 95% confidence interval for the difference included zero. The ordinal advantage was attenuated afterpredictor-only imputation and model retraining. Grad-CAM++ and SHAP provided qualitative visualizations of model attributions. Overall, attention-based multimodal learning with ordinal regression shows promising, performance for automated CDR severity staging within the studied CDR 0–1 range, although moderate exact accuracy and macro-F1 indicate that further refinement is needed before the framework can be considered clinically sufficient for AI-assisted decision support.",
-      "categories": [
-        "justice",
-        "geoai"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "doi:10.17613/gg67n-9g487",
-      "title": "Fluid Computation for Urban Value and Event Dynamics: Phase-Space Manifold Reconstruction and Non-Equilibrium Hydrodynamics",
-      "authors": [
-        "Wanhong HUANG"
-      ],
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2026-12-06",
-      "doi": "10.17613/gg67n-9g487",
-      "url": "https://doi.org/10.17613/gg67n-9g487",
-      "oa_url": "https://zenodo.org/records/24889620/files/Fluid%20Computation%20for%20Urban%20Value%20and%20Event%20Dynamics.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "report",
-      "abstract": "Cities operate as open, far-from-equilibrium dissipative continua through which labor, monetary value, pedestrian mobility, civic service requests, and housing capital circulate persistently against spatial friction and institutional boundaries. Classical equilibrium urban economics and static gravity models compress these directional fluxes into symmetric scalar potentials, obscuring rotational circulation, broken detailed balance, shock fronts, multi-scale turbulence, and cross-channel information routing. This treatise establishes a unified theoretical, computational, and empirical framework of urban fluid computation and non-equilibrium hydrodynamics, linking multivariate Phase-Space Reconstruction (PSR) manifold embedding, combinatorial and continuum Helmholtz-Hodge decomposition, Eulerian D2Q9 Lattice Boltzmann (LBM) relaxation, one-dimensional Saint-Venant shallow-water shock mechanics, stochastic-thermodynamic fluctuation audits, four executable physical fluid substrates (WaveTank, PhillipsMachine, ConvectionCell, and RotatingTank), and event-set Partial Information Decomposition (PID) paired with Bayesian Cost-Loss Policy Value of Information (VoI). We prove seven structural theorems governing Kirchhoff solenoidal conservation on closed delay manifolds versus open spatial fields, Chapman-Enskog Navier-Stokes recovery and Okubo-Weiss partition, Saint-Venant Rankine-Hugoniot shock breaking, positive-definite Onsager gradient-versus-cycle entropy splitting with Gallavotti-Cohen symmetry and discrete-time thermodynamic uncertainty protection, fading-memory Volterra echo-state integration in damped shallow-water reservoirs, linear convective and baroclinic instability thresholds, and nonnegative Williams-Beer PID, three-variable Rosas O-information synergy ($\\Omega = R - S$), and strict Bayesian policy VoI dominance. Evaluated across a multi-domain, multi-decade local corpus of $78.14\\text{ million}$ real-world urban records ($5.03\\text{ GB}$ uncompressed) spanning New York City labor and monetary-value origin-destination flows ($2002\\text{--}2023$, $24.09\\text{ million}$ five-borough edges), fourteen years of Melbourne pedestrian counts ($6.19\\text{ million}$ hourly records) and commercial establishments ($413.6\\text{ thousand}$ records), San Francisco 311 civic events ($50,000$ records), 621 European cities, 179 national economies, and 122 quarterly property-price series, the framework establishes seven empirical regularities. In New York City, monetary-value curl overtakes labor curl in 2015, reaches $56.66\\%$ in 2023 ($+5.20\\%$ excess dissipation, $3.487\\times$ RMS flux amplification), tracks workplace mixing entropy $H(\\text{Work} \\mid \\text{Home})$ at $r = +0.9723$, and exhibits a $-13.8\\%$ pandemic entropy drop alongside an $\\text{Re}_u = 17.61$ shear spike. Two-dimensional urban velocity fields exhibit Kraichnan-Kolmogorov inertial cascades $E(k) \\sim k^{-\\alpha}$ ($\\alpha \\in [2.23, 2.68]$) and obey $\\text{Re}_u(\\nu) \\propto \\nu^{-\\beta}$ ($R^2 > 0.997$). Melbourne streams display a $-59.6\\%$ lockdown collapse, supercritical shocks (peak $\\text{Fr}_u = 3.485$), IAAFT time-reversal breaking ($z = +4.25$ on civic permits), Gallavotti-Cohen scaling (slope $0.817$, $R^2 = 0.771$), discrete-time TUR protection under diurnal forcing, and $1\\text{--}24\\text{ h}$ WaveTank forecasting dominance over Ridge AR(4)/AR(12) at $\\mu L / c = 1.25$. San Francisco 311 channels span a $20.9$-fold resolution latency gradient, exhibit $31/56$ significant directed Transfer Entropy links ($\\text{Encampment} \\to \\text{Graffiti Public}$, $z = 7.99$), and obey an inverse dissipation-memory law",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "doi:10.5281/zenodo.24913665",
-      "title": "Critical Polycrisis Threats to Human Wellbeing (2000–2100) and the H Heuristics Economic Architecture: Mapping Century-Scale Exposure Hazards to Structural, Financial, and Preventive Economic Frameworks",
-      "authors": [
-        "Hunter Hughes"
-      ],
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2026-12-06",
-      "doi": "10.5281/zenodo.24913665",
-      "url": "https://doi.org/10.5281/zenodo.24913665",
-      "oa_url": "https://zenodo.org/records/24913666/files/Critical_Polycrisis_Threats_Human_Wellbeing_2000_2100_H_Heuristics.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "report",
-      "abstract": "Critical Polycrisis Threats to Human Wellbeing (2000–2100) and the H Heuristics Economic Architecture is a 23-page flagship research monograph mapping the most critical 21st-century polycrisis threats—air pollution and household thermal poverty, rising temperatures and wet-bulb extremes, infectious disease and antimicrobial resistance (AMR), water pollution and unsafe WASH, food insecurity and synchronized breadbasket shocks, and sovereign debt/WACC asymmetry—onto the integrated H Heuristics Economic Architecture. Published open access by H Heuristics on the Polycrisis Resilience Platform: https://polycrisisresilience.hheuristics.com/reports/critical-polycrisis-threats-human-wellbeing/.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-10"
-    },
-    {
-      "id": "doi:10.1016/j.trip.2026.102413",
-      "title": "A system-level analysis of how mobility trends jointly reshape public transport financing",
-      "authors": [
-        "Clara Soler",
-        "Sergi Saurí",
-        "Jordi Pons‐Prats",
-        "Cristofor Garcia Gil"
-      ],
-      "journal": "Transportation Research Interdisciplinary Perspectives",
-      "date": "2026-12-05",
-      "doi": "10.1016/j.trip.2026.102413",
-      "url": "https://doi.org/10.1016/j.trip.2026.102413",
-      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2590198226005786/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Public transport financing is increasingly exposed to long-term trends affecting mobility, yet existing research typically examines these trends in isolation and offers limited insight into how they jointly shape financial sustainability. In particular, there is no structured understanding of how their effects on mobility systems translate into public transport financing dynamics. This paper shows that long-term trends affecting mobility influence public transport financing in fundamentally different ways. The study contributes a finance-centred, system-level framework for analysing how multiple trends jointly shape public transport financing by linking them to their effects on mobility systems and examining how these effects interact with key variables shaping costs, revenues, and funding mechanisms. Building on literature-derived evidence, the study combines expert-based prioritisation using fuzzy analytic hierarchy process with qualitative system dynamics modelling. FAHP ranks ageing population (0.0747), vehicle electrification (0.0738), ICT (0.0723), emission reduction commitments (0.0716), and natural disasters (0.0645) highest; the top seven trends account for approximately 50% of total prioritisation weight. The integrated analysis reveals distinct financing roles: ageing populations and natural disasters act mainly as cost pressures; ICT and multimodality improve efficiency and reduce costs; emission reduction commitments and sustainable finance reshape demand and funding capacity; and vehicle electrification combines higher capital with lower operating costs. These findings highlight the need to move beyond isolated analyses towards a system-level understanding of how multiple trends jointly reshape public transport financing and provide policy-relevant insights for developing resilient funding strategies.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-06"
-    },
-    {
-      "id": "doi:10.36948/ijfmr.2026.v08i06.93502",
-      "title": "Climate Change and Physical Activity: Implications for Human Health, Sports Performance and Physical Education",
-      "authors": [
-        "Shilpavalli Karanam"
-      ],
-      "journal": "International Journal For Multidisciplinary Research",
-      "date": "2026-12-05",
-      "doi": "10.36948/ijfmr.2026.v08i06.93502",
-      "url": "https://doi.org/10.36948/ijfmr.2026.v08i06.93502",
-      "oa_url": "https://www.ijfmr.com/papers/2026/6/93502.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Climate change and environmental degradation increasingly influence human health, physical activity and sports participation. Rising temperatures, high humidity, air pollution, extreme weather events and changing seasonal patterns can alter exercise tolerance, recovery, access to outdoor spaces and the safety of sporting events. This narrative review examines the pathways through which climate-related environmental conditions affect physiological responses, physical activity behaviour, sports performance and physical education. Particular attention is given to heat strain, dehydration, cardiovascular and respiratory stress, air-quality exposure, disruption caused by extreme weather, and the unequal risks experienced by children, older adults, people with chronic conditions and outdoor athletes. Evidence from public-health guidance, sports-medicine consensus statements and reviews of climate change and physical activity is used to identify practical responses. These include monitoring weather and air quality, adjusting the timing and intensity of activity, ensuring access to shade and fluids, gradual heat acclimatisation, planning for emergency response, improving indoor and outdoor facilities, and integrating climate literacy into physical education. The paper is a narrative review and does not report original participant data or experimental results. It concludes that safe and inclusive physical activity under a changing climate requires coordinated action by physical educators, coaches, health professionals, sports organisations, educational institutions and policymakers. Climate-resilient planning can help protect health while preserving the substantial benefits of regular physical activity.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "doi:10.5281/zenodo.24853180",
-      "title": "PROJECT SOVEREIGN GENESIS: A GAIA INITIATIVE MANIFESTO GEN-HEX BIO-SOLAR-MECHATRONICS: RELOCATABLE AIRPORT SAF & VTOL INFRASTRUCTURE",
-      "authors": [
-        "David Michael Seagal"
-      ],
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2026-12-05",
-      "doi": "10.5281/zenodo.24853180",
-      "url": "https://doi.org/10.5281/zenodo.24853180",
-      "oa_url": "https://zenodo.org/records/24853181/files/PROJECT%20SOVEREIGN%20GENESIS_%20A%20GAIA%20INITIATIVE%20MANIFESTO%20Avation%20BIO-Forges.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "This 7-part open-hardware manifesto establishes the complete philosophical, biomimetic, material-science, and aerospace-logistics blueprint for transforming unused airport buffer land into decentralized, zero-transport Sustainable Aviation Fuel (SAF) and Vertical Take-Off and Landing (VTOL) energy sanctuaries. By replacing centralized fossil refineries, long-haul fuel pipelines, and permanent concrete foundations with relocatable hexagonal modules fabricated on-site via mobile 3D-printing silicate forges and human-drone construction teams, the architecture eliminates fuel transport costs while scaling globally without patent bottlenecks. Core Architectural Pillars: Part 1 — Post-Scarcity Aviation & Circular Airport Sanctuaries: Sizing modular hexagonal bio-fuel arrays to meet 100% of local airport flight quotas plus strategic emergency reserves while recycling terminal organic waste, greywater, and captured \\(\\text{CO}_{2}\\). Part 2 — Aviation-Grade Vacuum-Sealed Smart Skin: Fusing zero-niche UV ceramic-diamond matrices and spectral bird-aversion pigments with tri-twisted tungsten hexagonal buses, radar-safe chiral tri-triskele EMI shielding, and piezoelectric quartz / thermal-mass basalt nano-dot vacuum cells. Part 3 — Frictionless Magnetic Spiral Engines & Closed-Loop SAF Synthesis: Combining dual-axis Halbach magnetic levitation and shear-free 3D spiral vortex algae photobioreactors (HEFA pathway) with modular power-to-liquid synthetic crude reactors and thermodynamic waste-heat symbiosis. Part 4 — Detachable Hexagonal Foundations & Lorentz Mega-Bolts: Anchoring intact domes, refineries, and radar stations onto subterranean seismic and rotor-wash isolation sub-bases via bistable electromagnetic Lorentz mega-bolts, dry-break aviation fuel valves, and contactless inductive-optical couplers. Part 5 — Tri-Asymmetrical 360° Radar-Optical Fusion & VTOL Integration: Positioning three Hextek radar stations in a staggered golden-angle triangle coordinated with real-time optical-infrared tracking to eliminate radar shadows by 100%, guide directional sonic wildlife shields, and support VTOL vertiport corridors. Part 6 — Autonomous Human-Drone 3D Printing & Swarm Relocation: Utilizing local silicates for on-site additive fabrication, validating Prototype #1 as an open-source training curriculum, and deploying synchronized heavy-lift drone swarms to airlift, redeploy, or evacuate intact facilities ahead of hazards. Part 7 — Quota-Based Autonomy, Global Relief Sharing & Zero-Downtime Stewardship: Linking airport hubs into a self-balancing global relief network with inline automated fuel certification (ASTM D7566+), civilian disaster microgrids, and hot-swappable hexagonal servicing.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "doi:10.5281/zenodo.24862670",
-      "title": "Feedback Loops and Nonlinear Dynamics: Understanding Economic Fluctuations · Complexity in Economic Theory, Chapter Three (Second Edition)",
-      "authors": [
-        "Ammanuel Santa Anna"
-      ],
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2026-12-05",
-      "doi": "10.5281/zenodo.24862670",
-      "url": "https://doi.org/10.5281/zenodo.24862670",
-      "oa_url": "https://zenodo.org/records/24865399/files/lst2-02-complexity-in-economic-theory-ch03.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "book-chapter",
-      "abstract": "A single, perfectly polished pendulum swings back and forth across the photograph's plane. Its arc is precise; its motion predictable yet endlessly repeating. At the top of its swing, it pauses for an infinitesimal moment — a point of equilibrium before gravity pulls it down again. The chain suspending it from a gold-plated fixture gleams against the cream background, highlighting the subtle shifts in light and shadow as the pendulum travels through its trajectory. The beauty of economic systems lies in their inherent adaptability. While theoretical models often struggle to capture the full dynamism of real-world economies, certain mechanisms demonstrate remarkable resilience and self-correcting tendencies. One such example is the price mechanism within a competitive market framework. Consider the market for coffee beans. In this chapter: The Plate · Discovery — what already works · The Mathematics · Dream — what the numbers permit · Design — how it is built · Operationalize This — Finance · Operationalize This — At Home · Destiny — what makes it hold · Delight · Appreciative Questions · Works Cited. Chapter Three of Complexity in Economic Theory, The second edition of Volume 2 of the Living Systems Textbooks, rewritten at about 4,500 words a chapter and set as issues of Haute Lumière Commerce, by Ammanuel Santa Anna (Luminous Prosperity Inc., 2026). The chapter is deposited on its own and as part of the book (doi:10.5281/zenodo.24865381). Read about it at https://economics.hautelumiere.life/. The house: hautelumiere.life. Part of the Luminous Library, held as a public trust: free to read, for everyone, for ever, under the Luminous Library Licence 1.0 (https://hautelumiere.life/library-licence). Every right is reserved to the Author.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-08"
     },
     {
       "id": "doi:10.1016/j.trip.2026.101861",
