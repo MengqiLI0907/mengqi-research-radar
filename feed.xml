@@ -5,7 +5,7 @@
     <description>New papers on wildfire smoke, mobility, environmental justice and GeoAI, curated from OpenAlex.</description>
     <link>https://openalex.org/</link>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:50:33 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 17:51:56 GMT</lastBuildDate>
     <item>
       <title>Time- and matrix-dependent redox–physicochemical responses of antibiotics in bulk-particle-depleted ambient PM 2. 5 extracts</title>
       <link>https://doi.org/10.1039/d6em00746e</link>
@@ -77,6 +77,13 @@
       <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>UNEQUAL MOBILITIES: CLIMATE CHANGE, SOCIAL STRATIFICATION AND MIGRATION IN INDIA</title>
+      <link>https://doi.org/10.21474/ijar01/24726</link>
+      <guid>doi:10.21474/ijar01/24726</guid>
+      <description>International Journal of Advanced Research — Climate mobility in India is often discussed as a response to stress, loss of livelihood or extreme events. Such accounts, however, can hide the relations that decide which people are exposed to risk, which people can move, which people must stay and whose needs are recognised after migration. This conceptual article creates the framework of differentiated climate mobility to study how caste,class and gender shape movement and staying in different places of origin and destination. By bringing ecology into discussion with intersectionality and social stratification theory, this article argues t</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Cross-attention Guided CNN-Transformer-GNN Architecture for Multi-class Disaster Image Classification</title>
       <link>https://doi.org/10.22266/ijies2026.1231.40</link>
       <guid>doi:10.22266/ijies2026.1231.40</guid>
@@ -133,10 +140,59 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>VegBench: Evaluating the Ecological Resolution of Geospatial Models with Expert Field Surveys</title>
+      <link>https://openalex.org/W7254367175</link>
+      <guid>https://openalex.org/W7254367175</guid>
+      <description>arXiv — Categorizing ecosystems is an important component of both ecological modeling and conservation decision-making. We introduce VegBench, the first geospatial benchmark to focus on how well models recover hierarchical categorization of ecosystems, from coarse groupings (i.e. forest vs. desert) down to fine-scale vegetation types useful for diverse ecological tasks like protecting threatened species and mitigating wildfire. VegBench standardizes decades of expert-collected vegetation classification and accuracy assessment field surveys across the state of California for the purposes of geospatial </description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence</title>
+      <link>https://openalex.org/W7254367117</link>
+      <guid>https://openalex.org/W7254367117</guid>
+      <description>arXiv — Disaster response, urban planning, climate risk modeling, and geospatial AI rely on structured vector maps alongside Earth observation imagery. Because authoritative cadastres are costly and unevenly maintained, open vector maps exemplified by OpenStreetMap serve as primary spatial infrastructure for field operations and foundation-model training. Yet collaborative maps offer no object-level guarantees of completeness, alignment, or currency, and treating raw vectors as clean ground truth distorts both representation learning and downstream decisions. We introduce OpenMapTrust, a benchmark and</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Potential Conflict Risks between Ecological Conservation and Tourism Activities on the Qinghai-Tibet Plateau: Quantitative Assessment and Nonlinear Drivers</title>
+      <link>https://doi.org/10.5814/j.issn.1674-764x.2026.06.021</link>
+      <guid>doi:10.5814/j.issn.1674-764x.2026.06.021</guid>
+      <description>Journal of Resources and Ecology — Against the backdrop of mass tourism, conflicts between ecological conservation and tourism activities have become increasingly prominent in ecologically fragile regions. Moving beyond the limitations of conventional studies that rely heavily on static data, this study develops an exposure-vulnerability risk framework and integrates large-scale global positioning system (GPS)-based tourist trajectory data to dynamically assess the potential conflict risks between ecological conservation and tourism activities (PCR) on the Qinghai-Tibet Plateau (QTP). It further quantifies the nonlinear thresho</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Lung organoids: advancements and emerging applications with a focus on inhalation toxicology</title>
+      <link>https://doi.org/10.3389/fphar.2026.2010183</link>
+      <guid>doi:10.3389/fphar.2026.2010183</guid>
+      <description>Frontiers in Pharmacology — Organoids are three-dimensional in vitro structures that recapitulate key structural and functional features of human organs. Lung organoids can be generated from pluripotent stem cells, tissue-resident lung stem/progenitor cells, or tumor tissues. Pluripotent stem cell-derived lung organoids are generated through stepwise modulation of developmental signaling pathways, including Wnt, Activin/Nodal, TGF-β/BMP, and FGF, to produce whole-lung, airway, or alveolar models, whereas tissue-derived progenitor cells are expanded under region-specific culture conditions to generate airway or alveolar o</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Recent Deep Learning Approaches for Wildfire Spread Prediction: A Review</title>
+      <link>https://doi.org/10.3390/rs0004691292</link>
+      <guid>doi:10.3390/rs0004691292</guid>
+      <description>Remote Sensing — Accurate wildfire spread prediction is essential for effective emergency response, timely evacuation, and efficient resource allocation. Physics-based and empirical simulators remain the primary operational tools for this task. More recently, deep learning has emerged as a promising, complementary approach for predicting fire dynamics from diverse data sources, including satellite imagery, meteorological conditions, fuel characteristics, and UAV observations. This review examines recent advances in deep learning for wildfire spread prediction across convolutional, recurrent, transformer, diffu</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Cyclone-Driven Ecological Shifts in Mangroves: A Change Point Detection Approach Using Salinity, Biomass, and Turbidity Indices</title>
+      <link>https://doi.org/10.21203/rs.3.rs-11747722/v1</link>
+      <guid>doi:10.21203/rs.3.rs-11747722/v1</guid>
+      <description>Research Square — Coastal and mangrove ecosystems are highly vulnerable to extreme climatic events, requiring spatially explicit, technology-driven approaches for rapid assessment of ecological disturbance. This study investigates the response of Henry Island, Indian Sundarbans, to Super Cyclone Amphan (May 2020) using a GeoAI-oriented multi-index remote sensing framework based on Sentinel-2 Surface Reflectance data, Google Earth Engine (GEE), spatial analysis, vegetation indices, biomass modelling, and hydro-environmental indicators. Four complementary indicators—Normalised Difference Vegetation Index (NDVI), </description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Comparison of spatial linkage approaches for environmental exposure assessment</title>
       <link>https://doi.org/10.1016/j.envres.2026.126483</link>
       <guid>doi:10.1016/j.envres.2026.126483</guid>
-      <description>Environmental Research — Linking geospatial environmental with cohort participants' data is a critical initial step in epidemiological analyses that may influence subsequent environmental health analyses. However, evidence is limited on whether different linkage approaches at varying spatial granularities preserve exposure variability and extreme values, or how these choices contribute to uncertainty in exposure assessments. Within the German National Cohort (NAKO, N=204,674), we compared four approaches for assigning environmental long-term exposure variables to geocoded participant residential addresses: point value</description>
+      <description>Environmental Research — Linking geospatial environmental with cohort participants' data is a critical initial step in epidemiological analyses that may influence subsequent environmental health analyses. However, evidence is limited on whether different linkage approaches at varying spatial granularities preserve exposure variability and extreme values, or how these choices contribute to uncertainty in exposure assessments. Within the German National Cohort (NAKO, N = 204,674), we compared four approaches for assigning environmental long-term exposure variables to geocoded participant residential addresses: point val</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Interaction matters: Understanding the effects of accessibility, congestion, and air pollution on housing prices in Suzhou, China</title>
+      <link>https://doi.org/10.1016/j.cities.2026.107898</link>
+      <guid>doi:10.1016/j.cities.2026.107898</guid>
+      <description>Cities — Urban agglomeration simultaneously generates positive and negative externalities, creating tensions between job accessibility benefits and environmental costs that are ultimately capitalised into housing markets. Although these externalities are widely acknowledged in theory, their interaction and spatially heterogeneous impacts on housing prices remain insufficiently examined, particularly in rapidly urbanising Chinese cities. This paper investigates how job accessibility (AC), traffic congestion (TC), and air pollution (AP) jointly shape housing prices (HP) in Suzhou, China. Using 17,770 hou</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -151,6 +207,13 @@
       <link>https://doi.org/10.17051/jsies/03.01.06</link>
       <guid>doi:10.17051/jsies/03.01.06</guid>
       <description>Journal of Smart Infrastructure and Environmental Sustainability — Urban flooding is becoming increasingly severe due to rapid urbanization, inadequate drainage systems, and climate-induced extreme rainfall events. Conventional hydrological models often struggle to provide accurate real-time flood predictions because they rely on limited environmental data sources and static parameter assumptions. To address these challenges, this study proposes a Digital Twin–driven urban flood prediction and mitigation framework that integrates multi-modal environmental data, including IoT-based hydrological sensors, meteorological observations, LiDAR-derived elevation mode</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Flood Susceptibility Mapping of Etsako West Local Government Area, Edo State, Nigeria, Using Remote Sensing, GIS and the Analytic Hierarchy Process.</title>
+      <link>https://doi.org/10.37933/jete/8.4.2026.3937</link>
+      <guid>doi:10.37933/jete/8.4.2026.3937</guid>
+      <description>NIPES - Journal of Energy Technology and Environment — Flood susceptibility maps support land-use planning and disaster mitigation in flood-prone lowlands. This study mapped flood susceptibility in Etsako West Local Government Area (LGA), Edo State, Nigeria, by combining remote sensing (RS), Geographic Information Systems (GIS) and the Analytic Hierarchy Process (AHP). Six physical conditioning factors (rainfall, land use/land cover (LULC), drainage density, slope, soil and elevation) were derived from CHIRPS daily rainfall (2014 to 2023), Sentinel-2 Level-2A imagery (April to November 2023), the Copernicus GLO-30 digital elevation model and the N</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -179,6 +242,20 @@
       <link>https://doi.org/10.5614/j.eng.technol.sci.2027.1029</link>
       <guid>doi:10.5614/j.eng.technol.sci.2027.1029</guid>
       <description>Journal of Engineering and Technological Sciences — Indonesia has 127 active volcanoes, and many people live around them. During an eruption, roads may be blocked or damaged, which makes it difficult to deliver logistics such as food, water, and medicine to evacuation sites. This study presents an initial feasibility assessment of a hexacopter UAV (Ferto-15) for transporting payloads of 0, 1.16, 5.51, and 10.34 kg, with one flight per payload at an open sports field (Saraga, ITB) and one no-load flight at the Guntur Volcano post. Altitude, speed, distance, flight time, and battery voltage were recorded and compared with a one-step-ahead analyti</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Understanding Pedestrian–Vehicle Conflict Risk at Urban Intersections Through Regression and Spatial Modeling: Implications for Sustainable Urban Mobility</title>
+      <link>https://doi.org/10.3390/su0004697069</link>
+      <guid>doi:10.3390/su0004697069</guid>
+      <description>Sustainability — Urban intersections constitute critical environments for pedestrian safety due to complex traffic operations and frequent turning maneuvers. This study investigates pedestrian–vehicle conflict risk using a trajectory-based and spatially explicit framework applied to four urban intersections in Thessaloniki, Greece. A total of 1105 interactions were extracted from video recordings through automated trajectory processing and manual validation. Post-encroachment time (PET) was calculated for each event and analyzed both as a continuous variable and as a binary high-risk indicator. Fixed-effects l</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ALOHA-BASED HAZARD ZONE ASSESSMENT OF CHEMICAL ACCIDENTS: EMERGENCY RESPONSE AND FORENSIC INVESTIGATION — KOSJERIĆ MUNICIPALITY, SERBIA</title>
+      <link>https://doi.org/10.22190/fuwlep261006012j</link>
+      <guid>doi:10.22190/fuwlep261006012j</guid>
+      <description>Facta Universitatis, Series: Working and Living Environmental Protection — Transport and storage of hazardous chemicals present a growing risk of accidental and intentional releases. Responding effectively and collecting reliable evidence is difficult, since the size of the contaminated area varies with changing weather conditions. In this study, the ALOHA dispersion model was used to simulate the release of four toxic gases: phosgene, methylamine, hydrogen sulfide, and ethylene oxide, under different scenarios in the municipality of Kosjerić, Serbia. The results indicate that hazard zones can extend from as little as 60 meters to more than 10 kilometers, depending o</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -224,6 +301,13 @@
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>THE ROLE OF ARTIFICIAL INTELLIGENCE IN COMBATING CLIMATE CHANGE: CURRENT APPLICATIONS AND FUTURE PERSPECTIVES</title>
+      <link>https://doi.org/10.5281/zenodo.25529784</link>
+      <guid>doi:10.5281/zenodo.25529784</guid>
+      <description>Zenodo (CERN European Organization for Nuclear Research) — Climate change is increasingly affecting natural environments and human life through rising global temperatures, irregular precipitation, prolonged droughts, extreme weather events, and forest fires. Declining water availability, reduced soil productivity, ecosystem disruption, and biodiversity loss are among its major consequences for environmental sustainability. Addressing these interconnected challenges requires timely recognition of environmental changes, efficient resource use, and evidence-informed decisions. Artificial intelligence offers important opportunities through its capacity to</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Ride-hailing adoption, current use, usage frequency, and perceived barriers among older adults</title>
       <link>https://doi.org/10.1016/j.tbs.2026.101472</link>
       <guid>doi:10.1016/j.tbs.2026.101472</guid>
@@ -242,6 +326,13 @@
       <link>https://doi.org/10.3389/fmars.2026.2064521</link>
       <guid>doi:10.3389/fmars.2026.2064521</guid>
       <description>Frontiers in Marine Science — Tropical cyclones interrupt vessel traffic and can create queues as ports reopen, but their net effect on ship emissions over disruption and recovery remains unclear. We combined automatic identification system (AIS) vessel tracks with a bottom-up fuel model to estimate ship CO 2 emissions for 339 port–cyclone events at 46 U.S. Gulf and Atlantic coast ports from 2015 to 2023. Each event was compared with calendar-matched periods without a cyclone. During hurricane storm windows, study-region CO 2 emissions fell by 53% (95% confidence interval (CI) 41-66%), while ship-hours fell by 33%. In the </description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Who plans the algorithm? Human agency, algorithmic governance, and the future of urban planning education</title>
+      <link>https://doi.org/10.1016/j.cities.2026.108011</link>
+      <guid>doi:10.1016/j.cities.2026.108011</guid>
+      <description>Cities — The integration of Artificial Intelligence (AI) into urban and regional planning education represents a profound epistemic shift, fundamentally reshaping curriculum design, learning modalities, and the competencies required of future practitioners. Yet the field lacks a systematic synthesis of how this transformation is unfolding across institutions globally, what pedagogical models are emerging, and what risks accompany them. This paper addresses that gap through a systematic qualitative synthesis following the PRISMA 2020 framework, drawing on a corpus of 43 studies published up to 2025. The</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -329,6 +420,13 @@
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Advanced Deep Learning Architectures for Real-Time Wildfire Classification: A Multi-Scale Feature Fusion Approach</title>
+      <link>https://doi.org/10.2991/978-94-6239-907-5_17</link>
+      <guid>doi:10.2991/978-94-6239-907-5_17</guid>
+      <description>Advances in Intelligent Systems Research — The rapid and precise detection of wildfires together with their smoke trails from space platforms is an important capability in global disaster management. The article discusses a sophisticated integrated deep learning system that can classify satellite imagery into’Fire,’’Smoke,’ and’Non-Fire’ categories with great precision. The method combines three strong Convolutional Neural Networks (CNNs): EfficientNetV2B3, a channel-attention-augmented ResNet152V2, and DenseNet201. A unique meta-learning fusion is applied, where a particular head is trained on the combined probability vectors of the b</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>DISPLACEMENT AND ECOCIDE IN OMAR EL AKKAD'S AMERICAN WAR AND WHAT STRANGE PARADISE: A POSTCOLONIAL ECO-CRITICAL STUDY</title>
       <link>https://doi.org/10.5281/zenodo.25440962</link>
       <guid>doi:10.5281/zenodo.25440962</guid>
@@ -397,104 +495,6 @@
       <guid>doi:10.1016/j.resourpol.2026.106123</guid>
       <description>Resources Policy — Mining risk governance commonly assumes that warning systems and visible safety interventions reduce vulnerability by increasing awareness and preparedness. We introduce the Risk Signaling Paradox to examine a counterintuitive possibility: protective signals can perform an essential safety function while increasing the social salience of danger and generating additional vulnerabilities. We investigate Macacos, a mining-affected village in Brazil where the B3/B4 tailings-dam emergency siren was activated in February 2019, twenty-two days after the Brumadinho disaster. Although the dams did not </description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Emergency Access, Cellular Proximity, and Fatal Outcomes of Agricultural Injuries: Association and Prediction Across Midwestern States</title>
-      <link>https://doi.org/10.64898/2026.12.17.26370779</link>
-      <guid>doi:10.64898/2026.12.17.26370779</guid>
-      <description>medRxiv — Rural emergency access is often assumed to affect survival after agricultural injury, but multi state evidence is limited. We tested whether modeled travel time to the nearest emergency medical services (EMS) station or hospital, distance to a registered tower, and nearest agricultural land cover were associated with death and improved fatality prediction beyond demographic and incident characteristics. We analyzed 2,096 injury records (2012 to 2023) from media-based surveillance in seven U.S. Midwestern states, with multiple imputation of missing age and gender. Logistic regression with count</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Integrating explainable AI analytics with operational tools for smart gender-responsive public transport safety solutions</title>
-      <link>https://doi.org/10.1016/j.tra.2026.105423</link>
-      <guid>doi:10.1016/j.tra.2026.105423</guid>
-      <description>Transportation Research Part A: Policy and Practice — This study develops a gender-responsive framework for Public Transport (PT) safety by coupling an eXtreme Gradient Boosting (XGBoost) architecture with SHAP (SHapley Additive exPlanations) interpretability metrics. Moving beyond traditional linear methodologies, this non-linear approach decodes how space, time, physical design, and social interactions govern the female experience in using PT. The proposed methodology is validated through an empirical case study, and specifically a sample of female students of a university campus located in the southern Italy, evaluated across seven distinct sp</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Tourism in Europe's Circular Economy (ETC CE Report 17/2026)</title>
-      <link>https://doi.org/10.5281/zenodo.25025138</link>
-      <guid>doi:10.5281/zenodo.25025138</guid>
-      <description>Zenodo (CERN European Organization for Nuclear Research) — Tourism provides important economic and societal benefits across Europe, but also generate substantial environmental and climate pressures. At the same time, tourism is increasingly exposed to climate change, biodiversity loss and resource scarcity, threatening the very conditions on which it depends. This report explores how circular economy approaches can contribute to a more sustainable, competitive and resilient European tourism ecosystem. Combining consumption-based environmental footprint modelling with a review of scientific literature and policy developments, it examines tourism trends</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Advanced lignin-based materials for water and wastewater treatment: A review</title>
-      <link>https://doi.org/10.17344/acsi.2026.9709</link>
-      <guid>doi:10.17344/acsi.2026.9709</guid>
-      <description>Acta chimica slovenica — Technical lignin is increasingly being valorized as a renewable platform for water and wastewater treatment. This critical narrative review retains broad coverage of feedstocks, fractionation and chemical modification, while relating lignin structure to adsorption, flocculation, membrane separation and catalytic transformation through a structure–function–validation framework. Reported capacities, sludge indices, membrane flux/selectivity and peroxide-generation metrics are discussed with their operating context rather than pooled into a universal ranking. Particular attention is given to the </description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Compact attention capsule network for UAV assisted shipboard fire and smoke detection</title>
-      <link>https://doi.org/10.1038/s41598-026-80556-4</link>
-      <guid>doi:10.1038/s41598-026-80556-4</guid>
-      <description>Scientific Reports — Shipboard fires escalate rapidly under glare, fog, sea spray, and cluttered, moving backgrounds conditions that hinder conventional sensors and generic vision pipelines. We present a compact, maritime-focused fire/smoke detector tailored for deployment on resource-limited aerial platforms. The method integrates a lightweight feature extractor with direction-aware attention to highlight faint, elongated smoke traces and a structured reasoning head that preserves part whole relationships for stable localization across scale and viewpoint changes. Trained on a curated dataset of shipboard fire/sm</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Toward robust fire detection : a benchmark study of data fusion approaches</title>
-      <link>https://doi.org/10.14288/1.0459100</link>
-      <guid>doi:10.14288/1.0459100</guid>
-      <description>Open Collections — Fire detectors trained on red, green, and blue (RGB) imagery alone can degrade sharply in smoke and low-light conditions, where reliable detection matters most. Although infrared (IR) imaging provides complementary information, the relative effectiveness of different fusion strategies across fire detection scenarios remains insufficiently understood. This thesis introduces FireBench, a dataset combining newly collected fire data with two public datasets. Using FireBench, this study conducts a systematic benchmark of single-modality detectors and multi-modality detection models across early, in</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Repeated Warnings, Divergent Responses: Protective Behavior, Trust, and Risk Perception in a Tornado Emergency Response</title>
-      <link>https://openalex.org/W7253927817</link>
-      <guid>https://openalex.org/W7253927817</guid>
-      <description>arXiv — Emergency warning systems often deliver repeated warnings during natural hazard events, raising the concern that people habituate and respond less over time. However, protective behavior and subjective responses may change differently across repeated warnings. To investigate these changes, we conducted a VR-based tornado-warning study with 24 participants, each receiving 66 warning trials across three counterbalanced modality blocks. We analyzed 1,337 non-tornado trials using human movement data and questionnaires. Our results show that participants entered shelter earlier and spent more time </description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Repeated Warnings, Divergent Responses: Protective Behavior, Trust, and Risk Perception in a Tornado Emergency Response</title>
-      <link>https://doi.org/10.48550/arxiv.2612.31538</link>
-      <guid>doi:10.48550/arxiv.2612.31538</guid>
-      <description>arXiv — Emergency warning systems often deliver repeated warnings during natural hazard events, raising the concern that people habituate and respond less over time. However, protective behavior and subjective responses may change differently across repeated warnings. To investigate these changes, we conducted a VR-based tornado-warning study with 24 participants, each receiving 66 warning trials across three counterbalanced modality blocks. We analyzed 1,337 non-tornado trials using human movement data and questionnaires. Our results show that participants entered shelter earlier and spent more time </description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Linking brightness to moderate-to-vigorous physical activity during active transport: A study using GPS trajectories, travel diaries, activity sensors, and portable light sensors</title>
-      <link>https://doi.org/10.1016/j.jtrangeo.2026.104937</link>
-      <guid>doi:10.1016/j.jtrangeo.2026.104937</guid>
-      <description>Journal of Transport Geography — Active transport (AT) refers to physical activity (PA) in travel. AT not only helps reduce the risk of chronic diseases, but also helps reduce greenhouse gas emissions and air pollution. Previous research has documented the importance of the physical environment for AT. Among the physical environment factors, increasing attention is being paid to the relationship between well-lit areas and health-oriented behaviors. However, few studies have examined how the brightness is related to AT. This study investigates this association using data collected from over 100 participants in Mississauga, Can</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Early Warning Information for Migrants: Insights from Internal Migrant Workers’ Typhoon Experiences in Coastal China</title>
-      <link>https://doi.org/10.1007/s13753-026-00789-9</link>
-      <guid>doi:10.1007/s13753-026-00789-9</guid>
-      <description>International Journal of Disaster Risk Science — With increasing population mobility, migrant populations face particular challenges in accessing and understanding risk information during emergencies. In China, internal migrant workers constitute a socioeconomically vulnerable group, highly concentrated in economically developed but disaster-prone coastal areas. Early warning is particularly important for this group as a key component of increasing disaster resilience. However, existing research on disaster risk communication for internal migrant workers in China needs to be further strengthened, especially in terms of optimizing the dissemi</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>When the mountain speaks: Mayon Volcano, Bikolano memory, disaster narratives and the politics of living with fire</title>
-      <link>https://doi.org/10.31178/ubr.16.2.8</link>
-      <guid>doi:10.31178/ubr.16.2.8</guid>
-      <description>University of Bucharest Review Literary and Cultural Studies Series — A symmetrical cone, an ash plume, a danger zone, an evacuation order: these familiar elements often determine how Mayon Volcano (Philippines) appears in public. For those living around it, however, neither these images nor the instruments behind them encompass the mountain’s full meaning. This article develops the idea of a ‘multivocal volcano’ by tracing geological evidence through scientific observation, local remembrance, cultural mapping, visual media, and disaster administration. Mayon scholarship is read alongside work in social volcanology, risk communication, and geocultural heritage. </description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Understanding Coastal Relocation: Linking Survey‐Based Preferences and Place‐Based Conditions</title>
-      <link>https://doi.org/10.1111/risa.70425</link>
-      <guid>doi:10.1111/risa.70425</guid>
-      <description>Risk Analysis — Coastal flooding has been increasing in frequency and severity across the US East Coast, adversely affecting the human population. Common flood adaptation and mitigation strategies may prove insufficient under current climate change scenarios and projected sea level rise, prompting some coastal residents to consider relocation. This study examines factors influencing homeowners' willingness to relocate in flood-prone urban areas on the US East Coast, addressing a critical gap in understanding pre-disaster mobility decisions. It uses survey data to identify spatial groupings of respondents who </description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>JAPANESE TEXANS FROM MEIJI TO SHŌWA: MIGRATIONS AND COMMUNITY BUILDING, 1885-1941</title>
-      <link>https://openalex.org/W7252954441</link>
-      <guid>https://openalex.org/W7252954441</guid>
-      <description>Scholar Works at UT Tyler (The University of Texas at Tyler) — "Japanese Texans from Meiji to Shōwa," traces the formation of Japanese communities along the border of Texas and Mexico, as well as Texas' coastal, interior, and northern regions, through the analysis of U.S. and Japanese global agendas, political and social dynamics during the Mexican Revolution, agricultural and regional business pursuits, and unofficial regional diplomacy, to demonstrate distinct patterns of migration with clear causes and effects. Human unpredictability added to the survival and success of Japanese migrants, whose fates depended on local reactions and interventions, perso</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>The Dual Health Benefits of Environmental Information Disclosure: Theoretical Mechanisms and Empirical Evidence</title>
-      <link>https://doi.org/10.3390/systems14121640</link>
-      <guid>doi:10.3390/systems14121640</guid>
-      <description>Systems — (1) Background: Promoting sustainable public health is essential to the Healthy China initiative. Environmental information disclosure (EID) is a key element of ecological governance, yet its health effects remain underexplored. (2) Methods: We incorporated EID into the Grossman health production function and exploited the staged implementation of new air quality standards as a quasi-natural experiment. Using data from the China Family Panel Studies (2010–2020) and provincial statistics, we applied a difference-in-differences approach, complemented by mechanism and heterogeneity analyses. (3) </description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
