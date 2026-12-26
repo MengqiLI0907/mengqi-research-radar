@@ -5,7 +5,7 @@
     <description>New papers on wildfire smoke, mobility, environmental justice and GeoAI, curated from OpenAlex.</description>
     <link>https://openalex.org/</link>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 17:51:56 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 16:54:30 GMT</lastBuildDate>
     <item>
       <title>Time- and matrix-dependent redox–physicochemical responses of antibiotics in bulk-particle-depleted ambient PM 2. 5 extracts</title>
       <link>https://doi.org/10.1039/d6em00746e</link>
@@ -133,11 +133,39 @@
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Heat-Related Health Impacts and Economics in a Warming World: A Review of Evidence in the Global South</title>
+      <link>https://doi.org/10.3390/tph0004763457</link>
+      <guid>doi:10.3390/tph0004763457</guid>
+      <description>Trends in Public Health — This scoping review synthesizes evidence on the health and economic burdens of heat-related exposures in the Global South, with a particular focus on methodological approaches to economic valuation. Literature searches were conducted in PubMed, Scopus, and Web of Science on 6 May 2025, considering articles published in English between 2015 and 2025. Seven studies met the eligibility criteria. We map the current literature across heat stress, wildfire-related air pollution, droughts, and associated health outcomes, highlighting geographic and sectoral disparities in study coverage. We criticall</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Association Between PM2.5 Concentrations and Asthma Incidence among Residents of Central Jakarta in 2023: An Ecological Study</title>
       <link>https://doi.org/10.7454/jnklg.v7i2.1068</link>
       <guid>doi:10.7454/jnklg.v7i2.1068</guid>
       <description>Jurnal Nasional Kesehatan Lingkungan Global — PM2.5, particulate matter with an aerodynamic diameter of less than 2.5 micrometers, can penetrate the respiratory tract and cause respiratory disorders, including asthma. High PM2.5 exposure has been reported to increase asthma risk by up to 21% for every 10 µg/m³ increase. Indonesia is one of the most polluted countries in Southeast Asia, with an annual average PM2.5 concentration of 37.1 µg/m³. Jakarta, one of the most densely populated cities in Indonesia, has an annual average of approximately 41.7 µg/m³, eight times the World Health Organization guideline of 5 µg/m³. Central Jakarta was </description>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Regional-Scale Numerical Modeling of Snow Avalanche Propagation in the Swiss Alps Using a Spatially Variable Travel Angle</title>
+      <link>https://doi.org/10.3390/math0004750159</link>
+      <guid>doi:10.3390/math0004750159</guid>
+      <description>Mathematics — Regional-scale modeling of snow avalanche propagation requires geospatial data and a representation of spatially variable terrain resistance. This study assesses potential propagation, runout extent, and indicative flow velocities in the Prättigau/Davos region of the Swiss Alps. Inputs comprise a 10 m digital terrain model, 10 m land-cover data, and the mean winter Normalized Difference Snow Index derived from 490 Sentinel-2 images. Potential release areas were delineated using the Snow Avalanche Formation Index through a binary multiplicative combination of spectral, morphometric, and land-co</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Where specialised care is out of reach: primary care gateways, referral flows and structural inequity in access to public hospital care in Morocco</title>
+      <link>https://doi.org/10.21203/rs.3.rs-11785876/v1</link>
+      <guid>doi:10.21203/rs.3.rs-11785876/v1</guid>
+      <description>Research Square — Background Morocco has extended compulsory health insurance to its population and reorganised public provision into territorial health groups with a compulsory referral pathway that starts in primary-care establishments. Whether patients referred from primary care can reach specialised hospital care has not been assessed at national scale. Methods We combined national open data on 184 public hospitals and 3,248 primary-care establishments with the 2024 census and social-insurance records for 82 provinces and prefectures and 1,527 communes. Inequality was measured with population-weighted Gini </description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Climate Displacement to Labor Market Integration: Exploring the Employment Experiences of Climate-Displaced Women in Urban Bangladesh</title>
+      <link>https://doi.org/10.66645/icsdehe2026.46</link>
+      <guid>doi:10.66645/icsdehe2026.46</guid>
+      <description>Preprint / source unavailable — Climate-induced displacement has emerged as a significant challenge in Bangladesh, forcing thousands of women to migrate from vulnerable coastal and riverine regions to urban centers in search of livelihoods. Although previous studies have primarily focused on the socioeconomic vulnerabilities of climate-displaced populations, limited attention has been paid to their employment experiences from a Human Resource Management (HRM) perspective. Drawing upon Labor Market Segmentation Theory and the Capability Approach, this study explored how climate-induced displacement reshaped women’s labor mark</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>VegBench: Evaluating the Ecological Resolution of Geospatial Models with Expert Field Surveys</title>
@@ -147,9 +175,23 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>VegBench: Evaluating the Ecological Resolution of Geospatial Models with Expert Field Surveys</title>
+      <link>https://doi.org/10.48550/arxiv.2612.40122</link>
+      <guid>doi:10.48550/arxiv.2612.40122</guid>
+      <description>arXiv — Categorizing ecosystems is an important component of both ecological modeling and conservation decision-making. We introduce VegBench, the first geospatial benchmark to focus on how well models recover hierarchical categorization of ecosystems, from coarse groupings (i.e. forest vs. desert) down to fine-scale vegetation types useful for diverse ecological tasks like protecting threatened species and mitigating wildfire. VegBench standardizes decades of expert-collected vegetation classification and accuracy assessment field surveys across the state of California for the purposes of geospatial </description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence</title>
       <link>https://openalex.org/W7254367117</link>
       <guid>https://openalex.org/W7254367117</guid>
+      <description>arXiv — Disaster response, urban planning, climate risk modeling, and geospatial AI rely on structured vector maps alongside Earth observation imagery. Because authoritative cadastres are costly and unevenly maintained, open vector maps exemplified by OpenStreetMap serve as primary spatial infrastructure for field operations and foundation-model training. Yet collaborative maps offer no object-level guarantees of completeness, alignment, or currency, and treating raw vectors as clean ground truth distorts both representation learning and downstream decisions. We introduce OpenMapTrust, a benchmark and</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence</title>
+      <link>https://doi.org/10.48550/arxiv.2612.40468</link>
+      <guid>doi:10.48550/arxiv.2612.40468</guid>
       <description>arXiv — Disaster response, urban planning, climate risk modeling, and geospatial AI rely on structured vector maps alongside Earth observation imagery. Because authoritative cadastres are costly and unevenly maintained, open vector maps exemplified by OpenStreetMap serve as primary spatial infrastructure for field operations and foundation-model training. Yet collaborative maps offer no object-level guarantees of completeness, alignment, or currency, and treating raw vectors as clean ground truth distorts both representation learning and downstream decisions. We introduce OpenMapTrust, a benchmark and</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -165,6 +207,13 @@
       <link>https://doi.org/10.3389/fphar.2026.2010183</link>
       <guid>doi:10.3389/fphar.2026.2010183</guid>
       <description>Frontiers in Pharmacology — Organoids are three-dimensional in vitro structures that recapitulate key structural and functional features of human organs. Lung organoids can be generated from pluripotent stem cells, tissue-resident lung stem/progenitor cells, or tumor tissues. Pluripotent stem cell-derived lung organoids are generated through stepwise modulation of developmental signaling pathways, including Wnt, Activin/Nodal, TGF-β/BMP, and FGF, to produce whole-lung, airway, or alveolar models, whereas tissue-derived progenitor cells are expanded under region-specific culture conditions to generate airway or alveolar o</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Quantum-Enabled Urban Planning: Reimagining Smart and Sustainable Cities Through Spatio-Temporal Big Data Intelligence</title>
+      <link>https://doi.org/10.3390/urbansci0004686596</link>
+      <guid>doi:10.3390/urbansci0004686596</guid>
+      <description>Urban Science — Cities are generating spatio-temporal big data at a scale, complexity, and velocity that place increasing demands on conventional analytical capacity, driven by rapid urbanisation, climate pressures, and digitalisation. Classical high-performance computing has substantially advanced urban analytics, yet computational challenges remain in large-scale combinatorial optimisation, high-dimensional data integration, and real-time decision support. This paper examines how quantum computing and quantum AI can augment such analytics for smart and sustainable urban planning, through the paradigm of qua</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -256,6 +305,13 @@
       <link>https://doi.org/10.22190/fuwlep261006012j</link>
       <guid>doi:10.22190/fuwlep261006012j</guid>
       <description>Facta Universitatis, Series: Working and Living Environmental Protection — Transport and storage of hazardous chemicals present a growing risk of accidental and intentional releases. Responding effectively and collecting reliable evidence is difficult, since the size of the contaminated area varies with changing weather conditions. In this study, the ALOHA dispersion model was used to simulate the release of four toxic gases: phosgene, methylamine, hydrogen sulfide, and ethylene oxide, under different scenarios in the municipality of Kosjerić, Serbia. The results indicate that hazard zones can extend from as little as 60 meters to more than 10 kilometers, depending o</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Private Wells and Mutual Aid: A Case Study of Emergency Water Supply in the 2024 Noto Peninsula Earthquake, Japan</title>
+      <link>https://doi.org/10.1016/j.ijdrr.2026.106649</link>
+      <guid>doi:10.1016/j.ijdrr.2026.106649</guid>
+      <description>International Journal of Disaster Risk Reduction — This paper advances the literature on water security after disasters. Following the 2024 Noto Peninsula Earthquake in Nanao City, Japan, the tap water system—dependent on a long-distance aqueduct—was not restored for 3 months after the earthquake. During this period, well water was shared at a minimum of 59 locations across the city center, mainly for non-potable purposes such as washing and toilet flushing, through the voluntary opening of privately-owned wells to neighborhood residents. In this research, we identify emergency use of private wells as a kind of MAD (Modular, Adaptative, Decent</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -439,62 +495,6 @@
       <guid>doi:10.5281/zenodo.25431187</guid>
       <description>Zenodo (CERN European Organization for Nuclear Research) — Conventional global forecasting analyzes the major 21st-century trends in silos: demographers model population pyramids, macroeconomists project GDP catch-up, technologists debate AI productivity, climate scientists map thermal thresholds, and financiers price sovereign debt. Humanity experiences these forces together. This monograph argues that the 21st century will be defined by a redistribution of humanity, economic capacity, technological advancement and environmental vulnerability, and integrates five interacting transformations into a single analytical framework through 2100. The five tr</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Extreme rainfalls increase economic and environmental costs of highway freight</title>
-      <link>https://doi.org/10.1038/s43247-026-04276-3</link>
-      <guid>doi:10.1038/s43247-026-04276-3</guid>
-      <description>Communications Earth &amp; Environment — Climate change increases extreme rainfall, threatening highway freight, but national-scale impact assessments remain limited. Using 261 million minute-level global positioning system records from trucks in China, we develop a rainfall–transport–economy–environment framework, reporting monetary estimates in renminbi (RMB). During a single extreme rainfall event (26–29 August 2023), 79.97% of intercity freight connections experienced reduced flows. Within rainfall-exposed grids, trajectory-segment length increased by 13.4% and travel speed declined by 27.2%. The estimated road-freight gross outp</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Secure deep learning driven traffic prediction and congestion management in smart transportation systems</title>
-      <link>https://doi.org/10.1038/s41598-026-83725-7</link>
-      <guid>doi:10.1038/s41598-026-83725-7</guid>
-      <description>Scientific Reports — Traffic prediction is a fundamental component of Intelligent Transportation Systems (ITS), enabling early congestion detection and proactive traffic management. Deep Learning (DL) has proven highly effective at achieving high predictive accuracy, but most existing DL approaches assume trustworthy data and a benign operating environment, which can fail in the presence of malicious data manipulation and adversarial attacks. This study proposes a novel secure, DL-enabled framework for traffic prediction and congestion management that integrates AI-layer security mechanisms across data ingestion, </description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Mapping mobility responses to disruptions: a symmetric index and comparative analysis</title>
-      <link>https://doi.org/10.1038/s41598-026-84549-1</link>
-      <guid>doi:10.1038/s41598-026-84549-1</guid>
-      <description>Scientific Reports — Human movement follows regular patterns under normal conditions but is substantially interrupted during disruptive events such as natural hazards and pandemics. Quantifying movement responses is essential for identifying affected areas and evaluating urban resilience. Several indices are commonly used to quantify changes in movement patterns during disruptions; however, they often lack symmetry, assigning different magnitudes to equivalent proportional increases and decreases. This paper evaluates the effects of index asymmetry and uses the Symmetric Movement Variation (SMV) Index as a symmetr</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Soil responses to temperature variability and their thermo hydraulic mechanical and ecological implications</title>
-      <link>https://doi.org/10.1007/s44378-026-00420-9</link>
-      <guid>doi:10.1007/s44378-026-00420-9</guid>
-      <description>Discover Soil — Soil temperature variability influences heat transfer, water movement, mechanical behaviour, and biological processes, with important implications for geotechnical engineering, subsurface energy systems, and climate-resilient infrastructure. This review critically examines the effects of temperature variations on the thermo-hydraulic, thermo-mechanical, and ecological properties of soils, emphasizing the interactions among soil characteristics, moisture conditions, thermal regimes, and environmental boundary conditions. The reviewed studies demonstrate that soil thermal behaviour is governed b</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Seasonal ammonia and benzene dispersion modelling for off-site emergency planning in the Eloor–Udyogamandal Industrial Cluster, Kerala, India</title>
-      <link>https://doi.org/10.64866/j.ijdscr.2026.10046</link>
-      <guid>doi:10.64866/j.ijdscr.2026.10046</guid>
-      <description>International Journal of Disaster Studies and Climate Resilience — Rapid industrialisation has increased the number of offsite accidents caused by inadequate management of hazardous materials, which highlights the need for offsite emergency planning. This study quantifies the seasonal changes in the chemical hazard from accidental releases of ammonia and benzene from storage tanks in the Eloor–Udyogamandal industrial cluster, Ernakulam, Kerala, India. The two chemicals, ammonia (5,000 metric tonnes [MT]) and benzene (1,140 MT), which have the largest inventories and the most toxic release scenarios in the Ernakulam District Offsite Emergency Plan, were modell</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Healthy cities, healthy lives: the role of urban planning in public health</title>
-      <link>https://doi.org/10.3389/phrs.2026.1610588</link>
-      <guid>doi:10.3389/phrs.2026.1610588</guid>
-      <description>Public health reviews — Sixty-five percent of the world's population will live in urban areas by 2050 (1). Research in public health has increasingly shown how urban infrastructure, design, and policymaking affect health (2)(3)(4). Concurrently, urban planning researchers are investigating their field's contribution to urban health (5,6). Despite these parallel efforts, there is an urgent need for greater dialogue and collaboration between these fields, especially as cities face housing insecurity, population displacement, climate change, and growing demands on urban infrastructure and services. These challenges are </description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Interconnectedness enhances robustness under mode-specific disruptions that diminishes during concurrent failures in multimodal transit systems</title>
-      <link>https://doi.org/10.1038/s42949-026-00491-1</link>
-      <guid>doi:10.1038/s42949-026-00491-1</guid>
-      <description>npj Urban Sustainability — The likelihood of transit systems being disrupted by urban flooding is increasing, particularly amid climate change and ongoing urbanization. Flood-induced disruptions can propagate across interconnected transit modes, reducing system-wide connectivity and passenger-serving performance. Despite recent advances in transportation resilience, most flood-transit assessments have overlooked compound hazards and their resulting dynamic disruption. Here we examine how interconnectedness shapes robustness and recoverability of a multimodal (subway-bus) transit system under dynamic compound flooding, u</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>The Risk Signaling Paradox: How safety signals can amplify vulnerability in mining communities</title>
-      <link>https://doi.org/10.1016/j.resourpol.2026.106123</link>
-      <guid>doi:10.1016/j.resourpol.2026.106123</guid>
-      <description>Resources Policy — Mining risk governance commonly assumes that warning systems and visible safety interventions reduce vulnerability by increasing awareness and preparedness. We introduce the Risk Signaling Paradox to examine a counterintuitive possibility: protective signals can perform an essential safety function while increasing the social salience of danger and generating additional vulnerabilities. We investigate Macacos, a mining-affected village in Brazil where the B3/B4 tailings-dam emergency siren was activated in February 2019, twenty-two days after the Brumadinho disaster. Although the dams did not </description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>

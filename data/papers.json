@@ -1,25 +1,20 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T17:51:56Z",
+    "generated_at": "2026-12-26T16:54:30Z",
     "mode": "openalex_sync",
     "source": "OpenAlex",
     "query_count": 12,
     "failed_queries": 0,
     "new_ids": [
-      "doi:10.3389/fphar.2026.2010183",
-      "doi:10.1016/j.cities.2026.107898",
-      "https://openalex.org/W7254367117",
-      "https://openalex.org/W7254367175",
-      "doi:10.21203/rs.3.rs-11747722/v1",
-      "doi:10.1016/j.cities.2026.108011",
-      "doi:10.3390/su0004697069",
-      "doi:10.3390/rs0004691292",
-      "doi:10.5281/zenodo.25529784",
-      "doi:10.2991/978-94-6239-907-5_17",
-      "doi:10.37933/jete/8.4.2026.3937",
-      "doi:10.21474/ijar01/24726",
-      "doi:10.5814/j.issn.1674-764x.2026.06.021",
-      "doi:10.22190/fuwlep261006012j"
+      "doi:10.3390/urbansci0004686596",
+      "doi:10.48550/arxiv.2612.40468",
+      "doi:10.48550/arxiv.2612.40122",
+      "doi:10.3390/tph0004763457",
+      "doi:10.21203/rs.3.rs-11785876/v1",
+      "doi:10.3390/math0004750159",
+      "doi:10.66645/icsdehe2026.46",
+      "doi:10.1016/j.ijdrr.2026.106649",
+      "doi:10.1029/2025gh001603"
     ]
   },
   "papers": [
@@ -102,6 +97,32 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1029/2025gh001603",
+      "title": "A Public Health Assessment of Wildfire‐Related Compound Events: A Scoping Review of Epidemiological Studies",
+      "authors": [
+        "Ryan S. Babadi",
+        "Sneha P Cherukuri",
+        "A. Vaidyanathan"
+      ],
+      "journal": "GeoHealth",
+      "date": "2026-12-16",
+      "doi": "10.1029/2025gh001603",
+      "url": "https://doi.org/10.1029/2025gh001603",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2025GH001603",
+      "is_oa": true,
+      "citations": 0,
+      "type": "review",
+      "abstract": "Most epidemiological studies characterizing wildfire health impacts are focused on exposures to fire and smoke. Less is known of compounding hazards that occur in spatial or temporal relation to wildfires, known as wildfire-related compound events, with prominent knowledge gaps on non-smoke hazards such as extreme heat, flood, and adverse conditions experienced due to population displacement during evacuation and repatriation. We conducted a scoping review of epidemiological studies on health risks associated with wildfire-related compound events, aiming to document scientific evidence and knowledge gaps. The search was limited to epidemiological studies of wildfire-related compound events in North America on natural hazards, (including droughts, floods, landslides/mudslides, and extreme temperatures), as well as hazards related to displacement and evacuation procedures, published January 2010-January 2025. Two reviewers independently screened each reference. Fifteen epidemiological studies, published between 2015 and 2024 were included, examining wildfires in the United States (n = 6) or Canada (n = 9). Conceptualization of compound events was at least partially present in seven studies. Wildfire plus evacuation was the most common compound event observed (n = 11); the most common health outcome category was mental or behavioral health (n = 11). Most studies were cross-sectional (n = 12), and most used statistical hypothesis testing and regression analyses (n = 11). Scientific studies adopting epidemiological frameworks to address health impacts of multiple hazards of wildfires are scarce. Comprehensive characterization of wildfire public health burden may require epidemiologic studies to consider additional exposure routes and pathways of physical and mental health impacts, along with existing approaches to study direct flame- and smoke-related hazards.",
+      "categories": [
+        "smoke",
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-26"
     },
     {
       "id": "doi:10.18745/uhra.herts.ac.uk.00027682",
@@ -2127,35 +2148,33 @@
       "first_seen": "2026-12-25"
     },
     {
-      "id": "doi:10.3389/feart.2026.2002823",
-      "title": "Artificial intelligence and geospatial analytics for disaster-resilient renewable energy infrastructure: solar, wind and hydropower perspectives",
+      "id": "doi:10.3390/tph0004763457",
+      "title": "Heat-Related Health Impacts and Economics in a Warming World: A Review of Evidence in the Global South",
       "authors": [
-        "Rakesh Kumar Pattanaik",
-        "Rajesh Kumar Patnaik",
-        "J. Maniraj",
-        "Vijayakumar Sivasundar",
-        "Vamsi Krishna Kudapa",
-        "Santosh Kumar Sahu",
-        "Ravi Kumar V.",
-        "Mohammed Khouj"
+        "Simone Georges El Khouri Miraglia",
+        "Daniela Debone",
+        "Mariana Matera Veras",
+        "Thandi Kapwata",
+        "Gabriela Marques Di Giulio",
+        "Luciana Schwandner Ferreira",
+        "Caradee Yael Wright"
       ],
-      "journal": "Frontiers in Earth Science",
-      "date": "2026-12-01",
-      "doi": "10.3389/feart.2026.2002823",
-      "url": "https://doi.org/10.3389/feart.2026.2002823",
-      "oa_url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2026.2002823/pdf",
+      "journal": "Trends in Public Health",
+      "date": "2026-12-25",
+      "doi": "10.3390/tph0004763457",
+      "url": "https://doi.org/10.3390/tph0004763457",
+      "oa_url": "https://www.mdpi.com/3042-8181/2/1/1/pdf",
       "is_oa": true,
       "citations": 0,
       "type": "article",
-      "abstract": "The growing vulnerability of solar, wind, and hydro-energy facilities to natural disasters and extreme weather conditions calls for intelligent approaches to increase their resilience. The purpose of this paper is to review the use of artificial intelligence (AI) and geospatial analysis in the evaluation of infrastructure vulnerabilities, energy losses, and disaster recovery with consideration of the interactions between technology type, hazard characteristics, and geography. A structured literature review analyzed 136 studies categorized by technology, hazard, evidence type, and region. The review examines how satellite imagery, unmanned aerial vehicles (UAVs), light detection and ranging (LiDAR), the Internet of Things (IoT) and other sensors are combined with machine learning and deep learning to detect faults, forecast energy, map vulnerability, assess risk and plan disaster recovery. Seven documented disasters are analysed, including Hurricane Maria, Winter Storm Uri, the Chamoli disaster and the Sikkim glacial lake outburst flood. The findings suggest that a combination of AI and geospatial intelligence is beneficial for better identification of damage at an early stage, determining the most vulnerable assets, reducing uncertainty, and enabling fast recovery. However, 68% of reviewed studies address no specific hazard, and none of the assessed asset-level AI models was validated using data from an actual extreme event. Data quality, limited generalizability, and insufficient integration between asset-level assessments and grid-level decisions remain major challenges. Further research should focus on the use of multimodal real-time sensing, explainable and physics-driven AI, digital twins and adaptive geospatial intelligence.",
+      "abstract": "This scoping review synthesizes evidence on the health and economic burdens of heat-related exposures in the Global South, with a particular focus on methodological approaches to economic valuation. Literature searches were conducted in PubMed, Scopus, and Web of Science on 6 May 2025, considering articles published in English between 2015 and 2025. Seven studies met the eligibility criteria. We map the current literature across heat stress, wildfire-related air pollution, droughts, and associated health outcomes, highlighting geographic and sectoral disparities in study coverage. We critically assess the diversity of valuation methods, including healthcare cost estimation, productivity-adjusted life years, value of a statistical life, labor market and earnings analyses, and macroeconomic modeling, and examine how equity, demographic vulnerability, and local climate contexts are integrated (or not) into quantitative estimates. The review reveals significant heterogeneity in methods and data, which complicates inter-country comparisons, but nonetheless indicates that heat and related climatic hazards impose substantial economic burdens, as demonstrated by estimates based on historical data and projected future losses under climate change scenarios. Within the geographical scope of this review, limited evidence was identified for Africa, South Asia, and small island states, and subgroup-specific economic estimates remain limited. We propose a set of methodological recommendations to strengthen future work: harmonize exposure-response modeling, adopt standardized valuation frameworks, increase transparency of assumptions, and integrate health–climate–economic data in a way that explicitly considers vulnerable populations. Ultimately, by improving both the breadth and rigor of economic–health assessments in heat-exposed settings, the evidence base can better inform adaptation policies, health system preparedness, and climate policy targeting in the Global South.",
       "categories": [
+        "smoke",
         "justice",
-        "geoai",
-        "resilience",
-        "remote"
+        "resilience"
       ],
       "source": "openalex",
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-26"
     },
     {
       "id": "doi:10.5281/zenodo.25431187",
@@ -2306,6 +2325,36 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-15"
+    },
+    {
+      "id": "doi:10.1136/bmjopen-2026-118703",
+      "title": "Climate-related exposures, maternal physical and psychological outcomes, and community-focused adaptation strategies: a scoping review",
+      "authors": [
+        "Yuni Purwatiningsih",
+        "Esti Nugraheny",
+        "Debri Rizki Faisal",
+        "Bunga Astria Paramashanti",
+        "Suparmi Suparmi",
+        "Siti Masitoh",
+        "Yunefit Ulfa",
+        "Sinta Dewi Lestyoningrum"
+      ],
+      "journal": "BMJ Open",
+      "date": "2026-12-11",
+      "doi": "10.1136/bmjopen-2026-118703",
+      "url": "https://doi.org/10.1136/bmjopen-2026-118703",
+      "oa_url": "https://bmjopen.bmj.com/content/bmjopen/16/12/e118703.full.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "review",
+      "abstract": "OBJECTIVE: To map the range of maternal physical, pregnancy and birth outcomes, and psychological health outcomes associated with climate-related exposures in maternal populations, and to describe the characteristics of reported community-focused adaptation strategies and related responses. DESIGN: A scoping review was conducted in accordance with the Arksey and O'Malley framework and Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews (PRISMA-ScR) guidelines. Systematic searches of PubMed, Scopus, Web of Science and ScienceDirect, comprising an original search in May 2025 and an updated search in September-October 2026, identified peer-reviewed studies published between 2015 and 2026. Quantitative, qualitative and mixed-methods studies examining climate-related exposures in relation to maternal physical, pregnancy and birth, or psychological health outcomes or reporting adaptation strategies, were included and synthesised narratively. RESULTS: Of 3244 records identified (2320 in the original search and 924 in the updated search), 89 studies met inclusion criteria (55 from the original search and 34 from the updated search). Most examined thermal exposures and acute extreme events. Long-term temperature trends and variability, as well as heatwaves, were predominantly associated with adverse perinatal and maternal physical outcomes, including preterm birth, low birth weight, stillbirth, fetal growth restriction and pregnancy complications. In contrast, hydrometeorological disasters and wildfires such as floods, cyclones and bushfires more frequently clustered with maternal psychological outcomes, including anxiety, depressive symptoms and post-traumatic stress, while studies of non-specific climate change exposure consistently reported climate-related worry and distress. Only 14 studies reported community-focused adaptation strategies, which were largely descriptive and rarely evaluated for effectiveness. CONCLUSION: Temporally differentiating climate exposures clarifies maternal exposure-outcome patterns: thermal exposures, whether chronic or acute, align with adverse perinatal and maternal physical outcomes, while hydrometeorological disasters and wildfires cluster with psychological distress. Despite growing evidence of risk, adaptation remains fragmented, underscoring the need for context-sensitive strategies addressing both biological and structural vulnerabilities.",
+      "categories": [
+        "smoke",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-14"
     },
     {
       "id": "doi:10.37815/rte.v38n2.1508",
@@ -2630,6 +2679,37 @@
       "first_seen": "2026-12-08"
     },
     {
+      "id": "doi:10.3389/feart.2026.2002823",
+      "title": "Artificial intelligence and geospatial analytics for disaster-resilient renewable energy infrastructure: solar, wind and hydropower perspectives",
+      "authors": [
+        "Rakesh Kumar Pattanaik",
+        "Rajesh Kumar Patnaik",
+        "J. Maniraj",
+        "Vijayakumar Sivasundar",
+        "Vamsi Krishna Kudapa",
+        "Santosh Kumar Sahu",
+        "Ravi Kumar V.",
+        "Mohammed Khouj"
+      ],
+      "journal": "Frontiers in Earth Science",
+      "date": "2026-12-01",
+      "doi": "10.3389/feart.2026.2002823",
+      "url": "https://doi.org/10.3389/feart.2026.2002823",
+      "oa_url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2026.2002823/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "The growing vulnerability of solar, wind, and hydro-energy facilities to natural disasters and extreme weather conditions calls for intelligent approaches to increase their resilience. The purpose of this paper is to review the use of artificial intelligence (AI) and geospatial analysis in the evaluation of infrastructure vulnerabilities, energy losses, and disaster recovery with consideration of the interactions between technology type, hazard characteristics, and geography. A structured literature review analyzed 136 studies categorized by technology, hazard, evidence type, and region. The review examines how satellite imagery, unmanned aerial vehicles (UAVs), light detection and ranging (LiDAR), the Internet of Things (IoT) and other sensors are combined with machine learning and deep learning to detect faults, forecast energy, map vulnerability, assess risk and plan disaster recovery. Seven documented disasters are analysed, including Hurricane Maria, Winter Storm Uri, the Chamoli disaster and the Sikkim glacial lake outburst flood. The findings suggest that a combination of AI and geospatial intelligence is beneficial for better identification of damage at an early stage, determining the most vulnerable assets, reducing uncertainty, and enabling fast recovery. However, 68% of reviewed studies address no specific hazard, and none of the assessed asset-level AI models was validated using data from an actual extreme event. Data quality, limited generalizability, and insufficient integration between asset-level assessments and grid-level decisions remain major challenges. Further research should focus on the use of multimodal real-time sensing, explainable and physics-driven AI, digital twins and adaptive geospatial intelligence.",
+      "categories": [
+        "justice",
+        "geoai",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-03"
+    },
+    {
       "id": "doi:10.5281/zenodo.24432962",
       "title": "Infrastructure Cascade Modeling in Riverine Networks Post-Oil Blowout: A Resilience Framework for Opu-Nembe, Nigeria",
       "authors": [
@@ -2651,36 +2731,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-03"
-    },
-    {
-      "id": "doi:10.1136/bmjopen-2026-118703",
-      "title": "Climate-related exposures, maternal physical and psychological outcomes, and community-focused adaptation strategies: a scoping review",
-      "authors": [
-        "Yuni Purwatiningsih",
-        "Esti Nugraheny",
-        "Debri Rizki Faisal",
-        "Bunga Astria Paramashanti",
-        "Suparmi Suparmi",
-        "Siti Masitoh",
-        "Yunefit Ulfa",
-        "Sinta Dewi Lestyoningrum"
-      ],
-      "journal": "BMJ Open",
-      "date": "2026-12-01",
-      "doi": "10.1136/bmjopen-2026-118703",
-      "url": "https://doi.org/10.1136/bmjopen-2026-118703",
-      "oa_url": "https://bmjopen.bmj.com/content/bmjopen/16/12/e118703.full.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "review",
-      "abstract": "OBJECTIVE: To map the range of maternal physical, pregnancy and birth outcomes, and psychological health outcomes associated with climate-related exposures in maternal populations, and to describe the characteristics of reported community-focused adaptation strategies and related responses. DESIGN: A scoping review was conducted in accordance with the Arksey and O'Malley framework and Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews (PRISMA-ScR) guidelines. Systematic searches of PubMed, Scopus, Web of Science and ScienceDirect, comprising an original search in May 2025 and an updated search in September-October 2026, identified peer-reviewed studies published between 2015 and 2026. Quantitative, qualitative and mixed-methods studies examining climate-related exposures in relation to maternal physical, pregnancy and birth, or psychological health outcomes or reporting adaptation strategies, were included and synthesised narratively. RESULTS: Of 3244 records identified (2320 in the original search and 924 in the updated search), 89 studies met inclusion criteria (55 from the original search and 34 from the updated search). Most examined thermal exposures and acute extreme events. Long-term temperature trends and variability, as well as heatwaves, were predominantly associated with adverse perinatal and maternal physical outcomes, including preterm birth, low birth weight, stillbirth, fetal growth restriction and pregnancy complications. In contrast, hydrometeorological disasters and wildfires such as floods, cyclones and bushfires more frequently clustered with maternal psychological outcomes, including anxiety, depressive symptoms and post-traumatic stress, while studies of non-specific climate change exposure consistently reported climate-related worry and distress. Only 14 studies reported community-focused adaptation strategies, which were largely descriptive and rarely evaluated for effectiveness. CONCLUSION: Temporally differentiating climate exposures clarifies maternal exposure-outcome patterns: thermal exposures, whether chronic or acute, align with adverse perinatal and maternal physical outcomes, while hydrometeorological disasters and wildfires cluster with psychological distress. Despite growing evidence of risk, adaptation remains fragmented, underscoring the need for context-sensitive strategies addressing both biological and structural vulnerabilities.",
-      "categories": [
-        "smoke",
-        "justice",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-14"
     },
     {
       "id": "doi:10.1038/s41598-026-78880-w",
@@ -4427,6 +4477,33 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-20"
+    },
+    {
+      "id": "doi:10.66645/icsdehe2026.46",
+      "title": "Climate Displacement to Labor Market Integration: Exploring the Employment Experiences of Climate-Displaced Women in Urban Bangladesh",
+      "authors": [
+        "M. M Hasan",
+        "M. H Rumman",
+        "S. M Islam",
+        "G. S Huda",
+        "M. S Chowdhury"
+      ],
+      "journal": "Preprint / source unavailable",
+      "date": "2026-12-24",
+      "doi": "10.66645/icsdehe2026.46",
+      "url": "https://doi.org/10.66645/icsdehe2026.46",
+      "oa_url": "https://journal.aljabir.org/index.php/aljabir/article/download/23/20",
+      "is_oa": true,
+      "citations": 0,
+      "type": "conference-paper",
+      "abstract": "Climate-induced displacement has emerged as a significant challenge in Bangladesh, forcing thousands of women to migrate from vulnerable coastal and riverine regions to urban centers in search of livelihoods. Although previous studies have primarily focused on the socioeconomic vulnerabilities of climate-displaced populations, limited attention has been paid to their employment experiences from a Human Resource Management (HRM) perspective. Drawing upon Labor Market Segmentation Theory and the Capability Approach, this study explored how climate-induced displacement reshaped women’s labor market integration, employment experiences, and career adaptation in urban Bangladesh. An interpretivist paradigm and a phenomenological research design were employed to investigate the experiences of climate-displaced women who were involved in informal sector occupations such as domestic work, garment factory work, care work, street vending, and low-paying services jobs. Purposive and snowball sampling methods were used to select 35 climate-displaced women residing in Dhaka and Khulna. Semi-structured in-depth interviews were used to collect data while reflexive thematic analysis was used to analyze them. The results show that climate displacement led to a significant shift from conventional rural occupations to insecure urban informal occupations with characteristics such as informal recruitment, skill mismatches, lack of bargaining power, exploitation at work, and poor career mobility. In the face of these difficulties, the participants showed resilience by taking advantage of informal social networks, adaptation to new workplaces, and continuous learning of new skills to ensure their sustainable employment. The present study is relevant to Sustainable HRM literature as it sheds light on the labor market integration of climate-displaced women and the need for employment policies that foster decent work among them.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-26"
     },
     {
       "id": "doi:10.1002/sd.72032",
@@ -6955,6 +7032,31 @@
       "first_seen": "2026-11-16"
     },
     {
+      "id": "doi:10.1021/acsestair.5c00277",
+      "title": "Evaluation of Smoke Exposure Risk from January 2025 Los Angeles Wildfires Using Crowdsourced Data",
+      "authors": [
+        "Yi Ji",
+        "Christopher Devlin",
+        "Cesunica E. Ivey"
+      ],
+      "journal": "ACS ES&T Air",
+      "date": "2026-01-30",
+      "doi": "10.1021/acsestair.5c00277",
+      "url": "https://doi.org/10.1021/acsestair.5c00277",
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12910550/",
+      "is_oa": true,
+      "citations": null,
+      "type": "article",
+      "abstract": "Analyzes indoor and outdoor PM2.5 from PurpleAir sensors during the January 2025 Los Angeles fires, examining exposure differences across communities.",
+      "categories": [
+        "smoke",
+        "justice",
+        "remote"
+      ],
+      "source": "curated",
+      "first_seen": "2026-11-13"
+    },
+    {
       "id": "doi:10.1016/j.trip.2026.102352",
       "title": "Digital twins for intelligent intersections: A literature review",
       "authors": [
@@ -7002,31 +7104,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-16"
-    },
-    {
-      "id": "doi:10.1021/acsestair.5c00277",
-      "title": "Evaluation of Smoke Exposure Risk from January 2025 Los Angeles Wildfires Using Crowdsourced Data",
-      "authors": [
-        "Yi Ji",
-        "Christopher Devlin",
-        "Cesunica E. Ivey"
-      ],
-      "journal": "ACS ES&T Air",
-      "date": "2026-01-30",
-      "doi": "10.1021/acsestair.5c00277",
-      "url": "https://doi.org/10.1021/acsestair.5c00277",
-      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12910550/",
-      "is_oa": true,
-      "citations": null,
-      "type": "article",
-      "abstract": "Analyzes indoor and outdoor PM2.5 from PurpleAir sensors during the January 2025 Los Angeles fires, examining exposure differences across communities.",
-      "categories": [
-        "smoke",
-        "justice",
-        "remote"
-      ],
-      "source": "curated",
-      "first_seen": "2026-11-13"
     },
     {
       "id": "doi:10.21203/rs.3.rs-11008768/v1",
@@ -7367,6 +7444,36 @@
       "first_seen": "2026-11-13"
     },
     {
+      "id": "doi:10.3390/math0004750159",
+      "title": "Regional-Scale Numerical Modeling of Snow Avalanche Propagation in the Swiss Alps Using a Spatially Variable Travel Angle",
+      "authors": [
+        "Uroš Durlević",
+        "Ljiljana Brašanac Bosanac",
+        "Jelena Svetozarevich",
+        "Slavica Malinović Milićević",
+        "Milan Milenković",
+        "Стефан Денда",
+        "Tanja Srejić",
+        "Vlad Dragoslav Mircov"
+      ],
+      "journal": "Mathematics",
+      "date": "2026-12-25",
+      "doi": "10.3390/math0004750159",
+      "url": "https://doi.org/10.3390/math0004750159",
+      "oa_url": "https://www.mdpi.com/2227-7390/15/1/47/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Regional-scale modeling of snow avalanche propagation requires geospatial data and a representation of spatially variable terrain resistance. This study assesses potential propagation, runout extent, and indicative flow velocities in the Prättigau/Davos region of the Swiss Alps. Inputs comprise a 10 m digital terrain model, 10 m land-cover data, and the mean winter Normalized Difference Snow Index derived from 490 Sentinel-2 images. Potential release areas were delineated using the Snow Avalanche Formation Index through a binary multiplicative combination of spectral, morphometric, and land-cover criteria. Flow-R combined the modified Holmgren routing algorithm (exponent 4), directional persistence weights, and an energy-line formulation. At step k, the travel angle was defined as φk = 20° + 25°Fk, where Fk = 1 in forest and 0 elsewhere. Specific kinetic energy was updated as ek=ek−1+g(Δzk−Δlktanφk), where g is gravitational acceleration, Δzk is the elevation drop, and Δlk is the horizontal step length. Simulated propagation covered 517.4 km2 (60.6% of the region), including 196.8 km2 in Davos and 163.5 km2 in Klosters. Municipal mean simulated velocities ranged from 8.8 to 22.9 m/s. With travel angles of 20° on open terrain and 45° in forest, the binary propagation mask included 93.60% of the 344 locations sampled within mapped avalanche footprints (sensitivity). Of the 330 selected background locations, 96.36% fell outside the simulated extent (specificity). Local decision-makers and disaster management agencies can use the regional maps to identify where potential avalanche corridors intersect settlements or transport routes and prioritize those locations for field assessment.",
+      "categories": [
+        "mobility",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-26"
+    },
+    {
       "id": "https://openalex.org/W7254367175",
       "title": "VegBench: Evaluating the Ecological Resolution of Geospatial Models with Expert Field Surveys",
       "authors": [
@@ -7392,6 +7499,33 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-25"
+    },
+    {
+      "id": "doi:10.48550/arxiv.2612.40122",
+      "title": "VegBench: Evaluating the Ecological Resolution of Geospatial Models with Expert Field Surveys",
+      "authors": [
+        "Lauren E. Gillespie",
+        "Elena Sierra",
+        "Kevin Valencia",
+        "Sherrie Wang",
+        "Sara Beery"
+      ],
+      "journal": "arXiv",
+      "date": "2026-12-24",
+      "doi": "10.48550/arxiv.2612.40122",
+      "url": "https://doi.org/10.48550/arxiv.2612.40122",
+      "oa_url": "https://arxiv.org/pdf/2612.40122",
+      "is_oa": true,
+      "citations": 0,
+      "type": "preprint",
+      "abstract": "Categorizing ecosystems is an important component of both ecological modeling and conservation decision-making. We introduce VegBench, the first geospatial benchmark to focus on how well models recover hierarchical categorization of ecosystems, from coarse groupings (i.e. forest vs. desert) down to fine-scale vegetation types useful for diverse ecological tasks like protecting threatened species and mitigating wildfire. VegBench standardizes decades of expert-collected vegetation classification and accuracy assessment field surveys across the state of California for the purposes of geospatial model benchmarking, spanning 43,227 surveys of 359 vegetation alliances. We utilize VegBench to compare modern geoFMs against remote sensing and environmental covariate baselines, and find that even the best current models can capture broad ecological structure but fall short as ecological resolution approaches the fine-grained distinctions required for conservation decision-making. VegBench offers the geospatial AI community a much needed testbed to assess whether and when models capture ecologically-meaningful variation. The benchmark and codebase are available at https://vegbench.csail.mit.edu",
+      "categories": [
+        "smoke",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-26"
     },
     {
       "id": "doi:10.1016/j.ijheh.2026.114966",
@@ -7497,31 +7631,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-23"
-    },
-    {
-      "id": "doi:10.3390/systems14121640",
-      "title": "The Dual Health Benefits of Environmental Information Disclosure: Theoretical Mechanisms and Empirical Evidence",
-      "authors": [
-        "Jing Wu",
-        "Gulibadan Tuohan",
-        "Qingzhou Jia",
-        "Qing Li"
-      ],
-      "journal": "Systems",
-      "date": "2026-12-17",
-      "doi": "10.3390/systems14121640",
-      "url": "https://doi.org/10.3390/systems14121640",
-      "oa_url": "https://www.mdpi.com/2079-8954/14/12/1640/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "(1) Background: Promoting sustainable public health is essential to the Healthy China initiative. Environmental information disclosure (EID) is a key element of ecological governance, yet its health effects remain underexplored. (2) Methods: We incorporated EID into the Grossman health production function and exploited the staged implementation of new air quality standards as a quasi-natural experiment. Using data from the China Family Panel Studies (2010–2020) and provincial statistics, we applied a difference-in-differences approach, complemented by mechanism and heterogeneity analyses. (3) Results: EID significantly improves public health, reflected in better self-rated health, lower incidence of chronic disease and physiological disorders, and improved mental well-being. At the macro level, EID promotes industrial restructuring and raises public environmental awareness; at the micro level, it encourages exercise and adoption of clean household energy. The health benefits are stronger among older adults, women, urban residents, and low-consumption populations. Moreover, EID mitigates income-related pro-rich health inequality, enhancing health equity. (4) Conclusion: EID delivers dual health benefits by improving population health and reducing inequality. Strengthening information-based environmental governance can therefore advance both health outcomes and social equity under the Healthy China strategy.",
-      "categories": [
-        "smoke",
-        "justice"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-19"
     },
     {
       "id": "doi:10.1117/12.3134343",
@@ -8046,6 +8155,31 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-16"
+    },
+    {
+      "id": "doi:10.3390/systems14121640",
+      "title": "The Dual Health Benefits of Environmental Information Disclosure: Theoretical Mechanisms and Empirical Evidence",
+      "authors": [
+        "Jing Wu",
+        "Gulibadan Tuohan",
+        "Qingzhou Jia",
+        "Qing Li"
+      ],
+      "journal": "Systems",
+      "date": "2026-12-17",
+      "doi": "10.3390/systems14121640",
+      "url": "https://doi.org/10.3390/systems14121640",
+      "oa_url": "https://www.mdpi.com/2079-8954/14/12/1640/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "(1) Background: Promoting sustainable public health is essential to the Healthy China initiative. Environmental information disclosure (EID) is a key element of ecological governance, yet its health effects remain underexplored. (2) Methods: We incorporated EID into the Grossman health production function and exploited the staged implementation of new air quality standards as a quasi-natural experiment. Using data from the China Family Panel Studies (2010–2020) and provincial statistics, we applied a difference-in-differences approach, complemented by mechanism and heterogeneity analyses. (3) Results: EID significantly improves public health, reflected in better self-rated health, lower incidence of chronic disease and physiological disorders, and improved mental well-being. At the macro level, EID promotes industrial restructuring and raises public environmental awareness; at the micro level, it encourages exercise and adoption of clean household energy. The health benefits are stronger among older adults, women, urban residents, and low-consumption populations. Moreover, EID mitigates income-related pro-rich health inequality, enhancing health equity. (4) Conclusion: EID delivers dual health benefits by improving population health and reducing inequality. Strengthening information-based environmental governance can therefore advance both health outcomes and social equity under the Healthy China strategy.",
+      "categories": [
+        "smoke",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-19"
     },
     {
       "id": "https://openalex.org/W7250304921",
@@ -9251,6 +9385,27 @@
       "first_seen": "2026-11-26"
     },
     {
+      "id": "doi:10.1029/2024EF005189",
+      "title": "Increasing Exposures to Compound Wildfire Smoke and Extreme Heat Hazards in California, 2011–2020",
+      "authors": [],
+      "journal": "Earth's Future",
+      "date": "2025-06-06",
+      "doi": "10.1029/2024EF005189",
+      "url": "https://doi.org/10.1029/2024EF005189",
+      "oa_url": "https://doi.org/10.1029/2024EF005189",
+      "is_oa": true,
+      "citations": null,
+      "type": "article",
+      "abstract": "Characterizes compound wildfire-smoke and extreme-heat exposure in California and evaluates spatial distributions of population vulnerability.",
+      "categories": [
+        "smoke",
+        "justice",
+        "remote"
+      ],
+      "source": "curated",
+      "first_seen": "2026-11-13"
+    },
+    {
       "id": "doi:10.1007/s40572-026-00568-0",
       "title": "The Impact of Ambient Ozone Exposure on Respiratory Health in the U.S. Populations: A Systematic Review",
       "authors": [
@@ -9276,27 +9431,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-16"
-    },
-    {
-      "id": "doi:10.1029/2024EF005189",
-      "title": "Increasing Exposures to Compound Wildfire Smoke and Extreme Heat Hazards in California, 2011–2020",
-      "authors": [],
-      "journal": "Earth's Future",
-      "date": "2025-06-06",
-      "doi": "10.1029/2024EF005189",
-      "url": "https://doi.org/10.1029/2024EF005189",
-      "oa_url": "https://doi.org/10.1029/2024EF005189",
-      "is_oa": true,
-      "citations": null,
-      "type": "article",
-      "abstract": "Characterizes compound wildfire-smoke and extreme-heat exposure in California and evaluates spatial distributions of population vulnerability.",
-      "categories": [
-        "smoke",
-        "justice",
-        "remote"
-      ],
-      "source": "curated",
-      "first_seen": "2026-11-13"
     },
     {
       "id": "doi:10.1016/j.envres.2026.125883",
@@ -9406,6 +9540,34 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-25"
+    },
+    {
+      "id": "doi:10.48550/arxiv.2612.40468",
+      "title": "Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence",
+      "authors": [
+        "Yuzhe Sun",
+        "Zhe Dong",
+        "Haochen Jiang",
+        "Yuchen Ma",
+        "Tianzhu Liu",
+        "Yanfeng Gu"
+      ],
+      "journal": "arXiv",
+      "date": "2026-12-24",
+      "doi": "10.48550/arxiv.2612.40468",
+      "url": "https://doi.org/10.48550/arxiv.2612.40468",
+      "oa_url": "https://arxiv.org/pdf/2612.40468",
+      "is_oa": true,
+      "citations": 0,
+      "type": "preprint",
+      "abstract": "Disaster response, urban planning, climate risk modeling, and geospatial AI rely on structured vector maps alongside Earth observation imagery. Because authoritative cadastres are costly and unevenly maintained, open vector maps exemplified by OpenStreetMap serve as primary spatial infrastructure for field operations and foundation-model training. Yet collaborative maps offer no object-level guarantees of completeness, alignment, or currency, and treating raw vectors as clean ground truth distorts both representation learning and downstream decisions. We introduce OpenMapTrust, a benchmark and framework that reformulates open-map quality assessment as object-level verification of geographic claims against co-registered overhead imagery, decoupling visible physical agreement from unobservable change timing. Across 19 regions in nine countries, OpenMapTrust pairs 49,786 human-audited OpenStreetMap claims in 2,576 scenes (buildings, omissions, road segments, and junctions) with national aerial and sub-decimeter drone orthophotos, recording verdicts, 30 physical failure causes, certainty, and review effort. Benchmarking 13 frozen foundation models across five paradigms via parameter-free spatial probing over each object and its 12-meter neighborhood reveals a clear cross-domain reversal: fine-stride aerial reconstruction and dense map supervision lead on matched national aerial imagery, open-world multi-scale self-distillation generalizes best across international aerial and drone surveys, and vision-language alignment maintains the most reliable cross-domain calibration. Guided by calibrated uncertainty, selective verification exceeds 91% in-domain and 84% zero-shot accuracy on decidable claims at half coverage while accelerating defect discovery nearly fivefold in-domain and threefold abroad. Project page and demo: https://hityzsun.github.io/OpenMapTrust/",
+      "categories": [
+        "geoai",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-26"
     },
     {
       "id": "doi:10.17051/jsies/03.01.06",
@@ -10346,6 +10508,28 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-17"
+    },
+    {
+      "id": "doi:10.21203/rs.3.rs-11785876/v1",
+      "title": "Where specialised care is out of reach: primary care gateways, referral flows and structural inequity in access to public hospital care in Morocco",
+      "authors": [
+        "Amine BOUGARNE"
+      ],
+      "journal": "Research Square",
+      "date": "2026-12-25",
+      "doi": "10.21203/rs.3.rs-11785876/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11785876/v1",
+      "oa_url": "https://www.researchsquare.com/article/rs-11785876/v1.pdf?c=1798207029000",
+      "is_oa": true,
+      "citations": 0,
+      "type": "preprint",
+      "abstract": "Background Morocco has extended compulsory health insurance to its population and reorganised public provision into territorial health groups with a compulsory referral pathway that starts in primary-care establishments. Whether patients referred from primary care can reach specialised hospital care has not been assessed at national scale. Methods We combined national open data on 184 public hospitals and 3,248 primary-care establishments with the 2024 census and social-insurance records for 82 provinces and prefectures and 1,527 communes. Inequality was measured with population-weighted Gini coefficients and decomposed Theil indices, potential referral flows with a Huff model and community detection, and accessibility with a Gaussian two-step floating catchment area method. Graph attention networks, including a relational commune-level model, estimated the hospital provision expected for each territory under leave-one-region-out cross-validation, and a Monte Carlo priority index combined the results. Results Inequality rose along the care pyramid, from a Gini coefficient of 0.30 for primary-care establishments to 0.43 for hospital capacity and 0.82 for specialised capacity, and lay mostly within regions. Sixty-seven provinces, home to 73% of the population, had no specialised hospital; 24% of residents lived more than 100 km from one and about 30% of specialised demand would be met outside the region of residence. The referral network formed six functional basins that only partly matched the twelve administrative regions (adjusted Rand index 0.47). Graph models performed on a par with the strongest tabular benchmarks, and their attention weights tracked modelled referral dependency (ρ = 0.41). Eight provinces remained investment priorities under at least 80% of random weightings. Conclusions Primary care in Morocco is spread fairly evenly, but the specialised services to which it refers are not. The gatekeeping pathway will deliver equitable access only if specialised capacity, cross-regional referral protocols, tele-expertise and patient transport are planned around functional referral basins rather than administrative borders.",
+      "categories": [
+        "mobility",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-26"
     },
     {
       "id": "doi:10.5814/j.issn.1674-764x.2026.06.021",
@@ -12586,6 +12770,31 @@
       "first_seen": "2026-12-25"
     },
     {
+      "id": "doi:10.3390/urbansci0004686596",
+      "title": "Quantum-Enabled Urban Planning: Reimagining Smart and Sustainable Cities Through Spatio-Temporal Big Data Intelligence",
+      "authors": [
+        "Tan Yiğitcanlar",
+        "Sk Tahsin Hossain",
+        "Abdulrazzaq Shaamala",
+        "Wenda Li"
+      ],
+      "journal": "Urban Science",
+      "date": "2026-12-24",
+      "doi": "10.3390/urbansci0004686596",
+      "url": "https://doi.org/10.3390/urbansci0004686596",
+      "oa_url": "https://www.mdpi.com/2413-8851/11/1/12/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Cities are generating spatio-temporal big data at a scale, complexity, and velocity that place increasing demands on conventional analytical capacity, driven by rapid urbanisation, climate pressures, and digitalisation. Classical high-performance computing has substantially advanced urban analytics, yet computational challenges remain in large-scale combinatorial optimisation, high-dimensional data integration, and real-time decision support. This paper examines how quantum computing and quantum AI can augment such analytics for smart and sustainable urban planning, through the paradigm of quantum urbanism. The study combines a bibliometric mapping of 358 Scopus-indexed records with a structured narrative review and conceptual synthesis. The bibliometric mapping identifies four dominant themes spanning quantum optimisation, quantum machine learning, quantum-secure smart city systems and quantum communication. The review identifies potential applications in land-use and mobility optimisation, energy and environmental monitoring, climate risk modelling, infrastructure resilience and urban decision support. The evidence remains largely at the simulation and proof-of-concept stage, with reported performance varying by task and classical comparator. The review suggests that quantum computing may offer a complementary capability rather than a replacement for existing planning systems, with hybrid quantum–classical workflows representing a promising near-term research and experimentation pathway. The study contributes a planning-oriented conceptual framework linking quantum technologies to planning practice and the Sustainable Development Goals, alongside a research agenda spanning hardware scalability, governance, and institutional readiness. The practical effectiveness and sustainability contributions of the proposed approaches remain subject to future empirical validation.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-26"
+    },
+    {
       "id": "doi:10.62710/e8ghwk59",
       "title": "HAZE CRISIS COMMUNICATION BY THE REGIONAL GOVERNMENT OF PALANGKA RAYA CITY: A 2026 CASE STUDY",
       "authors": [
@@ -12691,6 +12900,31 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-25"
+    },
+    {
+      "id": "doi:10.1016/j.ijdrr.2026.106649",
+      "title": "Private Wells and Mutual Aid: A Case Study of Emergency Water Supply in the 2024 Noto Peninsula Earthquake, Japan",
+      "authors": [
+        "Takahiro Endo",
+        "Takashi Kakimoto",
+        "Makoto Taniguchi",
+        "Amber Wutich"
+      ],
+      "journal": "International Journal of Disaster Risk Reduction",
+      "date": "2026-12-23",
+      "doi": "10.1016/j.ijdrr.2026.106649",
+      "url": "https://doi.org/10.1016/j.ijdrr.2026.106649",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2212420926006618/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "This paper advances the literature on water security after disasters. Following the 2024 Noto Peninsula Earthquake in Nanao City, Japan, the tap water system—dependent on a long-distance aqueduct—was not restored for 3 months after the earthquake. During this period, well water was shared at a minimum of 59 locations across the city center, mainly for non-potable purposes such as washing and toilet flushing, through the voluntary opening of privately-owned wells to neighborhood residents. In this research, we identify emergency use of private wells as a kind of MAD (Modular, Adaptative, Decentralized) water system, and we introduce a novel ISD framework (inexpensiveness, speed of availability, and distributed nature) as a new way of evaluating MAD water systems for short-term disaster response. Using participant observation, mapping, and field surveys with residents ( N =522) and private well owners ( N =28), we examine the extent to which private wells show ISD characteristics that are helpful for post-earthquake recovery. The findings show that emergency wells functioned as an alternative MAD water supply with positive ISD characteristics—inexpensive, speedy, distributed—for disaster response. Our results highlight possible challenges and areas for improvement on inexpensiveness (e.g., lowering costs associated with water quality concerns), speed (e.g., reducing water carrying time), and distributedness (e.g., improving coordination and information flow). Based on these findings, this paper recommends a series of policy measures to improve MAD water systems in emergency management, such as the mixed use of multiple water sources, volunteer-based water transportation, and pre-registration of local wells for emergency use.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-26"
     },
     {
       "id": "https://openalex.org/W7254015583",
@@ -13824,235 +14058,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-15"
-    },
-    {
-      "id": "doi:10.3390/app162412332",
-      "title": "Real-Time Optimal Evacuation Route Generation for a Deep Underground Railway Station: A Graph-Based Method and Agent-Based Evaluation Under Passage Closure Scenarios",
-      "authors": [
-        "Seunghyun Lee",
-        "Hyuncheol Kim",
-        "Jaehyeok Choi",
-        "Duckhee Lee",
-        "Dong Min Shin"
-      ],
-      "journal": "Applied Sciences",
-      "date": "2026-12-12",
-      "doi": "10.3390/app162412332",
-      "url": "https://doi.org/10.3390/app162412332",
-      "oa_url": "https://www.mdpi.com/2076-3417/16/24/12332/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Deep underground railway stations impose long, multi-level egress paths, and a single closed passage can force evacuees to backtrack across several levels. This study presents a real-time evacuation route generation method for such stations and evaluates its benefit through agent-based simulation. The station is represented as a survey-based graph, and a next-hop field toward all exits is recomputed in every 1 s update cycle by a multi-source Dijkstra search whose costs combine stair weighting, current and predicted congestion and a fire-proximity penalty, while declared closures are hard constraints. Unlike conventional shortest-path guidance, the method guarantees an instruction for every accessible location, anticipates congestion from the previous solution, retains routes between cycles to avoid oscillating instructions, and runs inside the station’s disaster management system. Ten passage-closure scenarios were simulated 20 times each for 30 passengers evacuating from the platform of a six-level deep station in Seoul, with and without guidance, assuming full compliance, instantaneous closure information and no pre-movement delay. Guidance reduced the total evacuation time by 7.5–30.1% (18.0% overall) and the mean evacuation time by 4.3–24.7% (14.7% overall), mainly by avoiding backtracking from closures on intermediate concourses. Under these idealized assumptions, the values are an upper bound of the benefit of closure information, which decreased roughly in proportion to the share of guided passengers. With 1000 passengers, the congestion terms spread the crowd over all exits and stairs, reducing the mean waiting time by 59% and the mean evacuation time by 10%.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-15"
-    },
-    {
-      "id": "doi:10.3389/fpubh.2026.1931978",
-      "title": "Network analysis of climate, air pollution, and cataract surgical volume using fuzzy cognitive maps",
-      "authors": [
-        "Yaxin Miao",
-        "Yi Xiang",
-        "Haixiang Jiang",
-        "Xinyuan Huang",
-        "Deying Yu",
-        "Weiyu Ma",
-        "Qihui Wang",
-        "Meijia Wang"
-      ],
-      "journal": "Frontiers in Public Health",
-      "date": "2026-12-11",
-      "doi": "10.3389/fpubh.2026.1931978",
-      "url": "https://doi.org/10.3389/fpubh.2026.1931978",
-      "oa_url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1931978/pdf",
-      "is_oa": true,
-      "citations": 1,
-      "type": "article",
-      "abstract": "Background The growing need for senile cataract surgery increasingly outpaces ophthalmic medical resources. Although cataract surgery is generally scheduled electively, short-term adverse environmental conditions may create logistical and accessibility barriers for older patients and contribute to fluctuations in the number of procedures performed. This study uses a data-driven network modeling approach to characterize how environmental factors are associated with executed daily cataract surgical volume, providing a macroscopic reference for capacity management. Methods We analyzed 14,086 elective cataract surgeries performed at a tertiary hospital in Wuhan, China, together with concurrent meteorological and air quality metrics. A Differential Evolution-optimized Fuzzy Cognitive Map (DE-FCM) model, integrated with graph-theoretical analysis, was constructed as an exploratory network to capture nonlinear, multidirectional environmental-operational interactions. Model performance was benchmarked against a standard Generalized Additive Model (GAM/DLNM) baseline. Results The selected DE-FCM network achieved a lower fitness value than the GAM/DLNM baseline (0.1212 vs. 0.1466). Network structure analysis revealed that precipitation (mean cumulative weight: -0.0237), NO₂ (−0.0117), and dew point (−0.0104) exhibited the strongest negative structural associations with daily surgical volume. Conversely, minimum temperature (0.0109) and atmospheric pressure (0.0103) demonstrated positive associations. Internal environmental feedback cycles were predominantly driven by temperature and pollutants (PM 10, NO 2, SO 2). Furthermore, the selected optimal network analysis demonstrated maximum temperature as a primary topological driver and CO as an integrative topological node. Conclusion Environmental disruptions, particularly precipitation, high dew points, and hazardous air quality, are temporally associated with transient reductions in the daily execution of scheduled cataract surgeries. These associations may reflect logistical or accessibility barriers for older patients. This data-driven network approach provides hospital administrators with a macroscopic structural reference to understand historical operational fluctuations and support short-term capacity planning.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-13"
-    },
-    {
-      "id": "doi:10.21203/rs.3.rs-11913111/v1",
-      "title": "Extreme cold, tropical cyclones, and compound die-offs in a coastal sentinel species: a 50-year spatiotemporal analysis of Florida manatee mortality",
-      "authors": [
-        "Zoua Thao",
-        "Emma L. Svenson",
-        "Johnny A. Uelmen"
-      ],
-      "journal": "Research Square",
-      "date": "2026-12-11",
-      "doi": "10.21203/rs.3.rs-11913111/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11913111/v1",
-      "oa_url": "https://www.researchsquare.com/article/rs-11913111/v1.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "Background Extreme weather harms wildlife, yet its effects on animals are rarely investigated with the same rigorous attribution methods applied to human excess mortality studies. The Florida manatee (Trichechus manatus latirostris) is a cold-intolerant herbivore central to the seagrass estuaries it shares with coastal communities. It meets the same cold, harmful algal blooms, and storms as people, with greater exposure and fewer defenses, making it a One Health sentinel. We asked how much manatee mortality is attributable to extreme cold and to tropical cyclones, and where cause-specific risk concentrates. Methods We analyzed 16,023 manatee carcass recoveries in Florida, 1974–2023. Each carcass was linked to resolution-tiered sea-surface temperature, weekly gridded air temperature, land cover, vessel traffic, seagrass, ocean color, and best-track cyclone swaths. Cause-specific risk was modeled with effort-corrected, down-weighted Poisson generalized additive models (a log-Gaussian Cox process approximation) and validated by spatial-block and temporal hold-out cross-validation. Excess mortality was estimated for extreme cold winters, defined from an independent statewide temperature index, and for 103 tropical cyclones. Both used trend-adjusted baselines from neighboring years, and each carcass was counted once. Results Models discriminated mortality locations well (spatial-block AUC 0.905–0.930; temporal hold-out AUC 0.891–0.928). Watercraft risk rose 13.1-fold (95% CI 6.3–27.5) across the observed range of vessel traffic. Cold-stress deaths increased 1.67-fold (1.39–2.02) per 1°C colder winter. The two extreme winters since cold-stress coding began (2009/10 and 2010/11) produced 355 excess deaths (rate ratios 2.45 and 1.36). In aggregate, tropical cyclones produced no detectable excess (1,532 observed vs 1,530 expected; rate ratio 1.00, 0.95–1.05). A flat whole-record baseline implied 461 excess deaths. Clear storm-associated excess occurred only where storms coincided with a red tide or the 2020–2021 Indian River Lagoon starvation die-off (rate ratios 1.35–5.19). Conclusions For this coastal sentinel, cold extremes are the dominant and most forecastable weather-attributable mortality pathway. Cyclone impacts are episodic and compound with concurrent ecological crises. Excess-mortality estimates from growing surveillance records are highly sensitive to baseline choice, in human and animal studies alike. Manatee deaths mark where and when a shared coastal ecosystem is failing, and they warrant attention as an indicator of human exposure.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-13"
-    },
-    {
-      "id": "doi:10.1029/2026gl125528",
-      "title": "Informing Monitoring Strategies for Summertime Ozone and PM 2.5 using TEMPO HCHO",
-      "authors": [
-        "Prajjwal Rawat",
-        "James Homer Crawford",
-        "Katherine R. Travis",
-        "Laura Judd",
-        "Mary Angelique G. Demetillo",
-        "Tabitha Lee",
-        "Thomas Frost Hanisco",
-        "Gonzalo González Abad"
-      ],
-      "journal": "Geophysical Research Letters",
-      "date": "2026-12-11",
-      "doi": "10.1029/2026gl125528",
-      "url": "https://doi.org/10.1029/2026gl125528",
-      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026GL125528",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Formaldehyde (HCHO) can be a valuable indicator of photochemical activity because it is a key intermediate in atmospheric hydrocarbon oxidation and has documented correlations with surface ozone and organic aerosol. Building on prior airborne studies of this relationship, high‐precision HCHO column measurements from the Tropospheric Emissions: Monitoring of Pollution (TEMPO) geostationary satellite offer unique opportunities for satellite‐driven air quality assessment. We compare TEMPO HCHO columns with surface O 3 and PM 2.5 monitors across five major US cities: New York, Houston, Los Angeles, Atlanta, and Chicago. TEMPO HCHO effectively captures the spatial variability of both pollutants at monitoring locations, demonstrating that satellite‐mapped HCHO can assess unmonitored areas and identify air quality hotspots. Houston exhibits the most prominent unmonitored hotspot, though other cities also reveal populated areas with elevated HCHO. These findings demonstrate that TEMPO reliably identifies photochemical hotspots driving urban air quality, providing valuable insights for public health, management, and regulatory decision‐making.",
-      "categories": [
-        "smoke",
-        "remote"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-13"
-    },
-    {
-      "id": "https://openalex.org/W7251523139",
-      "title": "Artificial Intelligence and Machine Learning in Emergency Evacuation Systems: State-of-Art, Challenges and Opportunities",
-      "authors": [
-        "Fahmina Binte Ibrahim",
-        "Tanzim Hayat",
-        "Sadia Islam Ritu"
-      ],
-      "journal": "arXiv",
-      "date": "2026-12-11",
-      "doi": null,
-      "url": "https://openalex.org/W7251523139",
-      "oa_url": "https://arxiv.org/pdf/2612.17814",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "Emergency evacuations are increasingly difficult to manage due to dynamic hazards, dense urban transportation networks, and complex human behavior, which limit the effectiveness of traditional static evacuation plans. Rapid changes in road conditions, congestion, and population movement require evacuation strategies that can adapt in real time. This review examines recent research on artificial intelligence and machine learning for emergency evacuation and transportation management, with a focus on data-driven approaches that support dynamic routing, congestion mitigation, and operational decision support. The paper synthesizes work across building, urban, and regional evacuation contexts, highlighting how intelligent systems combine transportation networks, sensor data, and human mobility information to improve evacuation efficiency and safety. The review also discusses key challenges that affect real-world deployment, including limited operational validation, data availability and privacy concerns, interoperability across transportation and emergency systems, and issues related to human trust and compliance. By consolidating current knowledge and identifying critical gaps, this work provides practical insights for advancing intelligent transportation systems that support safer, more responsive, and more reliable evacuation planning and operations.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-15"
-    },
-    {
-      "id": "doi:10.1016/j.rineng.2026.114706",
-      "title": "Generative AI for green hydrogen logistics beyond cost: Risk assessment, eco-routing, and real-time operational control",
-      "authors": [
-        "Samuel Chukwujindu Nwokolo",
-        "Rita Orji",
-        "Theyab R. Alsenani",
-        "Mohammed Khalifa Abdelsalam",
-        "Edson Leroy Meyer",
-        "Chinedu Christian Ahia"
-      ],
-      "journal": "Results in Engineering",
-      "date": "2026-12-11",
-      "doi": "10.1016/j.rineng.2026.114706",
-      "url": "https://doi.org/10.1016/j.rineng.2026.114706",
-      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2590123026057099/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "This study integrates the emerging domain of generative AI-driven green hydrogen logistics by redefining hydrogen transportation as an interconnected physical-digital value chain, where safety, climate resilience, emissions integrity, and real-time controllability are as critical as cost. This review serves as a reproducible critical synthesis spanning 2011–2025 and employs a structured multi-platform search and screening framework to identify studies that link generative AI capabilities with hydrogen logistics functions, including production, conditioning, storage, transport corridors, distribution, and MRV-related certification systems. The analysis indicates a swift transition in the field from disjointed feasibility discussions to a governance-conscious and operations-focused research frontier, where synthetic data augmentation, counterfactual scenario generation, constrained plan generation, human-in-the-loop copilots, and guarded agentic control are emerging as the most significant functions of generative AI. The research illustrates that hydrogen logistics diverges from traditional logistics as routing choices must account for carrier conversion penalties, boil-off losses, safety margins, cyber-physical risks, terminal congestion, and the verifiability of carbon claims. A key discovery is that dependable deployment relies on four interrelated conditions: data preparedness, safety assurance, interoperable infrastructure, and governance frameworks that maintain traceability and human responsibility. The analysis indicates that hydrogen systems integrated with solar and wind energy enhance the sustainability argument for GenAI-enabled logistics by increasing upstream flexibility and emphasising the need for emissions-conscious eco-routing and disruption-aware management. The resultant paradigm enhances the literature by amalgamating value-chain nodes, strategic-to-operational decision tiers, beyond-cost performance metrics, and policy instruments into a unified analytical structure for the secure, transparent, and climate-aligned implementation of hydrogen logistics.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-15"
-    },
-    {
-      "id": "doi:10.5281/zenodo.25078285",
-      "title": "To Study the Non-Structural Measures For Flood Protection in Pakistan",
-      "authors": [
-        "Waleed Bin Ahmad",
-        "Saqib Ehsan"
-      ],
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2026-12-11",
-      "doi": "10.5281/zenodo.25078285",
-      "url": "https://doi.org/10.5281/zenodo.25078285",
-      "oa_url": "https://zenodo.org/records/25078286/files/SCIJOUR-Paper-Template%20(Autosaved).pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Flooding is an increasing environmental concern for Pakistani citizens. Pakistan has suffered great losses due flooding & is ranked at number 3 in Asia (economic losses). The occurrence of floods is the most frequent among all natural disasters. This study examines the Non-Structural measures for flood protection in Pakistan. Non-structural measures for flood risk reduction that includes awareness raising campaigns, flood forecasting & warning and emergency management & evacuation plans. This study enlightens various awareness campaigns being carried out in the world & the role of NDMA in levitating flood awareness in Pakistan. Various methods of flood forecasting & warning that are being practiced in Australia, Germany & UK have been discussed. Data was also collected from flood control departments/ authorities which include NDMA, WAPDA, PMD and FFD and the role of these authorities in flood protection of Pakistan was enlightened. Two case studies were conducted including Trimmu headworks & Granby School (USA). The Case study of Trimmu headworks indicated that Trimmu Headworks do not have comprehensive type of regulating agency and flood protection policies, which have resulted in prolonged developments in flood hazardous zones increasing exposure to flood risks. The case study of Granby School highlighted the escape routes to evacute 350 students. After comparing the Non-Structural measures in Pakistan & in all over the world, suggestions were made for enhancement of Non-Structural measures to strengthen the flood protection plan of Pakistan.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-15"
-    },
-    {
-      "id": "doi:10.48550/arxiv.2612.17814",
-      "title": "Artificial Intelligence and Machine Learning in Emergency Evacuation Systems: State-of-Art, Challenges and Opportunities",
-      "authors": [
-        "Fahmina Binte Ibrahim",
-        "Tanzim Hayat",
-        "Sadia Islam Ritu"
-      ],
-      "journal": "arXiv",
-      "date": "2026-12-11",
-      "doi": "10.48550/arxiv.2612.17814",
-      "url": "https://doi.org/10.48550/arxiv.2612.17814",
-      "oa_url": "https://arxiv.org/pdf/2612.17814",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "Emergency evacuations are increasingly difficult to manage due to dynamic hazards, dense urban transportation networks, and complex human behavior, which limit the effectiveness of traditional static evacuation plans. Rapid changes in road conditions, congestion, and population movement require evacuation strategies that can adapt in real time. This review examines recent research on artificial intelligence and machine learning for emergency evacuation and transportation management, with a focus on data-driven approaches that support dynamic routing, congestion mitigation, and operational decision support. The paper synthesizes work across building, urban, and regional evacuation contexts, highlighting how intelligent systems combine transportation networks, sensor data, and human mobility information to improve evacuation efficiency and safety. The review also discusses key challenges that affect real-world deployment, including limited operational validation, data availability and privacy concerns, interoperability across transportation and emergency systems, and issues related to human trust and compliance. By consolidating current knowledge and identifying critical gaps, this work provides practical insights for advancing intelligent transportation systems that support safer, more responsive, and more reliable evacuation planning and operations.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-15"
-    },
-    {
-      "id": "doi:10.36682/sss_2026_11",
-      "title": "City Safety in Wartime: The Case of Kyiv",
-      "authors": [
-        "Vasyl Zaplatynskyi",
-        "Inga Uriadnikova"
-      ],
-      "journal": "Bezpečná společnost ...",
-      "date": "2026-12-10",
-      "doi": "10.36682/sss_2026_11",
-      "url": "https://doi.org/10.36682/sss_2026_11",
-      "oa_url": "https://doi.org/10.36682/sss_2026_11",
-      "is_oa": true,
-      "citations": 0,
-      "type": "conference-paper",
-      "abstract": "The article examines the functioning and transformation of the urban safety system under conditions of full-scale war, using the city of Kyiv as a case study. It explores the multidimensional nature of military threats, encompassing physical hazards, damage to critical infrastructure, disruptions to urban systems, as well as information and cyber risks. The role of the State Emergency Service of Ukraine in addressing the consequences of military attacks, conducting emergency rescue and pyrotechnic operations, and ensuring preparedness for recurrent and combined threats is analysed. Particular attention is paid to adaptive management of urban systems during air raid alerts, maintaining the continuity of transport, healthcare and social services, protecting critical infrastructure, and ensuring the operational capacity of shelters. The article highlights the importance of public preparedness, first aid training, and the development of a culture of safe behaviour in strengthening a city's capacity to respond to crisis situations. It identifies the role of interagency cooperation and the coordination of professional emergency services, municipal authorities and infrastructure operators in establishing an integrated response system. The article substantiates the argument that urban safety during wartime depends not only on the capacity to address the consequences of individual emergencies but also on a city's ability to maintain its essential functions in the face of repeated attacks, cascading disruptions and partial losses of infrastructure capacity. Practical aspects of Ukraine's experience that may be taken into account in developing urban safety systems and enhancing the resilience of European cities are synthesised.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-08"
     },
     {
       "id": "doi:10.1016/j.trip.2026.101861",
