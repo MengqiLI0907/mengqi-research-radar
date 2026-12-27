@@ -1,20 +1,19 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T16:54:30Z",
+    "generated_at": "2026-12-27T17:27:46Z",
     "mode": "openalex_sync",
     "source": "OpenAlex",
     "query_count": 12,
     "failed_queries": 0,
     "new_ids": [
-      "doi:10.3390/urbansci0004686596",
-      "doi:10.48550/arxiv.2612.40468",
-      "doi:10.48550/arxiv.2612.40122",
-      "doi:10.3390/tph0004763457",
-      "doi:10.21203/rs.3.rs-11785876/v1",
-      "doi:10.3390/math0004750159",
-      "doi:10.66645/icsdehe2026.46",
-      "doi:10.1016/j.ijdrr.2026.106649",
-      "doi:10.1029/2025gh001603"
+      "doi:10.33761/jklm.v5i1.3005",
+      "doi:10.3390/su182312137",
+      "doi:10.3097/lo.2026.1157",
+      "doi:10.5281/zenodo.25587340",
+      "doi:10.1016/j.nxener.2026.101297",
+      "doi:10.1016/j.pdisas.2026.100841",
+      "doi:10.1080/13683500.2026.2784837",
+      "https://openalex.org/W7254771169"
     ]
   },
   "papers": [
@@ -1647,6 +1646,30 @@
       "first_seen": "2026-11-16"
     },
     {
+      "id": "doi:10.5281/zenodo.25587340",
+      "title": "The Role of Artificial Intelligence and Remote Sensing in GIS-Based Urban Infrastructure Planning: Emerging Applications and Future Prospects",
+      "authors": [
+        "Nilofar Shaibaj Patel"
+      ],
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2026-12-31",
+      "doi": "10.5281/zenodo.25587340",
+      "url": "https://doi.org/10.5281/zenodo.25587340",
+      "oa_url": "https://zenodo.org/records/25587341/files/Paper%2010%20Nilofar%20Shaibaj%20Patel.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Urban infrastructure planning depends on timely information about where assets are, howthey are changing, who can reach them, and how exposed they are to environmental hazards. Geographic information systems (GIS) provide the spatial framework for combining thesequestions, while satellite, aerial, and in situ remote sensing supply observations at differentscales and intervals. Artificial intelligence (AI), including machine learning and deeplearning, can extract features from imagery, integrate heterogeneous data, and estimatepatterns that are difficult to map manually. This narrative review examines how thesecapabilities are being applied to infrastructure planning, with attention to roads and mobility,buildings and basic services, land-use change, and climate risk. It synthesizes methodologicalliterature on urban remote sensing and road extraction, a review of machine learning andremote sensing for urban sustainability, and recent planning guidance on geospatial AI. Thereview finds that the most mature uses support feature inventory, change detection, exposurescreening, and prioritization of field surveys. Their contribution is strongest when modeloutputs are connected to authoritative GIS layers, local knowledge, and a defined planningdecision. The principal limitations are uneven spatial and temporal coverage, domain shiftbetween cities, incomplete ground truth, uncertainty hidden by map products, and the riskthat proxy variables reproduce existing inequalities. Future progress therefore depends lesson automation alone than on validation across settings, uncertainty communication,interoperable data practices, and accountable human review. AI-enabled remote sensingshould be treated as a planning aid that improves the evidence available to public institutions,rather than as a substitute for engineering assessment or democratic decisions aboutinfrastructure priorities.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-27"
+    },
+    {
       "id": "doi:10.2991/978-94-6239-907-5_17",
       "title": "Advanced Deep Learning Architectures for Real-Time Wildfire Classification: A Multi-Scale Feature Fusion Approach",
       "authors": [
@@ -1755,6 +1778,27 @@
       "first_seen": "2026-12-17"
     },
     {
+      "id": "doi:10.1016/j.ijdrr.2026.106282",
+      "title": "Wildfire impact potential along routes shapes mobility patterns during the evacuation period",
+      "authors": [],
+      "journal": "International Journal of Disaster Risk Reduction",
+      "date": "2026-09-01",
+      "doi": "10.1016/j.ijdrr.2026.106282",
+      "url": "https://doi.org/10.1016/j.ijdrr.2026.106282",
+      "oa_url": "https://doi.org/10.1016/j.ijdrr.2026.106282",
+      "is_oa": true,
+      "citations": null,
+      "type": "article",
+      "abstract": "Studies how wildfire impact potential along evacuation routes relates to observed mobility patterns, comparing route-level and destination-level measures.",
+      "categories": [
+        "mobility",
+        "resilience",
+        "smoke"
+      ],
+      "source": "curated",
+      "first_seen": "2026-11-13"
+    },
+    {
       "id": "doi:10.5281/zenodo.25122164",
       "title": "Disaster Resilience and Indigenous Knowledge in the Indian Himalayan Tribal Regions",
       "authors": [
@@ -1808,27 +1852,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-15"
-    },
-    {
-      "id": "doi:10.1016/j.ijdrr.2026.106282",
-      "title": "Wildfire impact potential along routes shapes mobility patterns during the evacuation period",
-      "authors": [],
-      "journal": "International Journal of Disaster Risk Reduction",
-      "date": "2026-09-01",
-      "doi": "10.1016/j.ijdrr.2026.106282",
-      "url": "https://doi.org/10.1016/j.ijdrr.2026.106282",
-      "oa_url": "https://doi.org/10.1016/j.ijdrr.2026.106282",
-      "is_oa": true,
-      "citations": null,
-      "type": "article",
-      "abstract": "Studies how wildfire impact potential along evacuation routes relates to observed mobility patterns, comparing route-level and destination-level measures.",
-      "categories": [
-        "mobility",
-        "resilience",
-        "smoke"
-      ],
-      "source": "curated",
-      "first_seen": "2026-11-13"
     },
     {
       "id": "doi:10.64643/ijirt211654",
@@ -3247,29 +3270,6 @@
       "first_seen": "2026-11-16"
     },
     {
-      "id": "doi:10.62311/nesx/rp7nov-23112026",
-      "title": "Geospatial Artificial Intelligence and Optimal Resource Allocation for Food Security and Healthcare Equity",
-      "authors": [
-        "Murali Krishna Pasupuleti"
-      ],
-      "journal": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
-      "date": "2026-11-23",
-      "doi": "10.62311/nesx/rp7nov-23112026",
-      "url": "https://doi.org/10.62311/nesx/rp7nov-23112026",
-      "oa_url": "https://content.jdmagicbox.com/quickquotes/images_main/-5es6drftugihgg-atth-psz4r9hc.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "A district may have enough food consignments or clinical appointments on paper and still leave the same communities underserved. Two decisions determine how often this happens: how planners estimate need and which residents can reach the services that planners fund. This paper develops a geospatial allocation model that connects both decisions through a shared budget while preserving sector-specific units of service. It combines a targeted review with secondary analysis of published food-insecurity assessments and road-network estimates of hospital access. The proposed model first maximizes the coverage attainable for the least-served group across specified demand scenarios, then minimizes expenditure among allocations achieving that coverage. Two tractable subproblems show what the available evidence can establish. In a published food-security comparison, assessments of 226.9 million and 293.1 million people in crisis or worse imply a coverage ceiling of 77.4% when capacity follows the lower estimate and need follows the higher one. In Galicia, Spain, modeled hospital relocation reduces the population beyond a 30-minute drive from 76,291 to 2,314, yet the proportion aged 65 or older among those remaining rises from 37.4% to 46.8%. This distinction matters for the design of follow-up services even when every age group gains. The analysis yields reproducible planning bounds and specifies the linked demand, cost, capacity and service records necessary to identify a local cross-sector allocation. Its implications concern planning exposure and geographic reach. Effects on food consumption, treatment uptake and health outcomes require prospective evaluation. Keywords Geospatial artificial intelligence, food insecurity, healthcare equity, spatial accessibility, max–min fairness, robust optimization, facility location, demand uncertainty, network travel time, allocation under scarcity, spatial validation, service coverage.",
-      "categories": [
-        "mobility",
-        "justice",
-        "geoai"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-29"
-    },
-    {
       "id": "doi:10.5829/ije.2027.40.01a.08",
       "title": "Optimization of Urban Shortest Path Considering Traffic Congestion and Air Quality Using ICAW and Genetic Algorithm (Case Study: Tehran)",
       "authors": [
@@ -3342,6 +3342,35 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-20"
+    },
+    {
+      "id": "doi:10.1016/j.nxener.2026.101297",
+      "title": "A systematic and bibliometric review of accessible electric three wheelers in South Asia and their sustainable mobility pathways",
+      "authors": [
+        "Arnab Baura",
+        "Purujit Dutta",
+        "Das Joy",
+        "Sarowar Morshed Shawon",
+        "Hezerul Bin Abdul Karim",
+        "Shafiqur Rehman",
+        "Kashif Irshad",
+        "A.H.M. Rafiul Awal"
+      ],
+      "journal": "Next Energy",
+      "date": "2026-12-26",
+      "doi": "10.1016/j.nxener.2026.101297",
+      "url": "https://doi.org/10.1016/j.nxener.2026.101297",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2949821X2600788X/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "The rapid growth of urbanization, population, and transportation demand has increased air pollution, fossil fuel dependence, and mobility challenges across South Asia. Electric three-wheelers (E3Ws) offer an accessible alternative for urban mobility, paratransit, and income generation. However, their sustainable deployment remains constrained by technological, environmental, economic, and policy barriers. This study presents a PRISMA-based review of 83 sources (80 studies and 3 official technical reports), with bibliometric analysis of the 83 studies published between 2021 and June of 2026, focusing on Bangladesh, India, Nepal, and Pakistan. The bibliometric findings reveal an increasing research trend after 2023, with growing attention to charging infrastructure, battery management, AI- and IoT-based monitoring, renewable energy integration, vehicle safety, and smart mobility. The reviewed evidence highlights the potential of renewable-powered E3Ws to improve energy sustainability. A simulated solar-battery E3W system reported an annual PV energy yield of approximately 820 kWh and converter efficiency of 97–99.2%. Furthermore, the comparative assessment estimated electricity-use emissions of 36.0, 58.6, 36.1, and 0.0 g CO₂/km for Bangladesh, India, Pakistan, and Nepal, respectively, under the selected operating-margin assumptions. These results demonstrate the influence of national electricity generation mixes on the environmental performance of E3Ws, rather than representing direct emission savings. Major barriers include high initial and battery replacement costs, battery degradation, limited driving range, inadequate charging infrastructure, grid-related challenges, safety concerns, limited battery recycling facilities, and inconsistent policy frameworks. The review identifies advanced battery technologies, intelligent charging, renewable energy integration, battery swapping, financial incentives, and coordinated policy planning as important pathways towards sustainable E3W deployment across South Asia.",
+      "categories": [
+        "smoke",
+        "mobility"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-27"
     },
     {
       "id": "doi:10.7454/jnklg.v7i2.1068",
@@ -3972,6 +4001,30 @@
       "first_seen": "2026-11-27"
     },
     {
+      "id": "doi:10.3390/su182312137",
+      "title": "Towards Sustainable Urban Air Quality Management: Integrating Field Monitoring, GIS Mapping, and Fuzzy TOPSIS for Pollution Source Prioritization",
+      "authors": [
+        "Nusrat Hossain Zerin",
+        "A.S.M. Sayem",
+        "M. M. Hasan"
+      ],
+      "journal": "Sustainability",
+      "date": "2026-11-27",
+      "doi": "10.3390/su182312137",
+      "url": "https://doi.org/10.3390/su182312137",
+      "oa_url": "https://www.mdpi.com/2071-1050/18/23/12137/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Urban air pollution has become a major challenge to environmental sustainability, public health, and sustainable urban development. The air quality at a particular location is strongly influenced by the distribution of pollutant sources, as well as seasonal and meteorological variations. This study assessed the AQI of Chattogram City Corporation during the dry season to evaluate pollution severity and examine the contributions of different pollution sources. This study presents an integrated framework for assessing ambient particulate matter (PM2.5 and PM10), identifying major pollution sources, and prioritizing pollution hotspots to support sustainable air quality management in Chattogram, Bangladesh. Field measurements were conducted at thirteen representative locations across industrial, commercial, and residential areas to determine particulate matter concentrations and Air Quality Index (AQI) values. Field measurements revealed substantial spatial variation in particulate matter concentrations across Chattogram, with mean PM2.5 and PM10 concentrations reaching 193 and 414 µg/m3, respectively, at Aman Bazar, which also recorded the highest AQI values of 243 and 284. Notably, unhealthy PM2.5 AQI levels were observed across most monitoring locations, regardless of whether they were industrial, commercial, or residential areas, indicating that air pollution was not confined to specific land-use categories. Geographic Information System (GIS)-based spatial interpolation was employed to visualize the distribution of pollution, while Fuzzy TOPSIS was applied as a multi-criteria decision-making approach to rank pollution hotspots based on key emission sources. Fuzzy TOPSIS identified Bayazid and Kalurghat as the highly polluted hotspots, highlighting the dominant influence of industrial emissions, traffic density, and brick kiln activities on urban air quality deterioration. The combined application of field monitoring, GIS mapping, and fuzzy decision analysis provides a practical decision-support framework for identifying pollution priorities and developing targeted mitigation strategies. The findings contribute to sustainable urban environmental management by supporting evidence-based policies aimed at reducing particulate emissions.",
+      "categories": [
+        "smoke",
+        "mobility"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-27"
+    },
+    {
       "id": "doi:10.3389/fpubh.2026.1991112",
       "title": "Associations of perceived built and social environments with older adults’ well-being: a comparison of urban historic and modern areas",
       "authors": [
@@ -4040,6 +4093,29 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-03"
+    },
+    {
+      "id": "doi:10.62311/nesx/rp7nov-23112026",
+      "title": "Geospatial Artificial Intelligence and Optimal Resource Allocation for Food Security and Healthcare Equity",
+      "authors": [
+        "Murali Krishna Pasupuleti"
+      ],
+      "journal": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
+      "date": "2026-11-23",
+      "doi": "10.62311/nesx/rp7nov-23112026",
+      "url": "https://doi.org/10.62311/nesx/rp7nov-23112026",
+      "oa_url": "https://content.jdmagicbox.com/quickquotes/images_main/-5es6drftugihgg-atth-psz4r9hc.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "A district may have enough food consignments or clinical appointments on paper and still leave the same communities underserved. Two decisions determine how often this happens: how planners estimate need and which residents can reach the services that planners fund. This paper develops a geospatial allocation model that connects both decisions through a shared budget while preserving sector-specific units of service. It combines a targeted review with secondary analysis of published food-insecurity assessments and road-network estimates of hospital access. The proposed model first maximizes the coverage attainable for the least-served group across specified demand scenarios, then minimizes expenditure among allocations achieving that coverage. Two tractable subproblems show what the available evidence can establish. In a published food-security comparison, assessments of 226.9 million and 293.1 million people in crisis or worse imply a coverage ceiling of 77.4% when capacity follows the lower estimate and need follows the higher one. In Galicia, Spain, modeled hospital relocation reduces the population beyond a 30-minute drive from 76,291 to 2,314, yet the proportion aged 65 or older among those remaining rises from 37.4% to 46.8%. This distinction matters for the design of follow-up services even when every age group gains. The analysis yields reproducible planning bounds and specifies the linked demand, cost, capacity and service records necessary to identify a local cross-sector allocation. Its implications concern planning exposure and geographic reach. Effects on food consumption, treatment uptake and health outcomes require prospective evaluation. Keywords Geospatial artificial intelligence, food insecurity, healthcare equity, spatial accessibility, max–min fairness, robust optimization, facility location, demand uncertainty, network travel time, allocation under scarcity, spatial validation, service coverage.",
+      "categories": [
+        "mobility",
+        "justice",
+        "geoai"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-11-29"
     },
     {
       "id": "doi:10.1007/978-3-032-36098-4_112",
@@ -4382,6 +4458,27 @@
       "first_seen": "2026-11-13"
     },
     {
+      "id": "doi:10.1071/WF25244",
+      "title": "Exploring the spatial association between wildfire risk and social vulnerability in the continental US",
+      "authors": [],
+      "journal": "International Journal of Wildland Fire",
+      "date": "2026-04-01",
+      "doi": "10.1071/WF25244",
+      "url": "https://doi.org/10.1071/WF25244",
+      "oa_url": "https://doi.org/10.1071/WF25244",
+      "is_oa": true,
+      "citations": null,
+      "type": "article",
+      "abstract": "Applies bivariate local indicators of spatial association to identify where wildfire risk and social vulnerability overlap across US census tracts.",
+      "categories": [
+        "smoke",
+        "justice",
+        "resilience"
+      ],
+      "source": "curated",
+      "first_seen": "2026-11-13"
+    },
+    {
       "id": "doi:10.1016/j.ssci.2025.106812",
       "title": "The impact of wildfire smoke on traffic evacuation dynamics",
       "authors": [
@@ -4401,27 +4498,6 @@
       "categories": [
         "smoke",
         "mobility",
-        "resilience"
-      ],
-      "source": "curated",
-      "first_seen": "2026-11-13"
-    },
-    {
-      "id": "doi:10.1071/WF25244",
-      "title": "Exploring the spatial association between wildfire risk and social vulnerability in the continental US",
-      "authors": [],
-      "journal": "International Journal of Wildland Fire",
-      "date": "2026-04-01",
-      "doi": "10.1071/WF25244",
-      "url": "https://doi.org/10.1071/WF25244",
-      "oa_url": "https://doi.org/10.1071/WF25244",
-      "is_oa": true,
-      "citations": null,
-      "type": "article",
-      "abstract": "Applies bivariate local indicators of spatial association to identify where wildfire risk and social vulnerability overlap across US census tracts.",
-      "categories": [
-        "smoke",
-        "justice",
         "resilience"
       ],
       "source": "curated",
@@ -4479,6 +4555,30 @@
       "first_seen": "2026-12-20"
     },
     {
+      "id": "doi:10.1080/13683500.2026.2784837",
+      "title": "Perceived tourism vulnerability and resilience under oil price shocks: business perspectives and adaptive responses",
+      "authors": [
+        "Dongqi Shi",
+        "Kevin Fuchs"
+      ],
+      "journal": "Current Issues in Tourism",
+      "date": "2026-12-26",
+      "doi": "10.1080/13683500.2026.2784837",
+      "url": "https://doi.org/10.1080/13683500.2026.2784837",
+      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/13683500.2026.2784837?needAccess=true",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Rising oil prices represent an increasingly important yet underexplored source of disruption for tourism-dependent destinations. While existing research has primarily examined the macroeconomic relationship between energy prices and tourism demand, limited attention has been given to how tourism business operators experience and respond to energy-related shocks at the destination level. This study explores how tourism business operators in Phuket, Thailand, perceive the impacts of rising oil prices on demand, business operations, and adaptive strategies in the tourism context. Drawing on 22 semi-structured interviews with tour company, hotel, transportation service, restaurant, and dive centre operators, the data were analysed using the Gioia methodology and contextualised with secondary tourism and aviation statistics. The findings reveal four aggregate dimensions: (1) fuel insecurity and dependency, (2) shifting tourism demand and market vulnerability, (3) business adaptation strategies, and (4) crisis comparison and future outlook. Together, these dimensions illustrate how energy-related disruptions are perceived to reshape tourism systems through interconnected operational, market, and strategic mechanisms. The study contributes to tourism vulnerability and resilience literature by identifying fossil fuel dependency as a perceived structural source of destination vulnerability and suggesting that the form of coping may shape adaptive capacity during cost-driven crises.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-27"
+    },
+    {
       "id": "doi:10.66645/icsdehe2026.46",
       "title": "Climate Displacement to Labor Market Integration: Exploring the Employment Experiences of Climate-Displaced Women in Urban Bangladesh",
       "authors": [
@@ -4504,6 +4604,31 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-26"
+    },
+    {
+      "id": "doi:10.1016/j.pdisas.2026.100841",
+      "title": "Urban pluvial flooding in Bangladesh: A systematic review of drivers, impacts, and mitigation strategies",
+      "authors": [
+        "Gazi Hasan Al Masud",
+        "Miah Mohammed Razin",
+        "Ishmam Sakin"
+      ],
+      "journal": "Progress in Disaster Science",
+      "date": "2026-12-24",
+      "doi": "10.1016/j.pdisas.2026.100841",
+      "url": "https://doi.org/10.1016/j.pdisas.2026.100841",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2590061726003273/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "review",
+      "abstract": "Urban pluvial flooding is a recurring hazard in Bangladesh, yet evidence on its drivers, impacts and mitigation strategies is dispersed across disciplines and cities. We systematically reviewed studies published from 2010 to 2025. Searches of ten sources yielded 6440 records. Two reviewers screened records independently, and 37 studies met the eligibility criteria. We applied a binary code to each study across 21 categories and calculated the proportion of studies investigating each category. Of the 37 included studies, 29 were published between 2020 and 2025, and 19 focused on Dhaka. Inadequate drainage and topographical vulnerability were the most frequently investigated drivers (16 studies each), followed by extreme rainfall and impervious surface expansion (14 each). Socio-economic and livelihood losses, transport disruption and public health risks were each documented in 12 studies. Governance and community-based interventions were the most frequently studied mitigation category (12 studies), followed by grey infrastructure upgrades (10). The evidence ranged from simulated changes in inundation to household expenditure and preferences. Each qualifying study carried equal weight. No formal quality appraisal was conducted, and the reported frequencies indicate research coverage without establishing comparative effectiveness. National plans recognize many urban flood challenges, although empirical evidence on implementation, long-term drainage performance and conditions in smaller municipalities remains limited.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-27"
     },
     {
       "id": "doi:10.1002/sd.72032",
@@ -6983,6 +7108,31 @@
       "first_seen": "2026-12-01"
     },
     {
+      "id": "doi:10.1021/acsestair.5c00277",
+      "title": "Evaluation of Smoke Exposure Risk from January 2025 Los Angeles Wildfires Using Crowdsourced Data",
+      "authors": [
+        "Yi Ji",
+        "Christopher Devlin",
+        "Cesunica E. Ivey"
+      ],
+      "journal": "ACS ES&T Air",
+      "date": "2026-01-30",
+      "doi": "10.1021/acsestair.5c00277",
+      "url": "https://doi.org/10.1021/acsestair.5c00277",
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12910550/",
+      "is_oa": true,
+      "citations": null,
+      "type": "article",
+      "abstract": "Analyzes indoor and outdoor PM2.5 from PurpleAir sensors during the January 2025 Los Angeles fires, examining exposure differences across communities.",
+      "categories": [
+        "smoke",
+        "justice",
+        "remote"
+      ],
+      "source": "curated",
+      "first_seen": "2026-11-13"
+    },
+    {
       "id": "doi:10.1007/s44517-026-00010-0",
       "title": "Climate-driven spatio-temporal escalation of wet mass-movement disasters and their socio-economic impacts (1970−2024)",
       "authors": [
@@ -7030,31 +7180,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-16"
-    },
-    {
-      "id": "doi:10.1021/acsestair.5c00277",
-      "title": "Evaluation of Smoke Exposure Risk from January 2025 Los Angeles Wildfires Using Crowdsourced Data",
-      "authors": [
-        "Yi Ji",
-        "Christopher Devlin",
-        "Cesunica E. Ivey"
-      ],
-      "journal": "ACS ES&T Air",
-      "date": "2026-01-30",
-      "doi": "10.1021/acsestair.5c00277",
-      "url": "https://doi.org/10.1021/acsestair.5c00277",
-      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12910550/",
-      "is_oa": true,
-      "citations": null,
-      "type": "article",
-      "abstract": "Analyzes indoor and outdoor PM2.5 from PurpleAir sensors during the January 2025 Los Angeles fires, examining exposure differences across communities.",
-      "categories": [
-        "smoke",
-        "justice",
-        "remote"
-      ],
-      "source": "curated",
-      "first_seen": "2026-11-13"
     },
     {
       "id": "doi:10.1016/j.trip.2026.102352",
@@ -8134,29 +8259,6 @@
       "first_seen": "2026-11-16"
     },
     {
-      "id": "doi:10.58445/rars.4317",
-      "title": "An Integrated Multi-Sensor UAV System for Early Wildfire Detection and Risk Assessment",
-      "authors": [
-        "Caleb Kim"
-      ],
-      "journal": "Preprint / source unavailable",
-      "date": "2026-11-06",
-      "doi": "10.58445/rars.4317",
-      "url": "https://doi.org/10.58445/rars.4317",
-      "oa_url": "https://research-archive.org/index.php/rars/preprint/download/4317/5926/5478",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "Wildfires are increasing in frequency and severity throughout California due to anthropogenic climate change (e.g., prolonged drought) and expanding development near wildland areas, creating an urgent need for improved methods of identifying wildfire risk before ignition. Existing satellite and ground-based monitoring systems provide valuable information but are often limited by low spatial resolution or delayed detection after combustion has begun. Specifically, from a satellite's perspective, high optical depth from wildfire smoke significantly disrupts hotspot and active wildfire detection. This project presents a conceptual design of an integrated unmanned aerial vehicle (UAV) platform that combines sensing approaches, including weather sensors, multispectral imaging, light detection and ranging (LiDAR), thermal imaging, and air-quality sensors, to monitor environmental conditions associated with wildfire ignition. Machine learning approaches are incorporated as a proposed component for analyzing the collected data, identifying patterns linked to wildfire risk, and supporting earlier detection of developing fires. The resulting research-supported UAV design demonstrates how multiple sensing technologies can be merged into a unified wildfire prediction and detection system. Such a platform could improve wildfire risk assessment, enable earlier mitigation strategies, and support more effective emergency response while reducing wildfire impacts on ecosystems and nearby communities. Additionally, the platform could be scaled through the coordinated deployment of multiple UAVs to increase aerial coverage and enable broader monitoring across wildfire-prone regions.",
-      "categories": [
-        "smoke",
-        "resilience",
-        "remote"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-16"
-    },
-    {
       "id": "doi:10.3390/systems14121640",
       "title": "The Dual Health Benefits of Environmental Information Disclosure: Theoretical Mechanisms and Empirical Evidence",
       "authors": [
@@ -8596,6 +8698,29 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-21"
+    },
+    {
+      "id": "doi:10.33761/jklm.v5i1.3005",
+      "title": "Ketimpangan Sosial dan Kerentanan Kesehatan Pernapasan Akibat Polusi Udara Perkotaan di Indonesia: Tinjauan Integratif Kritis dan Analisis Kebijakan",
+      "authors": [
+        "Tuti Yelvianti",
+        "Ernyasih Ernyasih"
+      ],
+      "journal": "Jurnal Kesehatan Lingkungan Mandiri",
+      "date": "2026-11-30",
+      "doi": "10.33761/jklm.v5i1.3005",
+      "url": "https://doi.org/10.33761/jklm.v5i1.3005",
+      "oa_url": "https://jurnal.poltekkespadang.ac.id/ojs/index.php/kesling/article/download/3005/619",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Urban air pollution is a public health concern with disproportionate impacts on different social groups, particularly vulnerable populations. Assessments based on average pollutant concentrations may obscure inequalities in exposure and respiratory health risks. This study aimed to synthesize global and Indonesian evidence on social inequalities in air pollution exposure and respiratory health vulnerability, and to analyze policy alternatives oriented toward health equity. A critical integrative review was conducted following Whittemore and Knafl’s framework, with reporting guided by PRISMA 2020, combined with policy analysis. Literature searches across Scopus, PubMed, Web of Science, Google Scholar, and Garuda identified 309 records, of which 40 articles met the inclusion criteria. The findings revealed that exposure inequalities were more evident at the micro-spatial level, among outdoor workers, and within children's activity spaces. Children, older adults, and individuals with comorbidities were identified as the most vulnerable groups. Policy analysis indicated that targeted protection in pollution hotspots and for vulnerable populations represents a feasible policy option to consider for reducing respiratory health inequalities in Indonesia.",
+      "categories": [
+        "smoke",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-27"
     },
     {
       "id": "doi:10.1021/envhealth.6c00492",
@@ -9109,6 +9234,29 @@
       "first_seen": "2026-11-16"
     },
     {
+      "id": "doi:10.58445/rars.4317",
+      "title": "An Integrated Multi-Sensor UAV System for Early Wildfire Detection and Risk Assessment",
+      "authors": [
+        "Caleb Kim"
+      ],
+      "journal": "Preprint / source unavailable",
+      "date": "2026-11-06",
+      "doi": "10.58445/rars.4317",
+      "url": "https://doi.org/10.58445/rars.4317",
+      "oa_url": "https://research-archive.org/index.php/rars/preprint/download/4317/5926/5478",
+      "is_oa": true,
+      "citations": 0,
+      "type": "preprint",
+      "abstract": "Wildfires are increasing in frequency and severity throughout California due to anthropogenic climate change (e.g., prolonged drought) and expanding development near wildland areas, creating an urgent need for improved methods of identifying wildfire risk before ignition. Existing satellite and ground-based monitoring systems provide valuable information but are often limited by low spatial resolution or delayed detection after combustion has begun. Specifically, from a satellite's perspective, high optical depth from wildfire smoke significantly disrupts hotspot and active wildfire detection. This project presents a conceptual design of an integrated unmanned aerial vehicle (UAV) platform that combines sensing approaches, including weather sensors, multispectral imaging, light detection and ranging (LiDAR), thermal imaging, and air-quality sensors, to monitor environmental conditions associated with wildfire ignition. Machine learning approaches are incorporated as a proposed component for analyzing the collected data, identifying patterns linked to wildfire risk, and supporting earlier detection of developing fires. The resulting research-supported UAV design demonstrates how multiple sensing technologies can be merged into a unified wildfire prediction and detection system. Such a platform could improve wildfire risk assessment, enable earlier mitigation strategies, and support more effective emergency response while reducing wildfire impacts on ecosystems and nearby communities. Additionally, the platform could be scaled through the coordinated deployment of multiple UAVs to increase aerial coverage and enable broader monitoring across wildfire-prone regions.",
+      "categories": [
+        "smoke",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-11-16"
+    },
+    {
       "id": "doi:10.18231/j.ijpns.19839.1793960057",
       "title": "Climate change, air pollution, and pediatric health: Emerging evidence on respiratory disease, neurodevelopment, and childhood vulnerability",
       "authors": [
@@ -9362,6 +9510,27 @@
       "first_seen": "2026-11-16"
     },
     {
+      "id": "doi:10.1029/2024EF005189",
+      "title": "Increasing Exposures to Compound Wildfire Smoke and Extreme Heat Hazards in California, 2011–2020",
+      "authors": [],
+      "journal": "Earth's Future",
+      "date": "2025-06-06",
+      "doi": "10.1029/2024EF005189",
+      "url": "https://doi.org/10.1029/2024EF005189",
+      "oa_url": "https://doi.org/10.1029/2024EF005189",
+      "is_oa": true,
+      "citations": null,
+      "type": "article",
+      "abstract": "Characterizes compound wildfire-smoke and extreme-heat exposure in California and evaluates spatial distributions of population vulnerability.",
+      "categories": [
+        "smoke",
+        "justice",
+        "remote"
+      ],
+      "source": "curated",
+      "first_seen": "2026-11-13"
+    },
+    {
       "id": "doi:10.20473/jkl.v18i4.2026.342-354",
       "title": "Air Pollution and Behavioral Outcomes in Urban Environments: Evidence from Crime and Suicide Trends in Manhattan",
       "authors": [
@@ -9383,27 +9552,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-26"
-    },
-    {
-      "id": "doi:10.1029/2024EF005189",
-      "title": "Increasing Exposures to Compound Wildfire Smoke and Extreme Heat Hazards in California, 2011–2020",
-      "authors": [],
-      "journal": "Earth's Future",
-      "date": "2025-06-06",
-      "doi": "10.1029/2024EF005189",
-      "url": "https://doi.org/10.1029/2024EF005189",
-      "oa_url": "https://doi.org/10.1029/2024EF005189",
-      "is_oa": true,
-      "citations": null,
-      "type": "article",
-      "abstract": "Characterizes compound wildfire-smoke and extreme-heat exposure in California and evaluates spatial distributions of population vulnerability.",
-      "categories": [
-        "smoke",
-        "justice",
-        "remote"
-      ],
-      "source": "curated",
-      "first_seen": "2026-11-13"
     },
     {
       "id": "doi:10.1007/s40572-026-00568-0",
@@ -10530,6 +10678,30 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-26"
+    },
+    {
+      "id": "https://openalex.org/W7254771169",
+      "title": "The Role of Transport Infrastructure, Port Efficiency, and Financial Development in Shaping Social Welfare in Asia",
+      "authors": [
+        "Rukhsana Naheed",
+        "Muhammad Azhar Khan",
+        "Khalid Zaman"
+      ],
+      "journal": "Perspectives in Social Sciences",
+      "date": "2026-12-25",
+      "doi": null,
+      "url": "https://openalex.org/W7254771169",
+      "oa_url": "https://pssperspectives.com/index.php/06/article/download/966/1018",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Regarding social welfare, transport infrastructure, port efficiency, and cargo operations form an integrated logistics system whose performance directly affects equity and sustainability in national development. In this context, unemployment serves as a key measure of welfare: efficient ports and cargo operations can stimulate job creation and income security, while inefficiencies may deepen social disparities and undermine welfare outcomes. The study aims to examine the effects of transportation infrastructure, port efficiency, and financial development on unemployment. Using panel data for selected Asian economies covering 1990–2023, the study employs the Panel Autoregressive Distributed Lag (ARDL) framework to estimate short- and long-run relationships across three welfare models. The social welfare model, measured by unemployment, reveals that transport infrastructure and port efficiency reduce unemployment in the long run, while cargo operations contribute to employment primarily in the short run. Income inequality positively affects long-run unemployment, whereas GDP and domestic credit support employment outcomes. The significant error correction term confirms adjustment towards long-run equilibrium, highlighting the importance of addressing structural inequality to achieve inclusive, and sustainable employment.",
+      "categories": [
+        "mobility",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-27"
     },
     {
       "id": "doi:10.5814/j.issn.1674-764x.2026.06.021",
@@ -12927,6 +13099,29 @@
       "first_seen": "2026-12-26"
     },
     {
+      "id": "doi:10.3097/lo.2026.1157",
+      "title": "From Spatial Mechanisms to Social Dynamics: Pathways Enhancing Community Resilience in Cultural Landscapes — A Scoping Review",
+      "authors": [
+        "Mprouzgou Maria",
+        "Evangelos Asprogerakas"
+      ],
+      "journal": "Landscape Online",
+      "date": "2026-12-23",
+      "doi": "10.3097/lo.2026.1157",
+      "url": "https://doi.org/10.3097/lo.2026.1157",
+      "oa_url": "https://www.landscape-online.org/index.php/lo/article/download/LO.2026.1157/LO.2026.1157",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Cultural landscapes are under growing pressure from climate change, land-use shifts, and social change, all of which influence how communities adapt and endure. This review identifies key spatial mechanisms that foster community resilience and examines how they operate, interact, and produce trade-offs. The review followed PRISMA-ScR guidelines and focused on literature published between 2018 and 2025, primarily identified through Google Scholar. A total of 122 peer-reviewed studies and 11 grey literature sources were included. Through an iterative thematic synthesis, seven recurring spatial mechanisms were identified and used as the analytical framework for deductive coding of the included sources. The synthesis covered ecological, infrastructural, and socio-cultural domains. Across the reviewed studies, these mechanisms supported resilience by facilitating movement, sustaining access, reinforcing identity, and reducing exposure to hazards, although their effectiveness varied by context. Many mechanisms complemented one another, generating co-benefits such as ecological buffers that double as public amenities. Identified trade-offs included inequitable access, cultural displacement, and added strain on sensitive environments. Overall, the findings indicate that resilience in cultural landscapes emerges from the interplay among spatial form, governance, and cultural meaning.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-27"
+    },
+    {
       "id": "https://openalex.org/W7254015583",
       "title": "Matching uncertainty representations to decisions in automated seismology",
       "authors": [
@@ -13872,192 +14067,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-16"
-    },
-    {
-      "id": "doi:10.1038/s41598-026-83821-8",
-      "title": "Sustainable waterborne polyurethanes with improved self-healing and performance using bio-derived vanillin and olive oil polyols",
-      "authors": [
-        "Ali Reza Banan"
-      ],
-      "journal": "Scientific Reports",
-      "date": "2026-12-13",
-      "doi": "10.1038/s41598-026-83821-8",
-      "url": "https://doi.org/10.1038/s41598-026-83821-8",
-      "oa_url": "https://www.nature.com/articles/s41598-026-83821-8_reference.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "This study introduces a new waterborne polyurethane (WPU) system that incorporates a vanillin-derived diol with dynamic Schiff base linkages, enabling reversible covalent interactions within the polymer matrix. Vanillin, an economical, biobased molecule, was utilized to synthesize this functional diol, which was incorporated as a chain extender with olive oil-derived polyols (OOP) and isophorone diisocyanate (IPDI). The incorporation of Schiff base chemistry into the system imparts self-healing and reprocessability properties to the material while also enhancing its mechanical integrity. A Design of Experiments (DoE) methodology was employed to optimize the formulation, concentrating on key factors including dimethylolpropionic acid (DMPA), vanillin diol (VAN-OH), and olive oil polyols. The optimized WPU-VAN-OH formulation demonstrated a tensile strength of 9.2 MPa and showed exceptional thermal stability, with a degradation onset temperature of 353 °C. The WPU-VAN-OH formulation demonstrated efficient thermally-triggered self-healing capabilities, achieving visual scratch recovery within 30 min at 80 °C, which is attributed to a combination of dynamic Schiff base units, chain mobility, and non-covalent interactions. The synthesized WPU films were evaluated for their structural, thermal, and mechanical properties using NMR, FT-IR, SEM, and mechanical tests. The findings demonstrate the appropriateness of the WPU-VAN-OH system for applications necessitating durable, self-repairing, and eco-friendly materials.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-15"
-    },
-    {
-      "id": "doi:10.63498/gloaffs6",
-      "title": "Intergenerational socio-economic mobility, livelihood transformation, and forest stewardship among community-based forest management beneficiaries: A 28-year longitudinal study of the Sicopong Sub-Watershed, Philippines (1998–2026)",
-      "authors": [],
-      "journal": "Global Journal of Agriculture Forestry and Food Systems (GLOAFFS)",
-      "date": "2026-12-13",
-      "doi": "10.63498/gloaffs6",
-      "url": "https://doi.org/10.63498/gloaffs6",
-      "oa_url": "https://doi.org/10.63498/gloaffs6",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Aim: This study assessed the 28-year socio-economic mobility, livelihood transformation, and forest stewardship outcomes of the Community-Based Forest Management (CBFM) project in the Sicopong Sub-Watershed, Negros Oriental, Philippines. Specifically, it examined how secure land tenure, road infrastructure, and market integration appear to have supported long-term household asset accumulation, poverty reduction, and intergenerational human capital development among members of the Sicopong United Ecological Rehabilitators for Sustainable Development Association, Inc. (SUERSDAI). Methodology: The study employed a retrospective pretest-posttest, longitudinal, mixed-methods comparative design utilizing a household-level reconstruction approach. A stratified random sampling framework was used to select 100 household heads (25 per stratum via lottery method) from four constituent barangays across Bais City and Tanjay City. Each respondent retrospectively evaluated their reconstructed baseline status from the year 2000 and their contemporary status in 2026 within an integrated survey session. To minimize recall bias, the historical performance audit by Abrigo et al. (2009) was introduced as a cognitive memory anchor. Quantitative data were analyzed using descriptive statistics and paired-samples t-tests for continuous indicators, while thematic analysis of key informant interviews documented institutional processes and household adaptive strategies. Results: The findings revealed substantial socio-economic and livelihood transformation over the 28-year period. Household dependency ratios significantly declined from 2.64 to 1.90 (p = .013), indicating improved labor participation and reduced household burden. Housing conditions improved markedly, with 84% of households shifting to permanent concrete Type-3 structures. Absolute ultra-poverty declined by 86%, while households retained 55.70% of farm produce for domestic consumption, providing a food security buffer and enabling the redirection of a mean annual cash income of PhP 65,137.00 toward education and asset-building. The convergence of road access and government services delivery appeared to support intergenerational human capital mobility, as evidenced by enhanced educational attainment (14% tertiary/vocational completion) and expanded off-farm employment pathways among younger household members. Conclusion: The findings suggest that long-term community-based forest management may be associated with durable socio-economic gains, particularly when secure tenure is accompanied by infrastructure development, institutional support, and livelihood diversification. These outcomes may be linked with strengthened forest stewardship, reduced pressure on forest resources, and improved prospects for sustainable rural development through enhanced food security, household resilience, and human capital formation in upland communities..",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-15"
-    },
-    {
-      "id": "doi:10.31224/8975",
-      "title": "Regional recovery modeling of single-family homes following wildfires in California: model calibration and benchmark with the 2025 Los Angeles fires",
-      "authors": [
-        "Nikola Blagojević",
-        "Jack W. Baker"
-      ],
-      "journal": "Engineering Archive (engrXiv)",
-      "date": "2026-12-13",
-      "doi": "10.31224/8975",
-      "url": "https://doi.org/10.31224/8975",
-      "oa_url": "https://engrxiv.org/preprint/download/8975/14642/12828",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "We present a regional recovery model for single-family homes destroyed by wildfires in California, calibrated with data available before a fire and updated with early recovery observations. The model simulates each destroyed home through a transferable sequence of resource-constrained steps. Step durations and recovery capacities come from agency reports, building-permit records of eight past California wildfires, and local expert opinion, and each input is assigned to a source that transfers across events or to one collected locally. We apply the model to Malibu and Altadena after the January 2025 Palisades and Eaton fires, first with inputs set without observations from these fires, then with inputs updated after ten months, and compare both forecasts with observed clean up, permit applications, permits issued, and homes rebuilt through September 2026. In Malibu, the pre-event forecast overestimated how fast owners applied for permits but captured the permitting capacity, and the update brought applications and issued permits into agreement with observations through 20 months. In Altadena, observed applications ran faster than the pre-event median but within its bounds, the update corrected the trend, and permit issuance and construction stayed within the simulated bounds. The model does not capture labor and material shortages in construction, which we leave for future research. Local governments can use the model to size plan-check capacity after a fire, state and federal agencies to plan clean-up operations, and planners, insurers, and residents to anticipate how long rebuilding will take.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-15"
-    },
-    {
-      "id": "doi:10.34104/ajssls.026.07100730",
-      "title": "Beyond the 1951 Convention: A Doctrinal and Comparative Review of Legal Protection for People Displaced Across Borders in the Context of Climate Change",
-      "authors": [
-        "Humayun Kabir *"
-      ],
-      "journal": "Asian Journal of Social Sciences and Legal Studies",
-      "date": "2026-12-12",
-      "doi": "10.34104/ajssls.026.07100730",
-      "url": "https://doi.org/10.34104/ajssls.026.07100730",
-      "oa_url": "https://www.universepg.com/public/img/storage/journal-pdf/1796653734_Beyond_the_1951_Convention.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Climate change increasingly shapes human mobility, yet people who cross international borders amid disasters and environmental degradation occupy an uncertain position in international law. This article offers a doctrinal and comparative review of that position. First, it re-examines Article 1A (2) of the 1951 Refugee Convention. It argues that the prevailing view of a total “protection gap” is overstated: the Convention is structurally narrow, not structurally closed. It can apply where disaster intersects with discriminatory denial of relief or with conflict. Second, it codes eight decisions, from the New Zealand tribunals and the UN Human Rights Committee's Views in Teitiota v New Zealand (2020) to the International Court of Justice's 2025 Advisory Opinion. It shows that the operative threshold has shifted from persecution to a real risk of irreparable harm to life. Third, it compares frameworks in the Americas, Africa, Europe and the Pacific, including the Cartagena Declaration, the OAU Convention, the IGAD Free Movement Protocol, humanitarian visa schemes and the 2023 Australia–Tuvalu Falepili Union Treaty. Protection now rests less on refugee status than on a fragmented mix of human rights non-refoulement, complementary protection and migration law, producing a “geographic lottery. A dedicated section examines South Asia, where the highest exposure meets the thinnest architecture: neither Bangladesh nor India is a party to the Refugee Convention, their courts diverge on customary non-refoulement, and regional cooperation is blocked by SAARC's paralysis and the securitization of migration. The article concludes with a sequenced reform agenda that prioritizes consistent application of existing law, harmonized complementary protection and regional mobility agreements over an immediate new treaty.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-10"
-    },
-    {
-      "id": "doi:10.31224/9050",
-      "title": "A Hybrid GWO-PSO Algorithm for Optimizing UAV Swarm Performance in Wildfire Detection and Monitoring",
-      "authors": [
-        "Siddharth Mahesh",
-        "Lillian Wu",
-        "Sophie Yang"
-      ],
-      "journal": "Engineering Archive (engrXiv)",
-      "date": "2026-12-12",
-      "doi": "10.31224/9050",
-      "url": "https://doi.org/10.31224/9050",
-      "oa_url": "https://engrxiv.org/preprint/download/9050/14610/12800",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "In recent decades, wildfires have become increasingly frequent and severe. Unmanned aerial vehicle (UAV) technology has emerged as a promising disaster monitoring system, leveraging optimization algorithms that coordinate agent interactions to achieve optimal swarm behaviors. However, direct comparisons of control strategies for UAV-based wildfire detection remain limited. This paper serves as a comparative analysis of the Grey Wolf Optimizer (GWO) and Particle Swarm Optimization (PSO) algorithms in UAVs to determine which is more suitable for early fire source localization and response. As an alternative, we propose a hybrid GWO-PSO (HPWO) algorithm that integrates the strengths of both methods. A MATLAB-based simulation modeling 2D forest terrain was developed, including a Cellular Automata fire model and a wind-driven Gaussian Plume smoke dispersion model. UAVs implementing GWO, PSO, or HPWO are deployed to detect wildfires and are evaluated for convergence speed, clustering, area coverage, and other evaluation metrics. Results indicate HPWO may offer advantages in detection speed and exploitation efficiency, demonstrating its potential in optimizing the speed and accuracy of UAV-based wildfire detection. Attribution: This paper presents the findings of a collaborative research project completed as part of the 2025 Summer Research Academies at the University of California, Santa Barbara.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-14"
-    },
-    {
-      "id": "doi:10.1029/2026jd047768",
-      "title": "Street‐ to Space‐Based Observations for Quantifying Air Pollution in New York City: Insights From Portable Instruments, Satellites, and Numerical Models",
-      "authors": [
-        "Audrey Gaudel",
-        "Prathap Ramamurthy",
-        "Kadir Sari",
-        "Harold Gamarro",
-        "Katie Colasono",
-        "Caroline C. Womack",
-        "Alexandre Baron",
-        "Hai Zhang"
-      ],
-      "journal": "Journal of Geophysical Research Atmospheres",
-      "date": "2026-12-12",
-      "doi": "10.1029/2026jd047768",
-      "url": "https://doi.org/10.1029/2026jd047768",
-      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026JD047768",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "New York City (NYC), the most populous US city, faces significant air pollution challenges and related health impacts. This study uses data from the Portable Atmospheric Composition Kit (PACK) backpack deployed in Summer 2023 across the NYC area to quantify air pollution levels at street‐scale typically experienced by a resident of NYC. Across multiple walks and rides (bike, bus and subway) over a 4‐week period (22 July–16 August 2023), PM 2.5 medians varied between 5 and 35 μg m −3, while ozone medians varied between 10 and 65 ppbv. Underground subway platforms had the highest measured PM 2.5 levels (up to 80 μg m −3 at high temporal resolution). Two surface networks (Air Quality System of the US Environmental Protection Agency (EPA) and citizen science PurpleAir), three air quality models (4, 12, 25 km spatial resolution) and one geostationary satellite surface PM 2.5 product were compared to the PACK outdoor observations. Across the entire field campaign all data sets reported lower values of PM 2.5 than the PACK data (up to −8 μg m −3, −53% difference) with smaller differences for the PurpleAir network (−3 μg m −3, −16%). The ozone data sets (EPA AQS and the three air quality models) reported higher values than the PACK (up to 13 ppbv, 41% difference). The highest‐resolution air quality model (4 km) did not always perform better, highlighting the need for improved emission inventories and chemistry at high resolution.",
-      "categories": [
-        "smoke",
-        "remote"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-15"
-    },
-    {
-      "id": "doi:10.5281/zenodo.25111636",
-      "title": "Climate Refugees and the Future of International Refugee Law: Need for a New Legal Framework",
-      "authors": [
-        "Vishnu Yadav"
-      ],
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2026-12-12",
-      "doi": "10.5281/zenodo.25111636",
-      "url": "https://doi.org/10.5281/zenodo.25111636",
-      "oa_url": "https://zenodo.org/records/25111637/files/IJLRD-26-25522.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Climate change has emerged as one of the most significant humanitarian and legal challenges of the twenty-first century. Rising sea levels, prolonged droughts, desertification, floods, cyclones, wildfires, and other climate-induced disasters have forced millions of people to abandon their homes, livelihoods, and communities. Despite the increasing scale of climate-induced displacement, international refugee law does not presently recognize persons displaced solely by environmental or climatic factors as \"refugees\" under the Convention Relating to the Status of Refugees, 1951, and its 1967 Protocol. Consequently, millions of climate-displaced persons remain outside the scope of international legal protection, creating a substantial protection gap in contemporary international law. This paper critically examines the relationship between climate change, forced migration, and international refugee law. It analyses the conceptual development of climate refugees, evaluates the adequacy of existing international legal instruments, and examines emerging judicial, regional, and policy responses adopted by various jurisdictions and international organizations. The paper further explores whether existing refugee law can be interpreted expansively to accommodate climate-induced displacement or whether a separate international legal framework has become necessary. Finally, the paper proposes recommendations for developing a comprehensive international legal regime capable of balancing humanitarian protection, state sovereignty, international cooperation, and climate justice while ensuring effective legal safeguards for individuals displaced by climate-related events.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-15"
-    },
-    {
-      "id": "doi:10.1007/978-3-032-37985-6_2",
-      "title": "Recent Environmental Change in Central Asia",
-      "authors": [
-        "Geoffrey M. Henebry",
-        "Sagynbek Zh. Orunbaev",
-        "Monika Tomaszewska"
-      ],
-      "journal": "Advances in geographical and environmental sciences",
-      "date": "2026-12-12",
-      "doi": "10.1007/978-3-032-37985-6_2",
-      "url": "https://doi.org/10.1007/978-3-032-37985-6_2",
-      "oa_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-37985-6_2.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "book-chapter",
-      "abstract": "Relative to other regions in Eurasia, Central Asia has received limited attention from the scientific community, as had been noted repeatedly in past assessment reports of the Intergovernmental Panel on Climate Change. In this chapter, we illustrate how that once very sparse literature on the changes in Central Asia has been increasing. We highlight notable studies published from 2020 through early 2026 that have sought to shed more light on the complex dynamics that have been unfolding in this vast but still understudied region. The research themes include the following: impacts of changing climatic conditions, both observed and projected; various climate-associated environmental hazards; population change, mobility, and remittances; and regional analyses beyond climate. This brief survey serves as an introduction to the recent literature rather than a comprehensive literature review.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-15"
     },
     {
       "id": "doi:10.1016/j.trip.2026.101861",
