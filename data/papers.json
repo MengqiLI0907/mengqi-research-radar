@@ -1,19 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T21:36:22Z",
+    "generated_at": "2026-12-28T22:59:26Z",
     "mode": "openalex_sync",
     "source": "OpenAlex",
     "query_count": 12,
     "failed_queries": 0,
-    "new_ids": [
-      "doi:10.5281/zenodo.25665449",
-      "doi:10.31764/jgop.v8i2.42941",
-      "doi:10.65294/txhx7448",
-      "doi:10.17613/a0ce6-5p075",
-      "doi:10.71317/kjard.2.12.2026.1379",
-      "doi:10.1021/acsestair.6c00264",
-      "doi:10.1016/j.ypmed.2026.108756"
-    ]
+    "new_ids": []
   },
   "papers": [
     {
