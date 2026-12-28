@@ -1,19 +1,18 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T17:27:46Z",
+    "generated_at": "2026-12-28T21:36:22Z",
     "mode": "openalex_sync",
     "source": "OpenAlex",
     "query_count": 12,
     "failed_queries": 0,
     "new_ids": [
-      "doi:10.33761/jklm.v5i1.3005",
-      "doi:10.3390/su182312137",
-      "doi:10.3097/lo.2026.1157",
-      "doi:10.5281/zenodo.25587340",
-      "doi:10.1016/j.nxener.2026.101297",
-      "doi:10.1016/j.pdisas.2026.100841",
-      "doi:10.1080/13683500.2026.2784837",
-      "https://openalex.org/W7254771169"
+      "doi:10.5281/zenodo.25665449",
+      "doi:10.31764/jgop.v8i2.42941",
+      "doi:10.65294/txhx7448",
+      "doi:10.17613/a0ce6-5p075",
+      "doi:10.71317/kjard.2.12.2026.1379",
+      "doi:10.1021/acsestair.6c00264",
+      "doi:10.1016/j.ypmed.2026.108756"
     ]
   },
   "papers": [
@@ -938,6 +937,57 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-05"
+    },
+    {
+      "id": "doi:10.5281/zenodo.25665449",
+      "title": "Reducing Human Exposure to Heat and Pollution Through Sustainable Convergence: An Integrated Economic and Public-Health Framework for Clean Energy, Clean Cooking, Resilient Infrastructure, and Environmental Protection",
+      "authors": [
+        "Hunter Hughes"
+      ],
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2026-12-26",
+      "doi": "10.5281/zenodo.25665449",
+      "url": "https://doi.org/10.5281/zenodo.25665449",
+      "oa_url": "https://zenodo.org/records/25665450/files/reducing-human-exposure-heat-pollution-sustainable-convergence.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "report",
+      "abstract": "Develops an integrated economic and public-health framework for reducing everyday human exposure to extreme heat and hazardous air pollution through Sustainable Convergence—pairing source reduction (clean electricity, clean cooking, clean transport, industrial controls, waste/agricultural reform) with direct thermal and public-health shields (passive cooling, urban greening, exposure monitoring, and early-warning systems). Grounded in verified data from WHO (6.7M annual premature air-pollution deaths; 2.1B still relying on polluting cooking fuels), the Lancet Countdown 2025 (546k heat-related deaths/yr; 640B potential labor hours lost in 2024), UNEP, LBNL, SEforALL, IEA, IRENA, and the World Bank, the 24-page monograph evaluates eight complementary intervention areas, five interconnected LMIC priorities, six critical enabling factors, indicative USD/DALY averted cost-effectiveness bands, and a 2026–2030 exposure-reduction roadmap.",
+      "categories": [
+        "smoke",
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "doi:10.1021/acsestair.6c00264",
+      "title": "Impacts of the Extreme Transatlantic 2020 “Godzilla” North African Dust Event on Ambient PM10 in Houston, Texas: Elemental Composition, Source Apportionment, and Risk Assessment",
+      "authors": [
+        "Akshat Verma",
+        "Meredith Schervish",
+        "Sourav Das",
+        "Joseph M. Prospero",
+        "Weihsueh A. Chiu",
+        "Shankararaman Chellam"
+      ],
+      "journal": "ACS ES&T Air",
+      "date": "2026-12-26",
+      "doi": "10.1021/acsestair.6c00264",
+      "url": "https://doi.org/10.1021/acsestair.6c00264",
+      "oa_url": "https://pubs.acs.org/aeacd5/article-pdf/doi/10.1021/acsestair.6c00264/69634401/acsestair.6c00264.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Large quantities of mineral dust are carried from the Sahara-Sahel region to the Caribbean Basin and southeastern United States, influencing climate, ecosystems, air quality, and health. We report ambient PM10 elemental concentrations measured in Houston, Texas, during a historically intense African dust event, informally named “Godzilla,” that impacted the region in June-July 2020, in support of source apportionment and health risk assessment. This extreme event occurred during the COVID-19 lockdown period when anthropogenic emissions were substantially reduced, thereby enabling more thorough characterization of natural emissions. Chemical mass balance modeling estimated African dust to dominate during the event (~52%) with local soil and sea spray contributing substantially (~31%) whereas vehicles and oil combustion together contributed only 7%. We validated sources by signature elemental ratios, ternary plots, lanthanoid geochemistry, and enrichment factors. Cumulative human health risks were assessed using aerosol metal concentrations, which revealed that on 4 of the 16 dust days, the total hazard index exceeded adverse health effects thresholds. The specific number of days is sensitive to uncertainties in measured metal concentrations, the chemical identity of each metal, specifically those that exist in both toxic and nontoxic forms in dust such as Cr and Si, as well as the bioavailability of the metal when the dust is inhaled. Under most sensitivity scenarios investigated here, at least 1 day still exceeded the threshold. The calculated oxidative potential increased 21-fold during the Godzilla event compared to low-dust days. Potential public health risks were not apparent just from PM10 mass concentrations, highlighting the need to speciate ambient PM to better assess impacts of long-range transported desert dust.",
+      "categories": [
+        "smoke",
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-28"
     },
     {
       "id": "doi:10.1007/978-3-032-43351-0_2",
@@ -4553,6 +4603,31 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-20"
+    },
+    {
+      "id": "doi:10.71317/kjard.2.12.2026.1379",
+      "title": "Exploring the effects of disaster on livelihood, social cohesion and well-being in Baghicha Roundu Gilgit, Pakistan",
+      "authors": [
+        "Sakina",
+        "Naima Batool",
+        "Zubair Ahmed"
+      ],
+      "journal": "Kashmir Journal of Academic Research and Development",
+      "date": "2026-12-27",
+      "doi": "10.71317/kjard.2.12.2026.1379",
+      "url": "https://doi.org/10.71317/kjard.2.12.2026.1379",
+      "oa_url": "https://rjsaonline.org/index.php/KJARD/article/download/1379/1905",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "This study explores how climate-induced floods effect social cohesion, livelihood and well-being in Baghicha, a mountain village in Roundu, Skardu. Around 30 to 40 families live here along the Indus River and 90% depend on fruit orchards. Grounded in Social Capital Theory and Resilience Theory, the study examines how repeated floods damage not only land and houses but also social relations and mental health. Primary data were collected in July 2026 through interviews, focus group discussions and observation with 16 respondents, including 10 females and 6 males, and two key informants. Data were analyzed using NVivo software. Findings show that all participants lost orchard income and their water motors were damaged in the June-July floods. About 55% crops were destroyed and 17-18 kanals of land were submerged. After the collapse of the main bridge, the village was divided into two parts, creating a mobility crisis for 81% of people, especially students. Education is limited to 8th grade with 53 students, and health care depends on one nurse. During the flood season, all participants reported fear, anxiety and sleeplessness, and felt ignored by authorities. Bonding capital remained strong as families moved to homes in Khumara area and shared food and resources, while bridging and transformative capacities were weak, forcing educational migration to Skardu. The study concludes that vulnerability in Baghicha is caused by fragile infrastructure and limited institutional support, not only by floods. It recommends a strong bridge, retaining walls, clean drinking water, higher secondary education and better health and telecommunication services.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-28"
     },
     {
       "id": "doi:10.1080/13683500.2026.2784837",
@@ -12913,6 +12988,74 @@
       "first_seen": "2026-12-10"
     },
     {
+      "id": "doi:10.65294/txhx7448",
+      "title": "Sci. Proc. SRI GPOGC. Volume 26, Number 2, 2026",
+      "authors": [
+        "H. Kh. Malikov"
+      ],
+      "journal": "Journal of SRI “Geotechnological Problems of Oil Gas and Chemistry” of ASOIU",
+      "date": "2026-12-26",
+      "doi": "10.65294/txhx7448",
+      "url": "https://doi.org/10.65294/txhx7448",
+      "oa_url": "https://doi.org/10.65294/txhx7448",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "A.V. Sultanova, R.M. Mammadov, S.D. Najafova, N.A. Mardanova, S.T. Safarova Investigating the EOR Potential of Cyclic Magnetically Treated Water Injection in the Lab 2 R.M. Mammadov, A.A. Latifli, F.A. Mammadova Analysis of Methods for Increasing Hydrocarbon Recovery from Gas Condensate Reservoirs with an Oil Rim 3 Z.O. Gakhramanova, I.F. Mammadli , N.A. Sadıgova, S.D. Nadjafova , N.A. Mardanova Bentonite Nanoclay as a Multifunctional Platform for Infection-Resistant Hernia Repair Meshes: A Short Review 4 M.M. Asadov, T.H. Murshudov, E.N. Aliyev, A.M. Salimli Application of graphene oxide nanomaterials for enhanced oil recovery and crude oil treatment 5 M.M. Asadov, M.M. Həsənova, E.N. Aliyev, Ş.M. İmanova Effect of nanostructured coordination polymers on the destruction of associative aggregates in heavy crude oils 6 M.M. Asadov, E.N. Aliyev, N.S. Bayramova, Z.S. Ali-zade, E.Z. Yusifova-Agakishiyeva Rheological performance and mobility control in polymer flooding using treated produced water for enhanced oil recovery 7 M.M. Asadov, E.N. Aliyev, F.S. Gahramanova , Z. Rahman Enhanced oil recovery in heterogeneous reservoirs via selective blocking of high-permeability streaks using thickened dense carbon dioxide compositions 8 M.M. Asadov, E.N. Aliyev, S.A. Mustafayeva, N.S. Bayramova Integrated Chemical Reagent Systems and Technological Solutions for Preventing Environmental Pollution in Oil Production 9 M.M. Asadov, E.N. Aliyev Resonant shock-wave stimulation for enhanced oil recovery in mature reservoirs 10 O.O. Aliyeva, Kh.M. Zulfuqarova Assessing the Potential for Integrating Biogas Technologies into the Smart Grid 11 Z.O. Gakhramanova, N.A. Sadygova, S.T. Safarova, M.M. Guseynov, G.V. Akperzade, S.A. Babashly N-Cyanoethylation of Aromatic Aza-Crown Ethers: Synthesis and Characterization of Mono- and Dicyanoethylated Derivatives 12 Shahin Ismayilov, Arif Suleymanov, Hajı Malikov, Imamaddin Karimov and Parvana Ismayilova Integrated sand management in oil and gas wells: a threshold-guided decision framework for mechanical, chemical, and data-driven control 5 17 23 37 43 50 55 60 64 73 85 90 103 13 Shahin Ismayilov, Arif Suleymanov, Teymur Malikov, Imamaddin Karimov and Parvana Ismayilova Screening near-wellbore sanding risk using compressive strength and porosity in the Gunashli field 14 M.M. Asadov, E.N. Aliyev, E.E. Karimov, A.M. Salimli Analysis of concurrent sand and water production in weakly consolidated reservoirs of the productive series of Azerbaijan 15 M.M. Asadov, E.N. Aliyev, N.C. Mirzayeva , S.A. Mustafayeva Mechanisms and mitigation of drilling mud lost circulation in depleted reservoirs 16 Orujov Yusif, Mammadov Fazil, Salimova Elnara Current state and prospects of development of the theory of stability and deformation of the borehole during drilling at great depths 17 O.O. Aliyeva Prospects for the development of biogas technologies in the context of the energy transition: a technological, economic and climate assessment 18",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "doi:10.31764/jgop.v8i2.42941",
+      "title": "Disaster Coordination, Community Preparedness, and Hydrometeorological Resilience in Puncak, Bogor, Indonesia: A Resident Survey and Stakeholder Interviews",
+      "authors": [
+        "Maisarah Mitra Adrian",
+        "Winda Eka Pahla Ayuningtyas",
+        "Teddy Chrisprimanata Putra"
+      ],
+      "journal": "Journal of Government and Politics (JGOP)",
+      "date": "2026-12-25",
+      "doi": "10.31764/jgop.v8i2.42941",
+      "url": "https://doi.org/10.31764/jgop.v8i2.42941",
+      "oa_url": "https://journal.ummat.ac.id/index.php/JSIP/article/download/42941/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "This study examined how residents’ assessments of three dimensions of disaster coordination were associated with hydrometeorological resilience, both directly and indirectly through community preparedness. The study covered Cisarua, Megamendung, and Ciawi in Bogor Regency, Indonesia. The study combined semi-structured interviews with 18 government and community actors and a cross-sectional survey of 150 residents in flood- and landslide-prone areas. The interviews examined local disaster coordination practices. Survey responses were analyzed using partial least squares structural equation modeling with 10,000 bootstrap resamples. All three coordination dimensions were positively associated with preparedness: structure and role clarity (β = 0.231), risk communication and information (β = 0.284), and resource mobilization and procedural learning (β = 0.351). Preparedness was positively associated with resilience (β = 0.419, p < 0.001). For risk communication and information, the direct association between risk communication and information and hydrometeorological resilience was not statistically significant (β = 0.128, 95% CI [−0.006, 0.265], p = 0.064). The indirect association through community preparedness was positive and statistically significant (β = 0.119, 95% CI [0.052, 0.204], p = 0.002). The model accounted for 54.8% of the variance in preparedness scores and 68.4% of the variance in resilience scores. These findings suggest that local disaster agencies should assess whether residents can use warning messages to make evacuation decisions and whether personnel, equipment, and essential services are available to support those decisions.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "doi:10.17613/a0ce6-5p075",
+      "title": "Spectrum Governance and Tensor Field Governance: Covariant Multi-Scale Mode Control Beyond Scalar Indicators",
+      "authors": [
+        "Wanhong HUANG"
+      ],
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2026-12-25",
+      "doi": "10.17613/a0ce6-5p075",
+      "url": "https://doi.org/10.17613/a0ce6-5p075",
+      "oa_url": "https://zenodo.org/records/25619314/files/Spectrum%20Governance%20and%20Tensor%20Field%20Governance%20-%20Covariant%20Multi-Scale%20Mode%20Control%20Beyond%20Scalar%20Indicators.pdf",
+      "is_oa": true,
+      "citations": 3,
+      "type": "report",
+      "abstract": "Complex physical infrastructures, shared electromagnetic and acoustic environments, multi-district urban fabrics, interbank clearing networks, and high-dimensional artificial intelligence models exhibit directional anisotropy, cross-scale wave or mode coupling, and non-reciprocal asymmetric circulation. Contemporary institutional governance nevertheless compresses these structured fields into scalar indicators: aggregate averages, composite indices, flat power ceilings, or single scalar reward scores. This monograph develops a unified mathematical and institutional meta-theory linking spectrum governance and tensor field governance as dual projections of covariant multi-scale mode control. Three proved theorem families establish why scalar and isotropic vector governance mechanisms systematically fail on anisotropic, mode-coupled manifolds. First, decomposing any rank-two governance tensor field into an isotropic scalar trace, a traceless symmetric deviatoric shear component, and a skew-symmetric rotational circulation component yields a strict Pythagorean energy identity together with a Trace-Blindness Obstruction: every governance rule factoring through scalar contractions lies in an infinite-dimensional kernel insensitive to arbitrarily large directional polarization and non-reciprocal extraction, while unlifted scalar traces lose frame invariance under non-orthogonal coordinate re-parameterizations. Second, unifying physical wave-band interference operators with graph and simplicial Hodge-Laplacian eigenmodes demonstrates that sub-Nyquist regulatory cadences fold unmodeled high-frequency disturbances into monitored low-frequency channels, producing closed-loop feedback resonance alongside an irreducible trade-off between spectral packing efficiency and cross-band safety margins governed by spectral-gap conditions. Third, assembling these operators into the Coupled Spectral-Tensor Covariant Governance Calculus establishes orthogonal gauge invariance of spectral-tensor viability predicates, conditions for eigenmode-locked polycentric decentralization across autonomous bands, an exact impossibility theorem proving zero leverage of uniform isotropic scalar subsidies over deviatoric stress concentration or skew extraction, and discrete cycle-integral curl audits capable of recovering divergence-invisible asymmetric flows. Beyond abstract formalization, the framework operates as reusable meta-knowledge transferring quantitatively across four distinct domains: shared electromagnetic and urban acoustic-light spectrum commons, anisotropic urban thermal-stress and mobility complexes, multi-sector systemic financial exposure networks, and Jacobian-spectral alignment of artificial intelligence systems. Machine-checked formal proofs, deterministic multi-domain numerical benchmarks, institutional design protocols bounded by non-sovereign viability and external constitutional ratification, and falsifiable empirical protocols jointly articulate a rigorous, scope-bounded foundation for governing multi-scale anisotropic systems.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-28"
+    },
+    {
       "id": "doi:10.3389/fphar.2026.2010183",
       "title": "Lung organoids: advancements and emerging applications with a focus on inhalation toxicology",
       "authors": [
@@ -12965,6 +13108,34 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-26"
+    },
+    {
+      "id": "doi:10.1016/j.ypmed.2026.108756",
+      "title": "Wildfire-related home impacts and longitudinal mental health outcomes following the 2025 Los Angeles Wildfires",
+      "authors": [
+        "Ryan C. Lee",
+        "G. Sanghez de Luna",
+        "Monica Pattarroyo",
+        "Jennifer Beth Unger",
+        "Daniel W. Soto",
+        "Eric S. Kawaguchi",
+        "Frank D. Gilliland"
+      ],
+      "journal": "Preventive Medicine",
+      "date": "2026-12-24",
+      "doi": "10.1016/j.ypmed.2026.108756",
+      "url": "https://doi.org/10.1016/j.ypmed.2026.108756",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0091743526002628/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "OBJECTIVE: To examine longitudinal associations between wildfire-related home impacts and mental health following the January 2025 Los Angeles wildfires. METHODS: Adult Southern California residents completed surveys 2-3 and 14-16 months after the wildfires (N = 607). Multilevel random-intercept logistic regression models examined associations between wildfire-related home impacts and anxiety, depression, and posttraumatic stress disorder (PTSD) controlling for pre-fire mental health. A cross-sectional exploratory model examined associations with brain fog symptoms over a year after the fires. RESULTS: Across waves, participants with fire-impacted homes had greater odds of anxiety (AOR = 4.42, 95% CI: 1.80, 10.83), depression (AOR = 3.45, 95% CI: 1.67, 7.10), and probable PTSD (AOR = 6.48, 95% CI: 3.10, 13.52). Over time, odds of anxiety (AOR = 0.47, 95% CI: 0.29, 0.76) and depression (AOR = 0.24, 95% CI: 0.16, 0.37) decreased. Odds of probable PTSD decreased, but did not reach significance (AOR = 0.65, 95% CI: 0.41, 1.02). Wildfire-related home impacts were associated with greater brain fog severity over one year later (beta = 5.23, 95% CI: 1.79, 8.67). CONCLUSIONS: Wildfire-related home impacts were associated with poorer mental health across two post-fire assessments. Although anxiety and depression declined over time, probable PTSD remained more prevalent among wildfire-impacted homes. These findings highlight the importance of continued mental health monitoring and support during long-term wildfire recovery.",
+      "categories": [
+        "smoke",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-28"
     },
     {
       "id": "doi:10.62710/e8ghwk59",
@@ -13888,185 +14059,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-17"
-    },
-    {
-      "id": "doi:10.25365/thesis.82606",
-      "title": "Staying, leaving, belonging",
-      "authors": [
-        "Yasmine Marie Boukari"
-      ],
-      "journal": "University of Vienna",
-      "date": "2026-12-15",
-      "doi": "10.25365/thesis.82606",
-      "url": "https://doi.org/10.25365/thesis.82606",
-      "oa_url": "https://utheses.univie.ac.at/thesis/81643",
-      "is_oa": true,
-      "citations": 0,
-      "type": "dissertation",
-      "abstract": "Die DANA-Überschwemmungen vom Oktober 2024 in der Region Valencia in Spanien, verursachten schwere Schäden und beeinträchtigten das Leben zahlreicher Bewohner. Diese Arbeit untersucht, wie gemeinschaftliche Beziehungen, Ortsverbundenheit und lokale Diskurse die Entscheidungen beeinflussten, nach der Katastrophe zu bleiben, zurückzukehren oder umzusiedeln. Während bestehende Forschungsarbeiten zur Mobilität nach Katastrophen häufig wirtschaftliche und ökologische Faktoren betonen, hebt diese Studie die Bedeutung sozialer und emotionaler Dimensionen für die Mobilitätsentscheidungen der Betroffenen hervor. Auf der Grundlage von 22 halbstrukturierten Interviews mit Bewohnern sowie zwei Experteninterviews, die neun Monate nach dem Ereignis durchgeführt wurden, stützt sich die Studie auf das Aspiration-Capability-Framework sowie Theorien der Ortsverbundenheit, des Sozialkapitals und der Gemeinschaftsresilienz, um zu untersuchen, wie Mobilitätsentscheidungen durch das Zusammenspiel persönlicher, sozialer und institutioneller Faktoren geprägt werden. Die Ergebnisse zeigen, dass dauerhafte Abwanderung ein Ausnahmephänomen darstellte und vorwiegend unter Neuzugezogenen mit schwächerer Einbindung in die Gemeinschaft auftrat, selbst angesichts materieller Verluste und des Bewusstseins über künftige Hochwasserrisiken. Die Mehrheit der Befragten äußerte den starken Wunsch, in ihrer Gemeinschaft zu bleiben oder dorthin zurückzukehren, getragen von Ortsverbundenheit, starken sozialen Netzwerken und dem Gefühl der Zugehörigkeit. Gemeinschaftliche Solidarität erwies sich besonders in den frühen Phasen der Erholung als bedeutsam, indem sie emotionale Unterstützung und praktische Hilfe bot. Obwohl die institutionellen Reaktionen weitgehend kritisiert wurden und Gefühle des Verlassenseins verbreitet waren, scheinen diese Erfahrungen die kollektive Solidarität unter den Bewohnerinnen und Bewohnern gestärkt zu haben. Diese Arbeit argumentiert, dass Mobilitätsentscheidungen nach Katastrophen nicht auf Risikoexposition oder wirtschaftliche Überlegungen reduziert werden können, da sie tief in sozialen Beziehungen, emotionalen Bindungen an den Ort und geteilten gemeinschaftlichen Narrativen verwurzelt sind. Indem sie sich auf eine europäische klimabedingte Katastrophe konzentriert, leistet diese Studie einen Beitrag zu einem besseren Verständnis der sozialen Dynamiken, die die Mobilität in post-katastrophalen Kontexten prägen.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-17"
-    },
-    {
-      "id": "doi:10.3390/agriculture16242764",
-      "title": "Urban Shrinkage and Agricultural Economic Resilience in China: Empirical Evidence from Double Machine Learning",
-      "authors": [
-        "Chuanzeng Jiang",
-        "Yanhong Feng",
-        "Huijiao Hu",
-        "Liming Chen"
-      ],
-      "journal": "Agriculture",
-      "date": "2026-12-15",
-      "doi": "10.3390/agriculture16242764",
-      "url": "https://doi.org/10.3390/agriculture16242764",
-      "oa_url": "https://www.mdpi.com/2077-0472/16/24/2764/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Changes in population mobility and regional development patterns have drawn growing attention to the agricultural implications of urban shrinkage. Using balanced panel data for 290 prefecture-level cities in China from 2012 to 2023, this paper applies double machine learning (DML) to examine the relationship between urban shrinkage and agricultural economic resilience. Urban shrinkage is measured by the average annual proportional decline in nighttime light intensity relative to the base year, while agricultural economic resilience is measured using a dimensionless entropy-weighted composite index covering resistance, recovery, and innovation. Higher values of the two indices indicate greater urban shrinkage and stronger underlying resilience capacity, respectively. The baseline results reveal a positive conditional association between urban shrinkage and agricultural economic resilience, with an estimated coefficient of 0.0081 that is statistically significant at the 5% level. This positive association generally persists across alternative specifications, although its magnitude varies. Mechanism analyses provide evidence consistent with agricultural production services and environmental improvement as potential transmission channels rather than establishing causal mediation. Subgroup estimates suggest possible regional variation in this relationship. These findings extend the understanding of agricultural economic resilience in the context of urban–rural restructuring and provide a reference for optimizing resource allocation and developing differentiated agricultural support policies amid population decline.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-17"
-    },
-    {
-      "id": "doi:10.53446/actamednicomedia.2006469",
-      "title": "EVENT FREQUENCY AND AFFECTED-PERSON LOAD: A ONE-YEAR DESCRIPTIVE ANALYSIS OF SAKOM-NOTIFIED EMERGENCY INCIDENTS IN A TURKISH PROVINCE",
-      "authors": [
-        "Gamze EKREM ÇEBİ",
-        "Ayça ERTAN",
-        "Hüseyin Koçak",
-        "Cüneyt Çalışkan"
-      ],
-      "journal": "Acta Medica Nicomedia",
-      "date": "2026-12-15",
-      "doi": "10.53446/actamednicomedia.2006469",
-      "url": "https://doi.org/10.53446/actamednicomedia.2006469",
-      "oa_url": "https://dergipark.org.tr/en/download/article-file/6279589",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Objective: The frequency of emergency incidents does not always correspond to the number of people affected. This study aimed to describe the type, spatio-temporal distribution, affected-person load, and initial health care access pathways of emergency incidents notified to a Provincial Health Disaster Coordination Centre (SAKOM) during 2025. Methods: This retrospective descriptive study included routine incident records from Kocaeli Provincial SAKOM between 1 January and 31 December 2025. Incident types, temporal and spatial distributions, affected-person counts, and recorded health care access pathways were summarised using counts and percentages. Results: Overall, 663 incidents affecting 3507 individuals were monitored. Traffic accidents were the most frequent incident type (n=216, 32.6%), while food-related incidents accounted for the highest affected-person load (n=2085, 59.5%). Summer had the highest incident frequency (n=243) and affected population (n=1495). Gebze (n=145) and Izmit (n=141) districts had the highest incident counts. For health care access, 61.4% of affected individuals sought outpatient hospital care (93.4% for food-related cases), whereas prehospital Emergency Medical Services transported 90.4% of traffic accident victims. On-scene mortality was 2.9% (n=100), peaking in suspicious deaths (90.9%) and suicide-category incidents (48.2%). Conclusion: Incident frequency and affected-person counts reflect different dimensions of SAKOM notifications. Traffic accidents were the most frequently notified incidents, whereas food-related incidents affected the most persons. These patterns may inform local preparedness and resource planning, although health-system capacity and operational strain were not directly measured.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-17"
-    },
-    {
-      "id": "doi:10.1016/j.ijdrr.2026.106627",
-      "title": "Exploring Heterogeneity in Urban Flood Evacuation Decisions Under Dynamic Risk: Trade-Offs Among Travel Time, Road Disruption, and Shelter Capacity Shortage",
-      "authors": [
-        "Yuke Feng",
-        "Shiyan Zhai",
-        "Changchang Dong",
-        "Gangjun Liu",
-        "Lunan Wang",
-        "Cong Zhao",
-        "Bingbing Ye",
-        "Jie Yin"
-      ],
-      "journal": "International Journal of Disaster Risk Reduction",
-      "date": "2026-12-15",
-      "doi": "10.1016/j.ijdrr.2026.106627",
-      "url": "https://doi.org/10.1016/j.ijdrr.2026.106627",
-      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2212420926006394/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Flood disasters cause severe losses in densely populated cities, making it critical to understand evacuation behavior. This study investigates how participants make initial shelter choices by evaluating travel time, road disruption risk, and shelter capacity shortage. We developed a desktop virtual reality (VR) experiment in Zhengzhou, China, with eight scenes across four scenario types. The main experiment involved 140 participants and 1,120 initial choices, analyzed using a mixed multinomial logit model. A separate equal-time experiment with 63 participants examined risk-related choices at 30%, 50%, and 80% risk levels. Three main findings emerged. First, all three attributes negatively affected initial shelter choice. After design-standardization, travel time had the largest utility effect (2.75), followed by road disruption risk (2.16) and shelter capacity shortage risk (1.99). Second, among participants without prior flood experience, the marginal disutilities of the two risk attributes did not differ significantly (Wald test: p = 0.970). Equal travel-time comparisons showed that selection of the distant but risk-free shelter increased with rising risk levels, while the difference between S1 and S2 was significant only at the 30% risk level. Third, prior flood experience heightened sensitivity to road disruption risk (interaction coefficient = −0.033, p < 0.05). In addition, the VR logs from the main experiment recorded 374 valid first re-choices following the first risk event during the initial evacuation attempt, with S2 being the most frequently selected destination after both road-disruption and shelter-capacity-shortage events. These findings provide behavioral evidence for evacuation planning, shelter information systems, and differentiated risk communication.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-19"
-    },
-    {
-      "id": "doi:10.1088/1748-9326/aece1f",
-      "title": "Spatially compounding extreme precipitation disproportionately disrupts intercity human mobility",
-      "authors": [
-        "Bingjie Yu",
-        "Yuan Liang",
-        "Lei Han",
-        "Pinyang Luo",
-        "Jinlin Shi",
-        "Linchuan Yang"
-      ],
-      "journal": "Environmental Research Letters",
-      "date": "2026-12-14",
-      "doi": "10.1088/1748-9326/aece1f",
-      "url": "https://doi.org/10.1088/1748-9326/aece1f",
-      "oa_url": "https://iopscience.iop.org/article/10.1088/1748-9326/aece1f/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Despite increasing research on exposure to spatially compounding extreme precipitation and its projected changes, evidence on the impacts of such concurrent exposure on intercity human mobility remains limited. Intercity human mobility plays a fundamental role in sustaining economic and social interactions between cities and thus provides a unique lens through which to understand the societal impacts of spatially compounding extreme precipitation. This study conducts a nationwide assessment in China to examine whether spatially compounding extreme precipitation disproportionately disrupts intercity human mobility. We combine mobile phone-derived mobility data with weather reanalysis data to estimate a set of high-dimensional fixed-effects models. The results show that concurrent extreme precipitation in two cities is associated with an estimated 5.7% reduction in human mobility between them. This reduction is more than twice the sum of the mobility disruptions associated with extreme precipitation occurring in each city separately, indicating an amplified impact. Further analyses show that this amplified impact remains significant and similar in magnitude across short-, medium-, and long-distance city pairs and on both working and non-working days, but is more pronounced among northern city pairs than among southern city pairs. Moreover, sponge-city development, an urban adaptation approach designed to improve stormwater management and flood resilience, appears to mitigate the amplified impact of spatially compounding extreme precipitation on intercity human mobility, but only when both the origin and destination are sponge cities. Overall, these findings provide direct empirical support for the amplified societal impacts of spatially compounding climate extremes and highlight the importance of coordinated climate adaptation across highly interconnected cities and within major city clusters to mitigate such effects.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-15"
-    },
-    {
-      "id": "doi:10.21203/rs.3.rs-11972789/v1",
-      "title": "From Spatial Diagnosis to Design Decisions: A Socio-Ecological Planning Framework for Metropolitan Coastal Lagoons",
-      "authors": [
-        "Ece Saloglu",
-        "Didem Dizdaroğlu"
-      ],
-      "journal": "Research Square",
-      "date": "2026-12-14",
-      "doi": "10.21203/rs.3.rs-11972789/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11972789/v1",
-      "oa_url": "https://www.researchsquare.com/article/rs-11972789/v1.pdf?c=1797254920000",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "Metropolitan coastal lagoons experience overlapping ecological degradation, infrastructural fragmentation, and multi-hazard exposure. However, the translation of spatial assessments into landscape design decisions remains a methodological challenge in coastal planning. This study develops the Living Lagoon Framework, a spatial decision-support approach applied to Küçükçekmece Lagoon, the Menekşe Stream corridor, and the former Atatürk Airport landscape in Istanbul. The research-by-design methodology uses geographic information systems (GIS) to integrate historical, environmental, hazard-related, and socio-spatial evidence through explicit rule-based spatial synthesis. The analysis identifies three major areas of overlapping pressures: the Menekşe Stream–lagoon confluence, low-lying coastal and stream margins, and the eastern post-industrial airport landscape. These findings inform spatial interventions across territorial (1:5000), landscape masterplan (1:2000), and site (1:500) scales. The framework coordinates ecological restoration, climate adaptation and disaster preparedness, post-industrial landscape renewal, socio-ecological accessibility, and mobility through seven programmatic zones and eight modular landscape functions. Design-based appraisal identifies potential trade-offs between ecological and public functions and defines the verification requirements associated with proposed interventions. The study contributes to socio-ecological planning and research-by-design by establishing a traceable relationship between spatial evidence, intervention priorities, and landscape design decisions. This methodological approach supports pre-implementation assessment and provides a basis for future comparative research in metropolitan coastal lagoons.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-15"
-    },
-    {
-      "id": "doi:10.1371/journal.pone.0364156",
-      "title": "Geospatial AI in cancer: Visualizing community health outcomes",
-      "authors": [
-        "Ahmed Fadiel",
-        "Geralyn Chong",
-        "Punit Malpani",
-        "Parmanand Sinha",
-        "Hakizumwami Birali Runesha",
-        "Kenneth D. Eichenbaum",
-        "Kunle O. Odunsi"
-      ],
-      "journal": "PLoS ONE",
-      "date": "2026-12-14",
-      "doi": "10.1371/journal.pone.0364156",
-      "url": "https://doi.org/10.1371/journal.pone.0364156",
-      "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0364156&type=printable",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Geographic Information Systems benefit public health research by identifying communities with high disease burden and providing a clear visualization of health patterns. Traditional analysis relies on individual-level risk factors and descriptive statistics, often masking how disease progression varies across communities. To address this gap, our Intelligent Catchment Analysis Tool provides geospatial artificial intelligence and a machine-learning platform that can identify health outcomes from demographic and environmental data with built-in visualization, statistical modeling, and machine learning. This paper introduces iCAT 2.0, an expanded version containing multi-source public datasets, mutation data, and deeper analytical frameworks. This includes census demographics, state cancer registries, and county health indicators for the University of Chicago Comprehensive Cancer Center's catchment area, which serves 8 million residents. The platform includes spatial-temporal analysis, multivariate and hotspot mapping, and expanded user data integration. These enhancements use spatial autocorrelation analysis and advanced explainable machine learning to support evidence-based interventions across diverse populations.",
-      "categories": [
-        "justice",
-        "geoai"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-16"
     },
     {
       "id": "doi:10.1016/j.trip.2026.101861",
