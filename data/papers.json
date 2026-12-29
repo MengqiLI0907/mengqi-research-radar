@@ -1,11 +1,17 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T22:59:26Z",
+    "generated_at": "2026-12-29T18:57:25Z",
     "mode": "openalex_sync",
     "source": "OpenAlex",
     "query_count": 12,
     "failed_queries": 0,
-    "new_ids": []
+    "new_ids": [
+      "doi:10.3390/ijgi0004733617",
+      "doi:10.24114/jg.v19i1.76648",
+      "doi:10.1371/journal.pone.0363762",
+      "doi:10.62710/bqm3ab30",
+      "doi:10.1016/j.pdisas.2026.100833"
+    ]
   },
   "papers": [
     {
@@ -1738,6 +1744,27 @@
       "first_seen": "2026-12-25"
     },
     {
+      "id": "doi:10.1016/j.ijdrr.2026.106282",
+      "title": "Wildfire impact potential along routes shapes mobility patterns during the evacuation period",
+      "authors": [],
+      "journal": "International Journal of Disaster Risk Reduction",
+      "date": "2026-09-01",
+      "doi": "10.1016/j.ijdrr.2026.106282",
+      "url": "https://doi.org/10.1016/j.ijdrr.2026.106282",
+      "oa_url": "https://doi.org/10.1016/j.ijdrr.2026.106282",
+      "is_oa": true,
+      "citations": null,
+      "type": "article",
+      "abstract": "Studies how wildfire impact potential along evacuation routes relates to observed mobility patterns, comparing route-level and destination-level measures.",
+      "categories": [
+        "mobility",
+        "resilience",
+        "smoke"
+      ],
+      "source": "curated",
+      "first_seen": "2026-11-13"
+    },
+    {
       "id": "doi:10.64388/ire1726661",
       "title": "AI-Powered Geospatial Decision Support for Disaster Assessment Using Satellite Imagery: A Comprehensive Survey",
       "authors": [
@@ -1818,27 +1845,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-17"
-    },
-    {
-      "id": "doi:10.1016/j.ijdrr.2026.106282",
-      "title": "Wildfire impact potential along routes shapes mobility patterns during the evacuation period",
-      "authors": [],
-      "journal": "International Journal of Disaster Risk Reduction",
-      "date": "2026-09-01",
-      "doi": "10.1016/j.ijdrr.2026.106282",
-      "url": "https://doi.org/10.1016/j.ijdrr.2026.106282",
-      "oa_url": "https://doi.org/10.1016/j.ijdrr.2026.106282",
-      "is_oa": true,
-      "citations": null,
-      "type": "article",
-      "abstract": "Studies how wildfire impact potential along evacuation routes relates to observed mobility patterns, comparing route-level and destination-level measures.",
-      "categories": [
-        "mobility",
-        "resilience",
-        "smoke"
-      ],
-      "source": "curated",
-      "first_seen": "2026-11-13"
     },
     {
       "id": "doi:10.5281/zenodo.25122164",
@@ -3036,6 +3042,32 @@
       "first_seen": "2026-11-20"
     },
     {
+      "id": "doi:10.31223/x57f83",
+      "title": "Uncertainty-aware deep learning for national lightning hazard and risk mapping to support sustainable disaster risk reduction in Bangladesh",
+      "authors": [
+        "Fardin Bin Faruque",
+        "Kazi  Tahmid Parveg",
+        "Jannatul Ferdous"
+      ],
+      "journal": "Preprint / source unavailable",
+      "date": "2026-11-13",
+      "doi": "10.31223/x57f83",
+      "url": "https://doi.org/10.31223/x57f83",
+      "oa_url": "https://eartharxiv.org/repository/object/16095/download/27837/",
+      "is_oa": true,
+      "citations": 0,
+      "type": "preprint",
+      "abstract": "Bangladesh has one of the world's highest lightning death tolls, borne mostly by farmers and fishers, yet national hazard maps rest on interpolation or tabular machine learning without independent validation. We developed a raster-native deep-learning framework reproducing monthly lightning stroke density from the WWLLN Global Lightning Climatology (WGLC, 2012-2025) on a 5-arc-minute grid from 18 meteorological, aerosol and surface predictors, comparing U-Net, Attention U-Net, ConvLSTM and a ConvLSTM-U-Net hybrid under a predefined protocol. On unseen years (2023-2025), every architecture outperformed monthly climatology, and a 12-member ensemble cut the mean squared error by 20 % and raised the hotspot critical success index from 0.15 to 0.27, whereas a convective available potential energy (CAPE) × precipitation proxy failed on hotspots (0.08). Recalibrated ensemble spread gave 90 % coverage of 95 % intervals. The ensemble matched the independent TRMM-LIS/ISS-LIS satellite climatology (r = 0.53) about as well as the ground record did, and Integrated Gradients ranked CAPE first in all 12 runs. A change-point test found a 2016 detection step (×1.96) in the observed record absent from the meteorological drivers, so no trend is claimed. With hazard, exposure and vulnerability combined under propagated uncertainty, risk peaks in the north-eastern haor basin, where 50 upazilas (15.5 million people) have probability ≥ 0.9 of being high or very high risk. District deaths follow pre-monsoon risk (ρ = 0.40) more closely than annual risk (ρ = 0.19), supporting harvest-timed warnings and shelters targeted to these upazilas under Sustainable Development Goal targets 1.5, 11.5 and 13.1.",
+      "categories": [
+        "justice",
+        "geoai",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-11-16"
+    },
+    {
       "id": "doi:10.1002/eas2.70067",
       "title": "Mapping wildfire risks and stewardship opportunities across North Kona and South Kohala, Hawaiʻi Island",
       "authors": [
@@ -3064,32 +3096,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-19"
-    },
-    {
-      "id": "doi:10.31223/x57f83",
-      "title": "Uncertainty-aware deep learning for national lightning hazard and risk mapping to support sustainable disaster risk reduction in Bangladesh",
-      "authors": [
-        "Fardin Bin Faruque",
-        "Kazi  Tahmid Parveg",
-        "Jannatul Ferdous"
-      ],
-      "journal": "Preprint / source unavailable",
-      "date": "2026-11-13",
-      "doi": "10.31223/x57f83",
-      "url": "https://doi.org/10.31223/x57f83",
-      "oa_url": "https://eartharxiv.org/repository/object/16095/download/27837/",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "Bangladesh has one of the world's highest lightning death tolls, borne mostly by farmers and fishers, yet national hazard maps rest on interpolation or tabular machine learning without independent validation. We developed a raster-native deep-learning framework reproducing monthly lightning stroke density from the WWLLN Global Lightning Climatology (WGLC, 2012-2025) on a 5-arc-minute grid from 18 meteorological, aerosol and surface predictors, comparing U-Net, Attention U-Net, ConvLSTM and a ConvLSTM-U-Net hybrid under a predefined protocol. On unseen years (2023-2025), every architecture outperformed monthly climatology, and a 12-member ensemble cut the mean squared error by 20 % and raised the hotspot critical success index from 0.15 to 0.27, whereas a convective available potential energy (CAPE) × precipitation proxy failed on hotspots (0.08). Recalibrated ensemble spread gave 90 % coverage of 95 % intervals. The ensemble matched the independent TRMM-LIS/ISS-LIS satellite climatology (r = 0.53) about as well as the ground record did, and Integrated Gradients ranked CAPE first in all 12 runs. A change-point test found a 2016 detection step (×1.96) in the observed record absent from the meteorological drivers, so no trend is claimed. With hazard, exposure and vulnerability combined under propagated uncertainty, risk peaks in the north-eastern haor basin, where 50 upazilas (15.5 million people) have probability ≥ 0.9 of being high or very high risk. District deaths follow pre-monsoon risk (ρ = 0.40) more closely than annual risk (ρ = 0.19), supporting harvest-timed warnings and shelters targeted to these upazilas under Sustainable Development Goal targets 1.5, 11.5 and 13.1.",
-      "categories": [
-        "justice",
-        "geoai",
-        "resilience",
-        "remote"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-11-16"
     },
     {
       "id": "doi:10.1111/icad.70165",
@@ -4620,6 +4626,29 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-28"
+    },
+    {
+      "id": "doi:10.24114/jg.v19i1.76648",
+      "title": "From Warning to Self-Evacuation: Household Evacuation in Rural Villages during Cyclone Senyar 2025",
+      "authors": [
+        "Furqan Ishak Aksa"
+      ],
+      "journal": "JURNAL GEOGRAFI",
+      "date": "2026-12-27",
+      "doi": "10.24114/jg.v19i1.76648",
+      "url": "https://doi.org/10.24114/jg.v19i1.76648",
+      "oa_url": "https://jurnal.unimed.ac.id/2012/index.php/geo/article/download/76648/131624",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "The 2025 Tropical Cyclone Senyar generated extreme rainfall and severe flash flooding in Aceh, Indonesia, with Aceh Tamiang among the most severely affected areas. This study examined household responses to early warnings, evacuation behavior, risk perception, and post-disaster adaptation following the flash flood. A descriptive quantitative survey was conducted among 80 affected household heads or adult household members in Babo Village (n = 32) and Kota Lintang Village (n = 48). Data were collected through face-to-face interviews using a structured questionnaire and analyzed using descriptive statistics. Floodwater depths reportedly exceeded 2 m in both villages, while severe housing damage or destruction was reported by 87.5% of respondents in Babo and 85.4% in Kota Lintang. Although 90.0% of respondents reported receiving an early warning before the flood, all surveyed respondents evacuated primarily in response to rapidly rising floodwater rather than official instructions. Specifically, rapidly rising water was identified as the main evacuation trigger by 90.6% of respondents in Babo and 85.4% in Kota Lintang, whereas only 9.4% and 14.6%, respectively, reported official instructions as the primary trigger. This finding highlights a potential gap between early-warning reception and the translation of warnings into immediate protective action. Concern about future flooding was very high, reported by 96.9% of respondents in Babo and 93.8% in Kota Lintang. However, only 12.5% in Babo and 10.4% in Kota Lintang had concrete relocation plans, while most respondents expressed a desire to relocate but lacked the financial resources or alternative land. Overall, the findings suggest that direct environmental cues played an important role in reinforcing the perceived immediacy of flood danger and triggering evacuation. Consistent with the Protective Action Decision Model, the results highlight that receiving a warning does not necessarily translate into protective action. Effective flash-flood risk reduction should therefore strengthen actionable early-warning communication, community-based preparedness, accessible evacuation infrastructure, and socioeconomic support for long-term adaptation and relocation",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-29"
     },
     {
       "id": "doi:10.1080/13683500.2026.2784837",
@@ -7128,6 +7157,31 @@
       "first_seen": "2026-11-17"
     },
     {
+      "id": "doi:10.1021/acsestair.5c00277",
+      "title": "Evaluation of Smoke Exposure Risk from January 2025 Los Angeles Wildfires Using Crowdsourced Data",
+      "authors": [
+        "Yi Ji",
+        "Christopher Devlin",
+        "Cesunica E. Ivey"
+      ],
+      "journal": "ACS ES&T Air",
+      "date": "2026-01-30",
+      "doi": "10.1021/acsestair.5c00277",
+      "url": "https://doi.org/10.1021/acsestair.5c00277",
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12910550/",
+      "is_oa": true,
+      "citations": null,
+      "type": "article",
+      "abstract": "Analyzes indoor and outdoor PM2.5 from PurpleAir sensors during the January 2025 Los Angeles fires, examining exposure differences across communities.",
+      "categories": [
+        "smoke",
+        "justice",
+        "remote"
+      ],
+      "source": "curated",
+      "first_seen": "2026-11-13"
+    },
+    {
       "id": "doi:10.1787/efa0e30c-en",
       "title": "OECD metropolitan scan of Milan, Italy",
       "authors": [
@@ -7173,31 +7227,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-01"
-    },
-    {
-      "id": "doi:10.1021/acsestair.5c00277",
-      "title": "Evaluation of Smoke Exposure Risk from January 2025 Los Angeles Wildfires Using Crowdsourced Data",
-      "authors": [
-        "Yi Ji",
-        "Christopher Devlin",
-        "Cesunica E. Ivey"
-      ],
-      "journal": "ACS ES&T Air",
-      "date": "2026-01-30",
-      "doi": "10.1021/acsestair.5c00277",
-      "url": "https://doi.org/10.1021/acsestair.5c00277",
-      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12910550/",
-      "is_oa": true,
-      "citations": null,
-      "type": "article",
-      "abstract": "Analyzes indoor and outdoor PM2.5 from PurpleAir sensors during the January 2025 Los Angeles fires, examining exposure differences across communities.",
-      "categories": [
-        "smoke",
-        "justice",
-        "remote"
-      ],
-      "source": "curated",
-      "first_seen": "2026-11-13"
     },
     {
       "id": "doi:10.1007/s44517-026-00010-0",
@@ -10725,6 +10754,30 @@
       "first_seen": "2026-11-17"
     },
     {
+      "id": "doi:10.3390/ijgi0004733617",
+      "title": "GeoAI-Based Visual-Semantic Analysis of Perceived Surroundings and Visitor Intensity in Scenic Areas of the Beibu Gulf Urban Agglomeration",
+      "authors": [
+        "Shuyuan Mai",
+        "Dong Mei Xu",
+        "Jia Geng"
+      ],
+      "journal": "ISPRS International Journal of Geo-Information",
+      "date": "2026-12-27",
+      "doi": "10.3390/ijgi0004733617",
+      "url": "https://doi.org/10.3390/ijgi0004733617",
+      "oa_url": "https://www.mdpi.com/2220-9964/16/1/10/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Tourist attractions are embedded in streets and public spaces that shape their immediate visual setting, yet the relationship between these surroundings and recorded visitation remains poorly understood. We analyzed 93 attractions in China’s Beibu Gulf Urban Agglomeration using systematically sampled street views, six predicted streetscape perceptions and recorded annual visits. Geostatistical, regression and machine-learning analyses assessed the perception–visitation association after accounting for measured destination characteristics and service accessibility. Beauty was the strongest correlate across six statistical comparisons, with standardized coefficients of 0.767 in ordinary least squares (OLS) and 0.596 in ridge regression. Fifteen attractions combined relatively favorable predicted streetscape perceptions with low visitation, and 15 showed the reverse pattern. Both measures were high at 32 attractions and low at 31. Image-level analyses linked predicted beauty most strongly to ground texture and liveliness to mobility-related visual elements, suggesting that the dimensions capture different aspects of the street scene. Under a hypothetical scenario of improved streetscape perceptions, the median increase in predicted annual visits across the 93 attractions was approximately 9.5%. In spatial cross-validation, R2 was 0.295 for ridge regression and 0.155 for random forest. Together, these results show that perceived street quality offers information beyond the measured attraction attributes, but that its relationship with visitation varies among sites. Combining association estimates with spatial mismatch diagnostics can therefore help identify areas around attractions for field investigation.",
+      "categories": [
+        "mobility",
+        "geoai"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-29"
+    },
+    {
       "id": "doi:10.21203/rs.3.rs-11785876/v1",
       "title": "Where specialised care is out of reach: primary care gateways, referral flows and structural inequity in access to public hospital care in Morocco",
       "authors": [
@@ -12980,6 +13033,61 @@
       "first_seen": "2026-12-10"
     },
     {
+      "id": "doi:10.1371/journal.pone.0363762",
+      "title": "Dynamic resilience assessment of communities surrounding chemical parks: A CREAM-based approach integrating fuzzy logic, grey-DEMATEL, and Bayesian networks",
+      "authors": [
+        "Yucheng Ji",
+        "Xingci Cheng",
+        "Lei Ma",
+        "Hongchen Li",
+        "Yongqiang Liu",
+        "Yudong Fang",
+        "Chengling Wang",
+        "Yi Zhang"
+      ],
+      "journal": "PLoS ONE",
+      "date": "2026-12-28",
+      "doi": "10.1371/journal.pone.0363762",
+      "url": "https://doi.org/10.1371/journal.pone.0363762",
+      "oa_url": "https://doi.org/10.1371/journal.pone.0363762",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "To address limitations in existing research on the resilience of communities near chemical industrial parks—such as an overemphasis on physical infrastructure, neglect of group cognitive traits, and inadequate traditional assessments—this study develops a tailored “scenario-based group resilience” concept. Based on this, we establish a quantitative method to evaluate the emergency response and recovery-related performance of surrounding communities under chemical accident scenarios. Unlike traditional individual- or infrastructure-focused frameworks, this concept centers on community groups, encompassing four capabilities (resistance, adaptation, recovery, learning) and emphasizing the role of group cognition and collaboration. We establish an assessment framework with 6 primary and 27 secondary indicators. To overcome subjective bias and weak dynamic correlation in the Cognitive Reliability and Error Analysis Method (CREAM), we integrate fuzzy theory, Grey-DEMATEL, and Bayesian networks to construct a dynamic quantitative reasoning framework. A case study of a toxic leak in a petrochemical zone was used to verify whether the calculated control modes were consistent with CREAM theory and whether the resilience value responded to changes in key CPC factors, providing quantitative support for emergency evacuation and risk mitigation. Ultimately, the proposed framework offers a closed-loop “assessment-warning-optimization” solution for governing group resilience, supporting evidence-based resource allocation and refined community governance in high-risk zones.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "id": "doi:10.62710/bqm3ab30",
+      "title": "Consequence Modelling of n-Hexane Storage in Spent Bleaching Earth Oil Recovery",
+      "authors": [
+        "Andre Saputra Pata'dungan",
+        "Anis Rohmana Malik",
+        "Riski Arif Mardika",
+        "Muthia Elma",
+        "Aulia Rahma"
+      ],
+      "journal": "Jurnal Ragam Pengabdian",
+      "date": "2026-12-28",
+      "doi": "10.62710/bqm3ab30",
+      "url": "https://doi.org/10.62710/bqm3ab30",
+      "oa_url": "https://teewanjournal.com/index.php/juragan/article/download/6227/4681",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Spent bleaching earth (SBE) from edible-oil refining retains residual oil that can be recovered using n-hexane, making solvent storage a process-safety concern. This study compared three ALOHA-simulated scenarios for n-hexane storage at an Indonesian palm-oil refinery: an unignited release, a pool fire, and a postulated boiling liquid expanding vapour explosion (BLEVE) fireball. Archived simulation outputs were reanalysed, weather inputs were compared with 396 daily observations, and thermal distances were compared at matched heat-flux thresholds. The temperature, humidity, and wind-speed inputs were close to the observed means, although the single southerly wind did not represent the full range of wind directions. Unignited vapour reached 26.5 m at 10% of the lower explosive limit. At 2 kW m⁻², the pool fire reached 28.3 m, whereas the 12-second fireball reached 835.8 m, 29.5 times the pool-fire radius, with a circular-footprint ratio of 869.3. These screening distances support separate planning for local releases and postulated severe thermal events. However, rupture plausibility for the underground tank requires verification, and additional wind, inventory, and receptor assessments are needed before the results are used to locate evacuation routes or assembly points.",
+      "categories": [
+        "mobility",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-29"
+    },
+    {
       "id": "doi:10.65294/txhx7448",
       "title": "Sci. Proc. SRI GPOGC. Volume 26, Number 2, 2026",
       "authors": [
@@ -13283,6 +13391,34 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-27"
+    },
+    {
+      "id": "doi:10.1016/j.pdisas.2026.100833",
+      "title": "Surviving to thriving: Leisure as psychosocial recovery infrastructure for older disaster survivors across four disaster contexts",
+      "authors": [
+        "Shinichi Nagata",
+        "Hsueh-Wen Chow",
+        "Shintaro Kono",
+        "Kole Lundstrom",
+        "Yu-Chieh Hsu",
+        "Randeep Rakwal",
+        "Pragashnie Govender"
+      ],
+      "journal": "Progress in Disaster Science",
+      "date": "2026-12-23",
+      "doi": "10.1016/j.pdisas.2026.100833",
+      "url": "https://doi.org/10.1016/j.pdisas.2026.100833",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2590061726003194/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "As populations age and weather- and climate-related hazards intensify, a growing share of disaster-affected people will be older adults, who risk poor psychosocial outcomes when disruption cuts off their access to valued activities and social ties. Recovery planning rarely treats this loss as a policy concern. Extending recent evidence on arts and cultural participation in recovery, we examined the roles of leisure in maintaining or enhancing the mental health of older disaster survivors at four sites: the 2011 Great East Japan Earthquake and Tsunami, the 2024 Hualien earthquake in Taiwan, the 2024 Jasper wildfire in Canada, and recurrent flooding in KwaZulu-Natal, South Africa, between 2020 and 2024. Site researchers interviewed 55 older survivors and community supporters, analyzed their site's data in the original language using reflexive thematic analysis, and synthesized site-level themes through meta-theme analysis. The resulting meta-theme, surviving to thriving through leisure , comprises three pathways: pivoting to the positive, accessing relational resources, and (re)shaping one's meaning and purpose. All three pathways recurred across sites, in ways consistent with the Broaden-and-Build Theory, although the forms through which participants enacted them were culturally specific, shaped, for example, by the South African philosophy of Ubuntu and the Japanese concept of ikigai . These findings suggest that leisure is an integral component of older survivors' post-disaster recovery rather than a peripheral aspect of their lives. Leisure settings therefore warrant treatment as psychosocial recovery infrastructure rather than as a discretionary amenity to be restored last.",
+      "categories": [
+        "smoke",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-29"
     },
     {
       "id": "https://openalex.org/W7254015583",
@@ -13927,130 +14063,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-16"
-    },
-    {
-      "id": "doi:10.1016/j.cliser.2026.100771",
-      "title": "The heat is on: Co-designing a climate adaptation strategy for home care workers’ health",
-      "authors": [
-        "Tiziano Gerosa",
-        "Sara Levati",
-        "Isabel Baumann",
-        "Remo Fortunato",
-        "Martina S. Ragettli",
-        "Davide Marzorati",
-        "Andrea Baldassari",
-        "Francesca Cellina"
-      ],
-      "journal": "Climate Services",
-      "date": "2026-12-15",
-      "doi": "10.1016/j.cliser.2026.100771",
-      "url": "https://doi.org/10.1016/j.cliser.2026.100771",
-      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2405880726001391/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Climate change is increasing the frequency, duration, and intensity of heatwaves, creating challenges for occupational health and societal resilience. Home care professionals are particularly exposed due to mobility, demanding tasks, and limited control over thermal conditions. However, adaptation responses in the home care sector remain underdeveloped, due to the difficulty of accounting for heterogeneous climatic, organizational, and operational contexts. This study developed a stakeholder-driven heat adaptation strategy for home care professionals through a participatory Design Thinking approach across Southern and North-Eastern Switzerland. Home care professionals, organizational representatives, and policy actors participated in parallel workshops to identify challenges and co-create adaptation measures, followed by a Delphi process for measure selection and refinement. Individual-level measures were operationalized through a mobile-based climate service integrating meteorological information, heat alerts, guidance, and tools. During summer 2025, the application was tested among home care professionals from participating organizations, with usability assessed through an online questionnaire. The field test showed engagement with the application, with different contents accessed at least occasionally by 21.7% to 76.4% of participants. Weather alerts and hydration guidance were among the most used and valued features. Exploratory heterogeneity analyses suggested only differences in the use of specific strategy components across age groups. These findings illustrate how participatory approaches can translate adaptive capacities into feasible heat protection strategies and user-oriented climate services that accommodate heterogeneous needs while remaining relevant across settings.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-16"
-    },
-    {
-      "id": "doi:10.61841/gvbzvn94",
-      "title": "Implication of Covid-19 on Pastoral Livelihoods in the Eastern Pamirs",
-      "authors": [
-        "Daler Kaziev"
-      ],
-      "journal": "Central Asia and the Caucasus",
-      "date": "2026-12-15",
-      "doi": "10.61841/gvbzvn94",
-      "url": "https://doi.org/10.61841/gvbzvn94",
-      "oa_url": "https://ca-c.org/index.php/cac/article/download/1979/1708",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Pastoral communities and their everyday livelihoods acrossthe drylands of Asia and Africa have been significantly affected by the Covid-19 public health crisis. These impactshave also been strongly felt among the population in theEastern Pamirs (Murghab District) in Tajikistan wheretranshumance remain essential means of existence. Throughout the pandemic (2020–2021), with the team of international scholars, I stayed in contact with selected members of pastoral communities using digital ethnography orremote data collection. This enables us to stay informedabout the evolving dynamics of the pandemic in the regions. Assigned to different village areas, members of pasture userassociations (PUA), tour operators, and local residents reported on the impacts of the pandemic on their day-to-day livelihoods. As a result, the Covid-19 pandemic followed by aseries of other regional events have had multi-layered implications undermining pastoral resilience, restricting mobility along fragile borders, weakening cross-cultural relationships and uncertainty. I examine state and local responses,the effects of containment measures on mobility, the changesin trade relations, the external interventions, and their efforts to assist mountain population. The global pandemicalso coincided with regional political turmoil and border tensions that came after pandemic, and it further affected localtrade, mobility, and socio-cultural networks with neighboringcountries. This study aimed to fill the knowledge gap in regional studies that was disrupted since the pandemic. Thesituation of mobility and exchange over borders, nonetheless, have much improved since then",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-16"
-    },
-    {
-      "id": "doi:10.68973/maruaad.2021593",
-      "title": "FROM CRISES TO A PREPAREDNESS UNION: THE SECURITISATION OF EUROPEAN INTEGRATION",
-      "authors": [
-        "Orhan Göktepe"
-      ],
-      "journal": "Marmara Avrupa araştırmaları dergisi/Marmara Üniversitesi Avrupa Araştırmaları Enstitüsü Avrupa araştırmaları dergisi",
-      "date": "2026-12-15",
-      "doi": "10.68973/maruaad.2021593",
-      "url": "https://doi.org/10.68973/maruaad.2021593",
-      "oa_url": "https://dergipark.org.tr/en/download/article-file/6353165",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "This study examines the European Union’s transition from a reactive, sectoral approach to crisis management to a Preparedness Union model based on anticipation, prevention, preparedness, and resilience. Its scope is limited to the effects of the euro area sovereign debt crisis, irregular migration movements, the COVID-19 pandemic, and Russia’s war against Ukraine on EU crisis governance, as well as the institutional and political consequences of the 2024 Niinistö Report and the 2025 European Preparedness Union Strategy. The study aims to determine whether the Preparedness Union is merely a technical arrangement intended to improve crisis-management capacity or an emerging institutional direction that may reshape the objectives and policy fields of European integration around security. The research employs document analysis and theoretical policy analysis within a qualitative research design. EU policy documents, strategy papers, legislation, and relevant academic literature are assessed through the perspectives of integration through crises, securitization, and resilience. The study concludes that the Preparedness Union does not entail a comprehensive supranational transfer of national-security competences to the EU level. Instead, it connects different fields—including health, energy, critical infrastructure, digital systems, transport, internal security, and defense—through common risk assessments, preparedness standards, and coordination mechanisms. This process is conceptualized as “security-based horizontal integration.”",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-16"
-    },
-    {
-      "id": "doi:10.1007/s40864-026-00287-7",
-      "title": "Construction of Key Index System for Operational Safety Performance of Rail Transit Stations Based on Hybrid Weighted Techniques and K-means Approach",
-      "authors": [
-        "Chengyu Hong",
-        "Han Lu",
-        "Wei-bin Chen",
-        "Xiangsheng Chen",
-        "Lin‐Shuang Zhao",
-        "K. K. Pabodha M. Kannangara",
-        "Xianwen Huang"
-      ],
-      "journal": "Urban Rail Transit",
-      "date": "2026-12-15",
-      "doi": "10.1007/s40864-026-00287-7",
-      "url": "https://doi.org/10.1007/s40864-026-00287-7",
-      "oa_url": "https://link.springer.com/content/pdf/10.1007/s40864-026-00287-7.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "As key transportation hubs, rail transit stations are in urgent need of a scientific and targeted safety operation evaluation system to address emerging risks. This study aims to construct an evaluation index system for operational safety performance (EIS‑OSP) for rail transit stations, encompassing five core dimensions. A mixed-methods research framework is adopted, combining literature analysis, expert questionnaires, analytic hierarchy process (AHP), technique for order preference by similarity to ideal solution (TOPSIS), principal component analysis, and K-means clustering. The evaluation index system for operational safety performance encompasses five core dimensions including structural performance, environmental performance, energy consumption performance, pedestrian flow performance, and emergency performance, with a total of 67 indicators. Weight calculation and validation via AHP and TOPSIS confirm that structural performance is the dominant core dimension, followed by emergency and energy consumption performance, while environmental and pedestrian flow performance are relatively secondary. Cluster analysis identifies three typical expert evaluation logics closely linked to professional backgrounds: structural-traffic oriented (prioritizing structural stability and traffic efficiency), environmental-energy oriented (focusing on spatial comfort and energy utilization), and emergency risk oriented (concentrating on high-risk emergency scenarios and disaster-causing factors). Core indicators with weights ≥ 0.5 (e.g., concrete stress, heating equipment thermal efficiency, human factors) are identified as critical monitoring targets, while medium-weight indicators (0.3–0.5) and low-weight indicators (< 0.3) form hierarchical supplementary systems. This study improves conventional single-weight evaluation methods, enriches the theory of station safety assessment, and provides a practical evaluation tool for station safety management.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-16"
-    },
-    {
-      "id": "doi:10.1088/2515-7620/aecf26",
-      "title": "When Heat Meets Air Pollution on the Same Day: Joint Heat and PM2.5 Days and Mortality Across 81 Provinces of Türkiye, 2013-2023",
-      "authors": [
-        "Süleyman Utku Uzun",
-        "Banu Aslan"
-      ],
-      "journal": "Environmental Research Communications",
-      "date": "2026-12-15",
-      "doi": "10.1088/2515-7620/aecf26",
-      "url": "https://doi.org/10.1088/2515-7620/aecf26",
-      "oa_url": "https://iopscience.iop.org/article/10.1088/2515-7620/aecf26/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Heat and fine particulate matter (PM2.5) can occur on the same day,but whether the monthly frequency of such joint-exposure days is associated with mortality is unclear. We analyzed 4,455 province-months across the 81 provinces of Türkiye in the warm seasons (May to September) of 2013 to 2023.A joint day was a day on which population-weighted daily maximum temperature exceeded the province- and calendar-day-specific 95th percentile for 1991 to 2020 and 24-hour mean PM2.5 exceeded the World Health Organization guideline of 15 μg/m³.Poisson pseudo-maximum-likelihood models included monthly heat-only,PM2.5-only, and joint-day counts, province-by-calendar-month and year-month fixed effects,population age structure, and province-clustered standard errors;each coefficient compares a month in which one neutral day is replaced by a day in the given exposure state. The panel captured 1,968,682 deaths. Each additional joint day was associated with a 0.343% higher monthly mortality rate (rate ratio 1.00343, 95% CI 1.00034 to 1.00652; p=0.030).On the multiplicative scale,the joint-day association did not exceed the combined heat-only and PM2.5-only associations (ratio of rate ratios 1.00108, 95% CI 0.99631 to 1.00587). Point estimates exceeded 1 in all 29 alternative specifications,including a humidity-based heat definition (rate ratio 1.00487, 95% CI 1.00164 to 1.00811),but intervals included 1 in several of them. Compared with 124 national monitoring stations, the Copernicus PM2.5 reanalysis underestimated measured concentrations by 12% on average; reclassifying high-PM2.5 days with station data gave rate ratios of 1.00287 to 1.00460. Clustering by province and year-month widened the interval to 0.99662 to 1.01028.A global test suggested departure from linearity, although few months had eight or more joint days. Under province clustering, months with more joint days had modestly higher mortality; under two-way clustering, the data were also compatible with no association. We found no evidence of excess risk beyond the single-hazard associations. These ecological findings support joint-day frequency as a reproducible compound-exposure indicator; they do not establish individual-level effects.",
-      "categories": [
-        "smoke",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-17"
     },
     {
       "id": "doi:10.1016/j.trip.2026.101861",

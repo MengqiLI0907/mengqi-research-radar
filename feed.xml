@@ -5,7 +5,7 @@
     <description>New papers on wildfire smoke, mobility, environmental justice and GeoAI, curated from OpenAlex.</description>
     <link>https://openalex.org/</link>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:59:26 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:57:25 GMT</lastBuildDate>
     <item>
       <title>Time- and matrix-dependent redox–physicochemical responses of antibiotics in bulk-particle-depleted ambient PM 2. 5 extracts</title>
       <link>https://doi.org/10.1039/d6em00746e</link>
@@ -140,10 +140,38 @@
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Dynamic resilience assessment of communities surrounding chemical parks: A CREAM-based approach integrating fuzzy logic, grey-DEMATEL, and Bayesian networks</title>
+      <link>https://doi.org/10.1371/journal.pone.0363762</link>
+      <guid>doi:10.1371/journal.pone.0363762</guid>
+      <description>PLoS ONE — To address limitations in existing research on the resilience of communities near chemical industrial parks—such as an overemphasis on physical infrastructure, neglect of group cognitive traits, and inadequate traditional assessments—this study develops a tailored “scenario-based group resilience” concept. Based on this, we establish a quantitative method to evaluate the emergency response and recovery-related performance of surrounding communities under chemical accident scenarios. Unlike traditional individual- or infrastructure-focused frameworks, this concept centers on community groups, e</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Consequence Modelling of n-Hexane Storage in Spent Bleaching Earth Oil Recovery</title>
+      <link>https://doi.org/10.62710/bqm3ab30</link>
+      <guid>doi:10.62710/bqm3ab30</guid>
+      <description>Jurnal Ragam Pengabdian — Spent bleaching earth (SBE) from edible-oil refining retains residual oil that can be recovered using n-hexane, making solvent storage a process-safety concern. This study compared three ALOHA-simulated scenarios for n-hexane storage at an Indonesian palm-oil refinery: an unignited release, a pool fire, and a postulated boiling liquid expanding vapour explosion (BLEVE) fireball. Archived simulation outputs were reanalysed, weather inputs were compared with 396 daily observations, and thermal distances were compared at matched heat-flux thresholds. The temperature, humidity, and wind-speed inpu</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Exploring the effects of disaster on livelihood, social cohesion and well-being in Baghicha Roundu Gilgit, Pakistan</title>
       <link>https://doi.org/10.71317/kjard.2.12.2026.1379</link>
       <guid>doi:10.71317/kjard.2.12.2026.1379</guid>
       <description>Kashmir Journal of Academic Research and Development — This study explores how climate-induced floods effect social cohesion, livelihood and well-being in Baghicha, a mountain village in Roundu, Skardu. Around 30 to 40 families live here along the Indus River and 90% depend on fruit orchards. Grounded in Social Capital Theory and Resilience Theory, the study examines how repeated floods damage not only land and houses but also social relations and mental health. Primary data were collected in July 2026 through interviews, focus group discussions and observation with 16 respondents, including 10 females and 6 males, and two key informants. Data wer</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>From Warning to Self-Evacuation: Household Evacuation in Rural Villages during Cyclone Senyar 2025</title>
+      <link>https://doi.org/10.24114/jg.v19i1.76648</link>
+      <guid>doi:10.24114/jg.v19i1.76648</guid>
+      <description>JURNAL GEOGRAFI — The 2025 Tropical Cyclone Senyar generated extreme rainfall and severe flash flooding in Aceh, Indonesia, with Aceh Tamiang among the most severely affected areas. This study examined household responses to early warnings, evacuation behavior, risk perception, and post-disaster adaptation following the flash flood. A descriptive quantitative survey was conducted among 80 affected household heads or adult household members in Babo Village (n = 32) and Kota Lintang Village (n = 48). Data were collected through face-to-face interviews using a structured questionnaire and analyzed using descriptiv</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>GeoAI-Based Visual-Semantic Analysis of Perceived Surroundings and Visitor Intensity in Scenic Areas of the Beibu Gulf Urban Agglomeration</title>
+      <link>https://doi.org/10.3390/ijgi0004733617</link>
+      <guid>doi:10.3390/ijgi0004733617</guid>
+      <description>ISPRS International Journal of Geo-Information — Tourist attractions are embedded in streets and public spaces that shape their immediate visual setting, yet the relationship between these surroundings and recorded visitation remains poorly understood. We analyzed 93 attractions in China’s Beibu Gulf Urban Agglomeration using systematically sampled street views, six predicted streetscape perceptions and recorded annual visits. Geostatistical, regression and machine-learning analyses assessed the perception–visitation association after accounting for measured destination characteristics and service accessibility. Beauty was the strongest corr</description>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -406,6 +434,13 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Surviving to thriving: Leisure as psychosocial recovery infrastructure for older disaster survivors across four disaster contexts</title>
+      <link>https://doi.org/10.1016/j.pdisas.2026.100833</link>
+      <guid>doi:10.1016/j.pdisas.2026.100833</guid>
+      <description>Progress in Disaster Science — As populations age and weather- and climate-related hazards intensify, a growing share of disaster-affected people will be older adults, who risk poor psychosocial outcomes when disruption cuts off their access to valued activities and social ties. Recovery planning rarely treats this loss as a policy concern. Extending recent evidence on arts and cultural participation in recovery, we examined the roles of leisure in maintaining or enhancing the mental health of older disaster survivors at four sites: the 2011 Great East Japan Earthquake and Tsunami, the 2024 Hualien earthquake in Taiwan, the</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Urban Trees: Surviving and Thriving in a Complex, Human-Made Environment</title>
       <link>https://doi.org/10.1007/978-3-032-43351-0_2</link>
       <guid>doi:10.1007/978-3-032-43351-0_2</guid>
@@ -460,41 +495,6 @@
       <guid>doi:10.1016/j.tbs.2026.101472</guid>
       <description>Travel Behaviour and Society — This study examines multiple dimensions of ride-hailing behavior among older adults, including adoption, current participation, current-versus-former use among previous users, usage frequency, and perceived barriers. Weighted survey data from the Chicago Metropolitan Agency for Planning region are analyzed using binary and ordered logistic regression models, with Firth penalized logistic regression used as a sensitivity check for the older-adult subgroup binary models. Compared with adults younger than 65 years, older adults are significantly less likely to have used ride-hailing and to report</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Matching uncertainty representations to decisions in automated seismology</title>
-      <link>https://openalex.org/W7254015583</link>
-      <guid>https://openalex.org/W7254015583</guid>
-      <description>arXiv — A weak arrival can complete a travel-time pattern across a seismic network. Discarding it at the station removes that possibility. We use conditional rectified flow to sample measurement curves from waveforms and trace which features survive automated quality control. For 300 manual picks, retaining a second peak added 30--42 matches per run. After association, an ordering of candidate earthquakes sufficed for review at a fixed budget. Ranking by summed timing precision reduced unmatched California candidates by 92.15% as catalogue recall fell from 81.95% to 80.45%. Summed picker confidence re</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>How tropical cyclones change ship CO2 emissions at US ports</title>
-      <link>https://doi.org/10.3389/fmars.2026.2064521</link>
-      <guid>doi:10.3389/fmars.2026.2064521</guid>
-      <description>Frontiers in Marine Science — Tropical cyclones interrupt vessel traffic and can create queues as ports reopen, but their net effect on ship emissions over disruption and recovery remains unclear. We combined automatic identification system (AIS) vessel tracks with a bottom-up fuel model to estimate ship CO 2 emissions for 339 port–cyclone events at 46 U.S. Gulf and Atlantic coast ports from 2015 to 2023. Each event was compared with calendar-matched periods without a cyclone. During hurricane storm windows, study-region CO 2 emissions fell by 53% (95% confidence interval (CI) 41-66%), while ship-hours fell by 33%. In the </description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Who plans the algorithm? Human agency, algorithmic governance, and the future of urban planning education</title>
-      <link>https://doi.org/10.1016/j.cities.2026.108011</link>
-      <guid>doi:10.1016/j.cities.2026.108011</guid>
-      <description>Cities — The integration of Artificial Intelligence (AI) into urban and regional planning education represents a profound epistemic shift, fundamentally reshaping curriculum design, learning modalities, and the competencies required of future practitioners. Yet the field lacks a systematic synthesis of how this transformation is unfolding across institutions globally, what pedagogical models are emerging, and what risks accompany them. This paper addresses that gap through a systematic qualitative synthesis following the PRISMA 2020 framework, drawing on a corpus of 43 studies published up to 2025. The</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Association between hazards and the health and well-being of adults aged 45 years and older: evidence from the longitudinal ageing study in India</title>
-      <link>https://doi.org/10.1186/s12889-026-30971-z</link>
-      <guid>doi:10.1186/s12889-026-30971-z</guid>
-      <description>BMC Public Health — Background Natural or human-made hazards, pose significant threats to the health of the population. Methods This study aimed to examine the association between natural and human-made hazards and the health-outcomes of the adults aged 45 years and older. Samples of 2,487 individuals exposed by any type of hazard were extracted from the Longitudinal Ageing Study in India, Wave-1. Descriptive statistics, bivariate analyses, chi-square test, and binary logistic regression were performed for the analyses. Results The findings revealed that drought (42%) was the most prevalent hazard faced by Indian</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>MOSQUES AS SOCIAL INFRASTRUCTURE FOR CLIMATE RESILIENCE: DEVELOPING THE MASJID-RESILIENT FRAMEWORK FOR ISLAMIC COMMUNITY EMPOWERMENT</title>
-      <link>https://doi.org/10.32332/akademika.v31i2.14898</link>
-      <guid>doi:10.32332/akademika.v31i2.14898</guid>
-      <description>AKADEMIKA: Jurnal Pemikiran Islam — Climate-related hazards increasingly intersect with the social and spatial inequalities of cities, exposing urban Muslim communities to overlapping risks involving housing, health, livelihoods, mobility, water, and access to public services. Mosques are potentially important local institutions because they combine everyday proximity, religious legitimacy, recurring social interaction, volunteer networks, and philanthropic resources. Yet research on urban mosques, Islamic environmentalism, faith-based disaster governance, social infrastructure, and community resilience remains conceptually frag</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
