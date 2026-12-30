@@ -5,7 +5,7 @@
     <description>New papers on wildfire smoke, mobility, environmental justice and GeoAI, curated from OpenAlex.</description>
     <link>https://openalex.org/</link>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:57:25 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:18:30 GMT</lastBuildDate>
     <item>
       <title>Time- and matrix-dependent redox–physicochemical responses of antibiotics in bulk-particle-depleted ambient PM 2. 5 extracts</title>
       <link>https://doi.org/10.1039/d6em00746e</link>
@@ -105,6 +105,34 @@
       <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Mapping urban population inhalation dose to PM2.5 pollution via mobile-signaling-augmented activity modeling</title>
+      <link>https://doi.org/10.1057/s41599-026-09872-4</link>
+      <guid>doi:10.1057/s41599-026-09872-4</guid>
+      <description>Humanities and Social Sciences Communications — Fine-scale mapping of PM₂.₅ exposure and inhalation-dose burden enables individuals to make more informed decisions about travel and daily activities. Existing studies have largely relied on PM 2.5 exposure metrics to estimate potential inhalation-dose burden, yet this approach overlooks dose variations shaped by people’s spatiotemporal activity patterns. Drawing on activity log surveys, mobile signaling data, and machine learning, this study develops an inhaled-dose assessment framework that accounts for individual activity trajectories and applies it to spatial mapping of predicted PM 2.5 in</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Hurricane risk, coastal vulnerability and regenerative governance in Coyuca de Benítez, Guerrero: A socioformative approach</title>
+      <link>https://doi.org/10.35429/ejrop.2026.12.20.3.1.14</link>
+      <guid>doi:10.35429/ejrop.2026.12.20.3.1.14</guid>
+      <description>ECORFAN Journal Republic of Paraguay — The research examines the structural drivers of coastal vulnerability in the municipality of Coyuca de Benítez, Guerrero, Mexico, and orders the documented impacts of Hurricane John, which struck the area between September 23 and 27, 2024, from the standpoint of risk geography and integrated disaster management. The mixed-methods design combined documentary analysis, WorldView-3 imagery and a Digital Terrain Model processed in QGIS 3.16, systematic fieldwork and the descriptive statistical processing of census and flood data by locality, so as to separate the structural conditions that existed</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Crisis to resilience: tracing direct, indirect and induced tourism impacts in Kenya’s economy</title>
+      <link>https://doi.org/10.1057/s41599-026-09082-y</link>
+      <guid>doi:10.1057/s41599-026-09082-y</guid>
+      <description>Humanities and Social Sciences Communications — Tourism shocks can propagate well beyond visitor-facing industries through production networks, factor incomes, and household consumption. This study estimates the economy-wide effects of the COVID-19 tourism shock in Kenya using the Kenya Tourism Satellite Account (TSA) 2019 and publicly available Kenya Social Accounting Matrices (SAMs). Separate product-level final-demand shocks are constructed for inbound and domestic tourism in 2020 and 2021 relative to the 2019 benchmark. The combined visitor-demand contraction is estimated at KSh338.8 billion in 2020 and KSh174.2 billion in 2021. Using t</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Convergence in access to clean cooking fuels across selected African economies: implications for health and environmental sustainability</title>
+      <link>https://doi.org/10.1057/s41599-026-09673-9</link>
+      <guid>doi:10.1057/s41599-026-09673-9</guid>
+      <description>Humanities and Social Sciences Communications — This study investigates convergence in access to clean cooking fuels across twelve African economies over the period 2000–2022, applying Phillips and Sul’s (2007) club convergence framework to World Bank World Development Indicators data. In this framework, the null hypothesis of convergence is not rejected when the log-t test’s t-statistic exceeds the critical value of −1.65; the reported t-statistic of 7.7429 substantially exceeds this threshold, confirming full-panel convergence across all twelve economies in the long run, albeit at varying speeds. Trend plots and heat maps reveal persisten</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Decarbonization Part 2: Monitoring particulate pollutants and PPPs in Morelos, Mexico</title>
       <link>https://doi.org/10.35429/jea.2026.13.34.3.1.11</link>
       <guid>doi:10.35429/jea.2026.13.34.3.1.11</guid>
@@ -119,10 +147,52 @@
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>A Mobile Phone-Based Mobility Dataset of Transient Populations During Hurricanes in Florida</title>
+      <link>https://doi.org/10.1038/s41597-026-08618-w</link>
+      <guid>doi:10.1038/s41597-026-08618-w</guid>
+      <description>Scientific Data — Transient populations—such as tourists, seasonal workers, and business travelers—are particularly vulnerable during hurricanes because they often lack familiarity with hazards, evacuation routes, communication channels, and social support networks. Despite their growing presence in disaster-prone regions such as Florida, their mobility behavior remains poorly documented due to limited fine-grained data. Here we present one of the first publicly available, privacy-preserving datasets derived from large-scale anonymized mobile phone GPS records capturing transient mobility during four recent Flo</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Mapping the pulse of urban nighttime economy: spatial patterns and behavioral insights in Kunming, China</title>
+      <link>https://doi.org/10.1057/s41599-026-09308-z</link>
+      <guid>doi:10.1057/s41599-026-09308-z</guid>
+      <description>Humanities and Social Sciences Communications — The nighttime economy has become a crucial component of urban vitality and consumption growth, yet a comprehensive understanding of its spatial organization and consumer behavior patterns remains limited, particularly in developing cities. This study proposes a dual-perspective framework integrating spatial analysis and behavioral mechanisms to examine nighttime economy activities. Using multi-source heterogeneous data including nighttime light imagery, Points of Interest (POI), and questionnaire surveys, this research investigates the spatial differentiation characteristics of Kunming’s night</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Land degradation compromise drought risk financing across Africa, impacting pastoralist welfare</title>
+      <link>https://doi.org/10.1057/s41599-026-09322-1</link>
+      <guid>doi:10.1057/s41599-026-09322-1</guid>
+      <description>Humanities and Social Sciences Communications — Drought and land degradation threaten pastoral livelihoods in Africa, particularly in the Horn of Africa (HoA), where livestock losses can undermine household resilience, local economies, and the effectiveness of climate-risk financing mechanisms. Index-Based Livestock Insurance (IBLI) offers an important means of reducing pastoral vulnerability by linking indemnity payouts to satellite-derived forage indices. However, its effectiveness depends on the assumption that vegetation-rainfall relationships and historical ecological baselines remain sufficiently stable over time. Increasing climate v</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Strengthening Indonesia’s Maritime Defence: Smuggling Vulnerabilities in the Dynamics of Lobster Seed Governance</title>
       <link>https://doi.org/10.31629/jmps.v3i3.8819</link>
       <guid>doi:10.31629/jmps.v3i3.8819</guid>
       <description>Journal of Maritime Policy Science — Illegal trade in lobster pueruli (Benih Bening Lobster, BBL) presents interconnected challenges for fisheries governance, coastal livelihoods, and Indonesia’s maritime defense. This study examines how changes in BBL utilization policies, legal market access, and commodity traceability create potential vulnerabilities that may be exploited by smuggling networks. Using a descriptive qualitative approach, the research analyzes regulations, administrative records, scientific publications, and official enforcement disclosures from 2015 to 2026. Sukabumi is examined as an upstream production and gov</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Drivers of climate-induced female migration: a scoping review of global evidence</title>
+      <link>https://doi.org/10.1057/s41599-026-09681-9</link>
+      <guid>doi:10.1057/s41599-026-09681-9</guid>
+      <description>Humanities and Social Sciences Communications — Climate change is increasingly influencing patterns of migration and displacement across the planet. However, the gendered dimensions of climate-induced migration remain underexplored. This scoping review seeks to map and synthesize the existing global evidence on the drivers of climate-induced female migration. Specifically, this review considers how environmental, socio-economic, and institutional factors influence female migration due to climate change. The review follows the PRISMA-ScR framework and the methodology of Arksey and O’Malley (2005) and considers peer-reviewed studies published</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Between migration and in-situ adaptation: environmental change and adaptation intentions in Western Zambia</title>
+      <link>https://doi.org/10.1057/s41599-026-09335-w</link>
+      <guid>doi:10.1057/s41599-026-09335-w</guid>
+      <description>Humanities and Social Sciences Communications — This paper combines Protection Motivation Theory with mobility–immobility scholarship in order to examine how psychological, experiential and structural factors are associated with migration and in-situ adaptation intentions under environmental stress. Using survey data from 460 respondents from smallholder households in Zambia’s Western Province, structural equation modelling shows that migration and in-situ adaptation intentions are positively correlated in our sample, indicating that stronger intentions towards one strategy do not necessarily correspond to weaker intentions towards the othe</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Panel data on mobility, socio-economic, and political impacts of riverbank erosion and flooding in Bangladesh</title>
+      <link>https://doi.org/10.1038/s41597-026-08511-6</link>
+      <guid>doi:10.1038/s41597-026-08511-6</guid>
+      <description>Scientific Data — We present the Bangladesh Environmental Mobility Panel (BEMP), a household panel along Bangladesh’s Jamuna River that traces the impacts of riverbank erosion and flooding on (im)mobility, including short- and long-distance movements, socio-economic outcomes, and political attitudes. The dataset follows 1,691 households with a total of 2,170 panel respondents from 2021–2024 through four annual in-person survey waves and ten phone survey waves at two- to six-month intervals, yielding 24,279 completed surveys with low attrition. Respondent selection via a spatially randomized draw supports infere</description>
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -140,10 +210,59 @@
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>AI-Enabled Synthesis of Open Source Multi-Attribute, Temporal Dataset Related to Data Centers in Virginia</title>
+      <link>https://doi.org/10.1038/s41597-026-08757-0</link>
+      <guid>doi:10.1038/s41597-026-08757-0</guid>
+      <description>Scientific Data — Data centers are among the fastest-growing loads on the U.S. electrical grid. Virginia, the world’s largest data center market, is an ideal testbed for analyzing energy and infrastructure impacts. However, researchers and policymakers lack open, consistent facility-level data for effective regional planning and impact analysis. Existing datasets are often inaccurate, outdated, or too expensive for open use. We present VDC-SENSE (Virginia Data Center Satellite-derived ENergy and Spatial Estimates), an open multi-attribute dataset of 382 data center facilities in Virginia, constructed from remot</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Multi-Hazard Landslide Risk Assessment for Critical Transportation Infrastructure in a Tropical Seismic Region</title>
+      <link>https://doi.org/10.21203/rs.3.rs-11907233/v1</link>
+      <guid>doi:10.21203/rs.3.rs-11907233/v1</guid>
+      <description>Research Square — Landslides induced by extreme rainfall and seismic activity represent a critical and escalating threat to transportation infrastructure in tropical seismic regions. This study develops an integrated multi-hazard landslide risk assessment framework that combines slope stability modelling, spatial susceptibility analysis, and infrastructure exposure evaluation to support disaster risk reduction. Deterministic limit equilibrium and finite element simulations indicate that the factor of safety decreases from 1.42 under static conditions to 1.08 under pseudo-static seismic loading (horizontal coeff</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Spatially compounding extreme precipitation disproportionately disrupts intercity human mobility</title>
+      <link>https://doi.org/10.1088/1748-9326/aece1f</link>
+      <guid>doi:10.1088/1748-9326/aece1f</guid>
+      <description>Environmental Research Letters — Despite increasing research on exposure to spatially compounding extreme precipitation and its projected changes, evidence regarding the impacts of such concurrent exposure on intercity human mobility remains limited. Intercity human mobility plays a fundamental role in sustaining economic and social interactions between cities and thus provides a unique lens through which to understand the societal impacts of spatially compounding extreme precipitation. This study conducts a nationwide assessment in China to examine whether spatially compounding extreme precipitation disproportionately disrup</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Beyond the Fireline: Spatial Spillovers of Wildfire Smoke and Cardiovascular Disease Progression</title>
+      <link>https://doi.org/10.21203/rs.3.rs-12241751/v1</link>
+      <guid>doi:10.21203/rs.3.rs-12241751/v1</guid>
+      <description>Research Square — Wildfire smoke is an increasingly important cardiovascular hazard, but its interaction with social vulnerability varies geographically. We develop a county-level spatial model linking wildfire smoke exposure to cardiovascular disease progression across 3,109 contiguous U.S. counties. The model incorporates distributed-lag smoke effects, the CDC/ATSDR Social Vulnerability Index (SVI), demographic turnover, and cross-county smoke dispersion through a distance-decay kernel. The spatial simulations incorporate observed county geography and social vulnerability data, using synthetic wildfire smoke </description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Geospatial Observability for GeoAIOps: Integrating Time-Series Monitoring Infrastructure into Spatial Informatics</title>
+      <link>https://doi.org/10.48550/arxiv.2612.44949</link>
+      <guid>doi:10.48550/arxiv.2612.44949</guid>
+      <description>arXiv — Geospatial artificial intelligence for operations (GeoAIOps) aims to detect, investigate and respond to events whose meaning depends on where they happen, such as smoke reaching a city or a ship entering a closed zone. What a monitor can later establish depends on where spatial aggregation happens and which evidence is kept. We define geospatial observability, the capacity to establish how spatial observations, reference data and executed evaluations produced a geographic decision, and build it into Prometheus, an open-source monitoring system. Spatial results enter its query engine as virtual</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Advancing flood mapping through machine learning and multi-source remote sensing: aPRISMA-compliant systematic evidence synthesis, comparative benchmark, and proposedend-to-end framework (2018–2026)</title>
+      <link>https://openalex.org/W7255015040</link>
+      <guid>https://openalex.org/W7255015040</guid>
+      <description>Integrated Research Advances — Flooding causes severe socio-economic losses, making timelyflood maps essential for disaster response. Traditional field surveys and hydrodynamic models (HEC-RAS, MIKE FLOOD,LISFLOOD-FP) suffer from latency, computational costs, andcloud cover limitations. Conversely, Machine Learning (ML),Deep Learning (DL), and Synthetic Aperture Radar (SAR) enableautomated, all-weather monitoring. This PRISMA-2020 systematic synthesis (2018–2026) evaluates 430 records, retaining 37quantitative and 95 qualitative studies to benchmark algorithmsand propose an operational framework. DL dominates extent segment</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Adaptive Edge Intelligence for Environmental Acoustic Monitoring</title>
+      <link>https://doi.org/10.5281/zenodo.25718350</link>
+      <guid>doi:10.5281/zenodo.25718350</guid>
+      <description>Zenodo (CERN European Organization for Nuclear Research) — Automated acoustic monitoring in remote forests is challenged by continuously varying ambient noise, severe edge power constraints, and closed-set misclassification of unfamiliar acoustic events. We present AuraForest, an adaptive, event-driven acoustic monitoring system combining edge-side event acquisition with downstream deep learning and historical embedding verification. An Adaptive Event Prioritization Engine (AEPE) on an ESP32-S3 microcontroller dynamically adjusts energy-detection thresholds to ambient noise floors and multi-modal environmental sensors (temperature, humidity, light, vi</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Dynamic resilience assessment of communities surrounding chemical parks: A CREAM-based approach integrating fuzzy logic, grey-DEMATEL, and Bayesian networks</title>
       <link>https://doi.org/10.1371/journal.pone.0363762</link>
       <guid>doi:10.1371/journal.pone.0363762</guid>
-      <description>PLoS ONE — To address limitations in existing research on the resilience of communities near chemical industrial parks—such as an overemphasis on physical infrastructure, neglect of group cognitive traits, and inadequate traditional assessments—this study develops a tailored “scenario-based group resilience” concept. Based on this, we establish a quantitative method to evaluate the emergency response and recovery-related performance of surrounding communities under chemical accident scenarios. Unlike traditional individual- or infrastructure-focused frameworks, this concept centers on community groups, e</description>
+      <description>PLoS ONE — To address limitations in existing research on the resilience of communities near chemical industrial parks-such as an overemphasis on physical infrastructure, neglect of group cognitive traits, and inadequate traditional assessments-this study develops a tailored "scenario-based group resilience" concept. Based on this, we establish a quantitative method to evaluate the emergency response and recovery-related performance of surrounding communities under chemical accident scenarios. Unlike traditional individual- or infrastructure-focused frameworks, this concept centers on community groups, e</description>
       <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -165,6 +284,13 @@
       <link>https://doi.org/10.24114/jg.v19i1.76648</link>
       <guid>doi:10.24114/jg.v19i1.76648</guid>
       <description>JURNAL GEOGRAFI — The 2025 Tropical Cyclone Senyar generated extreme rainfall and severe flash flooding in Aceh, Indonesia, with Aceh Tamiang among the most severely affected areas. This study examined household responses to early warnings, evacuation behavior, risk perception, and post-disaster adaptation following the flash flood. A descriptive quantitative survey was conducted among 80 affected household heads or adult household members in Babo Village (n = 32) and Kota Lintang Village (n = 48). Data were collected through face-to-face interviews using a structured questionnaire and analyzed using descriptiv</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Chemical Disaster Preparedness in Malaysia</title>
+      <link>https://openalex.org/W7254979983</link>
+      <guid>https://openalex.org/W7254979983</guid>
+      <description>MAEH Journal of Environmental Health — Chemical disasters are a growing public health and environmental concern in Malaysia due to rapid industrialization, urban development, and the increasing use of hazardous chemicals. Chemical incidents such as toxic releases, fires, explosions, and oil spills can have serious impacts on human health, the environment, and the economy. This paper reviews the current status of chemical disaster preparedness in Malaysia through a review of published literature, national policies and regulations, and insights obtained from a focus group discussion involving experts from relevant agencies and organi</description>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -369,132 +495,6 @@
       <guid>doi:10.17051/jsies/03.01.06</guid>
       <description>Journal of Smart Infrastructure and Environmental Sustainability — Urban flooding is becoming increasingly severe due to rapid urbanization, inadequate drainage systems, and climate-induced extreme rainfall events. Conventional hydrological models often struggle to provide accurate real-time flood predictions because they rely on limited environmental data sources and static parameter assumptions. To address these challenges, this study proposes a Digital Twin–driven urban flood prediction and mitigation framework that integrates multi-modal environmental data, including IoT-based hydrological sensors, meteorological observations, LiDAR-derived elevation mode</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Flood Susceptibility Mapping of Etsako West Local Government Area, Edo State, Nigeria, Using Remote Sensing, GIS and the Analytic Hierarchy Process.</title>
-      <link>https://doi.org/10.37933/jete/8.4.2026.3937</link>
-      <guid>doi:10.37933/jete/8.4.2026.3937</guid>
-      <description>NIPES - Journal of Energy Technology and Environment — Flood susceptibility maps support land-use planning and disaster mitigation in flood-prone lowlands. This study mapped flood susceptibility in Etsako West Local Government Area (LGA), Edo State, Nigeria, by combining remote sensing (RS), Geographic Information Systems (GIS) and the Analytic Hierarchy Process (AHP). Six physical conditioning factors (rainfall, land use/land cover (LULC), drainage density, slope, soil and elevation) were derived from CHIRPS daily rainfall (2014 to 2023), Sentinel-2 Level-2A imagery (April to November 2023), the Copernicus GLO-30 digital elevation model and the N</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Subseasonal forecasting of fire weather using recurrent neural networks</title>
-      <link>https://doi.org/10.1016/j.agrformet.2026.111678</link>
-      <guid>doi:10.1016/j.agrformet.2026.111678</guid>
-      <description>Agricultural and Forest Meteorology — Wildfire risk prediction beyond two weeks remains a persistent gap in operational forecasting. We present a long short-term memory (LSTM) network framework for forecasting the Build-Up Index (BUI), at one- to five-week lead times across 15 hexagonal regions (“hexels”) spanning Canada’s fire-prone landscapes. Models were trained on BUI anomalies, with climate teleconnection indices included as optional predictors, and skill was assessed on a held-out test period restricted to fire-season weeks. Forecast skill was benchmarked against persistence, climatology, and the extended-range forecast from</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Architectures of Invisibility: Syrian Dom Refugees in North Lebanon and the Uneven Pathways of Post-Assad Return</title>
-      <link>https://doi.org/10.1017/rep.2026.10120</link>
-      <guid>doi:10.1017/rep.2026.10120</guid>
-      <description>The Journal of Race Ethnicity and Politics — Syrian Dom refugees represent one of the most invisibilized and structurally marginalized communities within Lebanon’s refugee landscape. Positioned at the intersection of ethnic discrimination, statelessness, gendered exploitation, and extreme socioeconomic precarity, their experiences challenge dominant narratives that frame Syrian displacement and return as uniform processes. This study examines how Syrian Dom refugees in North Lebanon experience displacement and assess the prospect of return following the fall of the Assad regime in December 2024. Drawing on mixed-methods fieldwork, includ</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>HAZE CRISIS COMMUNICATION BY THE REGIONAL GOVERNMENT OF PALANGKA RAYA CITY: A 2026 CASE STUDY</title>
-      <link>https://doi.org/10.62710/e8ghwk59</link>
-      <guid>doi:10.62710/e8ghwk59</guid>
-      <description>CARONG: Jurnal Pendidikan, Sosial dan Humaniora — Recurrent forest and land fires (karhutla) in Central Kalimantan pose severe environmental and public health threats, with 298 fire incidents burning 261.41 hectares in Palangka Raya City between June and August 2026 alone. This study examines how the Palangka Raya City Government implemented crisis communication to disseminate disaster information and public risk advisories during the 2026 haze crisis. Employing a qualitative case study design with a descriptive approach, primary data were collected through a direct interview with a disaster management officer at the Regional Disaster Managem</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>An Initial Feasibility Assessment of Unmanned Aerial Vehicles for Object Transport in Disaster-prone Volcanic Areas of Indonesia</title>
-      <link>https://doi.org/10.5614/j.eng.technol.sci.2027.1029</link>
-      <guid>doi:10.5614/j.eng.technol.sci.2027.1029</guid>
-      <description>Journal of Engineering and Technological Sciences — Indonesia has 127 active volcanoes, and many people live around them. During an eruption, roads may be blocked or damaged, which makes it difficult to deliver logistics such as food, water, and medicine to evacuation sites. This study presents an initial feasibility assessment of a hexacopter UAV (Ferto-15) for transporting payloads of 0, 1.16, 5.51, and 10.34 kg, with one flight per payload at an open sports field (Saraga, ITB) and one no-load flight at the Guntur Volcano post. Altitude, speed, distance, flight time, and battery voltage were recorded and compared with a one-step-ahead analyti</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Understanding Pedestrian–Vehicle Conflict Risk at Urban Intersections Through Regression and Spatial Modeling: Implications for Sustainable Urban Mobility</title>
-      <link>https://doi.org/10.3390/su0004697069</link>
-      <guid>doi:10.3390/su0004697069</guid>
-      <description>Sustainability — Urban intersections constitute critical environments for pedestrian safety due to complex traffic operations and frequent turning maneuvers. This study investigates pedestrian–vehicle conflict risk using a trajectory-based and spatially explicit framework applied to four urban intersections in Thessaloniki, Greece. A total of 1105 interactions were extracted from video recordings through automated trajectory processing and manual validation. Post-encroachment time (PET) was calculated for each event and analyzed both as a continuous variable and as a binary high-risk indicator. Fixed-effects l</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ALOHA-BASED HAZARD ZONE ASSESSMENT OF CHEMICAL ACCIDENTS: EMERGENCY RESPONSE AND FORENSIC INVESTIGATION — KOSJERIĆ MUNICIPALITY, SERBIA</title>
-      <link>https://doi.org/10.22190/fuwlep261006012j</link>
-      <guid>doi:10.22190/fuwlep261006012j</guid>
-      <description>Facta Universitatis, Series: Working and Living Environmental Protection — Transport and storage of hazardous chemicals present a growing risk of accidental and intentional releases. Responding effectively and collecting reliable evidence is difficult, since the size of the contaminated area varies with changing weather conditions. In this study, the ALOHA dispersion model was used to simulate the release of four toxic gases: phosgene, methylamine, hydrogen sulfide, and ethylene oxide, under different scenarios in the municipality of Kosjerić, Serbia. The results indicate that hazard zones can extend from as little as 60 meters to more than 10 kilometers, depending o</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Private Wells and Mutual Aid: A Case Study of Emergency Water Supply in the 2024 Noto Peninsula Earthquake, Japan</title>
-      <link>https://doi.org/10.1016/j.ijdrr.2026.106649</link>
-      <guid>doi:10.1016/j.ijdrr.2026.106649</guid>
-      <description>International Journal of Disaster Risk Reduction — This paper advances the literature on water security after disasters. Following the 2024 Noto Peninsula Earthquake in Nanao City, Japan, the tap water system—dependent on a long-distance aqueduct—was not restored for 3 months after the earthquake. During this period, well water was shared at a minimum of 59 locations across the city center, mainly for non-potable purposes such as washing and toilet flushing, through the voluntary opening of privately-owned wells to neighborhood residents. In this research, we identify emergency use of private wells as a kind of MAD (Modular, Adaptative, Decent</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>From Spatial Mechanisms to Social Dynamics: Pathways Enhancing Community Resilience in Cultural Landscapes — A Scoping Review</title>
-      <link>https://doi.org/10.3097/lo.2026.1157</link>
-      <guid>doi:10.3097/lo.2026.1157</guid>
-      <description>Landscape Online — Cultural landscapes are under growing pressure from climate change, land-use shifts, and social change, all of which influence how communities adapt and endure. This review identifies key spatial mechanisms that foster community resilience and examines how they operate, interact, and produce trade-offs. The review followed PRISMA-ScR guidelines and focused on literature published between 2018 and 2025, primarily identified through Google Scholar. A total of 122 peer-reviewed studies and 11 grey literature sources were included. Through an iterative thematic synthesis, seven recurring spatial m</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Surviving to thriving: Leisure as psychosocial recovery infrastructure for older disaster survivors across four disaster contexts</title>
-      <link>https://doi.org/10.1016/j.pdisas.2026.100833</link>
-      <guid>doi:10.1016/j.pdisas.2026.100833</guid>
-      <description>Progress in Disaster Science — As populations age and weather- and climate-related hazards intensify, a growing share of disaster-affected people will be older adults, who risk poor psychosocial outcomes when disruption cuts off their access to valued activities and social ties. Recovery planning rarely treats this loss as a policy concern. Extending recent evidence on arts and cultural participation in recovery, we examined the roles of leisure in maintaining or enhancing the mental health of older disaster survivors at four sites: the 2011 Great East Japan Earthquake and Tsunami, the 2024 Hualien earthquake in Taiwan, the</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Urban Trees: Surviving and Thriving in a Complex, Human-Made Environment</title>
-      <link>https://doi.org/10.1007/978-3-032-43351-0_2</link>
-      <guid>doi:10.1007/978-3-032-43351-0_2</guid>
-      <description>Springer eBooks — Urban trees grow in environments that differ fundamentally from natural forests, where human activities shape nearly every aspect of their development, functioning, and survival. This chapter examines how trees function within these highly modified environments and how they continue to provide essential ecosystem services despite multiple environmental constraints. Beginning with the question of what constitutes an urban tree, the chapter explores the biological foundations of tree performance, including radial growth, wood formation, vascular architecture, hydraulic transport, water relations</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Co-benefits of smart parking: Reducing air pollution and carbon emissions in China</title>
-      <link>https://doi.org/10.1016/j.cities.2026.107995</link>
-      <guid>doi:10.1016/j.cities.2026.107995</guid>
-      <description>Cities — As urbanization and motorization increase, cities face growing challenges related to traffic congestion, air pollution, and carbon emissions. This study evaluates the environmental effects of China's electronic toll collection smart parking pilot using panel data for 277 cities from 2016 to 2022. We combine difference-in-differences estimation with a coupling coordination index to examine carbon emissions, air quality, and their joint outcome. The baseline estimates indicate approximately 20.6% lower total carbon emissions and a 5.462-point reduction in the air quality index. Carbon-emission e</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>A GeoAI Framework Integrating Wireless Antenna Sensing and Artificial Intelligence for Urban Environmental Modeling in 6G Smart Cities</title>
-      <link>https://doi.org/10.14445/23488379/ijeee-v13i12p107</link>
-      <guid>doi:10.14445/23488379/ijeee-v13i12p107</guid>
-      <description>International Journal of Electrical and Electronics Engineering — Future 6G smart cities will need sophisticated, scalable, and economical systems for ongoing environmental monitoring and urban management. Dense arrays of specialised environmental sensors, which provide limited spatial coverage and are costly to install, are the foundation of conventional monitoring systems. Monitoring the urban environment is now crucial to building resilient and sustainable smart cities. In this study, we combine wireless antenna sensing, geospatial artificial intelligence, and deep learning methods for spatial environmental forecasting to present a GeoAI-driven antenna-ce</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Particulate matter and respiratory hospital admissions in a highly aged population: short-term effects on asthma and COPD</title>
-      <link>https://doi.org/10.1016/j.ijheh.2026.114966</link>
-      <guid>doi:10.1016/j.ijheh.2026.114966</guid>
-      <description>International Journal of Hygiene and Environmental Health — Short-term exposure to particulate matter (PM) is associated with respiratory morbidity but evidence from highly aged Southern European populations remains limited. We assessed associations between short-term exposure to PM10 and PM2.5 and unscheduled hospital admissions for asthma and chronic obstructive pulmonary disease (COPD) in Asturias, Northern Spain. A time-stratified case-crossover study was conducted including hospital admissions from 2016 to 2023. Daily PM concentrations were estimated at census tract level using spatiotemporal models. County-specific conditional logistic regression</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>DYNAMIC TSUNAMI EVACUATION ASSESSMENT THROUGH LOOSE COUPLING OF HYDRODYNAMIC AND AGENT-BASED MODELS</title>
-      <link>https://doi.org/10.21660/2026.148.5799</link>
-      <guid>doi:10.21660/2026.148.5799</guid>
-      <description>International Journal of Geomate — Rapid tsunami evacuation requires simulation frameworks capable of representing both the temporal evolution of inundation and the dynamic response of evacuees. However, many existing studies rely on static inundation maps that do not fully capture this dynamic interaction. This study proposes a one-way loose-coupled framework integrating sequential COMCOT tsunami inundation rasters with an agent-based evacuation model implemented in the GAMA platform, enabling dynamic interaction between evolving tsunami hazards and evacuation processes under progressively expanding Early Warning Coverage (EWC</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Drought risk to pastoral livelihoods in West Africa: a multidimensional assessment integrating expert-based analytic hierarchy process and spatial analysis</title>
-      <link>https://doi.org/10.1038/s41598-026-85289-y</link>
-      <guid>doi:10.1038/s41598-026-85289-y</guid>
-      <description>Scientific Reports — Drought poses recurring challenges to pastoral livelihoods in West Africa, requiring a comprehensive understanding of its risk factors. This study employs a multidimensional approach, integrating hazard, exposure, and vulnerability components to assess drought risk using the Analytic Hierarchy Process (AHP), a multicriteria decision-making technique and cluster analyses. By combining satellite and georeferenced data, statistical analysis, and expert opinions, the research identifies key variables and assigns weights to 8 factors influencing drought vulnerability. The study examines access to w</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>THE ROLE OF ARTIFICIAL INTELLIGENCE IN COMBATING CLIMATE CHANGE: CURRENT APPLICATIONS AND FUTURE PERSPECTIVES</title>
-      <link>https://doi.org/10.5281/zenodo.25529784</link>
-      <guid>doi:10.5281/zenodo.25529784</guid>
-      <description>Zenodo (CERN European Organization for Nuclear Research) — Climate change is increasingly affecting natural environments and human life through rising global temperatures, irregular precipitation, prolonged droughts, extreme weather events, and forest fires. Declining water availability, reduced soil productivity, ecosystem disruption, and biodiversity loss are among its major consequences for environmental sustainability. Addressing these interconnected challenges requires timely recognition of environmental changes, efficient resource use, and evidence-informed decisions. Artificial intelligence offers important opportunities through its capacity to</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Ride-hailing adoption, current use, usage frequency, and perceived barriers among older adults</title>
-      <link>https://doi.org/10.1016/j.tbs.2026.101472</link>
-      <guid>doi:10.1016/j.tbs.2026.101472</guid>
-      <description>Travel Behaviour and Society — This study examines multiple dimensions of ride-hailing behavior among older adults, including adoption, current participation, current-versus-former use among previous users, usage frequency, and perceived barriers. Weighted survey data from the Chicago Metropolitan Agency for Planning region are analyzed using binary and ordered logistic regression models, with Firth penalized logistic regression used as a sensitivity check for the older-adult subgroup binary models. Compared with adults younger than 65 years, older adults are significantly less likely to have used ride-hailing and to report</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
