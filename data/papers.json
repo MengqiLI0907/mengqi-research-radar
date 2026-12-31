@@ -1,25 +1,19 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T23:18:30Z",
+    "generated_at": "2026-12-31T18:54:24Z",
     "mode": "openalex_sync",
     "source": "OpenAlex",
     "query_count": 12,
     "failed_queries": 0,
     "new_ids": [
-      "doi:10.21203/rs.3.rs-12241751/v1",
-      "https://openalex.org/W7255015040",
-      "doi:10.48550/arxiv.2612.44949",
-      "doi:10.1057/s41599-026-09335-w",
-      "doi:10.35429/ejrop.2026.12.20.3.1.14",
-      "doi:10.21203/rs.3.rs-11907233/v1",
-      "doi:10.1088/1748-9326/aece1f",
-      "doi:10.5281/zenodo.25718350",
-      "doi:10.1057/s41599-026-09308-z",
-      "doi:10.1038/s41597-026-08757-0",
-      "doi:10.1038/s41597-026-08511-6",
-      "doi:10.1057/s41599-026-09082-y",
-      "doi:10.1057/s41599-026-09322-1",
-      "https://openalex.org/W7254979983"
+      "doi:10.5281/zenodo.25743764",
+      "doi:10.31223/x5xn9r",
+      "doi:10.5281/zenodo.25752777",
+      "doi:10.1080/17538947.2026.2774569",
+      "doi:10.58830/ozgur.pub1887.c8564",
+      "https://openalex.org/W7214772988",
+      "doi:10.1038/s42949-026-00473-3",
+      "doi:10.1038/s41467-026-80375-1"
     ]
   },
   "papers": [
@@ -48,6 +42,32 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.58830/ozgur.pub1887.c8564",
+      "title": "Multi-Criteria Spatial Risk Analysis for Climate-Resilient Tourism Planning: The Case of Behramkale Kadırga Bay",
+      "authors": [
+        "Elçin Durmaz",
+        "Halil Serhan Saner",
+        "Doğan Dursun"
+      ],
+      "journal": "Özgür Yayınları eBooks",
+      "date": "2026-12-30",
+      "doi": "10.58830/ozgur.pub1887.c8564",
+      "url": "https://doi.org/10.58830/ozgur.pub1887.c8564",
+      "oa_url": "https://www.ozguryayinlari.com/site/en/catalog/download/1887/11181/31826",
+      "is_oa": true,
+      "citations": 0,
+      "type": "book-chapter",
+      "abstract": "Climate change threatens the sustainability of tourism destinations by increasing exposure to multiple environmental hazards. Coastal tourism areas are particularly vulnerable to heatwaves, wildfires, floods, coastal erosion, sea-level rise, and mass movements, necessitating the integration of climate risks into planning processes. This study proposes a multi-criteria spatial risk analysis framework for climate-resilient tourism planning. A Geographic Information Systems (GIS)-based database comprising 98 spatial layers was developed, and six climate-related hazards were assessed through hazard-specific spatial classification procedures. The resulting layers were integrated using a Multi-Criteria Decision-Making (MCDM) approach based on direct expert judgement, ordinal scoring, and weighted linear combination. Wildfires and mass movements received the highest weights (0.25 each), followed by heatwaves and flooding (0.15 each), and sea-level rise and coastal erosion (0.10 each). The framework was applied to Behramkale Kadırga Bay, Türkiye. Integrated risk scores ranged from 0.15 to 4.85, with a mean of 1.34 and a median of 1.50. Three risk categories were delineated using Jenks natural breaks classification, with thresholds of 1.15 and 2.15. High-risk zones were identified around the Ancient Harbour Area, the traditional settlement of Behramkale, and sections of the Kadırga Bay shoreline. The assessment incorporated existing land uses and potential development areas designated in legally effective spatial plans. Risk zones were integrated into spatial planning proposals at 1:25,000 and 1:5,000 scales to inform zoning, land-use allocation, and development control. The framework provides a practical decision-support tool for integrating climate adaptation into tourism planning and management.",
+      "categories": [
+        "smoke",
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-31"
     },
     {
       "id": "doi:10.3389/phrs.2026.1610588",
@@ -236,30 +256,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-11"
-    },
-    {
-      "id": "doi:10.1016/j.tranpol.2026.104589",
-      "title": "Spatial and distributional impacts of Low Emission Zones using a dynamic transport simulator",
-      "authors": [
-        "Lucas Javaudin",
-        "André de Palma"
-      ],
-      "journal": "Transport Policy",
-      "date": "2026-12-07",
-      "doi": "10.1016/j.tranpol.2026.104589",
-      "url": "https://doi.org/10.1016/j.tranpol.2026.104589",
-      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0967070X26005998/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Low Emission Zones (LEZs) are widely implemented in European cities to improve air quality by restricting access for the most polluting vehicles. However, their effects on air quality, travel behavior, road congestion, and social inequalities often remain difficult to predict due to the interdependence of travelers’ decisions. This paper evaluates the LEZ implemented in the Greater Paris area using METROPOLIS2, a dynamic agent-based transport simulator. METROPOLIS2 models equilibrium travel decisions – mode, departure time and route choice – across large-scale road networks for millions of agents. Our analysis quantifies the LEZ’s impact on travel surplus and pollution exposure for individuals both inside and outside the zone. The findings suggest that while the LEZ significantly improves air quality and reduces CO 2 emissions, it also creates disparities: a small segment of the population bears most of the travel costs, while others benefit from reduced congestion. Because these losses are concentrated among a relatively small number of individuals, they can potentially be addressed through targeted compensation. We show that providing owners of non-compliant vehicles with access to affordable electric-vehicle rentals increases average travel surplus while further improving air quality. This result illustrates how policies that directly relax the mobility constraints created by a LEZ can mitigate its distributional costs without compromising – and potentially while reinforcing – its environmental effectiveness.",
-      "categories": [
-        "smoke",
-        "mobility",
-        "justice"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-10"
     },
     {
       "id": "doi:10.1111/risa.70435",
@@ -499,6 +495,30 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-16"
+    },
+    {
+      "id": "doi:10.1016/j.tranpol.2026.104589",
+      "title": "Spatial and distributional impacts of Low Emission Zones using a dynamic transport simulator",
+      "authors": [
+        "Lucas Javaudin",
+        "André de Palma"
+      ],
+      "journal": "Transport Policy",
+      "date": "2026-12-07",
+      "doi": "10.1016/j.tranpol.2026.104589",
+      "url": "https://doi.org/10.1016/j.tranpol.2026.104589",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0967070X26005998/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Low Emission Zones (LEZs) are widely implemented in European cities to improve air quality by restricting access for the most polluting vehicles. However, their effects on air quality, travel behavior, road congestion, and social inequalities often remain difficult to predict due to the interdependence of travelers’ decisions. This paper evaluates the LEZ implemented in the Greater Paris area using METROPOLIS2, a dynamic agent-based transport simulator. METROPOLIS2 models equilibrium travel decisions – mode, departure time and route choice – across large-scale road networks for millions of agents. Our analysis quantifies the LEZ’s impact on travel surplus and pollution exposure for individuals both inside and outside the zone. The findings suggest that while the LEZ significantly improves air quality and reduces CO 2 emissions, it also creates disparities: a small segment of the population bears most of the travel costs, while others benefit from reduced congestion. Because these losses are concentrated among a relatively small number of individuals, they can potentially be addressed through targeted compensation. We show that providing owners of non-compliant vehicles with access to affordable electric-vehicle rentals increases average travel surplus while further improving air quality. This result illustrates how policies that directly relax the mobility constraints created by a LEZ can mitigate its distributional costs without compromising – and potentially while reinforcing – its environmental effectiveness.",
+      "categories": [
+        "smoke",
+        "mobility",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-10"
     },
     {
       "id": "doi:10.22541/essoar.15013020/v1",
@@ -2254,6 +2274,32 @@
       ],
       "source": "curated",
       "first_seen": "2026-11-13"
+    },
+    {
+      "id": "doi:10.31223/x5xn9r",
+      "title": "Evaluating Machine Approaches for Electrical Transmission Tower Detection from Optical Imagery",
+      "authors": [
+        "Justin Guthrie",
+        "Dante Groccia",
+        "Edward J. Oughton"
+      ],
+      "journal": "EarthArXiv (California Digital Library)",
+      "date": "2026-12-30",
+      "doi": "10.31223/x5xn9r",
+      "url": "https://doi.org/10.31223/x5xn9r",
+      "oa_url": "https://eartharxiv.org/repository/object/17091/download/29429/",
+      "is_oa": true,
+      "citations": 0,
+      "type": "preprint",
+      "abstract": "Critical infrastructure faces constant risk from natural disasters. Vulnerability modeling requires detailed and current knowledge of asset locations and their surrounding land cover, yet reliable inventories remain incomplete for many countries. Automated detection of electrical transmission towers offers promise, but existing methods do not generalize to the resolution and viewing geometry of nationally available optical sources. This study evaluates seven deep learning models (YOLOv8m, YOLOv9m, YOLOv10m, YOLOv11m, RetinaNet, Faster R-CNN, DETR), comparing performance against existing OpenStreetMap inventories. We also contribute an annotated dataset of 1,742 transmission tower instances across 5,044 images, drawn from ten balancing authorities across the United States. YOLOv8m scored highest on detecting tower centroids, at 85.5 percent, and had a 64.6 percent intersection-over-union score. For nine tested areas, we found every model displayed 12 to 48 percent superior performance on the higher voltage lines (345 kV and above) compared to lower voltage lines.",
+      "categories": [
+        "justice",
+        "geoai",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-31"
     },
     {
       "id": "doi:10.21203/rs.3.rs-11747722/v1",
@@ -4743,6 +4789,85 @@
       "first_seen": "2026-12-30"
     },
     {
+      "id": "doi:10.1038/s43247-026-04276-3",
+      "title": "Extreme rainfalls increase economic and environmental costs of highway freight",
+      "authors": [
+        "Pengjun Zhao",
+        "Zexin Yu",
+        "Huaixiao Ye",
+        "Changcheng Kan",
+        "Yitong Zhou",
+        "Shize Yang"
+      ],
+      "journal": "Communications Earth & Environment",
+      "date": "2026-12-30",
+      "doi": "10.1038/s43247-026-04276-3",
+      "url": "https://doi.org/10.1038/s43247-026-04276-3",
+      "oa_url": "https://www.nature.com/articles/s43247-026-04276-3_reference.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Climate change increases extreme rainfall, threatening highway freight, but national-scale impact assessments remain limited. Using 261 million minute-level global positioning system records from trucks in China, we develop a rainfall–transport–economy–environment framework, reporting monetary estimates in renminbi (RMB). During a single extreme rainfall event (26–29 August 2023), 79.97% of intercity freight connections experienced reduced flows. Within rainfall-exposed grids, trajectory-segment length increased by 13.4% and travel speed declined by 27.2%. The estimated road-freight gross output disturbance for this event was RMB 0.832 million, with disproportionately high relative impacts in small and lower-income cities. At the scale of an entire summer, projections under Shared Socioeconomic Pathway 3–7.0 indicate output disturbances and environmental externality losses reaching RMB 54.4 million and RMB 64.7 million in 2100, respectively, 2.35 and 2.52 times their corresponding 2023 summer baselines. These findings support weather-responsive freight management and targeted investment in transport resilience.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-20"
+    },
+    {
+      "id": "doi:10.1038/s42949-026-00491-1",
+      "title": "Interconnectedness enhances robustness under mode-specific disruptions that diminishes during concurrent failures in multimodal transit systems",
+      "authors": [
+        "Danish Mansoor Tantary",
+        "Raviraj Dave",
+        "Dongqin Zhou",
+        "Auroop Ratan Ganguly"
+      ],
+      "journal": "npj Urban Sustainability",
+      "date": "2026-12-30",
+      "doi": "10.1038/s42949-026-00491-1",
+      "url": "https://doi.org/10.1038/s42949-026-00491-1",
+      "oa_url": "https://www.nature.com/articles/s42949-026-00491-1_reference.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "The likelihood of transit systems being disrupted by urban flooding is increasing, particularly amid climate change and ongoing urbanization. Flood-induced disruptions can propagate across interconnected transit modes, reducing system-wide connectivity and passenger-serving performance. Despite recent advances in transportation resilience, most flood-transit assessments have overlooked compound hazards and their resulting dynamic disruption. Here we examine how interconnectedness shapes robustness and recoverability of a multimodal (subway-bus) transit system under dynamic compound flooding, using the Massachusetts Bay Transportation Authority (MBTA) transit system as a case study. Our results show that multimodal coupling enhances robustness under mode-specific disruptions, whereas this advantage disappears when both modes are disrupted concurrently. Passenger losses are likewise lower in the multimodal system under isolated flood hazards, which, however, rise by 82% under compound flooding. Further, targeted restoration substantially outperforms random restoration during post-perturbation recovery, yielding several-fold higher performance gains by prioritizing key passenger corridors. These findings provide network-level insights that can help identify vulnerable multimodal corridors and inform restoration priorities in transit systems exposed to future urban flood risk.",
+      "categories": [
+        "mobility",
+        "justice",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "doi:10.5281/zenodo.25752777",
+      "title": "Environmental monitoring in the digital age: Integrating GeO AI, Remote sensing, IoT and digital twins for real-time planetary Stewardship",
+      "authors": [
+        "Rajesh Kumar Mishra",
+        "Rekha Agarwal",
+        "Divyansh Mishra"
+      ],
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2026-12-29",
+      "doi": "10.5281/zenodo.25752777",
+      "url": "https://doi.org/10.5281/zenodo.25752777",
+      "oa_url": "https://zenodo.org/records/25752778/files/JSRI-SEPTEMBER2025.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Rapid advances in satellite remote sensing, low-cost Internet of Things (IoT) sensors, and geospatial artificial intelligence (GeoAI), combined with emerging 'digital twin' frameworks, have transformed environmental monitoring from episodic, sparse measurements to dense, near-real-time, multi-scale observational systems. This paper reviews the state of the art of digital tools used for environmental monitoring, compares strengths and limitations, describes representative workflows and case studies (air quality, greenhouse gases, water quality, and biodiversity), and outlines methodological best practices for data fusion, uncertainty quantification, and operational deployment. We highlight quantitative trends (growth of high- resolution Earth observation, proliferation of IoT sensor networks, and rapid maturation of GeoAI models), discuss societal, ethical and technical challenges (bias, data governance, model interpretability, and validation), and propose a research roadmap emphasizing interoperable standards, hybrid physics-AI models, and inclusive co-design with stakeholders",
+      "categories": [
+        "smoke",
+        "geoai",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-31"
+    },
+    {
       "id": "doi:10.48550/arxiv.2612.44949",
       "title": "Geospatial Observability for GeoAIOps: Integrating Time-Series Monitoring Infrastructure into Spatial Informatics",
       "authors": [
@@ -5134,60 +5259,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-21"
-    },
-    {
-      "id": "doi:10.1038/s43247-026-04276-3",
-      "title": "Extreme rainfalls increase economic and environmental costs of highway freight",
-      "authors": [
-        "Pengjun Zhao",
-        "Zexin Yu",
-        "Huaixiao Ye",
-        "Changcheng Kan",
-        "Yitong Zhou",
-        "Shize Yang"
-      ],
-      "journal": "Communications Earth & Environment",
-      "date": "2026-12-19",
-      "doi": "10.1038/s43247-026-04276-3",
-      "url": "https://doi.org/10.1038/s43247-026-04276-3",
-      "oa_url": "https://www.nature.com/articles/s43247-026-04276-3_reference.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Climate change increases extreme rainfall, threatening highway freight, but national-scale impact assessments remain limited. Using 261 million minute-level global positioning system records from trucks in China, we develop a rainfall–transport–economy–environment framework, reporting monetary estimates in renminbi (RMB). During a single extreme rainfall event (26–29 August 2023), 79.97% of intercity freight connections experienced reduced flows. Within rainfall-exposed grids, trajectory-segment length increased by 13.4% and travel speed declined by 27.2%. The estimated road-freight gross output disturbance for this event was RMB 0.832 million, with disproportionately high relative impacts in small and lower-income cities. At the scale of an entire summer, projections under Shared Socioeconomic Pathway 3–7.0 indicate output disturbances and environmental externality losses reaching RMB 54.4 million and RMB 64.7 million in 2100, respectively, 2.35 and 2.52 times their corresponding 2023 summer baselines. These findings support weather-responsive freight management and targeted investment in transport resilience.",
-      "categories": [
-        "mobility",
-        "justice",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-20"
-    },
-    {
-      "id": "doi:10.1038/s42949-026-00491-1",
-      "title": "Interconnectedness enhances robustness under mode-specific disruptions that diminishes during concurrent failures in multimodal transit systems",
-      "authors": [
-        "Danish Mansoor Tantary",
-        "Raviraj Dave",
-        "Dongqin Zhou",
-        "Auroop Ratan Ganguly"
-      ],
-      "journal": "npj Urban Sustainability",
-      "date": "2026-12-18",
-      "doi": "10.1038/s42949-026-00491-1",
-      "url": "https://doi.org/10.1038/s42949-026-00491-1",
-      "oa_url": "https://www.nature.com/articles/s42949-026-00491-1_reference.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "The likelihood of transit systems being disrupted by urban flooding is increasing, particularly amid climate change and ongoing urbanization. Flood-induced disruptions can propagate across interconnected transit modes, reducing system-wide connectivity and passenger-serving performance. Despite recent advances in transportation resilience, most flood-transit assessments have overlooked compound hazards and their resulting dynamic disruption. Here we examine how interconnectedness shapes robustness and recoverability of a multimodal (subway-bus) transit system under dynamic compound flooding, using the Massachusetts Bay Transportation Authority (MBTA) transit system as a case study. Our results show that multimodal coupling enhances robustness under mode-specific disruptions, whereas this advantage disappears when both modes are disrupted concurrently. Passenger losses are likewise lower in the multimodal system under isolated flood hazards, which, however, rise by 82% under compound flooding. Further, targeted restoration substantially outperforms random restoration during post-perturbation recovery, yielding several-fold higher performance gains by prioritizing key passenger corridors. These findings provide network-level insights that can help identify vulnerable multimodal corridors and inform restoration priorities in transit systems exposed to future urban flood risk.",
-      "categories": [
-        "mobility",
-        "justice",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-19"
     },
     {
       "id": "doi:10.1016/j.resourpol.2026.106123",
@@ -7024,6 +7095,31 @@
       "first_seen": "2026-11-21"
     },
     {
+      "id": "doi:10.1021/acsestair.5c00277",
+      "title": "Evaluation of Smoke Exposure Risk from January 2025 Los Angeles Wildfires Using Crowdsourced Data",
+      "authors": [
+        "Yi Ji",
+        "Christopher Devlin",
+        "Cesunica E. Ivey"
+      ],
+      "journal": "ACS ES&T Air",
+      "date": "2026-01-30",
+      "doi": "10.1021/acsestair.5c00277",
+      "url": "https://doi.org/10.1021/acsestair.5c00277",
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12910550/",
+      "is_oa": true,
+      "citations": null,
+      "type": "article",
+      "abstract": "Analyzes indoor and outdoor PM2.5 from PurpleAir sensors during the January 2025 Los Angeles fires, examining exposure differences across communities.",
+      "categories": [
+        "smoke",
+        "justice",
+        "remote"
+      ],
+      "source": "curated",
+      "first_seen": "2026-11-13"
+    },
+    {
       "id": "doi:10.1007/978-3-032-36101-1_2",
       "title": "Strategic Resilience in Rail Infrastructure: Lessons from International Resilience Initiatives",
       "authors": [
@@ -7174,31 +7270,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-18"
-    },
-    {
-      "id": "doi:10.1021/acsestair.5c00277",
-      "title": "Evaluation of Smoke Exposure Risk from January 2025 Los Angeles Wildfires Using Crowdsourced Data",
-      "authors": [
-        "Yi Ji",
-        "Christopher Devlin",
-        "Cesunica E. Ivey"
-      ],
-      "journal": "ACS ES&T Air",
-      "date": "2026-01-30",
-      "doi": "10.1021/acsestair.5c00277",
-      "url": "https://doi.org/10.1021/acsestair.5c00277",
-      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12910550/",
-      "is_oa": true,
-      "citations": null,
-      "type": "article",
-      "abstract": "Analyzes indoor and outdoor PM2.5 from PurpleAir sensors during the January 2025 Los Angeles fires, examining exposure differences across communities.",
-      "categories": [
-        "smoke",
-        "justice",
-        "remote"
-      ],
-      "source": "curated",
-      "first_seen": "2026-11-13"
     },
     {
       "id": "doi:10.1177/23998083261509701",
@@ -7923,35 +7994,6 @@
       "first_seen": "2026-12-26"
     },
     {
-      "id": "doi:10.1016/j.ijheh.2026.114966",
-      "title": "Particulate matter and respiratory hospital admissions in a highly aged population: short-term effects on asthma and COPD",
-      "authors": [
-        "Isabel Martínez-Pérez",
-        "Massimo Stafoggia",
-        "Isabel García-Cuesta",
-        "Sami Petricola",
-        "Antònia Valentín",
-        "Mònica Guxens",
-        "Rocío Fernández‐Iglesias",
-        "Ana Fernández‐Somoano"
-      ],
-      "journal": "International Journal of Hygiene and Environmental Health",
-      "date": "2026-12-22",
-      "doi": "10.1016/j.ijheh.2026.114966",
-      "url": "https://doi.org/10.1016/j.ijheh.2026.114966",
-      "oa_url": "https://www.sciencedirect.com/science/article/pii/S1438463926002269/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Short-term exposure to particulate matter (PM) is associated with respiratory morbidity but evidence from highly aged Southern European populations remains limited. We assessed associations between short-term exposure to PM10 and PM2.5 and unscheduled hospital admissions for asthma and chronic obstructive pulmonary disease (COPD) in Asturias, Northern Spain. A time-stratified case-crossover study was conducted including hospital admissions from 2016 to 2023. Daily PM concentrations were estimated at census tract level using spatiotemporal models. County-specific conditional logistic regression models, adjusted for temperature using distributed lag non-linear terms and for public holidays, were fitted for single-day lags (0-5) and moving-average exposure windows (0-1, 2-5 and 0-5 days), and then pooled using random-effects meta-analysis. Effect modification by sex and by age group was also evaluated. PM exposure was associated with increased hospital admissions for both outcomes, with distinct temporal patterns. Asthma showed a more immediate response, with the strongest associations at lag 0, while COPD showed a more delayed response, with the largest estimates for the 0-5 day moving average. Across both diseases, PM2.5 yielded stronger associations than PM10. The clearest and most consistent effects were observed among individuals aged 65 years or older, while associations in younger groups were weaker and often non-significant. Short-term PM exposure, particularly PM2.5, was associated with an increased risk of respiratory hospital admissions. Findings highlight the need to account for population age structure when evaluating the public health burden of air pollution and designing prevention strategies for vulnerable groups.",
-      "categories": [
-        "smoke",
-        "justice"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-24"
-    },
-    {
       "id": "doi:10.21660/2026.148.5799",
       "title": "DYNAMIC TSUNAMI EVACUATION ASSESSMENT THROUGH LOOSE COUPLING OF HYDRODYNAMIC AND AGENT-BASED MODELS",
       "authors": [
@@ -8474,6 +8516,35 @@
       ],
       "source": "openalex",
       "first_seen": "2026-11-16"
+    },
+    {
+      "id": "doi:10.1016/j.ijheh.2026.114966",
+      "title": "Particulate matter and respiratory hospital admissions in a highly aged population: short-term effects on asthma and COPD",
+      "authors": [
+        "Isabel Martínez-Pérez",
+        "Massimo Stafoggia",
+        "Isabel García-Cuesta",
+        "Sami Petricola",
+        "Antònia Valentín",
+        "Mònica Guxens",
+        "Rocío Fernández‐Iglesias",
+        "Ana Fernández‐Somoano"
+      ],
+      "journal": "International Journal of Hygiene and Environmental Health",
+      "date": "2026-12-22",
+      "doi": "10.1016/j.ijheh.2026.114966",
+      "url": "https://doi.org/10.1016/j.ijheh.2026.114966",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S1438463926002269/pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Short-term exposure to particulate matter (PM) is associated with respiratory morbidity but evidence from highly aged Southern European populations remains limited. We assessed associations between short-term exposure to PM10 and PM2.5 and unscheduled hospital admissions for asthma and chronic obstructive pulmonary disease (COPD) in Asturias, Northern Spain. A time-stratified case-crossover study was conducted including hospital admissions from 2016 to 2023. Daily PM concentrations were estimated at census tract level using spatiotemporal models. County-specific conditional logistic regression models, adjusted for temperature using distributed lag non-linear terms and for public holidays, were fitted for single-day lags (0-5) and moving-average exposure windows (0-1, 2-5 and 0-5 days), and then pooled using random-effects meta-analysis. Effect modification by sex and by age group was also evaluated. PM exposure was associated with increased hospital admissions for both outcomes, with distinct temporal patterns. Asthma showed a more immediate response, with the strongest associations at lag 0, while COPD showed a more delayed response, with the largest estimates for the 0-5 day moving average. Across both diseases, PM2.5 yielded stronger associations than PM10. The clearest and most consistent effects were observed among individuals aged 65 years or older, while associations in younger groups were weaker and often non-significant. Short-term PM exposure, particularly PM2.5, was associated with an increased risk of respiratory hospital admissions. Findings highlight the need to account for population age structure when evaluating the public health burden of air pollution and designing prevention strategies for vulnerable groups.",
+      "categories": [
+        "smoke",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-24"
     },
     {
       "id": "doi:10.1088/2753-3751/aecb79",
@@ -9958,6 +10029,59 @@
       "first_seen": "2026-12-30"
     },
     {
+      "id": "doi:10.1080/17538947.2026.2774569",
+      "title": "The evolution of GIS applications in disaster management: a retrospective bibliometric study from 1991 to 2025",
+      "authors": [
+        "Weilian Li",
+        "Yuanying Zhang",
+        "Qingqing Ran",
+        "Pei Dang",
+        "Jun Zhu",
+        "Qing Zhu",
+        "Youness Dehbi"
+      ],
+      "journal": "International Journal of Digital Earth",
+      "date": "2026-12-29",
+      "doi": "10.1080/17538947.2026.2774569",
+      "url": "https://doi.org/10.1080/17538947.2026.2774569",
+      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/17538947.2026.2774569?needAccess=true",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Over the past several decades, Geographic Information Systems (GIS) have played a pivotal role in applying information technologies to disaster prevention and mitigation. However, systematic quantitative reviews of the development and emerging trends of GIS applications in disaster management remain limited. This study analyzes 35,452 articles and reviews indexed in the Web of Science Core Collection and Scopus between 1991 and 2025. Using bibliometric analysis and topic modeling, it examines publication patterns and identifies thematic clusters reflecting use of GIS and related geospatial technologies in disaster management. The results show sustained growth in publication output, with China and the United States as leading contributors. Natural Hazards is the most productive journal, while Remote Sensing shows marked growth in recent years. The five topic clusters cover landslide susceptibility modeling, seismic and fault processes, drought monitoring and climate indices, remote sensing-based flood monitoring, and disaster risk assessment. These topics indicate that GIS supports environmental data integration, process analysis, susceptibility prediction, disaster detection, and risk assessment across landslides, earthquakes, droughts, and floods. The increasing integration of GIS with Earth observation, machine learning, and deep learning also provides a methodological foundation for the development of GeoAI in disaster monitoring, spatial prediction, and decision support.",
+      "categories": [
+        "geoai",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "id": "https://openalex.org/W7214772988",
+      "title": "Thermal Stress, Agricultural Output, and Climate Vulnerability in Sumatra: A Spatial Econometric Analysis Using Satellite-Derived Evidence",
+      "authors": [
+        "Yasmin Yasmin",
+        "Uum Munawaroh"
+      ],
+      "journal": "Jurnal Perlindungan Tanaman Indonesia (Universitas Gadjah Mada)",
+      "date": "2026-12-29",
+      "doi": null,
+      "url": "https://openalex.org/W7214772988",
+      "oa_url": "https://journal.ugm.ac.id/jae/article/download/118841/45445",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Climate change poses growing challenges to agricultural productivity in tropical regions, yet studies often examine historical climate impacts and future climate vulnerability separately, limiting their value for adaptation planning. This study integrates spatial econometric analysis with a forward-looking Climate Vulnerability Index (CVI) to provide a more comprehensive assessment of climate risks to agriculture in Sumatra, Indonesia. Using a balanced panel dataset of ten provinces from 2000 to 2024, we combine agricultural productivity, satellite-derived climate and vegetation indicators, and socioeconomic variables within a spatial fixed-effects framework. Future climate vulnerability is then assessed under low, moderate, and extreme warming scenarios for the periods 2021–2040, 2041–2060, and 2061–2080. The results show a consistent temperature penalty, with a one-standard-deviation increase in abnormal temperature, reducing agricultural productivity by 0.016 percent. The vulnerability assessment identifies Lampung as persistently highly vulnerable, while South Sumatra, Aceh, and North Sumatra face increasing risks under future warming. By linking historical climate-productivity relationships with future vulnerability projections, this study provides a stronger evidence base for prioritizing adaptation measures. The findings highlight the importance of region-specific strategies, including heat-tolerant crop varieties, reliable irrigation, climate information services, and agricultural risk-transfer mechanisms to strengthen long-term agricultural resilience.",
+      "categories": [
+        "justice",
+        "resilience",
+        "remote"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-31"
+    },
+    {
       "id": "https://openalex.org/W7255015040",
       "title": "Advancing flood mapping through machine learning and multi-source remote sensing: aPRISMA-compliant systematic evidence synthesis, comparative benchmark, and proposedend-to-end framework (2018–2026)",
       "authors": [
@@ -11049,6 +11173,30 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-30"
+    },
+    {
+      "id": "doi:10.1038/s42949-026-00473-3",
+      "title": "Exposing biased risk estimation of emergency service disruptions during urban floods",
+      "authors": [
+        "Xiyu Pan",
+        "Neda Mohammadi",
+        "John Eric Taylor"
+      ],
+      "journal": "npj Urban Sustainability",
+      "date": "2026-12-30",
+      "doi": "10.1038/s42949-026-00473-3",
+      "url": "https://doi.org/10.1038/s42949-026-00473-3",
+      "oa_url": "https://www.nature.com/articles/s42949-026-00473-3_reference.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Urban flooding severely disrupts emergency services. Equitable mitigation requires identifying if socially vulnerable neighborhoods face disproportionate travel delays. Previous research overlooks estimation biases, where underestimating risks for vulnerable populations can skew assessments, ultimately hindering effective efforts to reduce risk inequities. Comparing modeled and observed ambulance response times during the 2016 Hurricane Matthew flood in Virginia Beach, we found travel time for low-income communities was underestimated by an average of 5.7 min compared with an underestimation of 1.9 min for high-income communities, which captures only 35.8% of actual risk inequity. This bias was found to be associated with greater traffic congestion and more ambulance stations being closed or running out of capacity in lower-income communities, neither of which is considered in existing approaches. This discrepancy in modeled response time underscores an improved estimation of emergency service flood disruptions to enhance healthcare safety and promote equitable risk mitigation.",
+      "categories": [
+        "mobility",
+        "justice"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-31"
     },
     {
       "id": "doi:10.5281/zenodo.25718350",
@@ -13357,6 +13505,35 @@
       "first_seen": "2026-12-30"
     },
     {
+      "id": "doi:10.1038/s41467-026-80375-1",
+      "title": "Sub-seasonal wet-dry transitions mark global wildfire hotspots",
+      "authors": [
+        "Kunlong He",
+        "Dongmei Zhao",
+        "Kunlong He",
+        "John T. Abatzoglou",
+        "Chunyu Dong",
+        "Amir AghaKouchak",
+        "Chong-Yu Xu",
+        "Qiuhua Liang"
+      ],
+      "journal": "Nature Communications",
+      "date": "2026-12-30",
+      "doi": "10.1038/s41467-026-80375-1",
+      "url": "https://doi.org/10.1038/s41467-026-80375-1",
+      "oa_url": "https://www.nature.com/articles/s41467-026-80375-1_reference.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Climate change is expected to intensify sub-seasonal wet–dry transitions (WDTs), with uncertain wildfire implications. Here, we assess WDT-associated burned area and wildland–urban interface (WUI) exposure using nonlinear association analyses. We find that burned area is associated with WDTs (median strength: 0.86; p < 0.05), while after adjustment for location and season, wildfire occurrence probability is 12% higher under WDT conditions. We find links that extend from Africa and South America for shorter WDTs to North America, Asia, and Oceania for longer WDTs. During 2001–2021, burned area and WDT intensity, duration, and transition time showed spatially coherent, field-significant positive trends. Trend-derived intensity and transition-time changes equaled 35.2% and 34.3% of their respective period means. Burned-area increases are concentrated in southeastern South America, eastern Southern Africa, Central Africa, Southeast Asia, and northern Australia, with burned area being larger in shrublands, savannas, and grasslands than in forests or croplands. WDT intensity contributes most in moderately productive, fuel-limited landscapes. Intermix WUIs show higher exposure and steeper increases than interface WUIs, particularly in Africa and Asia. These findings highlight WDTs as potential hydroclimatic precursors, suggesting that wildfire assessments that account for interacting hazards are essential.",
+      "categories": [
+        "smoke",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-31"
+    },
+    {
       "id": "doi:10.21203/rs.3.rs-11907233/v1",
       "title": "Multi-Hazard Landslide Risk Assessment for Critical Transportation Infrastructure in a Tropical Seismic Region",
       "authors": [
@@ -13409,6 +13586,28 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-30"
+    },
+    {
+      "id": "doi:10.5281/zenodo.25743764",
+      "title": "Ambient Air Pollution and Lung Cancer Risk: Air Pollution with Analogous Effect of Secondhand Tobacco Smoke Exposure and an Innovative Proposed Stepwise Exposure-Reduction EDDIA Framework",
+      "authors": [
+        "Chun Pong Lie"
+      ],
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2026-12-29",
+      "doi": "10.5281/zenodo.25743764",
+      "url": "https://doi.org/10.5281/zenodo.25743764",
+      "oa_url": "https://zenodo.org/records/25743765/files/ISRGJCMMR2342026.pdf",
+      "is_oa": true,
+      "citations": 0,
+      "type": "article",
+      "abstract": "Background: Outdoor air pollution and particulate matter are IARC Group 1 carcinogens for lung cancer, as is secondhand tobacco smoke. Objective: To compare exposure–response evidence for ambient PM2.5 with the same effect of secondhand smoke and to propose an innovative exposure-air pollution-reduction framework (EDDIA). Methods: Narrative review with an illustrative weighted log-linear regression of simulated city-level relative risks (n=40). Results: The simulation gave RR 1.10 per 10 µg/m³ PM2.5 (95% CI 1.10–1.11). Conclusion: The hazards of the air-pollution with the data indicator in (PM 2.5) shown are qualitatively parallel consistent to the second-hand smoke effect.",
+      "categories": [
+        "smoke",
+        "resilience"
+      ],
+      "source": "openalex",
+      "first_seen": "2026-12-31"
     },
     {
       "id": "doi:10.1371/journal.pone.0363762",
@@ -13867,210 +14066,6 @@
       ],
       "source": "openalex",
       "first_seen": "2026-12-25"
-    },
-    {
-      "id": "doi:10.17051/jsies/03.01.05",
-      "title": "Urban Sustainability through Smart Technologies: A Review of Global Practices and Research Progress",
-      "authors": [
-        "A. Surendar"
-      ],
-      "journal": "Journal of Smart Infrastructure and Environmental Sustainability",
-      "date": "2026-12-21",
-      "doi": "10.17051/jsies/03.01.05",
-      "url": "https://doi.org/10.17051/jsies/03.01.05",
-      "oa_url": "https://aasrresearch.com/index.php/JSIES/article/download/447/468",
-      "is_oa": true,
-      "citations": 1,
-      "type": "article",
-      "abstract": "The issue of urban sustainability is becoming a global agenda as cities are confronted with increased challenges of climate change, high rates of urbanisation, environmental degradation and scarcity of resources. Smart technologies (Internet of Things (IoT), artificial intelligence (AI), big data analytics, digital twins and intelligent infrastructure) are increasingly being placed as practical game changers to create resilient, low-carbon and human-centric city systems. The emerging literature, however, seems to be disjointed and does not suggest the comprehensive perception of the world development, thematic focus and perspectives into the future. The paper carries out a thorough Bibliometrix/ scientometric survey to chart out the intellectual framework, development and research fissures moving forward in Urban Sustainability via Smart Technologies. The paper uses a dataset collected in the web of science and processed in VOSviewer and Cited space to analyse the trends of publications in 20102024, top impact authors, world scientists network, co-citation clumps, keyword co-occurrence themes, and bursts of research. The scientometric findings indicate that there are five mainstream thematic groups, namely, smart energy and low-carbon systems, sustainable mobility, climate-resilient infrastructure, digital governance and citizen participation, and data-driven urban planning. The timeline visualisation and burst detection imply that there is an evident move toward technology-focused smart city studies to the resilient, circular, and socially inclusive models. A comparative analysis across regions shows that the Global North and Global South have some differences regarding the importance of technology adoption and sustainability. The research notes that there are key gaps, such as the poor inclusion of social sustainability, a lack of assessment frameworks, absence of representation of the Global South, and the necessity of ethical digital governance. Last but not least, the paper offers a research roadmap in the future that entails the use of AI-supported sustainability modelling, digital twin-climate interlacing, anthropocentric smart governance, and multidomestic innovation. The review makes a contribution to the comprehensive, evidence-based vision of the productive implementation of smart technologies in speeding up the process of achieving sustainable urban futures.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-15"
-    },
-    {
-      "id": "doi:10.3390/su182413072",
-      "title": "Natural, Climate-Related, and Hydrogeological Hazards in Road and Railway Tunnels: A Review of Infrastructure Safety, Resilience, and Sustainable Adaptation Strategies",
-      "authors": [
-        "Davide Berardi",
-        "Alessio De Angelis",
-        "Angelo Liberta",
-        "Mara Lombardi"
-      ],
-      "journal": "Sustainability",
-      "date": "2026-12-21",
-      "doi": "10.3390/su182413072",
-      "url": "https://doi.org/10.3390/su182413072",
-      "oa_url": "https://www.mdpi.com/2071-1050/18/24/13072/pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Transport tunnels are exposed to a range of natural and climate-related phenomena and require novel approaches to assess and modify them to maintain safe functionality. Extensive rainfall, water ingress, earth movement, and ground movement demonstrate the inadequacy of current deterministic methods for evaluating tunnels over extended timeframes. This paper presents a critical review of 62 publications selected through a structured bibliographic search covering the period 2016–2026. The review distinguishes direct evidence concerning road and railway tunnels from transferable findings obtained in other underground infrastructure settings and contextual evidence at the slope and transport-network scales. Four interconnected thematic domains are examined: climate-related and multi-hazard dynamics, thermo-hydro-mechanical processes, landslide susceptibility and tunnel-portal stability, and geotechnical modelling and transport-network resilience. A comparative evidence synthesis examines hazard mechanisms, structural and operational consequences, numerical and data-driven modelling approaches, monitoring technologies, and mitigation strategies, with particular attention to their applicability, validation maturity, and sources of uncertainty. Our findings demonstrate the importance of incorporating structural safety together with serviceability and system-wide robustness into an asset management approach to support risk-based decision-making. Particular attention is also devoted to the potential effects of tunnel drainage and groundwater-control measures on surrounding hydrogeological systems, for which long-term environmental evidence remains limited. The review identifies research priorities and methodological considerations supporting the development of sustainable and adaptive tunnel-management strategies.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-22"
-    },
-    {
-      "id": "doi:10.48550/arxiv.2612.35289",
-      "title": "Carbon naturally darkens as it browns",
-      "authors": [
-        "Timothy A. Sipkens",
-        "Rym Mehri",
-        "Joel Christopher Corbin"
-      ],
-      "journal": "arXiv",
-      "date": "2026-12-21",
-      "doi": "10.48550/arxiv.2612.35289",
-      "url": "https://doi.org/10.48550/arxiv.2612.35289",
-      "oa_url": "https://arxiv.org/pdf/2612.35289",
-      "is_oa": true,
-      "citations": 0,
-      "type": "preprint",
-      "abstract": "Light-absorbing carbon materials (LAC) are major components of fires, soils, atmospheric haze, lakes, and oceans. Their light absorption can heat the atmosphere, melt snow, and be exploited in remote sensing to map the carbon burden of atmospheres, oceans, and even interstellar dust. This light absorption is commonly observed to be broadband at visible/near-infrared wavelengths, with a wavelength dependence, $w$, that results in brown or black colours. Empirical correlations have consistently shown that browner LAC (with higher $w$) are less light absorbing than black LAC (with low $w$). Here, we propose a physically based theory based on the Tauc model that explains this correlation. We modify Tauc theory from a two-parameter model to a single-parameter model (optical bandgap, $λ_g$) by anchoring the second Tauc parameter to a reference LAC material, chosen here as mature soot. The resulting model shows excellent agreement with a compilation of literature data spanning flame soot, biomass-burning and wildfire smoke, secondary organic aerosols, and soluble carbon in soils and rivers (humic and fulvic acids). The proposed theory provides a physics-based, fully differentiable formulation of LAC optical properties that can be directly implemented into Earth system models, field-data interpretation, and remote sensing retrieval algorithms.",
-      "categories": [
-        "smoke",
-        "remote"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-23"
-    },
-    {
-      "id": "doi:10.1080/17477891.2026.2777197",
-      "title": "Structured implementation of psychosocial support in disaster management: a case study of a faith-based organisation in India",
-      "authors": [
-        "Bhavani Rao R",
-        "Bettina E. Ryf",
-        "L.M. Frey",
-        "M. L. McLain",
-        "Maneesha Vinodini Ramesh"
-      ],
-      "journal": "Environmental Hazards",
-      "date": "2026-12-21",
-      "doi": "10.1080/17477891.2026.2777197",
-      "url": "https://doi.org/10.1080/17477891.2026.2777197",
-      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/17477891.2026.2777197?needAccess=true",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Decades later, the 2004 Indian Ocean tsunami remains a critical case for understanding large-scale, complex disaster management. A major challenge in an emergency setting is coordinating actors across various sectors, particularly organising mental health and psychosocial support. Existing research focuses on specific interventions rather than integrated support systems and lacks practical examples of implementing overarching guidelines in local contexts. This study bridges this gap by presenting an in-depth case analysis of a faith-based organisation (FBO) that provided a multi-sectoral disaster relief program in a tsunami-affected region of southern India. Primary data were collected through semi-structured interviews with tsunami survivors and FBO relief responders (N = 44), and secondary data through a review of grey literature. Qualitative analysis revealed that physical and psychological needs were simultaneously addressed in a subtle, detailed, and culturally responsive manner. The findings were synthesised into a structured overview, leading to a systems approach to disaster management by integrating two established frameworks: the five capitals of the sustainable livelihood approach and Hobfoll’s five elements for mass trauma intervention. On this basis, we introduce the Sustainable Psychosocial Development Approach, which provides an initial framework for catastrophe-induced evacuation and livelihood rebuilding in low-income populations, where community engagement is essential. Policy highlightsThe SPDA framework illustrates how policymakers and disaster relief agencies can build strategic alliances with community leaders and local NGOs to establish coordinated mental health and psychosocial support (MHPSS) responses in disaster-prone areas, based on rapid, continuous needs assessments. The findings show that MHPSS interventions can extend beyond enhancing human and social capital and integrate across multiple sectors, drawing on the synthesis of two validated frameworks.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-23"
-    },
-    {
-      "id": "doi:10.1038/s41598-026-84549-1",
-      "title": "Mapping mobility responses to disruptions: a symmetric index and comparative analysis",
-      "authors": [
-        "Danial Alizadeh",
-        "Somayeh Dodge"
-      ],
-      "journal": "Scientific Reports",
-      "date": "2026-12-19",
-      "doi": "10.1038/s41598-026-84549-1",
-      "url": "https://doi.org/10.1038/s41598-026-84549-1",
-      "oa_url": "https://www.nature.com/articles/s41598-026-84549-1_reference.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Human movement follows regular patterns under normal conditions but is substantially interrupted during disruptive events such as natural hazards and pandemics. Quantifying movement responses is essential for identifying affected areas and evaluating urban resilience. Several indices are commonly used to quantify changes in movement patterns during disruptions; however, they often lack symmetry, assigning different magnitudes to equivalent proportional increases and decreases. This paper evaluates the effects of index asymmetry and uses the Symmetric Movement Variation (SMV) Index as a symmetric alternative. A network-based approach is also adopted to map movement changes within and between regions. Using 166,365,562 recorded trips across Florida, we compare SMV with three commonly used indices to examine movement responses to Hurricane Ian (September 2022). Results show that asymmetric indices can favor increases over equivalent decreases. Therefore, substantial reductions in movement may be overlooked, obscuring important behavioral responses to disruptions. In contrast, SMV treats equivalent proportional increases and decreases equally, providing a symmetric measure of proportional movement changes. These findings highlight how index selection can influence the measurement and interpretation of mobility responses, with implications for disaster response planning and emergency resource allocation.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-21"
-    },
-    {
-      "id": "doi:10.1007/s44378-026-00420-9",
-      "title": "Soil responses to temperature variability and their thermo hydraulic mechanical and ecological implications",
-      "authors": [
-        "Zamiul Ahmed",
-        "Shoma Hore",
-        "Raisa Tabassum",
-        "Monir Hossain",
-        "Rubayet Bin Mostafiz",
-        "Md Saiful Arif Khan",
-        "Ripon Hore"
-      ],
-      "journal": "Discover Soil",
-      "date": "2026-12-19",
-      "doi": "10.1007/s44378-026-00420-9",
-      "url": "https://doi.org/10.1007/s44378-026-00420-9",
-      "oa_url": "https://link.springer.com/content/pdf/10.1007/s44378-026-00420-9.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Soil temperature variability influences heat transfer, water movement, mechanical behaviour, and biological processes, with important implications for geotechnical engineering, subsurface energy systems, and climate-resilient infrastructure. This review critically examines the effects of temperature variations on the thermo-hydraulic, thermo-mechanical, and ecological properties of soils, emphasizing the interactions among soil characteristics, moisture conditions, thermal regimes, and environmental boundary conditions. The reviewed studies demonstrate that soil thermal behaviour is governed by interacting factors, including texture, mineral composition, bulk density, porosity, moisture content, and organic matter. Experimental observations of surface temperature indicate that sandy soils exhibited higher temperatures than peat, red soil, and clay under the specific conditions investigated; however, this ranking is dependent on surface conditions and cannot be generalized across soil types. Thermal conductivity generally increases with bulk density and moisture content under comparable conditions, whereas organic matter amendments can reduce conductivity, with values as low as 0.17 W m−1 K−1 reported for a particular material containing 30% organic matter. Temperature-induced mechanical responses vary considerably with soil mineralogy, stress history, drainage, and loading conditions, making it inappropriate to establish universal thresholds for reversible and irreversible deformation. Similarly, temperature effects on microbial activity, organic matter decomposition, infiltration, and hydraulic conductivity depend on soil moisture, substrate availability, temperature exposure, and the specific biological or hydraulic processes considered. The review further identifies important differences between short-term surface heating, seasonal temperature fluctuations, freeze–thaw cycles, and elevated-temperature conditions associated with subsurface energy applications. These findings have practical relevance for geothermal energy systems, energy geostructures, foundation engineering, soil thermal remediation, and the assessment of infrastructure performance under changing climatic conditions. Nevertheless, inconsistencies among experimental results, limited field-scale monitoring, and insufficient integration of thermal, hydraulic, mechanical, and ecological processes constrain the development of reliable predictive approaches. Future research should prioritize standardized experimental investigations, field-based monitoring, validation of coupled thermo-hydro-mechanical models, and carefully evaluated data-driven approaches to improve predictions of soil behaviour under variable thermal conditions. Not applicable.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-21"
-    },
-    {
-      "id": "doi:10.64866/j.ijdscr.2026.10046",
-      "title": "Seasonal ammonia and benzene dispersion modelling for off-site emergency planning in the Eloor–Udyogamandal Industrial Cluster, Kerala, India",
-      "authors": [
-        "Sreelakshmi Santhosh",
-        "M. Amalraj",
-        "S. Sumith Satheendran",
-        "Shibu K. Mani",
-        "Anu Sasidharan Nair",
-        "D. Jayalakshmi"
-      ],
-      "journal": "International Journal of Disaster Studies and Climate Resilience",
-      "date": "2026-12-19",
-      "doi": "10.64866/j.ijdscr.2026.10046",
-      "url": "https://doi.org/10.64866/j.ijdscr.2026.10046",
-      "oa_url": "https://resiliencepress.org/index.php/disaster/article/download/79/78",
-      "is_oa": true,
-      "citations": 0,
-      "type": "article",
-      "abstract": "Rapid industrialisation has increased the number of offsite accidents caused by inadequate management of hazardous materials, which highlights the need for offsite emergency planning. This study quantifies the seasonal changes in the chemical hazard from accidental releases of ammonia and benzene from storage tanks in the Eloor–Udyogamandal industrial cluster, Ernakulam, Kerala, India. The two chemicals, ammonia (5,000 metric tonnes [MT]) and benzene (1,140 MT), which have the largest inventories and the most toxic release scenarios in the Ernakulam District Offsite Emergency Plan, were modelled in the study. A worst-case release through a 2-inch hole at the bottom of a full tank for 1 hour, releasing about 61.6 MT of ammonia and 57.2 MT of benzene, was considered as a scenario. The simulations use the CAMEO software suite (ALOHA and MARPLOT) with meteorological conditions and chemical property data for the pre-monsoon, monsoon, and post-monsoon seasons (wind speed: 1.3–1.7 m/s; stability classes F, D, and E, respectively). Threat zones are delineated by the 60-minute Acute Exposure Guideline Levels (AEGL-1, AEGL-2, and AEGL-3). In the pre-monsoon season, the ammonia AEGL-1 zone extended 8.8 km downwind, compared with 6.4 km in the monsoon season and 7.1 km in the post-monsoon season. Similarly, the length at which AEGL-3 occurs was 1.5 km, 0.91 km and 1.2 km. With regard to benzene, the AEGL-1 zone reached 1.4 km, 0.89 km and 1.1 km, and the AEGL-3 zone was 136 m, 73 m and 103 m, respectively. It was confirmed that the pre-monsoon period had the worst conditions. The pre-monsoon season produced the longest modelled threat distances, with the AEGL-1 distance being 38% longer for ammonia (8.8 km) and 58% longer for benzene (1.4 km) than in the monsoon season (6.4 km and 887 m, respectively). In the case of ammonia, the AEGL-1 zone covers six local self-government bodies (LSGs) in the pre-monsoon season, compared with four LSGs in the monsoon season. These season-specific distances and affected areas help government agencies plan evacuation, sheltering and response measures, and identify the areas that most need preparedness before the pre-monsoon season.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-21"
-    },
-    {
-      "id": "doi:10.5281/zenodo.25025138",
-      "title": "Tourism in Europe's Circular Economy (ETC CE Report 17/2026)",
-      "authors": [
-        "Saskia Manshoven",
-        "Pieter Fonteyn",
-        "Luca Coscieme",
-        "Viivi Toivio",
-        "Eric Barberà Mas",
-        "Alessandro Galli",
-        "Lise Smed Olsen",
-        "Amalie Engelbrecht Hansen"
-      ],
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2026-12-18",
-      "doi": "10.5281/zenodo.25025138",
-      "url": "https://doi.org/10.5281/zenodo.25025138",
-      "oa_url": "https://zenodo.org/records/25025139/files/ETC%20CE%20Report%202026_Tourism.pdf",
-      "is_oa": true,
-      "citations": 0,
-      "type": "report",
-      "abstract": "Tourism provides important economic and societal benefits across Europe, but also generate substantial environmental and climate pressures. At the same time, tourism is increasingly exposed to climate change, biodiversity loss and resource scarcity, threatening the very conditions on which it depends. This report explores how circular economy approaches can contribute to a more sustainable, competitive and resilient European tourism ecosystem. Combining consumption-based environmental footprint modelling with a review of scientific literature and policy developments, it examines tourism trends and their environmental, climate, social and economic implications. The analysis reveals that, despite increasing economic value creation, tourism’s greenhouse gas emissions, material use and water footprints remained broadly stable between 2012 and 2023, with a substantial share of these pressures occurring outside the EU. The report looks beyond individual tourism activities to examine the interconnected systems of mobility, accommodation, food, infrastructure and recreation that shape tourism supply and demand. It highlights how infrastructure, business models, policy incentives, digital platforms and social norms reinforce established tourism patterns. Four interconnected leverage points for change are identified: transforming provisioning systems, enabling circular and regenerative business models, strengthening policy and governance, and reshaping tourism norms and aspirations. Drawing on examples from across Europe, the report illustrates opportunities for change while recognising the limitations of circular approaches. It provides insights to inform European tourism policy, destination management and business practices. Ultimately, it calls for a reorientation of tourism development that places the long-term wellbeing and resilience of destinations, communities and ecosystems at its centre.",
-      "categories": [
-        "mobility",
-        "resilience"
-      ],
-      "source": "openalex",
-      "first_seen": "2026-12-20"
     },
     {
       "id": "doi:10.1016/j.trip.2026.101861",

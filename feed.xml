@@ -5,7 +5,7 @@
     <description>New papers on wildfire smoke, mobility, environmental justice and GeoAI, curated from OpenAlex.</description>
     <link>https://openalex.org/</link>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 23:18:30 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:54:24 GMT</lastBuildDate>
     <item>
       <title>Time- and matrix-dependent redox–physicochemical responses of antibiotics in bulk-particle-depleted ambient PM 2. 5 extracts</title>
       <link>https://doi.org/10.1039/d6em00746e</link>
@@ -112,6 +112,13 @@
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Multi-Criteria Spatial Risk Analysis for Climate-Resilient Tourism Planning: The Case of Behramkale Kadırga Bay</title>
+      <link>https://doi.org/10.58830/ozgur.pub1887.c8564</link>
+      <guid>doi:10.58830/ozgur.pub1887.c8564</guid>
+      <description>Özgür Yayınları eBooks — Climate change threatens the sustainability of tourism destinations by increasing exposure to multiple environmental hazards. Coastal tourism areas are particularly vulnerable to heatwaves, wildfires, floods, coastal erosion, sea-level rise, and mass movements, necessitating the integration of climate risks into planning processes. This study proposes a multi-criteria spatial risk analysis framework for climate-resilient tourism planning. A Geographic Information Systems (GIS)-based database comprising 98 spatial layers was developed, and six climate-related hazards were assessed through hazar</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Hurricane risk, coastal vulnerability and regenerative governance in Coyuca de Benítez, Guerrero: A socioformative approach</title>
       <link>https://doi.org/10.35429/ejrop.2026.12.20.3.1.14</link>
       <guid>doi:10.35429/ejrop.2026.12.20.3.1.14</guid>
@@ -123,6 +130,13 @@
       <link>https://doi.org/10.1057/s41599-026-09082-y</link>
       <guid>doi:10.1057/s41599-026-09082-y</guid>
       <description>Humanities and Social Sciences Communications — Tourism shocks can propagate well beyond visitor-facing industries through production networks, factor incomes, and household consumption. This study estimates the economy-wide effects of the COVID-19 tourism shock in Kenya using the Kenya Tourism Satellite Account (TSA) 2019 and publicly available Kenya Social Accounting Matrices (SAMs). Separate product-level final-demand shocks are constructed for inbound and domestic tourism in 2020 and 2021 relative to the 2019 benchmark. The combined visitor-demand contraction is estimated at KSh338.8 billion in 2020 and KSh174.2 billion in 2021. Using t</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Evaluating Machine Approaches for Electrical Transmission Tower Detection from Optical Imagery</title>
+      <link>https://doi.org/10.31223/x5xn9r</link>
+      <guid>doi:10.31223/x5xn9r</guid>
+      <description>EarthArXiv (California Digital Library) — Critical infrastructure faces constant risk from natural disasters. Vulnerability modeling requires detailed and current knowledge of asset locations and their surrounding land cover, yet reliable inventories remain incomplete for many countries. Automated detection of electrical transmission towers offers promise, but existing methods do not generalize to the resolution and viewing geometry of nationally available optical sources. This study evaluates seven deep learning models (YOLOv8m, YOLOv9m, YOLOv10m, YOLOv11m, RetinaNet, Faster R-CNN, DETR), comparing performance against existing OpenSt</description>
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -161,6 +175,20 @@
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Extreme rainfalls increase economic and environmental costs of highway freight</title>
+      <link>https://doi.org/10.1038/s43247-026-04276-3</link>
+      <guid>doi:10.1038/s43247-026-04276-3</guid>
+      <description>Communications Earth &amp; Environment — Climate change increases extreme rainfall, threatening highway freight, but national-scale impact assessments remain limited. Using 261 million minute-level global positioning system records from trucks in China, we develop a rainfall–transport–economy–environment framework, reporting monetary estimates in renminbi (RMB). During a single extreme rainfall event (26–29 August 2023), 79.97% of intercity freight connections experienced reduced flows. Within rainfall-exposed grids, trajectory-segment length increased by 13.4% and travel speed declined by 27.2%. The estimated road-freight gross outp</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Interconnectedness enhances robustness under mode-specific disruptions that diminishes during concurrent failures in multimodal transit systems</title>
+      <link>https://doi.org/10.1038/s42949-026-00491-1</link>
+      <guid>doi:10.1038/s42949-026-00491-1</guid>
+      <description>npj Urban Sustainability — The likelihood of transit systems being disrupted by urban flooding is increasing, particularly amid climate change and ongoing urbanization. Flood-induced disruptions can propagate across interconnected transit modes, reducing system-wide connectivity and passenger-serving performance. Despite recent advances in transportation resilience, most flood-transit assessments have overlooked compound hazards and their resulting dynamic disruption. Here we examine how interconnectedness shapes robustness and recoverability of a multimodal (subway-bus) transit system under dynamic compound flooding, u</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Land degradation compromise drought risk financing across Africa, impacting pastoralist welfare</title>
       <link>https://doi.org/10.1057/s41599-026-09322-1</link>
       <guid>doi:10.1057/s41599-026-09322-1</guid>
@@ -196,6 +224,13 @@
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Exposing biased risk estimation of emergency service disruptions during urban floods</title>
+      <link>https://doi.org/10.1038/s42949-026-00473-3</link>
+      <guid>doi:10.1038/s42949-026-00473-3</guid>
+      <description>npj Urban Sustainability — Urban flooding severely disrupts emergency services. Equitable mitigation requires identifying if socially vulnerable neighborhoods face disproportionate travel delays. Previous research overlooks estimation biases, where underestimating risks for vulnerable populations can skew assessments, ultimately hindering effective efforts to reduce risk inequities. Comparing modeled and observed ambulance response times during the 2016 Hurricane Matthew flood in Virginia Beach, we found travel time for low-income communities was underestimated by an average of 5.7 min compared with an underestimation o</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>From Maritime Picture to Customs Risk Picture: Strengthening Indonesian Customs through Maritime Domain Awareness</title>
       <link>https://doi.org/10.31629/jmps.v3i3.8736</link>
       <guid>doi:10.31629/jmps.v3i3.8736</guid>
@@ -217,6 +252,34 @@
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Sub-seasonal wet-dry transitions mark global wildfire hotspots</title>
+      <link>https://doi.org/10.1038/s41467-026-80375-1</link>
+      <guid>doi:10.1038/s41467-026-80375-1</guid>
+      <description>Nature Communications — Climate change is expected to intensify sub-seasonal wet–dry transitions (WDTs), with uncertain wildfire implications. Here, we assess WDT-associated burned area and wildland–urban interface (WUI) exposure using nonlinear association analyses. We find that burned area is associated with WDTs (median strength: 0.86; p &lt; 0.05), while after adjustment for location and season, wildfire occurrence probability is 12% higher under WDT conditions. We find links that extend from Africa and South America for shorter WDTs to North America, Asia, and Oceania for longer WDTs. During 2001–2021, burned area </description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Environmental monitoring in the digital age: Integrating GeO AI, Remote sensing, IoT and digital twins for real-time planetary Stewardship</title>
+      <link>https://doi.org/10.5281/zenodo.25752777</link>
+      <guid>doi:10.5281/zenodo.25752777</guid>
+      <description>Zenodo (CERN European Organization for Nuclear Research) — Rapid advances in satellite remote sensing, low-cost Internet of Things (IoT) sensors, and geospatial artificial intelligence (GeoAI), combined with emerging 'digital twin' frameworks, have transformed environmental monitoring from episodic, sparse measurements to dense, near-real-time, multi-scale observational systems. This paper reviews the state of the art of digital tools used for environmental monitoring, compares strengths and limitations, describes representative workflows and case studies (air quality, greenhouse gases, water quality, and biodiversity), and outlines methodological bes</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The evolution of GIS applications in disaster management: a retrospective bibliometric study from 1991 to 2025</title>
+      <link>https://doi.org/10.1080/17538947.2026.2774569</link>
+      <guid>doi:10.1080/17538947.2026.2774569</guid>
+      <description>International Journal of Digital Earth — Over the past several decades, Geographic Information Systems (GIS) have played a pivotal role in applying information technologies to disaster prevention and mitigation. However, systematic quantitative reviews of the development and emerging trends of GIS applications in disaster management remain limited. This study analyzes 35,452 articles and reviews indexed in the Web of Science Core Collection and Scopus between 1991 and 2025. Using bibliometric analysis and topic modeling, it examines publication patterns and identifies thematic clusters reflecting use of GIS and related geospatial tec</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Thermal Stress, Agricultural Output, and Climate Vulnerability in Sumatra: A Spatial Econometric Analysis Using Satellite-Derived Evidence</title>
+      <link>https://openalex.org/W7214772988</link>
+      <guid>https://openalex.org/W7214772988</guid>
+      <description>Jurnal Perlindungan Tanaman Indonesia (Universitas Gadjah Mada) — Climate change poses growing challenges to agricultural productivity in tropical regions, yet studies often examine historical climate impacts and future climate vulnerability separately, limiting their value for adaptation planning. This study integrates spatial econometric analysis with a forward-looking Climate Vulnerability Index (CVI) to provide a more comprehensive assessment of climate risks to agriculture in Sumatra, Indonesia. Using a balanced panel dataset of ten provinces from 2000 to 2024, we combine agricultural productivity, satellite-derived climate and vegetation indicators, an</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Multi-Hazard Landslide Risk Assessment for Critical Transportation Infrastructure in a Tropical Seismic Region</title>
       <link>https://doi.org/10.21203/rs.3.rs-11907233/v1</link>
       <guid>doi:10.21203/rs.3.rs-11907233/v1</guid>
@@ -228,6 +291,13 @@
       <link>https://doi.org/10.1088/1748-9326/aece1f</link>
       <guid>doi:10.1088/1748-9326/aece1f</guid>
       <description>Environmental Research Letters — Despite increasing research on exposure to spatially compounding extreme precipitation and its projected changes, evidence regarding the impacts of such concurrent exposure on intercity human mobility remains limited. Intercity human mobility plays a fundamental role in sustaining economic and social interactions between cities and thus provides a unique lens through which to understand the societal impacts of spatially compounding extreme precipitation. This study conducts a nationwide assessment in China to examine whether spatially compounding extreme precipitation disproportionately disrup</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ambient Air Pollution and Lung Cancer Risk: Air Pollution with Analogous Effect of Secondhand Tobacco Smoke Exposure and an Innovative Proposed Stepwise Exposure-Reduction EDDIA Framework</title>
+      <link>https://doi.org/10.5281/zenodo.25743764</link>
+      <guid>doi:10.5281/zenodo.25743764</guid>
+      <description>Zenodo (CERN European Organization for Nuclear Research) — Background: Outdoor air pollution and particulate matter are IARC Group 1 carcinogens for lung cancer, as is secondhand tobacco smoke. Objective: To compare exposure–response evidence for ambient PM2.5 with the same effect of secondhand smoke and to propose an innovative exposure-air pollution-reduction framework (EDDIA). Methods: Narrative review with an illustrative weighted log-linear regression of simulated city-level relative risks (n=40). Results: The simulation gave RR 1.10 per 10 µg/m³ PM2.5 (95% CI 1.10–1.11). Conclusion: The hazards of the air-pollution with the data indicator in (PM</description>
       <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -425,76 +495,6 @@
       <guid>doi:10.48550/arxiv.2612.40468</guid>
       <description>arXiv — Disaster response, urban planning, climate risk modeling, and geospatial AI rely on structured vector maps alongside Earth observation imagery. Because authoritative cadastres are costly and unevenly maintained, open vector maps exemplified by OpenStreetMap serve as primary spatial infrastructure for field operations and foundation-model training. Yet collaborative maps offer no object-level guarantees of completeness, alignment, or currency, and treating raw vectors as clean ground truth distorts both representation learning and downstream decisions. We introduce OpenMapTrust, a benchmark and</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Potential Conflict Risks between Ecological Conservation and Tourism Activities on the Qinghai-Tibet Plateau: Quantitative Assessment and Nonlinear Drivers</title>
-      <link>https://doi.org/10.5814/j.issn.1674-764x.2026.06.021</link>
-      <guid>doi:10.5814/j.issn.1674-764x.2026.06.021</guid>
-      <description>Journal of Resources and Ecology — Against the backdrop of mass tourism, conflicts between ecological conservation and tourism activities have become increasingly prominent in ecologically fragile regions. Moving beyond the limitations of conventional studies that rely heavily on static data, this study develops an exposure-vulnerability risk framework and integrates large-scale global positioning system (GPS)-based tourist trajectory data to dynamically assess the potential conflict risks between ecological conservation and tourism activities (PCR) on the Qinghai-Tibet Plateau (QTP). It further quantifies the nonlinear thresho</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Lung organoids: advancements and emerging applications with a focus on inhalation toxicology</title>
-      <link>https://doi.org/10.3389/fphar.2026.2010183</link>
-      <guid>doi:10.3389/fphar.2026.2010183</guid>
-      <description>Frontiers in Pharmacology — Organoids are three-dimensional in vitro structures that recapitulate key structural and functional features of human organs. Lung organoids can be generated from pluripotent stem cells, tissue-resident lung stem/progenitor cells, or tumor tissues. Pluripotent stem cell-derived lung organoids are generated through stepwise modulation of developmental signaling pathways, including Wnt, Activin/Nodal, TGF-β/BMP, and FGF, to produce whole-lung, airway, or alveolar models, whereas tissue-derived progenitor cells are expanded under region-specific culture conditions to generate airway or alveolar o</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Quantum-Enabled Urban Planning: Reimagining Smart and Sustainable Cities Through Spatio-Temporal Big Data Intelligence</title>
-      <link>https://doi.org/10.3390/urbansci0004686596</link>
-      <guid>doi:10.3390/urbansci0004686596</guid>
-      <description>Urban Science — Cities are generating spatio-temporal big data at a scale, complexity, and velocity that place increasing demands on conventional analytical capacity, driven by rapid urbanisation, climate pressures, and digitalisation. Classical high-performance computing has substantially advanced urban analytics, yet computational challenges remain in large-scale combinatorial optimisation, high-dimensional data integration, and real-time decision support. This paper examines how quantum computing and quantum AI can augment such analytics for smart and sustainable urban planning, through the paradigm of qua</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Wildfire-related home impacts and longitudinal mental health outcomes following the 2025 Los Angeles Wildfires</title>
-      <link>https://doi.org/10.1016/j.ypmed.2026.108756</link>
-      <guid>doi:10.1016/j.ypmed.2026.108756</guid>
-      <description>Preventive Medicine — OBJECTIVE: To examine longitudinal associations between wildfire-related home impacts and mental health following the January 2025 Los Angeles wildfires. METHODS: Adult Southern California residents completed surveys 2-3 and 14-16 months after the wildfires (N = 607). Multilevel random-intercept logistic regression models examined associations between wildfire-related home impacts and anxiety, depression, and posttraumatic stress disorder (PTSD) controlling for pre-fire mental health. A cross-sectional exploratory model examined associations with brain fog symptoms over a year after the fires.</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Recent Deep Learning Approaches for Wildfire Spread Prediction: A Review</title>
-      <link>https://doi.org/10.3390/rs0004691292</link>
-      <guid>doi:10.3390/rs0004691292</guid>
-      <description>Remote Sensing — Accurate wildfire spread prediction is essential for effective emergency response, timely evacuation, and efficient resource allocation. Physics-based and empirical simulators remain the primary operational tools for this task. More recently, deep learning has emerged as a promising, complementary approach for predicting fire dynamics from diverse data sources, including satellite imagery, meteorological conditions, fuel characteristics, and UAV observations. This review examines recent advances in deep learning for wildfire spread prediction across convolutional, recurrent, transformer, diffu</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Cyclone-Driven Ecological Shifts in Mangroves: A Change Point Detection Approach Using Salinity, Biomass, and Turbidity Indices</title>
-      <link>https://doi.org/10.21203/rs.3.rs-11747722/v1</link>
-      <guid>doi:10.21203/rs.3.rs-11747722/v1</guid>
-      <description>Research Square — Coastal and mangrove ecosystems are highly vulnerable to extreme climatic events, requiring spatially explicit, technology-driven approaches for rapid assessment of ecological disturbance. This study investigates the response of Henry Island, Indian Sundarbans, to Super Cyclone Amphan (May 2020) using a GeoAI-oriented multi-index remote sensing framework based on Sentinel-2 Surface Reflectance data, Google Earth Engine (GEE), spatial analysis, vegetation indices, biomass modelling, and hydro-environmental indicators. Four complementary indicators—Normalised Difference Vegetation Index (NDVI), </description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Comparison of spatial linkage approaches for environmental exposure assessment</title>
-      <link>https://doi.org/10.1016/j.envres.2026.126483</link>
-      <guid>doi:10.1016/j.envres.2026.126483</guid>
-      <description>Environmental Research — Linking geospatial environmental with cohort participants' data is a critical initial step in epidemiological analyses that may influence subsequent environmental health analyses. However, evidence is limited on whether different linkage approaches at varying spatial granularities preserve exposure variability and extreme values, or how these choices contribute to uncertainty in exposure assessments. Within the German National Cohort (NAKO, N = 204,674), we compared four approaches for assigning environmental long-term exposure variables to geocoded participant residential addresses: point val</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Interaction matters: Understanding the effects of accessibility, congestion, and air pollution on housing prices in Suzhou, China</title>
-      <link>https://doi.org/10.1016/j.cities.2026.107898</link>
-      <guid>doi:10.1016/j.cities.2026.107898</guid>
-      <description>Cities — Urban agglomeration simultaneously generates positive and negative externalities, creating tensions between job accessibility benefits and environmental costs that are ultimately capitalised into housing markets. Although these externalities are widely acknowledged in theory, their interaction and spatially heterogeneous impacts on housing prices remain insufficiently examined, particularly in rapidly urbanising Chinese cities. This paper investigates how job accessibility (AC), traffic congestion (TC), and air pollution (AP) jointly shape housing prices (HP) in Suzhou, China. Using 17,770 hou</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Climate Risks and Human Well‐Being in Sub‐Saharan Africa: Can Institutional Capacity Buffer Vulnerability?</title>
-      <link>https://doi.org/10.1002/sd.72032</link>
-      <guid>doi:10.1002/sd.72032</guid>
-      <description>Sustainable Development — This article examines the effects of climate exposure and climate sensitivity on food vulnerability, health vulnerability, and migration dynamics in Sub‐Saharan Africa. Using panel data for 37 countries from 1996 to 2023, the analysis combines several econometric approaches, alternative estimators, and dynamic panel models based on the generalized method of moments. The results show that both climate exposure and climate sensitivity significantly increase food and health vulnerability, with a persistent effect across time, highlighting the strong dependence of many Sub‐Saharan African economie</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Digital Twin–Driven Urban Flood Prediction and Mitigation Using Multi-Modal Environmental Data</title>
-      <link>https://doi.org/10.17051/jsies/03.01.06</link>
-      <guid>doi:10.17051/jsies/03.01.06</guid>
-      <description>Journal of Smart Infrastructure and Environmental Sustainability — Urban flooding is becoming increasingly severe due to rapid urbanization, inadequate drainage systems, and climate-induced extreme rainfall events. Conventional hydrological models often struggle to provide accurate real-time flood predictions because they rely on limited environmental data sources and static parameter assumptions. To address these challenges, this study proposes a Digital Twin–driven urban flood prediction and mitigation framework that integrates multi-modal environmental data, including IoT-based hydrological sensors, meteorological observations, LiDAR-derived elevation mode</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
